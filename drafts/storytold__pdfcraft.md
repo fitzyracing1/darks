@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 21994 · **Generated:** 2026-11-28T12:37:57.165Z
+- **Stars:** 22013 · **Generated:** 2026-11-28T18:36:47.612Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -25,7 +25,7 @@ CI: "CI" workflow getting cancelled on main since 2026-11-23
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-11-23. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46077053718 — dark (conclusion: `cancelled`), 2026-11-27 22:30 UTC
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46167094034 — dark (conclusion: `cancelled`), 2026-11-28 16:48 UTC
 - Dark since: 2026-11-23 20:01 UTC (first run of the current streak)
 - Job / step: `gate / gate (windows-latest)` → `Gate`
 - Likely cause: The job has exceeded the maximum execution time of 1h30m0s
@@ -33,13 +33,13 @@ Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling async-lock v3.4.2
-   Compiling ordered-stream v0.2.0
-   Compiling zbus v5.19.0
-   Compiling craft-web-api v0.1.0 (https://github.com/storytold/craft-libs?rev=0a6e42b80bfd586aee6ee1144aa98cf1ea37a844#0a6e42b8)
-   Compiling xtask v0.1.0 (D:\a\pdfcraft\pdfcraft\xtask)
-   Compiling pdfcraft-ocr-worker v0.22.0 (D:\a\pdfcraft\pdfcraft\apps\pdfcraft-ocr-worker)
-   Compiling pdfcraft-web v0.22.0 (D:\a\pdfcraft\pdfcraft\apps\pdfcraft-web)
+test text::tests::hebrew_and_japanese_fallback_shards_are_recognized_as_ours ... ok
+test text::tests::japanese_text_wraps_between_characters_but_not_before_closing_marks ... ok
+test text::tests::paragraph_wrapping_keeps_every_space_typed ... ok
+test text::tests::paragraph_wrapping_keeps_ideographic_spaces ... ok
+test text::tests::thai_text_wraps_between_dictionary_words_and_keeps_marks_on_their_word ... ok
+test text::tests::the_block_that_overlaps_most_is_the_edited_paragraph ... ok
+test text::tests::clip_after_clip_keeps_the_region_bounded ... ok
 ##[error]The operation was canceled.
 ```
 

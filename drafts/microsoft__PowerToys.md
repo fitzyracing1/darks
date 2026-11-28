@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/microsoft/PowerToys/issues/new
-- **Stars:** 141492 · **Generated:** 2026-11-28T12:37:57.165Z
+- **Stars:** 141498 · **Generated:** 2026-11-28T18:36:47.612Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

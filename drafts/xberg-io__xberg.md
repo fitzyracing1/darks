@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9626 · **Generated:** 2026-11-28T12:37:57.165Z
+- **Stars:** 9627 · **Generated:** 2026-11-28T18:36:47.612Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("CI E2E", "CI Rust", "CI NLI Advisories", +3 more)
+CI: 4 workflows dark on main ("CI E2E", "CI Rust", "CI NLI Advisories", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,20 +21,20 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46136744670 — dark (conclusion: `cancelled`), 2026-11-28 10:46 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46160806422 — dark (conclusion: `cancelled`), 2026-11-28 15:37 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Build CLI`
+- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build CLI`
 - Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
    Compiling lru v0.19.2
-   Compiling similar v3.2.1
-   Compiling xberg-cli v1.5.5 (/home/runner/work/xberg/xberg/crates/xberg-cli)
-   Compiling minijinja v3.1.0
-   Compiling org v0.3.1
    Compiling jotdown v0.10.0
+   Compiling similar v3.2.1
+   Compiling org v0.3.1
+   Compiling minijinja v3.1.0
+   Compiling xberg-cli v1.5.5 (/home/runner/work/xberg/xberg/crates/xberg-cli)
    Compiling clap_complete v4.6.12
 ##[error]The operation was canceled.
 ```
@@ -43,22 +43,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46136744643 — dark (conclusion: `failure`), 2026-11-28 10:46 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46160806362 — dark (conclusion: `cancelled`), 2026-11-28 15:37 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust pdfium gating (no library)` → `Check with the pdfium engine compiled in`
-- Likely cause: methods 'apply_furniture_filter' and 'drop_orphaned_tables' are never used (crates/xberg/src/types/internal.rs:468)
+- Job / step: `Rust tract-only (no-ORT)` → `Run ./.github/actions/qualify-ocr-orientation`
+- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-    Checking tokio-test v0.4.6
-    Checking tar v0.4.46
-    Checking qrcode v0.15.0
-    Checking xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
-    Checking jpeg-encoder v0.7.1
-    Checking dotenvy v0.15.7
-error: methods `apply_furniture_filter` and `drop_orphaned_tables` are never used
-##[error]   --> crates/xberg/src/types/internal.rs:468:19
+test cached_file_recovers_when_osd_is_installed_without_changing_the_configuration ... ok
+test caller_psm1_word_elements_on_an_upside_down_page_carry_no_internal_marker ... ok
+test explicit_language_block_recovers_the_counterclockwise_source_grid ... ok
+test explicit_language_block_recovers_the_upside_down_source_grid ... ok
+test explicit_language_block_recovers_without_classifier_features ... ok
+test prose::explicit_language_block_abstains_on_extra_prose_regions ... ok
+test prose::explicit_language_block_recovers_the_sideways_source_paragraph ... ok
+##[error]The operation was canceled.
 ```
 
 </details>
@@ -85,53 +85,9 @@ advisories FAILED, bans ok, licenses ok, sources ok
 
 </details>
 
-### CI Lint (`.github/workflows/ci-lint.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46142258787 — dark (conclusion: `failure`), 2026-11-28 11:57 UTC
-- Dark since: 2026-11-25 06:57 UTC (first run of the current streak)
-- Job / step: `Alef-generated bindings freshness` → `Verify alef-generated bindings are current`
-- Likely cause: [alef:verify] ERROR task failed
-
-<details><summary>End of the job log</summary>
-
-```
-      of which 324 are excluded from those headings by `[crates.verify].ignore_ephemeral` (declared ephemeral and never committed; still counted in the 347 above)
-    15 declared user-owned by `[workspace.ownership] user_owned` in alef.toml: not written, stamped or content-checked. Remove the pattern to hand a path back to alef (-vv lists them)
-  tree walk: 10569 file(s) opened, 973 never examined (name and extension outside the ownership walk's scan set, or not readable as text)
-Crates whose generation inputs (Rust sources or alef.toml) changed since their last successful `alef generate`/`alef all` run (rerun to see which files, if any, actually changed):
-  xberg
-ERROR generated bindings, versions, or snippet coverage are out of date
-[alef:verify] ERROR task failed
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46136744649 — dark (conclusion: `failure`), 2026-11-28 10:46 UTC
-- Dark since: 2026-11-28 07:39 UTC (first run of the current streak)
-- Job / step: `Focused pdf-ocr` → `Run exact regression tests`
-- Likely cause: methods 'apply_furniture_filter' and 'drop_orphaned_tables' are never used (crates/xberg/src/types/internal.rs:468)
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling tokio-test v0.4.6
-   Compiling tar v0.4.46
-   Compiling qrcode v0.15.0
-   Compiling xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
-   Compiling dotenvy v0.15.7
-   Compiling jpeg-encoder v0.7.1
-error: methods `apply_furniture_filter` and `drop_orphaned_tables` are never used
-##[error]   --> crates/xberg/src/types/internal.rs:468:19
-```
-
-</details>
-
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46136744667 — dark (conclusion: `cancelled`), 2026-11-28 10:46 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46160806382 — dark (conclusion: `cancelled`), 2026-11-28 15:37 UTC
 - Dark since: 2026-11-28 07:39 UTC (first run of the current streak)
 - Job / step: `Build local integration bindings` → `Build Node package`
 - Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
@@ -139,13 +95,13 @@ error: methods `apply_furniture_filter` and `drop_orphaned_tables` are never use
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling rawpointer v0.2.1
-   Compiling typewit v1.15.2
-   Compiling pastey v0.2.3
-   Compiling const_panic v0.2.17
-   Compiling chrono v0.4.45
-   Compiling unicode-normalization v0.1.26
-   Compiling image v0.25.10
+   Compiling multiversion_no_op v1.0.0
+   Compiling core_detect v1.0.0
+   Compiling zstd v0.14.5
+   Compiling rustls-pki-types v1.16.0
+   Compiling num-integer v0.1.47
+   Compiling sha2 v0.11.2
+   Compiling tokio-util v0.7.20
 ##[error]The operation was canceled.
 ```
 

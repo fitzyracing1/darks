@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169313 · **Generated:** 2026-11-28T12:37:57.165Z
+- **Stars:** 169315 · **Generated:** 2026-11-28T18:36:47.612Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -44,7 +44,7 @@ failed to save image: invalid output path: stat /mnt/image-cache: no such file o
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/46097696512 — dark (conclusion: `startup_failure`), 2026-11-28 02:21 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/46153879562 — dark (conclusion: `startup_failure`), 2026-11-28 14:17 UTC
 - Dark since: 2026-11-28 02:21 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
@@ -151,22 +151,22 @@ sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
 
 ### PR CI (`.github/workflows/pr-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/46143201063 — dark (conclusion: `failure`), 2026-11-28 12:08 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/46149990137 — dark (conclusion: `failure`), 2026-11-28 13:30 UTC
 - Dark since: 2026-11-28 12:08 UTC (first run of the current streak)
-- Job / step: `pr-ci / tests_tensor_parallel_ci / tests_tensor_parallel_ci [shard 7/8]` → `Run tests`
+- Job / step: `pr-ci / tests_non_model / tests_non_model [shard 1/8]` → `Run tests`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
-  File "/usr/local/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1234, in _hf_hub_download_to_cache_dir
-    os.makedirs(os.path.dirname(blob_path), exist_ok=True)
-  File "<frozen os>", line 215, in makedirs
-  File "<frozen os>", line 225, in makedirs
-OSError: [Errno 30] Read-only file system: '/mnt/cache/hub/models--trl-internal-testing--tiny-Qwen3ForCausalLM'
-== 1 failed, 42 passed, 36 skipped, 9 warnings, 5 rerun in 169.58s (0:02:49) ===
-OTEL TRACE END trace_id=1a8329562a06b150233c74511bf8bfcd service=pytest-observability job=tests_tensor_parallel_ci exporter_version=0.1.0+gca2e2ae exit_code=1
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/47f51f40-eb25-11f1-a77d-e1f5e794d8ab.sh], exit code 1
+SKIPPED [1] tests/pipelines/test_pipelines_any_to_any.py:332: test is pipeline test
+SKIPPED [1] tests/pipelines/test_pipelines_any_to_any.py:591: test is pipeline test
+SKIPPED [1] tests/pipelines/test_pipelines_any_to_any.py:97: test is pipeline test
+SKIPPED [1] tests/pipelines/test_pipelines_any_to_any.py:233: test is pipeline test
+FAILED tests/kernels/test_kernels.py::TestAttentionKernelRegistration::test_lazy_import_flash_attention_retries_failed_kernel_load - AssertionError: 'org/model' unexpectedly found in ['flash_attention_4', 'flash_attenti…
+====== 1 failed, 256 passed, 146 skipped, 5 warnings in 106.55s (0:01:46) ======
+OTEL TRACE END trace_id=394a324f02b6f0d44e516d26e9bff590 service=pytest-observability job=tests_non_model exporter_version=0.1.0+gca2e2ae exit_code=1
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/6789fcd0-eb30-11f1-9ae5-9f2e98401553.sh], exit code 1
 ```
 
 </details>
