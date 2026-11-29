@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49307 · **Generated:** 2026-11-29T06:44:09.141Z
+- **Stars:** 49314 · **Generated:** 2026-11-29T12:39:53.262Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,7 +19,7 @@ CI: "Nightly Soak" workflow getting cancelled on main since 2026-11-01
 <!-- BEGIN BODY -->
 Hi! The **Nightly Soak** workflow (`.github/workflows/nightly-soak.yml`) on `main` has been getting cancelled since 2026-11-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/44974392333 — dark (conclusion: `cancelled`), 2026-11-22 02:04 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/46214106288 — dark (conclusion: `cancelled`), 2026-11-29 02:04 UTC
 - Dark since: 2026-11-01 02:04 UTC (first run of the current streak)
 - Job / step: `soak / soak-quick (macos-15, darwin, arm64, cc, c++)` → `Soak legs (quick,query-leak, 240 min each)`
 - Likely cause: The job has exceeded the maximum execution time of 6h0m0s
@@ -30,9 +30,9 @@ Hi! The **Nightly Soak** workflow (`.github/workflows/nightly-soak.yml`) on `mai
 Generating test project (~200 files)...
 OK: 377 files in test project
 --- Phase 1: start server ---
-OK: server running (pid=39280)
+OK: server running (pid=41140)
 --- Phase 2: initial index ---
-OK: baseline RSS=8732672 FDs=21
+OK: baseline RSS=8486912 FDs=21
 --- Phase 3: workload loop (240m) ---
 ##[error]The operation was canceled.
 ```

@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22036 · **Generated:** 2026-11-29T06:44:09.141Z
+- **Stars:** 22054 · **Generated:** 2026-11-29T12:39:53.262Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
@@ -27,22 +26,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46199602607 — dark (conclusion: `cancelled`), 2026-11-28 23:02 UTC
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46243355676 — dark (conclusion: `failure`), 2026-11-29 08:35 UTC
 - Dark since: 2026-11-23 20:01 UTC (first run of the current streak)
 - Job / step: `gate / gate (windows-latest)` → `Gate`
-- Likely cause: The job has exceeded the maximum execution time of 1h30m0s
+- Likely cause: error: test failed, to rerun pass '-p pdfcraft-ui-egui --test it'
 
 <details><summary>End of the job log</summary>
 
 ```
-test tests::tiff_pages_are_decoded_within_a_total_budget ... ok
-test upright_image::tests::a_jpeg_with_thousands_of_extended_xmp_chunks_is_not_decoded ... ok
-test upright_image::tests::orientation_is_applied_and_plain_images_are_left_alone ... ok
-test upright_image::tests::short_and_truncated_app1_segments_are_handled_safely ... ok
-test upright_image::tests::stray_bytes_and_ff00_before_extended_xmp_chunks_are_preflighted_and_stripped ... ok
-test tests::text_with_cyrillic_is_set_in_the_bundled_face ... ok
-test tests::text_of_many_form_feeds_makes_its_pages_in_linear_time ... ok
-##[error]The operation was canceled.
+  12: core::ops::function::FnOnce::call_once
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\ops\function.rs:250
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+failures:
+    text_select::selected_text_copy_with_formatting_honours_permissions
+test result: FAILED. 1578 passed; 1 failed; 9 ignored; 0 measured; 0 filtered out; finished in 374.61s
+error: test failed, to rerun pass `-p pdfcraft-ui-egui --test it`
+##[error]Process completed with exit code 101.
 ```
 
 </details>

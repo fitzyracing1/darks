@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/vercel/next.js/issues/new
-- **Stars:** 143828 · **Generated:** 2026-11-29T06:44:09.141Z
+- **Stars:** 143830 · **Generated:** 2026-11-29T12:39:53.262Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on canary ("build-and-test", "Rspack Next.js production integration tests", "Rspack Next.js development integration tests")
+CI: 4 workflows dark on canary ("build-and-test", "Rspack Next.js production integration tests", "Rspack Next.js development integration tests", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,21 +20,21 @@ Hi! A few workflows on `canary` have been dark recently. Details below, in case 
 
 ### build-and-test (`.github/workflows/build_and_test.yml`)
 
-- Latest run on `canary`: https://github.com/vercel/next.js/actions/runs/46200891422 — dark (conclusion: `failure`), 2026-11-28 23:17 UTC
+- Latest run on `canary`: https://github.com/vercel/next.js/actions/runs/46241918247 — dark (conclusion: `failure`), 2026-11-29 08:17 UTC
 - Dark since: 2026-11-28 23:17 UTC (first run of the current streak)
-- Job / step: `test rspack dev (1/5, 18.3.1) / build` → `Run export NEXT_EXTERNAL_TESTS_FILTERS="$(pwd)/test/rspack-dev-tests-manifest.json"`
-- Likely cause: Some tests failed
+- Job / step: `Wait for preview tarball` → `Wait for preview tarball`
+- Likely cause: Preview tarball for commit 5b4dd059cf1bcb92c89f504398ae71b40d2269b7 was not published within 30m 0s (last response: not published yet). The tarball is published by the "upload-preview-tarballs" workflow once "build-and-…
 
 <details><summary>End of the job log</summary>
 
 ```
-test/e2e/routing-server/router/rsc-contract/rsc-contract.test.ts finished on retry 0/2 in 16.621s
-test/e2e/swc-auto-polyfill/swc-auto-polyfill.test.ts finished on retry 0/2 in 9.325s
-test/e2e/routing-server/http/docs-http-contract/docs-http-contract.test.ts finished on retry 0/2 in 26.029s
-test/e2e/react-compiler/react-compiler.test.ts finished on retry 0/2 in 60.554s
-Successfully updated test timings in KV store
-Some tests failed
-exiting with code 1
+Still waiting after 24m 25s (last response: not published yet)
+Still waiting after 25m 26s (last response: not published yet)
+Still waiting after 26m 27s (last response: not published yet)
+Still waiting after 27m 28s (last response: not published yet)
+Still waiting after 28m 29s (last response: not published yet)
+Still waiting after 29m 30s (last response: not published yet)
+Preview tarball for commit 5b4dd059cf1bcb92c89f504398ae71b40d2269b7 was not published within 30m 0s (last response: not published yet). The tarball is published by the "upload-preview-tarballs" workflow once "build-and-…
 ##[error]Process completed with exit code 1.
 ```
 
@@ -80,6 +80,28 @@ Finished waiting for background step(s).
 /etc/profile.d/apps-bin-path.sh: line 10: XDG_DATA_DIRS: unbound variable
 Downloading single artifact
 ##[error]Unable to download artifact(s): Artifact not found for name: next-swc-aarch64-unknown-linux-gnu
+```
+
+</details>
+
+### build-and-deploy (`.github/workflows/build_and_deploy.yml`)
+
+- Latest run on `canary`: https://github.com/vercel/next.js/actions/runs/46241917849 — dark (conclusion: `failure`), 2026-11-29 08:17 UTC
+- Dark since: 2026-11-29 08:17 UTC (first run of the current streak)
+- Job / step: `stable - aarch64-unknown-linux-gnu - node@20` → `Build Docker builder image`
+- Likely cause: ERROR: failed to build: failed to solve: process "/bin/sh -c apt-get update && apt-get install -y --no-install-recommends     curl ca-certificates     clang lld llvm pkg-config wget git xz-utils libssl-dev     crossbuil…
+
+<details><summary>End of the job log</summary>
+
+```
+  53 | >>>     curl ca-certificates \
+  54 | >>>     clang lld llvm pkg-config wget git xz-utils libssl-dev \
+  55 | >>>     crossbuild-essential-amd64 crossbuild-essential-arm64 \
+  56 | >>>     && rm -rf /var/lib/apt/lists/*
+  57 |
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c apt-get update && apt-get install -y --no-install-recommends     curl ca-certificates     clang lld llvm pkg-config wget git xz-utils libssl-dev     crossbuil…
+##[error]Process completed with exit code 1.
 ```
 
 </details>

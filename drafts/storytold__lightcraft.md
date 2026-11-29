@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16538 · **Generated:** 2026-11-29T06:44:09.141Z
+- **Stars:** 16552 · **Generated:** 2026-11-29T12:39:53.262Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,22 +20,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46210221290 — dark (conclusion: `failure`), 2026-11-29 01:14 UTC
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46222257045 — dark (conclusion: `failure`), 2026-11-29 03:51 UTC
 - Dark since: 2026-11-18 23:57 UTC (first run of the current streak)
-- Job / step: `sonarcloud / Tests 3/8` → `Merge this shard's profiles`
-- Likely cause: llvm-profdata could not merge shard 3's profiles (exit 1)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 6 tests failed (exit 100); analysis was still uploaded
 
 <details><summary>End of the job log</summary>
 
 ```
-info: downloading 4 components
-  1.100.1-x86_64-unknown-linux-gnu installed - rustc 1.100.1 (20ddd0171 2026-11-25)
-Raw profiles: 1.8G in 995 files
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   65G   81G  45% /
-warning: profraw/shard-3-43223-8757057563346726816_0.profraw: invalid instrumentation profile data (file header is corrupt)
-error: no profile can be merged
-##[error]shard 3 wrote a truncated or corrupt coverage profile: profraw/shard-3-43223-8757057563346726816_0.profraw: invalid instrumentation profile data (file header is corrupt)
+07:33:28.511 INFO  Successfully sent architecture data
+07:33:28.511 INFO  ------------- Upload SCA dependency files
+07:33:30.363 INFO  Sensor cache published successfully
+07:33:31.894 INFO  Analysis total time: 1:41.880 min
+07:33:31.897 INFO  SonarScanner Engine completed successfully
+07:33:32.433 INFO  EXECUTION SUCCESS
+07:33:32.434 INFO  Total time: 1:47.041s
+##[error]Coverage shard 1 tests failed (exit 100); analysis was still uploaded
 ```
 
 </details>
