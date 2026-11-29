@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/apify/apify-mcp-server/issues/new
-- **Stars:** 18292 · **Generated:** 2026-11-28T18:36:47.612Z
+- **Stars:** 18318 · **Generated:** 2026-11-29T00:57:10.775Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

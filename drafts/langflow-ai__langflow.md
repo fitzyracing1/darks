@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 156996 · **Generated:** 2026-11-28T18:36:47.612Z
+- **Stars:** 157012 · **Generated:** 2026-11-29T00:57:10.775Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Creating Pages deployment with payload:
 
 ### GP Download Translations (`.github/workflows/gp-download.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46080012552 — dark (conclusion: `failure`), 2026-11-27 23:00 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46199486674 — dark (conclusion: `failure`), 2026-11-28 23:00 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
 - Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
 - Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
@@ -53,9 +53,9 @@ Creating Pages deployment with payload:
 Downloading 'pt' translations...
   Error downloading 'pt': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/pt
 Downloading 'zh-Hans' translations...
-  Error downloading 'zh-Hans': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans
+  Error downloading 'zh-Hans': 403 Client Error: Forbidden for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans
 Downloading 'tr' translations...
-  Error downloading 'tr': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
+  Error downloading 'tr': 403 Client Error: Forbidden for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
 FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 ##[error]Process completed with exit code 1.
 ```
@@ -64,21 +64,21 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46087440189 — dark (conclusion: `failure`), 2026-11-28 00:21 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46206224794 — dark (conclusion: `failure`), 2026-11-29 00:24 UTC
 - Dark since: 2026-11-18 00:22 UTC (first run of the current streak)
-- Job / step: `Run Frontend Tests - Linux / Live provider smoke tests` → `Run live-provider smoke tests`
-- Likely cause: 1 failed
+- Job / step: `create-nightly-tag` → `Commit tag`
+- Likely cause: GitHub's workflow permission check still timed out after 4 attempts.
 
 <details><summary>End of the job log</summary>
 
 ```
-Removing the temp database
-tempDbPath /home/runner/work/langflow/langflow/src/frontend/temp
-Temp database directory does not exist, skipping removal
-  1 failed
-    [chromium] › tests/live/admin-upgrade-repair.spec.ts:16:5 › distinguishes report imports and explains running-version history @release @database
-  2 skipped
-  4 passed (5.1m)
+error: failed to push some refs to 'https://github.com/langflow-ai/langflow'
++ grep -Fq 'Unable to determine if workflow can be created or updated due to timeout' /tmp/tmp.zWtTsjCRm7
++ (( attempt == max_attempts ))
++ echo 'GitHub'\''s workflow permission check still timed out after 4 attempts.'
+GitHub's workflow permission check still timed out after 4 attempts.
++ exit 1
++ rm -f /tmp/tmp.zWtTsjCRm7
 ##[error]Process completed with exit code 1.
 ```
 

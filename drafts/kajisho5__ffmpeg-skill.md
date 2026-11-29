@@ -4,9 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/kajisho5/ffmpeg-skill/issues/new
-- **Stars:** 12231 · **Generated:** 2026-11-28T18:36:47.612Z
+- **Stars:** 12303 · **Generated:** 2026-11-29T00:57:10.775Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
@@ -21,32 +21,17 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### pages (`.github/workflows/pages.yml`)
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/46167961680 — dark (conclusion: `cancelled`), 2026-11-28 16:58 UTC
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/46198062027 — dark (conclusion: `cancelled`), 2026-11-28 22:43 UTC
 - Dark since: 2026-11-26 11:03 UTC (first run of the current streak)
 - Job / step: `deploy`
-- Likely cause: run cancelled in job "deploy"
+- Likely cause: Canceling since a higher priority waiting request for pages exists
 
 ### tests (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/46167961666 — dark (conclusion: `failure`), 2026-11-28 16:58 UTC
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/46188226258 — dark (conclusion: `cancelled`), 2026-11-28 20:47 UTC
 - Dark since: 2026-11-28 12:25 UTC (first run of the current streak)
-- Job / step: `test (debian-trixie container, py3.13, ffmpeg 7.1 apt, 1/3)` → `Run python3 tests/run_parallel.py --part 1/3`
-- Likely cause: 885 tests, 5 modules in 6 processes, 4 at a time, 2108s wall; FAILED: test_guards
-
-<details><summary>End of the job log</summary>
-
-```
-    1  this FFmpeg reads the fixture's matrix as 'gbr', not None
-    1  this ffmpeg's drawtext does not draw a box at a line break
-    1  this machine has no font covering hi
-    1  this machine has no font covering ja
-    1  this machine has no font covering ko
-    1  this machine has no font covering th
-885 tests, 5 modules in 6 processes, 4 at a time, 2108s wall; FAILED: test_guards
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Job / step: `test (macos-latest, py3.10, 3/3)`
+- Likely cause: Canceling since a higher priority waiting request for tests-refs/heads/main exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining ffmpeg-skill!
 

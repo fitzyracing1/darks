@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22013 · **Generated:** 2026-11-28T18:36:47.612Z
+- **Stars:** 22026 · **Generated:** 2026-11-29T00:57:10.775Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -25,7 +25,7 @@ CI: "CI" workflow getting cancelled on main since 2026-11-23
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-11-23. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46167094034 — dark (conclusion: `cancelled`), 2026-11-28 16:48 UTC
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46199602607 — dark (conclusion: `cancelled`), 2026-11-28 23:02 UTC
 - Dark since: 2026-11-23 20:01 UTC (first run of the current streak)
 - Job / step: `gate / gate (windows-latest)` → `Gate`
 - Likely cause: The job has exceeded the maximum execution time of 1h30m0s
@@ -33,13 +33,13 @@ Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting 
 <details><summary>End of the job log</summary>
 
 ```
-test text::tests::hebrew_and_japanese_fallback_shards_are_recognized_as_ours ... ok
-test text::tests::japanese_text_wraps_between_characters_but_not_before_closing_marks ... ok
-test text::tests::paragraph_wrapping_keeps_every_space_typed ... ok
-test text::tests::paragraph_wrapping_keeps_ideographic_spaces ... ok
-test text::tests::thai_text_wraps_between_dictionary_words_and_keeps_marks_on_their_word ... ok
-test text::tests::the_block_that_overlaps_most_is_the_edited_paragraph ... ok
-test text::tests::clip_after_clip_keeps_the_region_bounded ... ok
+test tests::tiff_pages_are_decoded_within_a_total_budget ... ok
+test upright_image::tests::a_jpeg_with_thousands_of_extended_xmp_chunks_is_not_decoded ... ok
+test upright_image::tests::orientation_is_applied_and_plain_images_are_left_alone ... ok
+test upright_image::tests::short_and_truncated_app1_segments_are_handled_safely ... ok
+test upright_image::tests::stray_bytes_and_ff00_before_extended_xmp_chunks_are_preflighted_and_stripped ... ok
+test tests::text_with_cyrillic_is_set_in_the_bundled_face ... ok
+test tests::text_of_many_form_feeds_makes_its_pages_in_linear_time ... ok
 ##[error]The operation was canceled.
 ```
 

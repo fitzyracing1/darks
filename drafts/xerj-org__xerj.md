@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xerj-org/xerj/issues/new
-- **Stars:** 22506 · **Generated:** 2026-11-28T18:36:47.612Z
+- **Stars:** 22562 · **Generated:** 2026-11-29T00:57:10.775Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -28,13 +28,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/45703884502 — dark (conclusion: `failure`), 2026-11-25 21:23 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/46202490665 — dark (conclusion: `failure`), 2026-11-28 23:37 UTC
 - Dark since: 2026-11-07 06:22 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### Fresh-agent field report (`.github/workflows/field-report-e2e.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/45703884511 — dark (conclusion: `failure`), 2026-11-25 21:23 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/46199003038 — dark (conclusion: `failure`), 2026-11-28 22:54 UTC
 - Dark since: 2026-11-17 17:53 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 

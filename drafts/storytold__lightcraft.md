@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16524 · **Generated:** 2026-11-28T18:36:47.612Z
+- **Stars:** 16536 · **Generated:** 2026-11-29T00:57:10.775Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -20,22 +21,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46105145805 — dark (conclusion: `failure`), 2026-11-28 03:55 UTC
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46189058960 — dark (conclusion: `cancelled`), 2026-11-28 20:57 UTC
 - Dark since: 2026-11-18 23:57 UTC (first run of the current streak)
-- Job / step: `sonarcloud / Tests 5/8` → `Merge this shard's profiles`
-- Likely cause: llvm-profdata could not merge shard 5's profiles (exit 1)
+- Job / step: `sonarcloud / Tests 3/8` → `Run this shard's tests`
+- Likely cause: The job has exceeded the maximum execution time of 2h0m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-info: downloading 4 components
-  1.100.1-x86_64-unknown-linux-gnu installed - rustc 1.100.1 (20ddd0171 2026-11-25)
-Raw profiles: 1.8G in 985 files
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   65G   81G  45% /
-warning: profraw/shard-5-20202-5932005498180857718_0.profraw: invalid instrumentation profile data (file header is corrupt)
-error: no profile can be merged
-##[error]shard 5 wrote a truncated or corrupt coverage profile: profraw/shard-5-20202-5932005498180857718_0.profraw: invalid instrumentation profile data (file header is corrupt)
+        SLOW [>4560.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_cancelled_scan_whose_worker_ends_without_a_result_is_not_a_failure
+        SLOW [>4620.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_cancelled_scan_whose_worker_ends_without_a_result_is_not_a_failure
+        SLOW [>4680.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_cancelled_scan_whose_worker_ends_without_a_result_is_not_a_failure
+        SLOW [>4740.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_cancelled_scan_whose_worker_ends_without_a_result_is_not_a_failure
+        SLOW [>4800.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_cancelled_scan_whose_worker_ends_without_a_result_is_not_a_failure
+        SLOW [>4860.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_cancelled_scan_whose_worker_ends_without_a_result_is_not_a_failure
+        SLOW [>4920.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_cancelled_scan_whose_worker_ends_without_a_result_is_not_a_failure
+##[error]The operation was canceled.
 ```
 
 </details>
