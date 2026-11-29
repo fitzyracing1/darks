@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openfilm/openfilm/issues/new
-- **Stars:** 9763 · **Generated:** 2026-11-29T12:39:53.262Z
+- **Stars:** 9798 · **Generated:** 2026-11-29T18:37:46.113Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150136 · **Generated:** 2026-11-29T12:39:53.262Z
+- **Stars:** 150146 · **Generated:** 2026-11-29T18:37:46.113Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/46147686164 — dark (conclusion: `failure`), 2026-11-28 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/46265468984 — dark (conclusion: `failure`), 2026-11-29 13:03 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.14: libs/partners/google-genai` → `🚀 Run Integration Tests`
-- Likely cause: = 1 failed, 213 passed, 20 skipped, 2 xfailed, 1 xpassed, 38 warnings, 2 retried in 433.29s (0:07:13) =
+- Job / step: `🐍 Python 3.14: libs/partners/aws` → `🚀 Run Integration Tests`
+- Likely cause: = 248 failed, 258 passed, 266 skipped, 12 xfailed, 5 xpassed, 89 warnings in 158.23s (0:02:38) =
 
 <details><summary>End of the job log</summary>
 
 ```
-	 +  where ***'safety_ratings': [], 'model_provider': 'google_genai', 'finish_reason': 'STOP', 'model_name': 'gemini-3.1-pro-preview', ...*** = AIMessageChunk(content=[***'type': 'text', 'text': '***\n  "winner": "Spain…
-=========================== end of test retry report ===========================
-=========================== short test summary info ============================
-FAILED tests/integration_tests/test_chat_models.py::test_structured_output_with_google_search[google_ai-True] - assert 'grounding_metadata' in ***'safety_ratings': [], 'model_provider': 'google_genai', 'finish_reason': …
- +  where ***'safety_ratings': [], 'model_provider': 'google_genai', 'finish_reason': 'STOP', 'model_name': 'gemini-3.1-pro-preview', ...*** = AIMessageChunk(content=[***'type': 'text', 'text': '***\n  "winner": "Spain"…
-= 1 failed, 213 passed, 20 skipped, 2 xfailed, 1 xpassed, 38 warnings, 2 retried in 433.29s (0:07:13) =
-make: *** [Makefile:18: integration_tests] Error 1
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_both_system_tools - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_reasoning_with_different_effort_levels - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_chunk_content_structure - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_string_tool_names - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_empty_chunks_handling - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+= 248 failed, 258 passed, 266 skipped, 12 xfailed, 5 xpassed, 89 warnings in 158.23s (0:02:38) =
+make: *** [Makefile:33: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```
 

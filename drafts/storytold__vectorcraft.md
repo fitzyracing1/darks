@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/vectorcraft/issues/new
-- **Stars:** 12190 · **Generated:** 2026-11-29T12:39:53.262Z
+- **Stars:** 12197 · **Generated:** 2026-11-29T18:37:46.113Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("SonarCloud", "Release", "FreeBSD", +1 more)
+CI: 5 workflows dark on main ("SonarCloud", "Release", "FreeBSD", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,10 +22,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46236188384 — dark (conclusion: `failure`), 2026-11-29 07:02 UTC
+- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46294915824 — dark (conclusion: `cancelled`), 2026-11-29 18:23 UTC
 - Dark since: 2026-11-27 22:28 UTC (first run of the current streak)
-- Job / step: `sonarcloud / Tests 2/4`
-- Likely cause: System.IO.IOException: No space left on device : '/home/runner/actions-runner/cached/2.338.2/_diag/Worker_20261129-091920-utc.log'
+- Likely cause: run cancelled
 
 ### Release (`.github/workflows/release.yml`)
 
@@ -87,6 +87,28 @@ Not Found
    Compiling egui_extras v0.37.0 (https://github.com/storytold/egui.git?rev=932a73b28560acb1a695533307b2cd0d66a42081#932a73b2)
    Compiling vectorcraft-mcp v0.24.1 (D:\a\vectorcraft\vectorcraft\crates\mcp)
    Compiling vectorcraft-cli v0.24.1 (D:\a\vectorcraft\vectorcraft\apps\vectorcraft-cli)
+##[error]The operation was canceled.
+```
+
+</details>
+
+### Affinity 3 corpus (`.github/workflows/affinity-corpus.yml`)
+
+- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46294915473 — dark (conclusion: `cancelled`), 2026-11-29 18:23 UTC
+- Dark since: 2026-11-29 18:23 UTC (first run of the current streak)
+- Job / step: `affinity3 / gate (ubuntu-24.04)` → `Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1`
+- Likely cause: Canceling since a higher priority waiting request for affinity-corpus-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/vectorcraft/vectorcraft/.git/
 ##[error]The operation was canceled.
 ```
 

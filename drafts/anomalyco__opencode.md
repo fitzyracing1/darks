@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 229909 · **Generated:** 2026-11-29T12:39:53.262Z
+- **Stars:** 229969 · **Generated:** 2026-11-29T18:37:46.113Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on dev ("nightly-beta", "check-cli-rs", "release")
+CI: 2 workflows dark on dev ("nightly-beta", "check-test")
 <!-- END TITLE -->
 
 ## Body
@@ -40,46 +40,24 @@ could not create workflow dispatch event: HTTP 422: No ref found for: beta (http
 
 </details>
 
-### check-cli-rs (`.github/workflows/check-cli-rs.yml`)
+### check-test (`.github/workflows/check-test.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46231295407 — dark (conclusion: `failure`), 2026-11-29 05:56 UTC
-- Dark since: 2026-11-28 18:54 UTC (first run of the current streak)
-- Job / step: `check` → `Run bun run cargo test --locked --workspace --no-fail-fast`
-- Likely cause: error: 1 target failed:
-
-<details><summary>End of the job log</summary>
-
-```
-all doctests ran in 0.07s; merged doctests compilation took 0.07s
-   Doc-tests opencode_util
-running 0 tests
-test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-error: 1 target failed:
-    `-p opencode-tui --test all`
-error: script "cargo" exited with code 101
-##[error]Process completed with exit code 101.
-```
-
-</details>
-
-### release (`.github/workflows/release.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46233736034 — dark (conclusion: `failure`), 2026-11-29 06:29 UTC
-- Dark since: 2026-11-29 06:29 UTC (first run of the current streak)
-- Job / step: `sign-macos` → `Sign desktop`
-- Likely cause: hdiutil: create failed - Resource busy
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46293313617 — dark (conclusion: `failure`), 2026-11-29 18:06 UTC
+- Dark since: 2026-11-29 18:06 UTC (first run of the current streak)
+- Job / step: `unit (windows)` → `Run unit tests`
+- Likely cause: @opencode/tui#test: command (C:\runner\_work\opencode\opencode\packages\tui) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 
 <details><summary>End of the job log</summary>
 
 ```
-Processing: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/tmp.fMV0WQbtE2/x64/OpenCode Dev.app
-The staple and validate action worked!
-Processing: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/tmp.fMV0WQbtE2/x64/OpenCode Dev.app
-The validate action worked!
-/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/tmp.fMV0WQbtE2/x64/OpenCode Dev.app: accepted
-source=Notarized Developer ID
-hdiutil: create failed - Resource busy
-##[error]Process completed with exit code 1.
+  type: "file",
+  ignores: 0,
+}
+[18:08:11.763] INFO (#85104): watcher subscribe {
+  path: "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\oc-c1hr3E\\CLAUDE.md",
+  type: "file",
+  ignores: 0,
+##[error]@opencode/tui#test: command (C:\runner\_work\opencode\opencode\packages\tui) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 ```
 
 </details>
