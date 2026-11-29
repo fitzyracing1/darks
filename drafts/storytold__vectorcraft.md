@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/vectorcraft/issues/new
-- **Stars:** 12178 · **Generated:** 2026-11-29T00:57:10.775Z
+- **Stars:** 12184 · **Generated:** 2026-11-29T06:44:09.141Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("SonarCloud", "Affinity 3 corpus")
+CI: 2 workflows dark on main ("SonarCloud", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -21,15 +21,31 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46208176449 — dark (conclusion: `cancelled`), 2026-11-29 00:48 UTC
+- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46232815231 — dark (conclusion: `cancelled`), 2026-11-29 06:17 UTC
 - Dark since: 2026-11-27 22:28 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
-### Affinity 3 corpus (`.github/workflows/affinity-corpus.yml`)
+### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46208176369 — dark (conclusion: `cancelled`), 2026-11-29 00:48 UTC
-- Dark since: 2026-11-29 00:42 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46217841670 — dark (conclusion: `failure`), 2026-11-29 02:53 UTC
+- Dark since: 2026-11-29 02:53 UTC (first run of the current streak)
+- Job / step: `credits / refresh` → `Refresh contributor credits for this release commit`
+- Likely cause: Not Found
+
+<details><summary>End of the job log</summary>
+
+```
+/home/runner/work/_temp/git-credentials-3dff6665-1a44-4e1a-845d-feee46af12a9.config
+/github/runner_temp/git-credentials-3dff6665-1a44-4e1a-845d-feee46af12a9.config
+/github/runner_temp/git-credentials-3dff6665-1a44-4e1a-845d-feee46af12a9.config
+Removing credentials config '/home/runner/work/_temp/git-credentials-3dff6665-1a44-4e1a-845d-feee46af12a9.config'
+##[start-action display=Generate and validate contributor credits;id=__self.__run]
+Contributor refresh failed: gh failed: gh: Not Found
+Not Found
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining vectorcraft!
 

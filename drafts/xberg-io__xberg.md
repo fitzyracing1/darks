@@ -4,27 +4,23 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9628 · **Generated:** 2026-11-29T00:57:10.775Z
+- **Stars:** 9629 · **Generated:** 2026-11-29T06:44:09.141Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- CI Rust (`.github/workflows/ci-rust.yaml`): [issue #3522](https://github.com/xberg-io/xberg/issues/3522) "fix(ocr): mixed and invisible-layer PDF OCR tests fail on main since 11-19", [issue #3521](https://github.com/xberg-io/xberg/issues/3521) "fix(pdf): native table, prose and script tests fail on main since the #3418 merge"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI E2E" workflow failing on main since 2026-11-20
+CI: 2 workflows dark on main ("CI E2E", "CI Rust")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI E2E** workflow (`.github/workflows/ci-e2e.yaml`) on `main` has been failing since 2026-11-20. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46187748492 — dark (conclusion: `failure`), 2026-11-28 20:41 UTC
+### CI E2E (`.github/workflows/ci-e2e.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46212016560 — dark (conclusion: `failure`), 2026-11-29 01:37 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
 - Job / step: `E2E (swift)` → `Run e2e tests (swift, instrumented)`
 - Likely cause: [swift:e2e] ERROR task failed
@@ -39,6 +35,28 @@ Hi! The **CI E2E** workflow (`.github/workflows/ci-e2e.yaml`) on `main` has been
 ERROR test failed: swift — Command failed: cd packages/swift && swift test (env: LD_LIBRARY_PATH)
 ERROR Command failed: cd packages/swift && swift test (env: LD_LIBRARY_PATH)
 [swift:e2e] ERROR task failed
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI Rust (`.github/workflows/ci-rust.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46212016652 — dark (conclusion: `failure`), 2026-11-29 01:37 UTC
+- Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
+- Job / step: `Rust (macos-26)` → `Run tests`
+- Likely cause: [rust:test:ci] ERROR task failed
+
+<details><summary>End of the job log</summary>
+
+```
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk2s5   320Gi   222Gi    76Gi    75%    2.1M  795M    0%   /System/Volumes/Data
+Cargo environment:
+cargo 1.100.0 (3acc79c0c 2026-11-05)
+rustc 1.100.0 (0ef1bc386 2026-11-09)
+Finished in 9200.59s
+[rust:test:ci] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 

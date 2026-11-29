@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 15900 · **Generated:** 2026-11-29T00:57:10.775Z
+- **Stars:** 15903 · **Generated:** 2026-11-29T06:44:09.141Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -16,15 +16,17 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "monitor-slack-link" workflow failing on main since 2026-11-06
+CI: 3 workflows dark on main ("monitor-slack-link", "Backend CI", "SonarCloud UI Nightly")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **monitor-slack-link** workflow (`.github/workflows/monitor-slack-link.yml`) on `main` has been failing since 2026-11-06. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46206704836 — dark (conclusion: `failure`), 2026-11-29 00:30 UTC
+### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
+
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46232769395 — dark (conclusion: `failure`), 2026-11-29 06:16 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -40,6 +42,50 @@ branch 'main' set up to track 'origin/main'.
 2d6ca71c1c7d989ce38ccced1ee8b8e71ca0a360
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+```
+
+</details>
+
+### Backend CI (`.github/workflows/openmetadata-service-unit-tests.yml`)
+
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46223541570 — dark (conclusion: `failure`), 2026-11-29 04:09 UTC
+- Dark since: 2026-11-29 02:03 UTC (first run of the current streak)
+- Job / step: `Maven SonarCloud CI` → `Build with Maven`
+- Likely cause: [ERROR]   mvn <args> -rf :openmetadata-java-client
+
+<details><summary>End of the job log</summary>
+
+```
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR]
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+[ERROR]
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :openmetadata-java-client
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### SonarCloud UI Nightly (`.github/workflows/ui-sonarcloud-nightly.yml`)
+
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46218612883 — dark (conclusion: `failure`), 2026-11-29 03:03 UTC
+- Dark since: 2026-11-29 03:03 UTC (first run of the current streak)
+- Job / step: `Coverage + Sonar` → `Retry 'SonarCloud Branch Scan'`
+- Likely cause: [ERROR] Bootstrapper: An error occurred: Error: Scanner engine failed with code 1
+
+<details><summary>End of the job log</summary>
+
+```
+Caused by: io.grpc.StatusRuntimeException: UNAVAILABLE: HTTP/2 error code: NO_ERROR
+Received Goaway
+	at io.grpc.Status.asRuntimeException(Status.java:532)
+	at io.grpc.stub.ClientCalls$BlockingResponseStream.hasNext(ClientCalls.java:731)
+	at org.sonar.plugins.javascript.bridge.BridgeServerImpl.analyzeProject(BridgeServerImpl.java:492)
+	... 20 common frames omitted
+[ERROR] Bootstrapper: An error occurred: Error: Scanner engine failed with code 1
+##[error]Process completed with exit code 1.
 ```
 
 </details>

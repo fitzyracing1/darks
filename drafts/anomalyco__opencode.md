@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 229814 · **Generated:** 2026-11-29T00:57:10.775Z
+- **Stars:** 229862 · **Generated:** 2026-11-29T06:44:09.141Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on dev ("nightly-beta", "check-cli-rs", "check-test")
+CI: 2 workflows dark on dev ("nightly-beta", "check-cli-rs")
 <!-- END TITLE -->
 
 ## Body
@@ -42,44 +42,22 @@ could not create workflow dispatch event: HTTP 422: No ref found for: beta (http
 
 ### check-cli-rs (`.github/workflows/check-cli-rs.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46191522259 — dark (conclusion: `failure`), 2026-11-28 21:25 UTC
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46231295407 — dark (conclusion: `failure`), 2026-11-29 05:56 UTC
 - Dark since: 2026-11-28 18:54 UTC (first run of the current streak)
-- Job / step: `check` → `Run bun run check:drift`
-- Likely cause: keymap: 1936 cases, 5 errors
+- Job / step: `check` → `Run bun run cargo test --locked --workspace --no-fail-fast`
+- Likely cause: error: 1 target failed:
 
 <details><summary>End of the job log</summary>
 
 ```
-drift: bun run oracle/U.6-motion.ts
-oracle: U.6 16 motions x 546 instants
-drift: 2 file(s) no longer match TypeScript (45.8 s):
-  packages/cli-rs/crates/api-types/src/client.rs
-  packages/cli-rs/crates/plugin/src/pipe/compat.js
-drift: commit the regenerated files, or fix the Rust side if the TypeScript change was intended.
-error: script "check:drift" exited with code 1
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### check-test (`.github/workflows/check-test.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46200315640 — dark (conclusion: `failure`), 2026-11-28 23:10 UTC
-- Dark since: 2026-11-28 23:10 UTC (first run of the current streak)
-- Job / step: `unit (windows)` → `Run unit tests`
-- Likely cause: @opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (3)
-
-<details><summary>End of the job log</summary>
-
-```
-  Continue  opencode -s ses_subagent_navigation
-                                   ▄
-  █▀▀█ █▀▀█ █▀▀█ █▀▀▄ █▀▀▀ █▀▀█ █▀▀█ █▀▀█
-  █  █ █  █ █▀▀▀ █  █ █    █  █ █  █ █▀▀▀
-  ▀▀▀▀ █▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀
-  Session   Submit scroll fixture
-  Continue  opencode -s ses_submit_scroll
-##[error]@opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (3)
+all doctests ran in 0.07s; merged doctests compilation took 0.07s
+   Doc-tests opencode_util
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+error: 1 target failed:
+    `-p opencode-tui --test all`
+error: script "cargo" exited with code 101
+##[error]Process completed with exit code 101.
 ```
 
 </details>

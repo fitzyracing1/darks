@@ -1,8 +1,8 @@
 <!-- dark-draft: storytold/filmcraft -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: storytold/filmcraft
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-11-29); nothing to file
 - **Would be filed at:** https://github.com/storytold/filmcraft/issues/new
 - **Stars:** 19182 · **Generated:** 2026-11-29T00:57:10.775Z
 - Nothing in this file has been sent anywhere.

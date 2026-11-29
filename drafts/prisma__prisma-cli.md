@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/prisma/prisma-cli/issues/new
-- **Stars:** 26 · **Generated:** 2026-11-29T00:57:10.775Z
+- **Stars:** 26 · **Generated:** 2026-11-29T06:44:09.141Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

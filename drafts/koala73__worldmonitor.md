@@ -4,35 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/koala73/worldmonitor/issues/new
-- **Stars:** 91293 · **Generated:** 2026-11-29T00:57:10.775Z
+- **Stars:** 91299 · **Generated:** 2026-11-29T06:44:09.141Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Feed Validation" workflow failing on main since 2026-11-29
+CI: "Railway Native Deploy Health" workflow failing on main since 2026-11-29
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Feed Validation** workflow (`.github/workflows/feed-validation.yml`) on `main` has been failing since 2026-11-29. Here is what I saw, in case it's useful:
+Hi! The **Railway Native Deploy Health** workflow (`.github/workflows/railway-deploy-drift.yml`) on `main` has been failing since 2026-11-29. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/46205269942 — dark (conclusion: `failure`), 2026-11-29 00:12 UTC
-- Dark since: 2026-11-29 00:12 UTC (first run of the current streak)
-- Job / step: `validate` → `Run npm run test:feeds:ci`
-- Likely cause: Summary: 1264 OK, 11 stale, 102 dead, 41 empty, 1 skipped
+- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/46233410853 — dark (conclusion: `failure`), 2026-11-29 06:25 UTC
+- Dark since: 2026-11-29 06:25 UTC (first run of the current streak)
+- Job / step: `Railway native deployment health` → `Check Railway deployment configuration and drift`
+- Likely cause: - seed-aaii-sentiment [BUILD_FAILED] the build for 2c289416e failed, so 2c89f5660 is still serving; nothing has built since, so run 'railway redeploy --service seed-aaii-sentiment --from-source' to rebuild at head
 
 <details><summary>End of the job log</summary>
 
 ```
-  Liechtensteiner Vaterland           | https://news.google.com/rss/search?q=site%3Avaterland.li+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen
-  Los Tiempos                         | https://news.google.com/rss/search?q=site%3Alostiempos.com+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen
-  Reuters — Congo - Brazzaville       | https://news.google.com/rss/search?q=site%3Areuters.com+%28%22Congo-Brazzaville%22+OR+Brazzaville%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen
-  Reuters — St. Kitts & Nevis         | https://news.google.com/rss/search?q=site%3Areuters.com+%28%22St.+Kitts+%26+Nevis%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen
-  Turan                               | https://news.google.com/rss/search?q=site%3Aturan.az+when%3A7d&hl=en&gl=US&ceid=US%3Aen
-  Cloud Outages                       | https://news.google.com/rss/search?q=(Azure%20outage%20OR%20%22Google%20Cloud%22%20outage%20OR%20Cloudflare%20outage%20OR%20Slack%20down%20OR%20GitHub%20down)%20when%3A1d&hl=en-US…
-Summary: 1264 OK, 11 stale, 102 dead, 41 empty, 1 skipped
+npm: 11.19.1
+yarn: 1.22.22
+Railway operational-config audit passed: live Railway configuration matches repository policy.
+Read 93 service histories in 1 fleet page(s) (500 records), 0 direct fallback(s).
+Railway deploy-drift check found 1 service(s) with deployment or source-verification problems:
+Railway deploy-drift check: head=2c289416e source=--head vs-origin-main=exact grace=c2f7ab701 services=93 {"CURRENT":85,"CURRENT_FOR_CLOSURE":7,"BUILD_FAILED":1}
+- seed-aaii-sentiment [BUILD_FAILED] the build for 2c289416e failed, so 2c89f5660 is still serving; nothing has built since, so run `railway redeploy --service seed-aaii-sentiment --from-source` to rebuild at head
 ##[error]Process completed with exit code 1.
 ```
 
