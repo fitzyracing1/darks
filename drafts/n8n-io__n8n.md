@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 212488 · **Generated:** 2026-11-30T00:57:41.669Z
+- **Stars:** 212520 · **Generated:** 2026-11-30T06:58:00.847Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on master ("Security: Sync from Public", "Test: Benchmark Nightly", "Test: E2E Infrastructure", +2 more)
+CI: 4 workflows dark on master ("Security: Sync from Public", "Test: Benchmark Nightly", "Test: E2E Infrastructure", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,13 +21,13 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46329591292 — dark (conclusion: `skipped`), 2026-11-30 00:33 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46366573953 — dark (conclusion: `skipped`), 2026-11-30 06:28 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 
 ### Test: Benchmark Nightly (`.github/workflows/test-benchmark-nightly.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46220894528 — dark (conclusion: `failure`), 2026-11-29 03:33 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46348129551 — dark (conclusion: `failure`), 2026-11-30 03:36 UTC
 - Dark since: 2026-11-29 01:34 UTC (first run of the current streak)
 - Job / step: `build` → `Run the benchmark`
 - Likely cause: Error: Benchmarks failed for setups: sqlite, sqlite-ledger
@@ -49,7 +49,7 @@ Error: Benchmarks failed for setups: sqlite, sqlite-ledger
 
 ### Test: E2E Infrastructure (`.github/workflows/test-e2e-infrastructure-reusable.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46213950041 — dark (conclusion: `failure`), 2026-11-29 02:02 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46338449567 — dark (conclusion: `failure`), 2026-11-30 02:02 UTC
 - Dark since: 2026-11-29 02:02 UTC (first run of the current streak)
 - Job / step: `kafka / Shard 2` → `Run Tests`
 - Likely cause: × "pnpm recursive run" failed in /home/runner/_work/n8n/n8n/packages/
@@ -59,29 +59,7 @@ Error: Benchmarks failed for setups: sqlite, sqlite-ledger
 ```
 │ Profile  │ complete │ exec/s │     p50 │     p99 │ errors │ ev lag │ CPU │   RAM │ PG CPU │ pg tx/s │
 ├──────────┼──────────┼────────┼─────────┼─────────┼────────┼────────┼─────┼───────┼────────┼─────────┤
-│ v2 eager │   100.0% │  116.4 │ 30130ms │ 30296ms │      0 │    2ms │ 49% │ 683MB │    19% │     610 │
-[ELIFECYCLE] Command failed with exit code 1.
-Error: ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL
-  × "pnpm recursive run" failed in /home/runner/_work/n8n/n8n/packages/
-  │ quality/testing/playwright
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Test: E2E on -pc image (`.github/workflows/test-e2e-pc-nightly.yml`)
-
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46214944291 — dark (conclusion: `failure`), 2026-11-29 02:15 UTC
-- Dark since: 2026-11-29 02:15 UTC (first run of the current streak)
-- Job / step: `E2E on the pc twin / Shard 10` → `Run Tests`
-- Likely cause: × "pnpm recursive run" failed in /home/runner/_work/n8n/n8n/packages/
-
-<details><summary>End of the job log</summary>
-
-```
-  Finalizing uploading artifacts to Currents...
-================================================================
-🏁 Done!
+│ v2 eager │   100.0% │  116.5 │ 29610ms │ 30479ms │      0 │    2ms │ 51% │ 711MB │    19% │     611 │
 [ELIFECYCLE] Command failed with exit code 1.
 Error: ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL
   × "pnpm recursive run" failed in /home/runner/_work/n8n/n8n/packages/
@@ -93,7 +71,7 @@ Error: ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL
 
 ### Security: Sync Bundle Branches (`.github/workflows/sec-sync-bundle-branches.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46219215173 — dark (conclusion: `skipped`), 2026-11-29 03:11 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46345699078 — dark (conclusion: `skipped`), 2026-11-30 03:13 UTC
 - Dark since: 2026-11-29 03:11 UTC (first run of the current streak)
 - Likely cause: run skipped
 

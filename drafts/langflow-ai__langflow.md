@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157020 · **Generated:** 2026-11-30T00:57:41.669Z
+- **Stars:** 157028 · **Generated:** 2026-11-30T06:58:00.847Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +1 more)
+CI: 6 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +3 more)
 <!-- END TITLE -->
 
 ## Body
@@ -64,29 +64,13 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46206224794 — dark (conclusion: `failure`), 2026-11-29 00:24 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46328745535 — dark (conclusion: `failure`), 2026-11-30 00:24 UTC
 - Dark since: 2026-11-18 00:22 UTC (first run of the current streak)
-- Job / step: `create-nightly-tag` → `Commit tag`
-- Likely cause: GitHub's workflow permission check still timed out after 4 attempts.
-
-<details><summary>End of the job log</summary>
-
-```
-error: failed to push some refs to 'https://github.com/langflow-ai/langflow'
-+ grep -Fq 'Unable to determine if workflow can be created or updated due to timeout' /tmp/tmp.zWtTsjCRm7
-+ (( attempt == max_attempts ))
-+ echo 'GitHub'\''s workflow permission check still timed out after 4 attempts.'
-GitHub's workflow permission check still timed out after 4 attempts.
-+ exit 1
-+ rm -f /tmp/tmp.zWtTsjCRm7
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: cause not readable (GET /repos/langflow-ai/langflow/actions/runs/46328745535/jobs?filter=latest&per_)
 
 ### Mend (`.github/workflows/mend.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46038755846 — dark (conclusion: `failure`), 2026-11-27 17:03 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46362462061 — dark (conclusion: `failure`), 2026-11-30 05:52 UTC
 - Dark since: 2026-11-27 17:03 UTC (first run of the current streak)
 - Job / step: `mend-scan` → `Export Python deps for Mend`
 - Likely cause: your requirements are unsatisfiable.
@@ -105,6 +89,34 @@ No GitHub Actions cache found for key: setup-uv-2-x86_64-unknown-linux-gnu-ubunt
 ```
 
 </details>
+
+### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46339805848 — dark (conclusion: `failure`), 2026-11-30 02:16 UTC
+- Dark since: 2026-11-30 02:16 UTC (first run of the current streak)
+- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
+- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
+
+<details><summary>End of the job log</summary>
+
+```
+    )
+    ^
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/hskMNdTCV_yRUO66/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Cross-Bundle Test (`.github/workflows/cross-bundle-test.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46365407844 — dark (conclusion: `failure`), 2026-11-30 06:18 UTC
+- Dark since: 2026-11-30 06:18 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
 
 If this is already known or expected, feel free to close. Thanks for maintaining langflow!
 

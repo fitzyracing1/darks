@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tonhowtf/omniget/issues/new
-- **Stars:** 14776 · **Generated:** 2026-11-30T00:57:41.669Z
+- **Stars:** 14783 · **Generated:** 2026-11-30T06:58:00.847Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,9 +20,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Security (`.github/workflows/security.yml`)
 
-- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/45125701072 — dark (conclusion: `failure`), 2026-11-23 06:40 UTC
+- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/46368232982 — dark (conclusion: `failure`), 2026-11-30 06:42 UTC
 - Dark since: 2026-11-23 06:40 UTC (first run of the current streak)
-- Job / step: `RustSec advisories (cargo-deny)` → `Run EmbarkStudios/cargo-deny-action@70f81531115945ba6eb6b941ec9d39d063438eb9`
+- Job / step: `RustSec advisories (cargo-deny)` → `Run EmbarkStudios/cargo-deny-action@17aeb3c839e42274e2b8adf721c8c65edfdc74dd`
 - Likely cause: advisories FAILED
 
 <details><summary>End of the job log</summary>
@@ -33,8 +33,8 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
       │   ├── wacore-noise v0.7.0 (*)
       │   └── whatsapp-rust v0.7.0 (*)
       └── ssh-cipher v0.3.0
-          └── ssh-key v0.7.0-rc.11
-              └── russh v0.65.1 (*)
+          └── ssh-key v0.7.0-rc.12
+              └── russh v0.65.4 (*)
 advisories FAILED
 ```
 

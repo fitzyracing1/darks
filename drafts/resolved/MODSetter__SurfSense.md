@@ -1,8 +1,8 @@
 <!-- dark-draft: MODSetter/SurfSense -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: MODSetter/SurfSense
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-11-30); nothing to file
 - **Would be filed at:** https://github.com/MODSetter/SurfSense/issues/new
 - **Stars:** 17246 · **Generated:** 2026-11-30T00:57:41.669Z
 - Nothing in this file has been sent anywhere.

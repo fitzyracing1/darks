@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openfilm/openfilm/issues/new
-- **Stars:** 9823 · **Generated:** 2026-11-30T00:57:41.669Z
+- **Stars:** 9864 · **Generated:** 2026-11-30T06:58:00.847Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -18,22 +19,22 @@ CI: "ci" workflow failing on main since 2026-11-27
 <!-- BEGIN BODY -->
 Hi! The **ci** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-11-27. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/openfilm/openfilm/actions/runs/46015574368 — dark (conclusion: `failure`), 2026-11-27 14:23 UTC
+- Latest run on `main`: https://github.com/openfilm/openfilm/actions/runs/46332163329 — dark (conclusion: `failure`), 2026-11-30 00:59 UTC
 - Dark since: 2026-11-27 14:23 UTC (first run of the current streak)
-- Job / step: `windows / shard 2/3` → `Run node scripts/ci-test.mjs 2/3`
-- Likely cause: # fail 0
+- Job / step: `macos / shard 1/3` → `Run node scripts/ci-test.mjs 1/3`
+- Likely cause: The job has exceeded the maximum execution time of 45m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-# suites 0
-# pass 122
-# fail 0
-# cancelled 0
-# skipped 0
-# todo 0
-# duration_ms 4707.9367
-##[error]Process completed with exit code 1.
+# openfilm render: /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/of-seekable-graded-key-IswiZp/flat.mp4: its copy graded by /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/of-seekable-graded-key-IswiZp/bad.cube coul…
+# Subtest: a graded copy is named by its LUTs' contents: a LUT changed in place makes another; one ffmpeg can't read is said, and its clip drawn as it is
+ok 46 - a graded copy is named by its LUTs' contents: a LUT changed in place makes another; one ffmpeg can't read is said, and its clip drawn as it is
+  ---
+  duration_ms: 5955.541542
+  type: 'test'
+  ...
+##[error]The operation was canceled.
 ```
 
 </details>

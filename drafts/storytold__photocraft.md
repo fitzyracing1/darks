@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 82157 · **Generated:** 2026-11-30T00:57:41.669Z
+- **Stars:** 82210 · **Generated:** 2026-11-30T06:58:00.847Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("FreeBSD", "Perf (nightly)")
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46215884762 — dark (conclusion: `failure`), 2026-11-29 02:27 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46341162538 — dark (conclusion: `failure`), 2026-11-30 02:29 UTC
 - Dark since: 2026-11-18 02:26 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: warning: build failed, waiting for other jobs to finish...
@@ -43,7 +43,7 @@ warning: `photocraft-web` (manifest) generated 1 warning
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46220653946 — dark (conclusion: `cancelled`), 2026-11-29 03:30 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46347759999 — dark (conclusion: `cancelled`), 2026-11-30 03:33 UTC
 - Dark since: 2026-11-18 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -51,14 +51,36 @@ warning: `photocraft-web` (manifest) generated 1 warning
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling egui_extras v0.37.0 (https://github.com/storytold/egui.git?rev=932a73b28560acb1a695533307b2cd0d66a42081#932a73b2)
+   Compiling egui_extras v0.37.0 (https://github.com/storytold/egui.git?rev=14c39fed181756be6f357c284354e0ab55b64443#14c39fed)
    Compiling photocraft-gpu v0.23.1 (/Users/runner/work/photocraft/photocraft/crates/gpu)
    Compiling kittest v0.5.0
-   Compiling memory-stats v1.2.0
    Compiling open v5.4.5
-   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=932a73b28560acb1a695533307b2cd0d66a42081#932a73b2)
+   Compiling memory-stats v1.2.0
    Compiling photocraft-testkit v0.23.1 (/Users/runner/work/photocraft/photocraft/crates/testkit)
+   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=14c39fed181756be6f357c284354e0ab55b64443#14c39fed)
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46346594151 — dark (conclusion: `failure`), 2026-11-30 03:21 UTC
+- Dark since: 2026-11-30 03:21 UTC (first run of the current streak)
+- Job / step: `gate / test 2/4 (artcraft-k8s-main)` → `Gate`
+- Likely cause: skip  panic_hunt
+
+<details><summary>End of the job log</summary>
+
+```
+    corpus/psd-tools: all 309 files (PHOTOCRAFT_FULL_SWEEP=1)
+    (test timed out)
+error: test run failed
+error: ci failed at `test`
+CI summary:
+  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
+  skip  panic_hunt
+##[error]Process completed with exit code 1.
 ```
 
 </details>

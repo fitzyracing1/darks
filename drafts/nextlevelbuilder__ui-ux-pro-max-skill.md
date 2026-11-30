@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/new
-- **Stars:** 155950 · **Generated:** 2026-11-30T00:57:41.669Z
+- **Stars:** 156051 · **Generated:** 2026-11-30T06:58:00.847Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Refresh upstream catalogs (`.github/workflows/refresh-catalogs.yml`)
 
-- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/45105873828 — dark (conclusion: `failure`), 2026-11-23 03:25 UTC
+- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/46347122460 — dark (conclusion: `failure`), 2026-11-30 03:26 UTC
 - Dark since: 2026-10-05 03:42 UTC (first run of the current streak)
 - Job / step: `Build review-only catalog candidates` → `Report refresh validation failure`
 - Likely cause: A catalog candidate failed validation; inspect the uploaded review artifact.
@@ -51,11 +51,11 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ```
 Finished uploading artifact content to blob storage!
-SHA256 digest of uploaded artifact zip is ee75b7984b7f63060d9a9a59911289323cfdd60df3933ce104e4fb46f7023212
+SHA256 digest of uploaded artifact zip is 514739f8c7c453868dd009ff6bda0505dd09894bb8513055d44d85156ad6ec21
 Finalizing artifact upload
-Artifact catalog-refresh-review-45105873828.zip successfully finalized. Artifact ID 14786579058
-Artifact catalog-refresh-review-45105873828 has been successfully uploaded! Final size is 144147 bytes. Artifact ID is 14786579058
-Artifact download URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/45105873828/artifacts/14786579058
+Artifact catalog-refresh-review-46347122460.zip successfully finalized. Artifact ID 15343804910
+Artifact catalog-refresh-review-46347122460 has been successfully uploaded! Final size is 144150 bytes. Artifact ID is 15343804910
+Artifact download URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/46347122460/artifacts/15343804910
 A catalog candidate failed validation; inspect the uploaded review artifact.
 ##[error]Process completed with exit code 1.
 ```

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8060 · **Generated:** 2026-11-30T00:57:41.669Z
+- **Stars:** 8060 · **Generated:** 2026-11-30T06:58:00.847Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `next` have been dark recently. Details below, in case th
 
 ### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/46223010588 — dark (conclusion: `failure`), 2026-11-29 04:02 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/46350715388 — dark (conclusion: `failure`), 2026-11-30 04:02 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -32,9 +32,9 @@ hint:
 hint: Disable this message with "git config set advice.defaultBranchName false"
 Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.git/
 The process '/usr/bin/git' failed with exit code 1
-Waiting 15 seconds before trying again
+Waiting 13 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
-Waiting 18 seconds before trying again
+Waiting 12 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
 ```
 
@@ -42,21 +42,21 @@ Waiting 18 seconds before trying again
 
 ### Record E2E replay steps (`.github/workflows/recordReplayCache.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/45925872694 — dark (conclusion: `failure`), 2026-11-27 02:01 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/46338269078 — dark (conclusion: `failure`), 2026-11-30 02:01 UTC
 - Dark since: 2026-11-04 02:01 UTC (first run of the current streak)
-- Job / step: `Open the replay recordings PR` → `Commit recordings and open the PR`
-- Likely cause: GraphQL: Your token has not been granted the required scopes to execute this query. The 'login' field requires one of the following scopes: ['read:org'], but your token has only been granted the: ['repo'] scopes. Please…
+- Job / step: `Record - Standalone (SQLite, WCP)` → `AI E2E - run tests`
+- Likely cause: ACTION_FAILED: operation timed out in browser.waitForResponse /\/cms\/manage/
 
 <details><summary>End of the job log</summary>
 
 ```
-From https://github.com/webiny/webiny-js
- * [new branch]        next       -> origin/next
-  origin/next
-Switched to a new branch 'next'
-branch 'next' set up to track 'origin/next'.
-a06e3c3ff0444c79960d4d403e417e5c153fd446
-GraphQL: Your token has not been granted the required scopes to execute this query. The 'login' field requires one of the following scopes: ['read:org'], but your token has only been granted the: ['repo'] scopes. Please…
+   Duration  349.44s (5m 49s)
+     Traces  .e2e/results/ (3 pages, trace.md in each test's directory)
+      JUnit  .e2e/junit.xml
+   Markdown  .e2e/summary.md
+     Failed  ×  admin  tests/cms/models/modelValidation.e2e.ts:46 > the New model dialog refuses an incomplete or duplicate model > an API name another model has is refused
+               ACTION_FAILED: operation timed out in browser.waitForResponse /\/cms\/manage/
+               trace .e2e/results/modelvalidation-the-new-model-dialog-refuses-an-d83b38199323ef68/trace.md
 ##[error]Process completed with exit code 1.
 ```
 
