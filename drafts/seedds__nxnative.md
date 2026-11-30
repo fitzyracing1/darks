@@ -4,21 +4,24 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/seedds/nxnative/issues/new
-- **Stars:** 16988 · **Generated:** 2026-11-29T18:37:46.113Z
+- **Stars:** 17007 · **Generated:** 2026-11-30T00:57:41.669Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "lint-c" workflow failing on main since 2026-11-29
+CI: 2 workflows dark on main ("lint-c", "tests")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **lint-c** workflow (`.github/workflows/lint-c.yml`) on `main` has been failing since 2026-11-29. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46291693839 — dark (conclusion: `failure`), 2026-11-29 17:49 UTC
+### lint-c (`.github/workflows/lint-c.yml`)
+
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46321933043 — dark (conclusion: `failure`), 2026-11-29 23:11 UTC
 - Dark since: 2026-11-29 10:26 UTC (first run of the current streak)
 - Job / step: `clang-tidy (ratchet)` → `clang-tidy against the baseline`
 - Likely cause: logical expression is always false [misc-redundant-expression] (1 in this file, the baseline has 0) (dm/host/tests/t_nfc.c:150)
@@ -37,6 +40,12 @@ dm/host/tests/t_nfc.c: bugprone-command-processor: 1 findings, the baseline has 
 ```
 
 </details>
+
+### tests (`.github/workflows/tests.yml`)
+
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46327471744 — dark (conclusion: `cancelled`), 2026-11-30 00:12 UTC
+- Dark since: 2026-11-29 23:11 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining nxnative!
 

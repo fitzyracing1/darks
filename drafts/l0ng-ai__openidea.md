@@ -4,24 +4,39 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 10581 · **Generated:** 2026-11-29T18:37:46.113Z
+- **Stars:** 10599 · **Generated:** 2026-11-30T00:57:41.669Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow getting cancelled on main since 2026-11-29
+CI: "CI" workflow failing on main since 2026-11-29
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-11-29. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-11-29. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46290506757 — dark (conclusion: `cancelled`), 2026-11-29 17:36 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46326301775 — dark (conclusion: `failure`), 2026-11-30 00:00 UTC
 - Dark since: 2026-11-29 04:27 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Cargo deny` → `Run cargo deny check`
+- Likely cause: advisories FAILED, bans ok, licenses ok, sources ok
+
+<details><summary>End of the job log</summary>
+
+```
+         │   └── openidea v0.1.55 (*)
+         ├── tauri-plugin-opener v2.7.2
+         │   └── openidea v0.1.55 (*)
+         ├── tauri-plugin-single-instance v2.5.4
+         │   └── openidea v0.1.55 (*)
+         └── zbus-secret-service-keyring-store v1.0.1 (*)
+advisories FAILED, bans ok, licenses ok, sources ok
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

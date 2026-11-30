@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 229969 · **Generated:** 2026-11-29T18:37:46.113Z
+- **Stars:** 230016 · **Generated:** 2026-11-30T00:57:41.669Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,22 +42,22 @@ could not create workflow dispatch event: HTTP 422: No ref found for: beta (http
 
 ### check-test (`.github/workflows/check-test.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46293313617 — dark (conclusion: `failure`), 2026-11-29 18:06 UTC
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46328664091 — dark (conclusion: `failure`), 2026-11-30 00:24 UTC
 - Dark since: 2026-11-29 18:06 UTC (first run of the current streak)
 - Job / step: `unit (windows)` → `Run unit tests`
-- Likely cause: @opencode/tui#test: command (C:\runner\_work\opencode\opencode\packages\tui) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+- Likely cause: @opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 
 <details><summary>End of the job log</summary>
 
 ```
-  type: "file",
-  ignores: 0,
+} {
+  server: "fixture",
+  directory: "C:\\runner\\_work\\opencode\\opencode\\packages\\core\\test\\mcp",
+  connectionID: "7c559f99-3bda-4753-a188-0d024f19ccb8",
 }
-[18:08:11.763] INFO (#85104): watcher subscribe {
-  path: "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\oc-c1hr3E\\CLAUDE.md",
-  type: "file",
-  ignores: 0,
-##[error]@opencode/tui#test: command (C:\runner\_work\opencode\opencode\packages\tui) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+[00:00:00.200] INFO (#911876): mcp connected {
+  server: "fixture",
+##[error]@opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 ```
 
 </details>

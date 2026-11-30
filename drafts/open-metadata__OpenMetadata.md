@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 15907 · **Generated:** 2026-11-29T18:37:46.113Z
+- **Stars:** 15911 · **Generated:** 2026-11-30T00:57:41.669Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -26,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46293789981 — dark (conclusion: `failure`), 2026-11-29 18:11 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46329344390 — dark (conclusion: `failure`), 2026-11-30 00:30 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -39,7 +39,7 @@ Updating files: 100% (28271/28271)
 Updating files: 100% (28271/28271), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-2d6ca71c1c7d989ce38ccced1ee8b8e71ca0a360
+6e7dae71e08f6b0c8faea6e0e80caf84edf3d343
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
 ```
@@ -48,7 +48,7 @@ Version 3.9 was not found in the local cache
 
 ### Backend CI (`.github/workflows/openmetadata-service-unit-tests.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46223541570 — dark (conclusion: `failure`), 2026-11-29 04:09 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46295811158 — dark (conclusion: `failure`), 2026-11-29 18:32 UTC
 - Dark since: 2026-11-29 02:03 UTC (first run of the current streak)
 - Job / step: `Maven SonarCloud CI` → `Build with Maven`
 - Likely cause: [ERROR]   mvn <args> -rf :openmetadata-java-client

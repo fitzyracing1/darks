@@ -4,20 +4,22 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28808 · **Generated:** 2026-11-29T18:37:46.113Z
+- **Stars:** 28814 · **Generated:** 2026-11-30T00:57:41.669Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "PBT campaign" workflow getting cancelled on main since 2026-11-25
+CI: 2 workflows dark on main ("PBT campaign", "Backlog history")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **PBT campaign** workflow (`.github/workflows/pbt-campaign.yml`) on `main` has been getting cancelled since 2026-11-25. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### PBT campaign (`.github/workflows/pbt-campaign.yml`)
 
 - Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/46237529807 — dark (conclusion: `cancelled`), 2026-11-29 07:20 UTC
 - Dark since: 2026-11-25 07:22 UTC (first run of the current streak)
@@ -35,6 +37,28 @@ Cache not found for input keys: pbt-db-46237529807-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### Backlog history (`.github/workflows/backlog-status.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/46330210350 — dark (conclusion: `failure`), 2026-11-30 00:39 UTC
+- Dark since: 2026-11-30 00:39 UTC (first run of the current streak)
+- Job / step: `triage` → `Collect optional public triage analytics`
+- Likely cause: raise CalledProcessError(retcode, process.args,
+
+<details><summary>End of the job log</summary>
+
+```
+    ...<9 lines>...
+        check=True,
+    )
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['gh', 'api', '--paginate', 'repos/PrefectHQ/fastmcp/issues?state=all&per_page=100&sort=created&direction=asc', '--jq', '.[] | {number, title, state, state_reason, created_at, clo…
+##[error]Process completed with exit code 1.
 ```
 
 </details>
