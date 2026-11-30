@@ -4,25 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/vercel/next.js/issues/new
-- **Stars:** 143861 · **Generated:** 2026-11-30T06:58:00.847Z
+- **Stars:** 143853 · **Generated:** 2026-11-30T12:45:28.557Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on canary ("build-and-test", "Rspack Next.js production integration tests", "Rspack Next.js development integration tests")
+CI: 2 workflows dark on canary ("Rspack Next.js production integration tests", "Rspack Next.js development integration tests")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `canary` have been dark recently. Details below, in case they're useful:
-
-### build-and-test (`.github/workflows/build_and_test.yml`)
-
-- Latest run on `canary`: https://github.com/vercel/next.js/actions/runs/46322485530 — dark (conclusion: `failure`), 2026-11-29 23:17 UTC
-- Dark since: 2026-11-28 23:17 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
 
 ### Rspack Next.js production integration tests (`.github/workflows/rspack-nextjs-build-integration-tests.yml`)
 

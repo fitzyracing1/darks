@@ -4,20 +4,22 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/vectorcraft/issues/new
-- **Stars:** 12207 · **Generated:** 2026-11-30T06:58:00.847Z
+- **Stars:** 12216 · **Generated:** 2026-11-30T12:45:28.557Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Windows ARM64" workflow getting cancelled on main since 2026-11-29
+CI: 3 workflows dark on main ("Windows ARM64", "FreeBSD", "VectorCraft unsigned nightly")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Windows ARM64** workflow (`.github/workflows/windows-arm64.yml`) on `main` has been getting cancelled since 2026-11-29. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### Windows ARM64 (`.github/workflows/windows-arm64.yml`)
 
 - Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46358055127 — dark (conclusion: `cancelled`), 2026-11-30 05:12 UTC
 - Dark since: 2026-11-29 05:10 UTC (first run of the current streak)
@@ -35,6 +37,50 @@ Hi! The **Windows ARM64** workflow (`.github/workflows/windows-arm64.yml`) on `m
    Compiling vectorcraft-mcp v0.25.0 (D:\a\vectorcraft\vectorcraft\crates\mcp)
    Compiling vectorcraft-cli v0.25.0 (D:\a\vectorcraft\vectorcraft\apps\vectorcraft-cli)
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### FreeBSD (`.github/workflows/freebsd.yml`)
+
+- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46353189458 — dark (conclusion: `failure`), 2026-11-30 04:25 UTC
+- Dark since: 2026-11-30 04:25 UTC (first run of the current streak)
+- Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
+- Likely cause: process didn't exit successfully: '/root/.rustup/toolchains/stable-x86_64-unknown-freebsd/bin/rustc --crate-name vectorcraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=diagnostic-rendere…
+
+<details><summary>End of the job log</summary>
+
+```
+   Compiling weezl v0.2.1
+   Compiling socket2 v0.6.5
+   Compiling craft-nightly v0.1.0 (https://github.com/storytold/craft-libs?rev=1f6c3a21f85ed96f8fd4ddd5a959d4e1edbedb24#1f6c3a21)
+   Compiling vectorcraft-cli v0.25.0 (/home/runner/work/vectorcraft/vectorcraft/apps/vectorcraft-cli)
+error: could not compile `vectorcraft-ui-egui` (lib test)
+Caused by:
+  process didn't exit successfully: `/root/.rustup/toolchains/stable-x86_64-unknown-freebsd/bin/rustc --crate-name vectorcraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=diagnostic-rende…
+##[error]Process completed with exit code 101.
+```
+
+</details>
+
+### VectorCraft unsigned nightly (`.github/workflows/nightly.yml`)
+
+- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46369413665 — dark (conclusion: `failure`), 2026-11-30 06:51 UTC
+- Dark since: 2026-11-30 06:51 UTC (first run of the current streak)
+- Job / step: `unsigned / build-macos` → `Seal only the exact unsigned compiler bytes`
+- Likely cause: release-ref nightly refused: producer/stable identity changed during compilation; never overwrite/delete/retry an existing tag or release
+
+<details><summary>End of the job log</summary>
+
+```
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+/Users/runner/work/_temp/nightly-targets/nightly-v1/macos-aarch64/nightly-package.HLDH53/stage/VectorCraft Nightly.app/Contents/Info.plist: OK
+Nightly artifact: /Users/runner/work/_temp/nightly-dist/macos-aarch64/vectorcraft-0.24.1-nightly.20261130.46369413665.1.gad642cb34cb4-macos-aarch64-nightly.zip
+{"entrypoint": "VectorCraft Nightly.app/Contents/MacOS/VectorCraft", "expanded_bytes": 343008728, "feed_admitted": false, "inventory_only": true, "members": 27, "runtime_qualified": false, "signature_verified": false}
+{"entrypoint": "VectorCraft Nightly.app/Contents/MacOS/VectorCraft", "expanded_bytes": 343008728, "feed_admitted": false, "inventory_only": true, "members": 27, "runtime_qualified": false, "signature_verified": false}
+{'exact_version_and_flavor': True, 'isolated_selector': 'nightly-v1', 'runtime_qualified': False}
+release-ref nightly refused: producer/stable identity changed during compilation; never overwrite/delete/retry an existing tag or release
+##[error]Process completed with exit code 1.
 ```
 
 </details>

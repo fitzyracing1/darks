@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/jestjs/jest/issues/new
-- **Stars:** 45479 · **Generated:** 2026-11-30T06:58:00.847Z
+- **Stars:** 45479 · **Generated:** 2026-11-30T12:45:28.557Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

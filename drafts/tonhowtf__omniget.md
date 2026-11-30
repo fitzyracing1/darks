@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tonhowtf/omniget/issues/new
-- **Stars:** 14783 · **Generated:** 2026-11-30T06:58:00.847Z
+- **Stars:** 14785 · **Generated:** 2026-11-30T12:45:28.557Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,20 +42,20 @@ advisories FAILED
 
 ### dead-code (`.github/workflows/dead-code.yml`)
 
-- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/45145687200 — dark (conclusion: `failure`), 2026-11-23 09:17 UTC
+- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/46389243390 — dark (conclusion: `failure`), 2026-11-30 09:18 UTC
 - Dark since: 2026-11-23 09:17 UTC (first run of the current streak)
 - Job / step: `scan` → `Unused files and dependencies (knip)`
-- Likely cause: ELIFECYCLE  Command failed with exit code 2.
+- Likely cause: src/lib/icons/errors.test.ts
 
 <details><summary>End of the job log</summary>
 
 ```
-dashjs              package.json:92:6
-lottie-web          package.json:94:6
-pdfjs-dist          package.json:96:6
-thinking-orbs       package.json:100:6
-Configuration hints (1)
-. (root)    knip.json  Add entry and/or refine project files (898 unused files)
+src/lib/superpowers/pins.test.ts
+src/lib/superpowers/search.test.ts
+src/lib/test-dom.ts
+src/lib/transfer/helpers.test.ts
+src/lib/tube/dash.test.ts
+src/routes/(windows)/_kitchen-sink/page.test.ts
  ELIFECYCLE  Command failed with exit code 2.
 ##[error]Process completed with exit code 2.
 ```
