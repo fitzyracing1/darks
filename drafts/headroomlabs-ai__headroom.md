@@ -4,22 +4,24 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 81185 · **Generated:** 2026-11-30T12:45:28.557Z
+- **Stars:** 81196 · **Generated:** 2026-11-30T18:42:55.068Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "PR Governance" workflow getting cancelled on main since 2026-11-25
+CI: 2 workflows dark on main ("PR Governance", "CI")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **PR Governance** workflow (`.github/workflows/pr-health.yml`) on `main` has been getting cancelled since 2026-11-25. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/46015992283 — dark (conclusion: `cancelled`), 2026-11-27 14:26 UTC
+### PR Governance (`.github/workflows/pr-health.yml`)
+
+- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/46439490426 — dark (conclusion: `cancelled`), 2026-11-30 14:29 UTC
 - Dark since: 2026-11-25 14:27 UTC (first run of the current streak)
 - Job / step: `label` → `Label open pull requests`
 - Likely cause: The job has exceeded the maximum execution time of 10m0s
@@ -27,17 +29,23 @@ Hi! The **PR Governance** workflow (`.github/workflows/pr-health.yml`) on `main`
 <details><summary>End of the job log</summary>
 
 ```
-https://github.com/headroomlabs-ai/headroom/pull/4922
-https://github.com/headroomlabs-ai/headroom/pull/4922
-https://github.com/headroomlabs-ai/headroom/pull/4922
-https://github.com/headroomlabs-ai/headroom/pull/4920
-https://github.com/headroomlabs-ai/headroom/pull/4920
-https://github.com/headroomlabs-ai/headroom/pull/4920
-https://github.com/headroomlabs-ai/headroom/pull/4920
+https://github.com/headroomlabs-ai/headroom/pull/4980
+https://github.com/headroomlabs-ai/headroom/pull/4980
+https://github.com/headroomlabs-ai/headroom/pull/4980
+https://github.com/headroomlabs-ai/headroom/pull/4979
+https://github.com/headroomlabs-ai/headroom/pull/4979
+https://github.com/headroomlabs-ai/headroom/pull/4979
+https://github.com/headroomlabs-ai/headroom/pull/4979
 ##[error]The operation was canceled.
 ```
 
 </details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/46481357158 — dark (conclusion: `cancelled`), 2026-11-30 18:10 UTC
+- Dark since: 2026-11-30 18:09 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining headroom!
 

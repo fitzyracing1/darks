@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/iamkun/dayjs/issues/new
-- **Stars:** 48638 · **Generated:** 2026-11-30T12:45:28.557Z
+- **Stars:** 48638 · **Generated:** 2026-11-30T18:42:55.068Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

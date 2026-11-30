@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/vectorcraft/issues/new
-- **Stars:** 12216 · **Generated:** 2026-11-30T12:45:28.557Z
+- **Stars:** 12221 · **Generated:** 2026-11-30T18:42:55.068Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Windows ARM64", "FreeBSD", "VectorCraft unsigned nightly")
+CI: 4 workflows dark on main ("Windows ARM64", "FreeBSD", "VectorCraft unsigned nightly", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -81,6 +81,28 @@ Nightly artifact: /Users/runner/work/_temp/nightly-dist/macos-aarch64/vectorcraf
 {'exact_version_and_flavor': True, 'isolated_selector': 'nightly-v1', 'runtime_qualified': False}
 release-ref nightly refused: producer/stable identity changed during compilation; never overwrite/delete/retry an existing tag or release
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/vectorcraft/actions/runs/46458943579 — dark (conclusion: `failure`), 2026-11-30 16:11 UTC
+- Dark since: 2026-11-30 12:22 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 2 tests failed (exit 100); analysis was still uploaded
+
+<details><summary>End of the job log</summary>
+
+```
+17:54:13.205 INFO  Successfully sent architecture data
+17:54:13.205 INFO  ------------- Upload SCA dependency files
+17:54:15.114 INFO  Sensor cache published successfully
+17:54:17.069 INFO  Analysis total time: 6:14.582 min
+17:54:17.071 INFO  SonarScanner Engine completed successfully
+17:54:17.294 INFO  EXECUTION SUCCESS
+17:54:17.295 INFO  Total time: 6:21.662s
+##[error]Coverage shard 2 tests failed (exit 100); analysis was still uploaded
 ```
 
 </details>
