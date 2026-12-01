@@ -4,36 +4,42 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66022 · **Generated:** 2026-12-01T01:12:16.654Z
+- **Stars:** 66022 · **Generated:** 2026-12-01T07:00:37.107Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- Fuzz (`.github/workflows/fuzz.yml`): [issue #23700](https://github.com/webpack/webpack/issues/23700) "Fuzz: css syntax bug found", [issue #23699](https://github.com/webpack/webpack/issues/23699) "Fuzz: html syntax bug found"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Benchmarks" workflow failing on main since 2026-11-30
+CI: "Github Actions" workflow failing on main since 2026-12-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Benchmarks** workflow (`.github/workflows/benchmarks.yml`) on `main` has been failing since 2026-11-30. Here is what I saw, in case it's useful:
+Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/46516856216 — dark (conclusion: `failure`), 2026-11-30 21:27 UTC
-- Dark since: 2026-11-30 21:27 UTC (first run of the current streak)
-- Job / step: `benchmark (6/8)` → `Run benchmarks`
-- Likely cause: Installation of CodSpeed CLI with version 5.8.0 failed.
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/46568221326 — dark (conclusion: `failure`), 2026-12-01 03:23 UTC
+- Dark since: 2026-12-01 03:23 UTC (first run of the current streak)
+- Job / step: `integration (macos-latest, 24.x)` → `Run yarn cover:integration --maxWorkers=100% --ci --cacheDirectory .jest-cache`
+- Likely cause: Tests:       1 failed, 349 skipped, 91331 passed, 91681 total
 
 <details><summary>End of the job log</summary>
 
 ```
-[command]/usr/bin/tar -xf /home/runner/work/_temp/0bd8ff34-205a-446c-ae71-be0352354f04/cache.tzst -P -C /home/runner/work/webpack/webpack --use-compress-program unzstd
-Cache restored successfully
-Cache restored from key: codspeed-instruments-simulation-ubuntu-26.04-X64-7.0.0-1020-azure-5.8.0
-##[end-action id=__CodSpeedHQ_action_2.__actions_cache;outcome=success;conclusion=success;duration_ms=899]
-##[start-action display=Lookup installer hash;id=__CodSpeedHQ_action_2.installer-hash]
-##[end-action id=__CodSpeedHQ_action_2.installer-hash;outcome=success;conclusion=success;duration_ms=72]
-##[start-action display=Install CodSpeed runner;id=__CodSpeedHQ_action_2.__run]
-##[error]Installation of CodSpeed CLI with version 5.8.0 failed.
+Snapshots:   3266 passed, 3266 total
+Time:        1774.572 s
+Ran all test suites.
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+##[error]Process completed with exit code 1.
 ```
 
 </details>

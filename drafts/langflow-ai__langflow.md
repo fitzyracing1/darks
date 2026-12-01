@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157040 · **Generated:** 2026-12-01T01:12:16.654Z
+- **Stars:** 157049 · **Generated:** 2026-12-01T07:00:37.107Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 7 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +4 more)
+CI: 6 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +3 more)
 <!-- END TITLE -->
 
 ## Body
@@ -101,28 +101,6 @@ No GitHub Actions cache found for key: setup-uv-2-x86_64-unknown-linux-gnu-ubunt
       sys_platform != 'linux'}==3.2.9 and you require ibm-db{platform_machine
       != 'aarch64' or sys_platform != 'linux'}==3.2.9, we can conclude that
       your requirements are unsatisfiable.
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46339805848 — dark (conclusion: `failure`), 2026-11-30 02:16 UTC
-- Dark since: 2026-11-30 02:16 UTC (first run of the current streak)
-- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
-- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
-
-<details><summary>End of the job log</summary>
-
-```
-    )
-    ^
-  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/hskMNdTCV_yRUO66/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
 ##[error]Process completed with exit code 1.
 ```
 

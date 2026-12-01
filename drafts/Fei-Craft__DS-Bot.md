@@ -1,38 +1,38 @@
 <!-- dark-draft: Fei-Craft/DS-Bot -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: Fei-Craft/DS-Bot
 
-- **Status:** resolved — lit again (2026-11-30); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Fei-Craft/DS-Bot/issues/new
-- **Stars:** 9295 · **Generated:** 2026-11-29T18:37:46.113Z
+- **Stars:** 9507 · **Generated:** 2026-12-01T07:00:37.107Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Test" workflow failing on main since 2026-11-28
+CI: "Test" workflow failing on main since 2026-11-30
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-11-28. Here is what I saw, in case it's useful:
+Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-11-30. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/46179320404 — dark (conclusion: `failure`), 2026-11-28 19:05 UTC
-- Dark since: 2026-11-28 19:05 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/46491532088 — dark (conclusion: `failure`), 2026-11-30 19:06 UTC
+- Dark since: 2026-11-30 19:06 UTC (first run of the current streak)
 - Job / step: `ubuntu-latest · Node 22` → `Run npm test`
-- Likely cause: # fail 0
+- Likely cause: # fail 1
 
 <details><summary>End of the job log</summary>
 
 ```
 # suites 33
-# pass 5939
-# fail 0
-# cancelled 21
-# skipped 5
+# pass 6624
+# fail 1
+# cancelled 0
+# skipped 6
 # todo 0
-# duration_ms 234852.905656
+# duration_ms 222762.509608
 ##[error]Process completed with exit code 1.
 ```
 

@@ -4,14 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 15919 · **Generated:** 2026-12-01T01:12:16.654Z
+- **Stars:** 15923 · **Generated:** 2026-12-01T07:00:37.107Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- security-scan (`.github/workflows/security-scan.yml`): [issue #38522](https://github.com/open-metadata/OpenMetadata/issues/38522) "security-scan fails on ubuntu-latest (Ubuntu 26.04): E: Package 'wkhtmltopdf' has no installation candidate"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -24,7 +18,7 @@ CI: "monitor-slack-link" workflow failing on main since 2026-11-06
 <!-- BEGIN BODY -->
 Hi! The **monitor-slack-link** workflow (`.github/workflows/monitor-slack-link.yml`) on `main` has been failing since 2026-11-06. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46547072013 — dark (conclusion: `failure`), 2026-12-01 00:40 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/46590292714 — dark (conclusion: `failure`), 2026-12-01 06:25 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -32,12 +26,12 @@ Hi! The **monitor-slack-link** workflow (`.github/workflows/monitor-slack-link.y
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  99% (28097/28380)
-Updating files: 100% (28380/28380)
-Updating files: 100% (28380/28380), done.
+Updating files:  99% (28100/28383)
+Updating files: 100% (28383/28383)
+Updating files: 100% (28383/28383), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-f7c8801b26e2a154ac53b89a5d8c82bbaac07e45
+622143be3917cc8e4679ddc1c8b5109bcfb6cba2
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
 ```

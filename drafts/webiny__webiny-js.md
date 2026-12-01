@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8062 · **Generated:** 2026-12-01T01:12:16.654Z
+- **Stars:** 8062 · **Generated:** 2026-12-01T07:00:37.107Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `next` have been dark recently. Details below, in case th
 
 ### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/46350715388 — dark (conclusion: `failure`), 2026-11-30 04:02 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/46572956020 — dark (conclusion: `failure`), 2026-12-01 04:03 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -34,7 +34,7 @@ Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.g
 The process '/usr/bin/git' failed with exit code 1
 Waiting 13 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
-Waiting 12 seconds before trying again
+Waiting 14 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
 ```
 
@@ -42,15 +42,15 @@ Waiting 12 seconds before trying again
 
 ### Record E2E replay steps (`.github/workflows/recordReplayCache.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/46338269078 — dark (conclusion: `failure`), 2026-11-30 02:01 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/46557939817 — dark (conclusion: `failure`), 2026-12-01 02:01 UTC
 - Dark since: 2026-11-04 02:01 UTC (first run of the current streak)
-- Job / step: `Record - Standalone (SQLite, WCP)` → `AI E2E - run tests`
+- Job / step: `Record - Standalone (Postgres, WCP)` → `AI E2E - run tests`
 - Likely cause: ACTION_FAILED: operation timed out in browser.waitForResponse /\/cms\/manage/
 
 <details><summary>End of the job log</summary>
 
 ```
-   Duration  349.44s (5m 49s)
+   Duration  318.76s (5m 19s)
      Traces  .e2e/results/ (3 pages, trace.md in each test's directory)
       JUnit  .e2e/junit.xml
    Markdown  .e2e/summary.md

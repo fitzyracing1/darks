@@ -4,8 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/google-gemini/gemini-cli/issues/new
-- **Stars:** 109448 · **Generated:** 2026-12-01T01:12:16.654Z
+- **Stars:** 109462 · **Generated:** 2026-12-01T07:00:37.107Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- Memory Tests: Nightly (`.github/workflows/memory-nightly.yml`): [issue #30084](https://github.com/google-gemini/gemini-cli/issues/30084) "CI: memory-nightly failing: 4 memory regressions over 10% (idle-session-startup +54.2%: 107.6MB vs 69.8MB)"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -20,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 📋 Gemini Scheduled Issue Triage (`.github/workflows/gemini-scheduled-issue-triage.yml`)
 
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/46545355451 — dark (conclusion: `failure`), 2026-12-01 00:27 UTC
+- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/46589309911 — dark (conclusion: `failure`), 2026-12-01 06:17 UTC
 - Dark since: 2026-11-11 14:07 UTC (first run of the current streak)
 - Job / step: `triage-issues` → `Run Standard Triage Analysis`
 - Likely cause: google-github-actions/auth failed with: failed to generate Google Cloud federated token for //iam.googleapis.com/projects/710019748844/locations/global/workloadIdentityPools/github-29fc077a/providers/gh-29fc077a: {"error":"invalid_target","
@@ -28,13 +34,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-##[end-action id=gemini_standard_issue_analysis.sanitize_workflow_name;outcome=success;conclusion=success;duration_ms=15]
+##[end-action id=gemini_standard_issue_analysis.sanitize_workflow_name;outcome=success;conclusion=success;duration_ms=16]
 ##[start-action display=Configure Gemini CLI;id=gemini_standard_issue_analysis.__run]
 ##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=13]
 ##[start-action display=Install Custom Commands;id=gemini_standard_issue_analysis.__run_2]
-##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=15]
+##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=14]
 ##[start-action display=Authenticate to Google Cloud;id=gemini_standard_issue_analysis.auth]
-Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-7a0e6838c7b0aca0.json"
+Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-59aebd8af4aacd69.json"
 ##[error]google-github-actions/auth failed with: failed to generate Google Cloud federated token for //iam.googleapis.com/projects/710019748844/locations/global/workloadIdentityPools/github-29fc077a/providers/gh-29fc077…
 ```
 
@@ -42,7 +48,7 @@ Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-7
 
 ### Performance Tests: Nightly (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/46345939685 — dark (conclusion: `failure`), 2026-11-30 03:15 UTC
+- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/46567654094 — dark (conclusion: `failure`), 2026-12-01 03:19 UTC
 - Dark since: 2026-11-30 03:15 UTC (first run of the current streak)
 - Job / step: `Run Performance Usage Tests` → `Run Performance Tests`
 - Likely cause: 29|     throw new Error('Failed to download ripgrep binary');

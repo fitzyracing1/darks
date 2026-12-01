@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25807 · **Generated:** 2026-12-01T01:12:16.654Z
+- **Stars:** 25815 · **Generated:** 2026-12-01T07:00:37.107Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Sync AI Model Catalog", "Continuous Delivery — Cloud", "Chat Evals")
+CI: 4 workflows dark on main ("Sync AI Model Catalog", "Continuous Delivery — Cloud", "Chat Evals", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -80,6 +80,28 @@ Running 142 tests using 4 workers
 11 pass · 5 fail (5 clearly) · 16 cases
 PostHog POST /ai_observability/offline_experiments/1dcb36de-4c5c-4f67-8fa3-45a79baf3c66/upload/ failed: 400 {"type":"validation_error","code":"max_length","detail":"Ensure this field has no more than 1000 elements.","at…
 ##[error]Process completed with exit code 2.
+```
+
+</details>
+
+### DAST (ZAP) — Staging (`.github/workflows/dast.yml`)
+
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/46566626419 — dark (conclusion: `failure`), 2026-12-01 03:11 UTC
+- Dark since: 2026-12-01 03:11 UTC (first run of the current streak)
+- Job / step: `zap-dast` → `Acquire staging JWT`
+- Likely cause: Sign-in to staging failed (no token returned).
+
+<details><summary>End of the job log</summary>
+
+```
+Updating files:  98% (37402/38165)
+Updating files:  99% (37784/38165)
+Updating files: 100% (38165/38165)
+Updating files: 100% (38165/38165), done.
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+0aea94736a2e9a59a44d2ae482adb521380046ba
+##[error]Sign-in to staging failed (no token returned).
 ```
 
 </details>

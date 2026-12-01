@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/t8y2/dbx/issues/new
-- **Stars:** 31954 · **Generated:** 2026-12-01T01:12:16.654Z
+- **Stars:** 32003 · **Generated:** 2026-12-01T07:00:37.107Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Deploy Docs", "CI")
+CI: 2 workflows dark on main ("Deploy Docs", "Cache Keepalive")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Deploy Docs (`.github/workflows/docs.yml`)
 
-- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/46447409296 — dark (conclusion: `failure`), 2026-11-30 15:11 UTC
+- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/46573071091 — dark (conclusion: `failure`), 2026-12-01 04:04 UTC
 - Dark since: 2026-11-30 14:09 UTC (first run of the current streak)
 - Job / step: `build` → `Run cd docs && pnpm install --frozen-lockfile && pnpm build`
 - Likely cause: Documentation content verification failed:
@@ -32,7 +32,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 63.888858
+# duration_ms 70.544949
 Documentation content verification failed:
 - databaseSupport.ts: missing connection option cnosdb
  ELIFECYCLE  Command failed with exit code 1.
@@ -41,27 +41,12 @@ Documentation content verification failed:
 
 </details>
 
-### CI (`.github/workflows/ci.yml`)
+### Cache Keepalive (`.github/workflows/cache-keepalive.yml`)
 
-- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/46550184542 — dark (conclusion: `cancelled`), 2026-12-01 01:02 UTC
-- Dark since: 2026-12-01 01:02 UTC (first run of the current streak)
-- Job / step: `changes` → `Run actions/checkout@v7`
-- Likely cause: Canceling since a higher priority waiting request for CI-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-hint: 'development'. The just-created branch can be renamed via this command:
-hint:
-hint: 	git branch -m <name>
-hint:
-hint: Disable this message with "git config set advice.defaultBranchName false"
-Initialized empty Git repository in /home/runner/work/dbx/dbx/.git/
-##[error]The operation was canceled.
-```
-
-</details>
+- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/46556288650 — dark (conclusion: `cancelled`), 2026-12-01 01:48 UTC
+- Dark since: 2026-12-01 01:48 UTC (first run of the current streak)
+- Job / step: `rust-test-keepalive`
+- Likely cause: The job has exceeded the maximum execution time of 1h0m0s
 
 If this is already known or expected, feel free to close. Thanks for maintaining dbx!
 

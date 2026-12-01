@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19948 · **Generated:** 2026-12-01T01:12:16.654Z
+- **Stars:** 19946 · **Generated:** 2026-12-01T07:00:37.107Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on develop ("check-externals", "Sync LLM Models")
+CI: 3 workflows dark on develop ("check-externals", "Sync LLM Models", "OS Matrix — compile + test")
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `develop` have been dark recently. Details below, in case
 
 ### check-externals (`.github/workflows/check-externals.yml`)
 
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/46345445662 — dark (conclusion: `failure`), 2026-11-30 03:11 UTC
+- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/46566810709 — dark (conclusion: `failure`), 2026-12-01 03:12 UTC
 - Dark since: 2026-11-19 03:09 UTC (first run of the current streak)
 - Job / step: `check-externals (nightly)` → `Run check-externals`
 - Likely cause: libc++abi: terminating due to uncaught exception of type pybind11::attribute_error: module 'matplotlib.ft2font' has no attribute '__path__'
@@ -57,6 +57,28 @@ Legitimate where the provider has no separate completion limit. Confirm one by a
 - `llm_xai` — `grok-4-20-0309-non-reasoning` (1,000,000)
 - `llm_xai` — `grok-4-20-0309-reasoning` (1,000,000)
 - `llm_mistral` — `codestral-latest` (8,191)
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### OS Matrix — compile + test (`.github/workflows/os-matrix.yml`)
+
+- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/46589113839 — dark (conclusion: `failure`), 2026-12-01 06:16 UTC
+- Dark since: 2026-12-01 06:16 UTC (first run of the current streak)
+- Job / step: `ubuntu:22.04` → `Build engine (vcpkg from source)`
+- Likely cause: curl: (22) The requested URL returned error: 618
+
+<details><summary>End of the job log</summary>
+
+```
+Error: Command failed (exit 1):
+Downloading vcpkg-glibc...
+curl: (22) The requested URL returned error: 618
+    at ChildProcess.<anonymous> (/__w/rocketride-server/rocketride-server/scripts/lib/exec.js:266:12)
+    at ChildProcess.emit (node:events:524:28)
+    at maybeClose (node:internal/child_process:1104:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
 ##[error]Process completed with exit code 1.
 ```
 
