@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/storytold/craft-anything/issues/new
-- **Stars:** 46249 · **Generated:** 2026-11-30T18:42:55.068Z
+- **Stars:** 46350 · **Generated:** 2026-12-01T01:12:16.654Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

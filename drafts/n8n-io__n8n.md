@@ -4,48 +4,24 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 212603 · **Generated:** 2026-11-30T18:42:55.068Z
+- **Stars:** 212627 · **Generated:** 2026-12-01T01:12:16.654Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on master ("Security: Sync from Public", "CI: Master (Build, Test, Lint)")
+CI: "Security: Sync from Public" workflow not completing (runs skipped) on master since 2026-10-13
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `master` have been dark recently. Details below, in case they're useful:
+Hi! The **Security: Sync from Public** workflow (`.github/workflows/sec-sync-public-to-private.yml`) on `master` has been not completing (runs skipped) since 2026-10-13. Here is what I saw, in case it's useful:
 
-### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
-
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46482148661 — dark (conclusion: `skipped`), 2026-11-30 18:14 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46547563122 — dark (conclusion: `skipped`), 2026-12-01 00:43 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
-
-### CI: Master (Build, Test, Lint) (`.github/workflows/ci-master.yml`)
-
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/46481456383 — dark (conclusion: `failure`), 2026-11-30 18:10 UTC
-- Dark since: 2026-11-30 18:10 UTC (first run of the current streak)
-- Job / step: `Unit tests (24) / Frontend (1/4)` → `Test`
-- Likely cause: command (/home/runner/_work/n8n/n8n/packages/modules/roles/frontend) /usr/local/bin/pnpm run test --shard=1/4 exited (1)
-
-<details><summary>End of the job log</summary>
-
-```
-      Tests  6219 passed (6219)
-   Start at  18:14:45
-   Duration  444.18s (import 42%, transform 20%, tests 19%, setup 10%, environment 9%, worker 1%)
-     Import  6610 modules were evaluated 590034 times · 479.13s total, 42% of tracked time
-             ~155.94s faster with isolate: false — shared modules are evaluated once per worker instead of once per file
-             learn more: https://vitest.dev/guide/improving-performance#test-isolation
-JUNIT report written to /home/runner/_work/n8n/n8n/packages/frontend/editor-ui/junit.xml
-##[error]command (/home/runner/_work/n8n/n8n/packages/modules/roles/frontend) /usr/local/bin/pnpm run test --shard=1/4 exited (1)
-```
-
-</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining n8n!
 

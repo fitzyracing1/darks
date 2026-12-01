@@ -4,35 +4,59 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 8638 · **Generated:** 2026-11-30T18:42:55.068Z
+- **Stars:** 8662 · **Generated:** 2026-12-01T01:12:16.654Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Grading integrity" workflow failing on main since 2026-11-30
+CI: 2 workflows dark on main ("Publish Images", "CI")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Grading integrity** workflow (`.github/workflows/grading-integrity.yml`) on `main` has been failing since 2026-11-30. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/46480338689 — dark (conclusion: `failure`), 2026-11-30 18:04 UTC
-- Dark since: 2026-11-30 18:04 UTC (first run of the current streak)
-- Job / step: `No run on main passed without doing its work` → `Ask the Actions API what each required check actually executed`
-- Likely cause: http.client.IncompleteRead: IncompleteRead(0 bytes read, 22173 more expected)
+### Publish Images (`.github/workflows/publish-images.yml`)
+
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/46546243411 — dark (conclusion: `failure`), 2026-12-01 00:33 UTC
+- Dark since: 2026-11-30 23:26 UTC (first run of the current streak)
+- Job / step: `manifest (osquery-tls)` → `Install syft`
+- Likely cause: [error] failed to install syft
 
 <details><summary>End of the job log</summary>
 
 ```
-                      ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 504, in read
-    s = self._safe_read(self.length)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 667, in _safe_read
-    raise IncompleteRead(data, amt - len(data))
-http.client.IncompleteRead: IncompleteRead(0 bytes read, 22173 more expected)
+[info] checking github for release tag='v1.18.1'
+[info] fetching release script for tag='v1.18.1'
+[info] checking github for release tag='v1.18.1'
+[info] using release tag='v1.18.1' version='1.18.1' os='linux' arch='amd64'
+[error] received HTTP status=618 for url='https://github.com/anchore/syft/releases/download/v1.18.1/syft_1.18.1_checksums.txt'
+[error] could not download asset for os='linux' arch='amd64' format='tar.gz'
+[error] failed to install syft
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/46536709446 — dark (conclusion: `failure`), 2026-11-30 23:26 UTC
+- Dark since: 2026-11-30 23:26 UTC (first run of the current streak)
+- Job / step: `Python — Tests` → `Run API tests (unit + GraphQL schema)`
+- Likely cause: = 1 failed, 5769 passed, 330 skipped, 1 xfailed, 192 warnings in 1084.68s (0:18:04) =
+
+<details><summary>End of the job log</summary>
+
+```
+tests/test_sso_provisioning.py::TestTheVerifiedEmailClaim::test_everything_else_is_not[value8]
+  tests/test_sso_provisioning.py:270: PytestWarning: The test <Function test_everything_else_is_not[value8]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the …
+    @pytest.mark.parametrize("value", [None, False, "false", "", "no", 0, "maybe", [], {}])
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_usage_metering.py::TestTheQuotaAndTheUsageScreenCountTheSameThing::test_the_quota_and_the_meter_agree_on_the_same_rows - assert 0 == 3
+= 1 failed, 5769 passed, 330 skipped, 1 xfailed, 192 warnings in 1084.68s (0:18:04) =
 ##[error]Process completed with exit code 1.
 ```
 

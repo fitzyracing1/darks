@@ -4,41 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/t8y2/dbx/issues/new
-- **Stars:** 31946 · **Generated:** 2026-11-30T18:42:55.068Z
+- **Stars:** 31954 · **Generated:** 2026-12-01T01:12:16.654Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Sync Mirrors", "Deploy Docs")
+CI: 2 workflows dark on main ("Deploy Docs", "CI")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Sync Mirrors (`.github/workflows/sync-mirrors.yml`)
-
-- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/46381698352 — dark (conclusion: `failure`), 2026-11-30 08:26 UTC
-- Dark since: 2026-11-30 08:26 UTC (first run of the current streak)
-- Job / step: `Sync to Gitee` → `Push to Gitee`
-- Likely cause: fatal: unable to access 'https://gitee.com/codetty/dbx.git/': Recv failure: Connection reset by peer
-
-<details><summary>End of the job log</summary>
-
-```
-Updating files:  99% (8548/8634)
-Updating files: 100% (8634/8634)
-Updating files: 100% (8634/8634), done.
-Switched to a new branch 'main'
-branch 'main' set up to track 'origin/main'.
-a9c497363f19bcd77a458d5149248e92f4b5a14a
-fatal: unable to access 'https://gitee.com/codetty/dbx.git/': Recv failure: Connection reset by peer
-##[error]Process completed with exit code 128.
-```
-
-</details>
 
 ### Deploy Docs (`.github/workflows/docs.yml`)
 
@@ -58,6 +37,28 @@ Documentation content verification failed:
 - databaseSupport.ts: missing connection option cnosdb
  ELIFECYCLE  Command failed with exit code 1.
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/46550184542 — dark (conclusion: `cancelled`), 2026-12-01 01:02 UTC
+- Dark since: 2026-12-01 01:02 UTC (first run of the current streak)
+- Job / step: `changes` → `Run actions/checkout@v7`
+- Likely cause: Canceling since a higher priority waiting request for CI-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/dbx/dbx/.git/
+##[error]The operation was canceled.
 ```
 
 </details>

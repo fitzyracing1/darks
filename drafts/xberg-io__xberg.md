@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9636 · **Generated:** 2026-11-30T18:42:55.068Z
+- **Stars:** 9636 · **Generated:** 2026-12-01T01:12:16.654Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("CI E2E", "CI Rust", "CI Integrations", +2 more)
+CI: 4 workflows dark on main ("CI E2E", "CI Rust", "CI Integrations", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -81,28 +81,6 @@ test a_downscaled_but_legible_retry_read_is_kept_with_the_warning ... ok
    Compiling org v0.3.1
    Compiling minijinja v3.1.0
 ##[error]The operation was canceled.
-```
-
-</details>
-
-### CI Docker (`.github/workflows/ci-docker.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46429185588 — dark (conclusion: `failure`), 2026-11-30 13:31 UTC
-- Dark since: 2026-11-29 19:18 UTC (first run of the current streak)
-- Job / step: `Docker (full)` → `Build Docker image`
-- Likely cause: buildx failed with: failed to build: failed to solve: process "/bin/sh -c echo /usr/local/lib >/etc/ld.so.conf.d/00-xberg-ocr.conf && ldconfig &&     test -f /usr/local/lib/libheif.so.1 &&     python3 /opt/xberg-release/verify_no_gpl_codecs
-
-<details><summary>End of the job log</summary>
-
-```
- 250 | >>>     test -n "$tessdata" && \
- 251 | >>>     bash /opt/xberg-ocr/verify-ocr-fixture.sh /usr/local/bin/tesseract "$(dirname "$tessdata")"
- 252 |
---------------------
-ERROR: failed to build: failed to solve: process "/bin/sh -c echo /usr/local/lib >/etc/ld.so.conf.d/00-xberg-ocr.conf && ldconfig &&     test -f /usr/local/lib/libheif.so.1 &&     python3 /opt/xberg-release/verify_no_gp…
-builder-1d9d0b18-cc13-4d7f-86c2-7c1e9c264105/builder-1d9d0b18-cc13-4d7f-86c2-7c1e9c2641050/99l62vn7ofocruztyptiukh5j
-Build summary supported!
-##[error]buildx failed with: failed to build: failed to solve: process "/bin/sh -c echo /usr/local/lib >/etc/ld.so.conf.d/00-xberg-ocr.conf && ldconfig &&     test -f /usr/local/lib/libheif.so.1 &&     python3 /opt/xber…
 ```
 
 </details>

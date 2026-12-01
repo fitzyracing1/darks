@@ -4,35 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/koala73/worldmonitor/issues/new
-- **Stars:** 91359 · **Generated:** 2026-11-30T18:42:55.068Z
+- **Stars:** 91361 · **Generated:** 2026-12-01T01:12:16.654Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Test" workflow failing on main since 2026-11-30
+CI: "Railway Native Deploy Health" workflow failing on main since 2026-12-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-11-30. Here is what I saw, in case it's useful:
+Hi! The **Railway Native Deploy Health** workflow (`.github/workflows/railway-deploy-drift.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/46481560942 — dark (conclusion: `failure`), 2026-11-30 18:11 UTC
-- Dark since: 2026-11-30 18:11 UTC (first run of the current streak)
-- Job / step: `unit-shard (5)` → `Data tests without built output`
-- Likely cause: Error: drainPromiseHandlers: the raced timeout must not dedupe against the honored one never became true
+- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/46548934088 — dark (conclusion: `failure`), 2026-12-01 00:53 UTC
+- Dark since: 2026-12-01 00:53 UTC (first run of the current streak)
+- Job / step: `Railway native deployment health` → `Check Railway deployment configuration and drift`
+- Likely cause: unexpected repository service(s): seed-investigations
 
 <details><summary>End of the job log</summary>
 
 ```
-test at tests/analytics-beacon-rejection.test.mts:1:67112
-✖ keeps a raced timeout from deduping against an honored-abort timeout in one window (1.597598ms)
-  Error: drainPromiseHandlers: the raced timeout must not dedupe against the honored one never became true
-      at drainPromiseHandlers (/home/runner/work/worldmonitor/worldmonitor/tests/analytics-beacon-rejection.test.mts:201:20)
-      at async TestContext.<anonymous> (/home/runner/work/worldmonitor/worldmonitor/tests/analytics-beacon-rejection.test.mts:2399:7)
-      at async Test.run (node:internal/test_runner/test:1409:7)
-      at async Suite.processPendingSubtests (node:internal/test_runner/test:974:7)
+branch 'main' set up to track 'origin/main'.
+f1f20ae285f04ae8996ad44e19e5710ec0ea7dc5
+Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+node: v24.22.3
+npm: 11.19.1
+yarn: 1.22.22
+unexpected repository service(s): seed-investigations
 ##[error]Process completed with exit code 1.
 ```
 

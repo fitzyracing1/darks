@@ -1,8 +1,8 @@
 <!-- dark-draft: rddmwmddr/android-ad-cleaner -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: rddmwmddr/android-ad-cleaner
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-01); nothing to file
 - **Would be filed at:** https://github.com/rddmwmddr/android-ad-cleaner/issues/new
 - **Stars:** 9153 · **Generated:** 2026-11-30T18:42:55.068Z
 - Nothing in this file has been sent anywhere.

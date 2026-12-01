@@ -1,8 +1,8 @@
 <!-- dark-draft: iptv-org/iptv -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: iptv-org/iptv
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-01); nothing to file
 - **Would be filed at:** https://github.com/iptv-org/iptv/issues/new
 - **Stars:** 144968 · **Generated:** 2026-11-30T18:42:55.068Z
 - Nothing in this file has been sent anywhere.
