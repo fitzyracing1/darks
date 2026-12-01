@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25815 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 25820 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("Sync AI Model Catalog", "Continuous Delivery — Cloud", "Chat Evals", +1 more)
+CI: 3 workflows dark on main ("Sync AI Model Catalog", "Chat Evals", "DAST (ZAP) — Staging")
 <!-- END TITLE -->
 
 ## Body
@@ -36,28 +36,6 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 > npx tsx tools/scripts/sync-model-catalog.ts
 refusing to write: provider(s) lost models upstream — mistral 36 -> 26, qwen 53 -> 38
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Continuous Delivery — Cloud (`.github/workflows/continuous-delivery-cloud.yml`)
-
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/46378401860 — dark (conclusion: `failure`), 2026-11-30 08:02 UTC
-- Dark since: 2026-11-30 08:02 UTC (first run of the current streak)
-- Job / step: `e2e-matrix / e2e (ee, shared, db, code sandbox)` → `Run E2E tests`
-- Likely cause: 3) [@activepieces/ee] › scenarios/ee/admin/users-roles.spec.ts:106:3 › Users and project roles › a failed users request shows the error state @feature:users @surface (scenarios/ee/admin/users-roles.spec.ts:113)
-
-<details><summary>End of the job log</summary>
-
-```
-✓ Installed @activepieces/piece-manual-trigger@0.0.9 from its archive
-✓ Installed @activepieces/piece-store@0.6.21 from its archive
-✓ Installed @activepieces/piece-subflows@0.7.1 from its archive
-✓ Installed @activepieces/piece-mcp@0.0.22 from its archive
-✓ Global setup completed successfully
-Running 142 tests using 4 workers
-············································×××××··F
-##[error]  1) [@activepieces/ee] › scenarios/ee/admin/users-roles.spec.ts:96:3 › Users and project roles › a users list with no rows shows the empty state @feature:users @surface
 ```
 
 </details>

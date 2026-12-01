@@ -4,36 +4,45 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Lee-xeo/Claude-Cage/issues/new
-- **Stars:** 9747 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 9818 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Three-platform checks and test packages" workflow failing on main since 2026-11-30
+CI: 2 workflows dark on main ("Three-platform checks and test packages", "Website and public releases")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Three-platform checks and test packages** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-11-30. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/Lee-xeo/Claude-Cage/actions/runs/46422673178 — dark (conclusion: `failure`), 2026-11-30 12:51 UTC
+### Three-platform checks and test packages (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/Lee-xeo/Claude-Cage/actions/runs/46635585753 — dark (conclusion: `cancelled`), 2026-12-01 11:21 UTC
 - Dark since: 2026-11-30 12:08 UTC (first run of the current streak)
-- Job / step: `linux / debian` → `Install build and test dependencies`
-- Likely cause: E: Some index files failed to download. They have been ignored, or old ones used instead.
+- Likely cause: run cancelled
+
+### Website and public releases (`.github/workflows/www.yml`)
+
+- Latest run on `main`: https://github.com/Lee-xeo/Claude-Cage/actions/runs/46637285815 — dark (conclusion: `failure`), 2026-12-01 11:31 UTC
+- Dark since: 2026-12-01 11:31 UTC (first run of the current streak)
+- Job / step: `build` → `Run ./.github/actions/build-website`
+- Likely cause: Public download failed: HTTP 403 (/repos/Lee-xeo/Claude-Cage/releases)
 
 <details><summary>End of the job log</summary>
 
 ```
-  Could not connect to archive.ubuntu.com:80 (91.189.91.82), connection timed out Could not connect to archive.ubuntu.com:80 (91.189.91.81), connection timed out Could not connect to archive.ubuntu.com:80 (91.189.91.83)…
-Reading package lists...
-E: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/jammy/InRelease  Connection failed [IP: 91.189.91.83 80]
-E: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/jammy-updates/InRelease  Connection failed [IP: 185.125.190.83 80]
-E: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/jammy-backports/InRelease  Could not connect to archive.ubuntu.com:80 (91.189.91.82), connection timed out Could not connect to archive.ubuntu.com:80 (91.189.91.…
-E: Failed to fetch http://security.ubuntu.com/ubuntu/dists/jammy-security/InRelease  Could not connect to security.ubuntu.com:80 (91.189.92.23), connection timed out Could not connect to security.ubuntu.com:80 (185.125.…
-E: Some index files failed to download. They have been ignored, or old ones used instead.
-##[error]Process completed with exit code 100.
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 145.249062
+##[end-action id=__self.__run_4;outcome=success;conclusion=success;duration_ms=182]
+##[start-action display=Resolve the public download version;id=__self.__run_5]
+Public download failed: HTTP 403 (/repos/Lee-xeo/Claude-Cage/releases)
+##[error]Process completed with exit code 1.
 ```
 
 </details>

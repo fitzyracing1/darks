@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16606 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 16613 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -20,25 +21,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46332729259 — dark (conclusion: `failure`), 2026-11-30 01:05 UTC
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46627976882 — dark (conclusion: `cancelled`), 2026-12-01 10:34 UTC
 - Dark since: 2026-11-18 23:57 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 7 tests failed (exit 100); analysis was still uploaded
-
-<details><summary>End of the job log</summary>
-
-```
-03:05:29.515 INFO  Successfully sent architecture data
-03:05:29.516 INFO  ------------- Upload SCA dependency files
-03:05:30.699 INFO  Sensor cache published successfully
-03:05:32.121 INFO  Analysis total time: 1:49.587 min
-03:05:32.122 INFO  SonarScanner Engine completed successfully
-03:05:32.653 INFO  EXECUTION SUCCESS
-03:05:32.654 INFO  Total time: 1:55.573s
-##[error]Coverage shard 1 tests failed (exit 100); analysis was still uploaded
-```
-
-</details>
+- Likely cause: run cancelled
 
 ### Release (`.github/workflows/release.yml`)
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/prisma/prisma-cli/issues/new
-- **Stars:** 26 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 26 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "Publish to npm" workflow failing on main since 2026-11-27
 <!-- BEGIN BODY -->
 Hi! The **Publish to npm** workflow (`.github/workflows/publish.yml`) on `main` has been failing since 2026-11-27. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/46498271587 — dark (conclusion: `failure`), 2026-11-30 19:43 UTC
+- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/46607772105 — dark (conclusion: `failure`), 2026-12-01 08:31 UTC
 - Dark since: 2026-11-27 08:09 UTC (first run of the current streak)
 - Job / step: `Publish packages to npm` → `Check the dev version`
-- Likely cause: command (/home/runner/work/prisma-cli/prisma-cli/packages/cli) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run check:grammar exited (1)
+- Likely cause: AssertionError: expected [ 'migration ref policy delete', …(2) ] to deeply equal [] (packages/cli/tests/mount-coverage.test.ts:197)
 
 <details><summary>End of the job log</summary>
 
 ```
-    187|   });
-    188|
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
- Test Files  1 failed (1)
-      Tests  1 failed | 10 passed (11)
-   Start at  19:43:39
-   Duration  1.55s (transform 667ms, setup 0ms, import 1.43s, tests 9ms, environment 0ms)
-##[error]AssertionError: expected [ 'migration ref policy delete', …(2) ] to deeply equal []
+ℹ dist/sender.js                       6.56 kB │ gzip:   2.85 kB
+ℹ dist/payload-B88Qvzxk-CrtTXSOe.js    1.60 kB │ gzip:   0.76 kB
+ℹ 3 files, total: 634.72 kB
+✔ Build complete in 116ms
+@prisma/cli:check:grammar
+cache bypass, force executing f42377256660a091
+$ vitest run tests/mount-coverage.test.ts
+##[error]command (/home/runner/work/prisma-cli/prisma-cli/packages/cli) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run check:grammar exited (1)
 ```
 
 </details>

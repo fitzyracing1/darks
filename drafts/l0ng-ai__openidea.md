@@ -4,39 +4,54 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 10980 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 11097 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow failing on main since 2026-11-29
+CI: 3 workflows dark on main ("CI", "Nightly", "Language smoke")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-11-29. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46572419977 — dark (conclusion: `failure`), 2026-12-01 03:58 UTC
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46646729116 — dark (conclusion: `cancelled`), 2026-12-01 12:30 UTC
 - Dark since: 2026-11-29 04:27 UTC (first run of the current streak)
-- Job / step: `Rust (macos-latest)` → `Run cargo nextest run --workspace --no-fail-fast`
-- Likely cause: error: test run failed
+- Likely cause: run cancelled
+
+### Nightly (`.github/workflows/nightly.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46607081439 — dark (conclusion: `failure`), 2026-12-01 08:27 UTC
+- Dark since: 2026-12-01 08:27 UTC (first run of the current streak)
+- Job / step: `release / binaries / Build (Linux x64)` → `Build (signed)`
+- Likely cause: Command "pnpm ["tauri","build","--target","x86_64-unknown-linux-gnu"]" failed with exit code 1
 
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   0.025s] (7083/7085) openidea::bin/openidea macos_webview::tests::parses_webkit_bundle_versions
-        PASS [   0.782s] (7084/7085) openidea::background_tab_appkit background_tab_appkit
-        PASS [   0.964s] (7085/7085) openidea::export_bindings export_bindings
-────────────
-     Summary [ 547.647s] 7085 tests run: 7084 passed (2 slow), 1 failed, 182 skipped
-        FAIL [   7.025s] (3398/7085) ide-host::workspaces linked_projects_share_navigation_but_keep_files_repositories_and_run_directories
-error: test run failed
-##[error]Process completed with exit code 100.
+        Info Patching /home/runner/work/openidea/openidea/target/x86_64-unknown-linux-gnu/release/openidea with bundle type information: deb
+    Bundling OpenIDEA_0.1.57-nightly.20261201_amd64.deb (/home/runner/work/openidea/openidea/target/x86_64-unknown-linux-gnu/release/bundle/deb/OpenIDEA_0.1.57-nightly.20261201_amd64.deb)
+        Info Patching /home/runner/work/openidea/openidea/target/x86_64-unknown-linux-gnu/release/openidea with bundle type information: rpm
+    Bundling OpenIDEA-0.1.57-nightly.20261201-1.x86_64.rpm (/home/runner/work/openidea/openidea/target/x86_64-unknown-linux-gnu/release/bundle/rpm/OpenIDEA-0.1.57-nightly.20261201-1.x86_64.rpm)
+failed to bundle project: invalid version "0.1.57-nightly.20261201": contains invalid character (allowed: alphanumeric, '.', '_', '+', '%', '{', '}', '~', '^')
+       Error failed to bundle project: invalid version "0.1.57-nightly.20261201": contains invalid character (allowed: alphanumeric, '.', '_', '+', '%', '{', '}', '~', '^')
+[ELIFECYCLE] Command failed with exit code 1.
+##[error]Command "pnpm ["tauri","build","--target","x86_64-unknown-linux-gnu"]" failed with exit code 1
 ```
 
 </details>
+
+### Language smoke (`.github/workflows/language-smoke.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46646259806 — dark (conclusion: `cancelled`), 2026-12-01 12:27 UTC
+- Dark since: 2026-12-01 12:27 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

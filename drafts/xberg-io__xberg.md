@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9638 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 9639 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CI E2E", "CI Rust", "CI Integrations", +1 more)
+CI: 5 workflows dark on main ("CI E2E", "CI Rust", "CI Pdfium Scheduled", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,69 +21,32 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46429185965 — dark (conclusion: `cancelled`), 2026-11-30 13:31 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46611176913 — dark (conclusion: `failure`), 2026-12-01 08:53 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `E2E (ruby)` → `Compile Ruby native extension`
-- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
+- Job / step: `E2E (swift)` → `Run e2e tests (swift, instrumented)`
+- Likely cause: [swift:e2e] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling lru v0.19.2
-   Compiling magnus-macros v0.9.1
-   Compiling jotdown v0.10.0
-   Compiling org v0.3.1
-   Compiling xberg-rb v1.5.5 (/home/runner/work/xberg/xberg/packages/ruby/ext/xberg_rb/native)
-   Compiling minijinja v3.1.0
-   Compiling similar v3.2.1
-##[error]The operation was canceled.
+[swift] ↳ Target Platform: aarch64-unknown-linux-gnu
+[swift] ✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
+[swift] Note: Some test targets reported failures:
+[swift]   - XbergE2ETests (XCTest)
+ERROR test failed: swift — Command failed: bash scripts/e2e/run-with-mock-server.sh bash -c 'cd e2e/swift_e2e && swift test' (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIVATE_NETWORK, RUST_MIN_STACK)
+ERROR Command failed: bash scripts/e2e/run-with-mock-server.sh bash -c 'cd e2e/swift_e2e && swift test' (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIVATE_NETWORK, RUST_MIN_STACK)
+[swift:e2e] ERROR task failed
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46429185617 — dark (conclusion: `cancelled`), 2026-11-30 13:31 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46610054914 — dark (conclusion: `cancelled`), 2026-12-01 08:46 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04)` → `Run tests`
-- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-test english_only_keeps_the_unverified_ocr_read ... ok
-test refuses_wrong_unicode_even_when_font_glyph_and_scan_are_unchanged ... ok
-test result: ok. 7 passed; 0 failed; 9 ignored; 0 measured; 0 filtered out; finished in 45.17s
-     Running `/home/runner/work/xberg/xberg/target/debug/build/xberg/0c0a731bef7b46dc/out/pdf_label_scan_over_image_budget-0c0a731bef7b46dc`
-running 9 tests
-test explicit_pipeline_keeps_the_retry_read_and_warns_too ... ok
-test a_downscaled_but_legible_retry_read_is_kept_with_the_warning ... ok
-##[error]The operation was canceled.
-```
-
-</details>
-
-### CI Integrations (`.github/workflows/ci-integrations.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46429185636 — dark (conclusion: `cancelled`), 2026-11-30 13:31 UTC
-- Dark since: 2026-11-29 09:12 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings` → `Build and stage Java binding`
-- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling fs2 v0.4.3
-   Compiling memmap2 v0.9.12
-   Compiling strsim v0.11.1
-   Compiling jotdown v0.10.0
-   Compiling similar v3.2.1
-   Compiling org v0.3.1
-   Compiling minijinja v3.1.0
-##[error]The operation was canceled.
-```
-
-</details>
+- Job / step: `Dynamic ONNX Runtime discovery`
+- Likely cause: cause not readable (GET /repos/xberg-io/xberg/actions/runs/46610054914/jobs?filter=latest&per_page=5)
 
 ### CI Pdfium Scheduled (`.github/workflows/ci-pdfium-scheduled.yaml`)
 
@@ -103,6 +66,50 @@ error: warnings are denied by `build.warnings` configuration
 Finished in 394.29s
 [pdfium:test] ERROR task failed
 ##[error]Process completed with exit code 101.
+```
+
+</details>
+
+### CI Lint (`.github/workflows/ci-lint.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46634017981 — dark (conclusion: `failure`), 2026-12-01 11:11 UTC
+- Dark since: 2026-12-01 06:34 UTC (first run of the current streak)
+- Job / step: `validate / Validate (poly)` → `Format check`
+- Likely cause: ##[start-action display=Run set -euo pipefail;id=__polylint_polylint.__run_4]
+
+<details><summary>End of the job log</summary>
+
+```
+  pass --verbose to list every skipped file, or --format json for the full set
+1 file will change.
+  4,821 files checked
+  1,745 files skipped: 1,744 hash-stamped generated file (pass --fix-generated to format)
+                       1 markup_fmt would rewrite template-literal content in a <script> block (https://github.com/g-plane/markup_fmt/issues/280)
+  80 files and 49 directories excluded by config
+  221 files of unrecognized type not checked
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI Mobile (`.github/workflows/ci-mobile.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46611176804 — dark (conclusion: `failure`), 2026-12-01 08:53 UTC
+- Dark since: 2026-12-01 07:54 UTC (first run of the current streak)
+- Job / step: `iOS cargo check (aarch64-apple-ios)` → `Run xberg-io/actions/setup-rust@v1`
+- Likely cause: mise ERROR Run with --verbose or MISE_VERBOSE=1 for more information
+
+<details><summary>End of the job log</summary>
+
+```
+mise ✗ github:taiki-e/cargo-llvm-cov@0.9.2  509ms · failed: lockfile entry for github:taiki-e/cargo-llvm-cov@0.9.2 on macos-arm64 locks https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.2/cargo-llvm-cov-a…
+mise ████████████████ 1/1 · installed 0 tools · 1 failed in 511ms
+mise ERROR Failed to install github:taiki-e/cargo-llvm-cov@0.9.2: lockfile entry for github:taiki-e/cargo-llvm-cov@0.9.2 on macos-arm64 locks https://github.com/taiki-e/cargo-llvm-cov/releases/download/v0.9.2/cargo-llvm…
+Expected: sha256:5cd0bf7da3ccedd8cfbd7bf4eaad9083d3f1d47e6633e0c5fab2aeae3d1b2d2e
+Actual:   sha256:91d63b211296b8c212b270f97cf7341fc14f454a718a54a52e03773fb4d6e714
+mise ERROR Version: 2026.10.24 macos-arm64 (2026-10-30)
+mise ERROR Run with --verbose or MISE_VERBOSE=1 for more information
+##[error]Process completed with exit code 1.
 ```
 
 </details>

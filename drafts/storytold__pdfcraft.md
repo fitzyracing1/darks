@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22234 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 22264 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -43,7 +43,7 @@ error: 1 target failed:
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46571136281 — dark (conclusion: `cancelled`), 2026-12-01 03:48 UTC
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46621347932 — dark (conclusion: `cancelled`), 2026-12-01 09:55 UTC
 - Dark since: 2026-11-30 12:45 UTC (first run of the current streak)
 - Job / step: `gate / gate (windows-latest)` → `Gate`
 - Likely cause: The job has exceeded the maximum execution time of 1h30m0s
@@ -51,13 +51,13 @@ error: 1 target failed:
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling async-lock v3.4.2
-   Compiling async-broadcast v0.7.2
-   Compiling ordered-stream v0.2.0
-   Compiling zbus v5.19.0
-   Compiling craft-web-api v0.1.0 (https://github.com/storytold/craft-libs?rev=6afe03f5b6de3c288ddcd3dbf0bb0320a2b20ca8#6afe03f5)
-   Compiling xtask v0.1.0 (D:\a\pdfcraft\pdfcraft\xtask)
-   Compiling pdfcraft-ocr-worker v0.23.1 (D:\a\pdfcraft\pdfcraft\apps\pdfcraft-ocr-worker)
+test tests::proptests::prop_crop_image_malformed_inputs ... ok
+test tests::q_inside_a_text_object_restores_the_text_matrices ... ok
+test tests::reading_follows_form_xobjects ... ok
+test tests::proptests::prop_is_entire_page_wrapped_arbitrary_bytes ... ok
+test tests::reading_follows_forms_however_their_resources_are_stored ... ok
+test tests::reading_images_stops_at_the_page_record_limit ... ok
+test tests::reading_keeps_dotted_leader_entries_whole_and_in_order ... ok
 ##[error]The operation was canceled.
 ```
 

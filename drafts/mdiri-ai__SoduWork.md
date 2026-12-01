@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mdiri-ai/SoduWork/issues/new
-- **Stars:** 9482 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 9432 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Source secret scan" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **Source secret scan** workflow (`.github/workflows/security.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/mdiri-ai/SoduWork/actions/runs/46584179020 — dark (conclusion: `failure`), 2026-12-01 05:36 UTC
+- Latest run on `main`: https://github.com/mdiri-ai/SoduWork/actions/runs/46600184546 — dark (conclusion: `failure`), 2026-12-01 07:39 UTC
 - Dark since: 2026-12-01 05:36 UTC (first run of the current streak)
 - Job / step: `source-secrets` → `Reject high-risk runtime dependency advisories`
 - Likely cause: "staleExceptions": [],

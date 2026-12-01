@@ -4,71 +4,32 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tangency-labs/solidcraft/issues/new
-- **Stars:** 19368 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 19408 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
 - Pages (`.github/workflows/pages.yml`): [issue #17903](https://github.com/tangency-labs/solidcraft/issues/17903) "solidcraft: the Preferences pages (Appearance, Layout, Graphics, Navigation) as kit pages"
-- External corpus (`.github/workflows/external-corpus.yml`): [issue #10788](https://github.com/tangency-labs/solidcraft/issues/10788) "CI: external-corpus failing: 5 NIST STEP files exceed 0.10% volume tolerance (e.g. nist_ctc_04_ap203 -17.77%)"
-- Claim (`.github/workflows/claim.yml`): [issue #6739](https://github.com/tangency-labs/solidcraft/issues/6739) "Claim bot: a cross-reference blocks legitimate PRs, and the bot cannot post its own message", [issue #4405](https://github.com/tangency-labs/solidcraft/issues/4405) "Claim bot: some claim PRs fail with 403 "Resource not accessible by integration""
+- Docker (`.github/workflows/docker.yml`): [issue #14063](https://github.com/tangency-labs/solidcraft/issues/14063) "Native server-side project storage for Docker / self-hosted installations", [issue #20820](https://github.com/tangency-labs/solidcraft/issues/20820) "Publish a Docker/web image variant with the optional bundled-render-library texture/HDR pack"
+- Kernel rig (`.github/workflows/kernel-rig.yml`): [issue #11647](https://github.com/tangency-labs/solidcraft/issues/11647) "Remove the kernel rig's transitional checks when the kernel cases run in solidcore", [issue #13820](https://github.com/tangency-labs/solidcraft/issues/13820) "CI: SolidCraft's kernel rig as solidcore's operation-level gate, by area, with per-area known-failing lists and the parity gap to the fork", [issue #13717](https://github.com/tangency-labs/solidcraft/issues/13717) "Kernel rig CI deadline: G2 boss-root fillet leaves 711 cases unrun", [issue #13715](https://github.com/tangency-labs/solidcraft/issues/13715) "Kernel rig: a traced miss before a malformed pick grades the case unsupported instead of failing"
 
 These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("SolidCore nightly", "Release")
+CI: "CI" workflow getting cancelled on main since 2026-12-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-01. Here is what I saw, in case it's useful:
 
-### SolidCore nightly (`.github/workflows/solidcore-nightly.yml`)
-
-- Latest run on `main`: https://github.com/tangency-labs/solidcraft/actions/runs/46571801991 — dark (conclusion: `failure`), 2026-12-01 03:53 UTC
-- Dark since: 2026-12-01 03:53 UTC (first run of the current streak)
-- Job / step: `SolidCore slow checks` → `Slow regressions`
-- Likely cause: error: test failed, to rerun pass '-p solidcore --test geometry'
-
-<details><summary>End of the job log</summary>
-
-```
-thread 'max_solve_branches_tiny_torus::max_solve_branches_tiny_torus_booleans_finish' (5006) panicked at crates/solidcore/tests/geometry/../max_solve_branches_tiny_torus.rs:36:13:
-tiny-scale box / torus intersection failed: topology::brep::p6: no radial sector of the edge takes the new edge use; caused by topology::edge: no radial sector lies between the faces
-note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
-failures:
-    max_solve_branches_tiny_torus::max_solve_branches_tiny_torus_booleans_finish
-test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 495 filtered out; finished in 0.07s
-error: test failed, to rerun pass `-p solidcore --test geometry`
-##[error]Process completed with exit code 101.
-```
-
-</details>
-
-### Release (`.github/workflows/release.yml`)
-
-- Latest run on `main`: https://github.com/tangency-labs/solidcraft/actions/runs/46580018191 — dark (conclusion: `failure`), 2026-12-01 05:02 UTC
-- Dark since: 2026-12-01 05:02 UTC (first run of the current streak)
-- Job / step: `Python wheel and CLI archives` → `Check the wheel downloads its CLI from these files`
-- Likely cause: Artifact download URL: https://github.com/tangency-labs/solidcraft/actions/runs/46580018191/artifacts/15457610328
-
-<details><summary>End of the job log</summary>
-
-```
-Uploaded bytes 287522111
-Finished uploading artifact content to blob storage!
-SHA256 digest of uploaded artifact is 7ca37d4426aeb66797c1dd949d183cdfc0d6d80289553e42837b115764d4eb9d
-Finalizing artifact upload
-Artifact release-python successfully finalized. Artifact ID 15457610328
-Artifact release-python has been successfully uploaded! Final size is 287522111 bytes. Artifact ID is 15457610328
-Artifact download URL: https://github.com/tangency-labs/solidcraft/actions/runs/46580018191/artifacts/15457610328
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Latest run on `main`: https://github.com/tangency-labs/solidcraft/actions/runs/46646968720 — dark (conclusion: `cancelled`), 2026-12-01 12:31 UTC
+- Dark since: 2026-12-01 12:10 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining solidcraft!
 

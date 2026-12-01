@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
-- **Stars:** 147939 · **Generated:** 2026-12-01T07:00:37.107Z
+- **Stars:** 148659 · **Generated:** 2026-12-01T12:54:35.103Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "Sweep idle branch caches" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **Sweep idle branch caches** workflow (`.github/workflows/ci-branch-cache-sweep.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/46593344103 — dark (conclusion: `failure`), 2026-12-01 06:48 UTC
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/46648683719 — dark (conclusion: `failure`), 2026-12-01 12:41 UTC
 - Dark since: 2026-12-01 01:02 UTC (first run of the current streak)
 - Job / step: `sweep` → `Run actions/github-script@v8`
-- Likely cause: Actions cache usage 8.21 GB exceeds the 7 GB budget
+- Likely cause: Actions cache usage 8.67 GB exceeds the 7 GB budget
 
 <details><summary>End of the job log</summary>
 
 ```
-Deleting superseded node-cache-Windows-x64-pnpm-4e57502454b9f342be04d5445112cf7e3e99634140d968da10e99d2f921f738c (456229285 B, idle 7 h)
-Deleting superseded orcad-windows-prebuild-v2-win32-arm64-be0d4cc4c4bbb04e5170260ecc424d85bce7951663b9edc3b7a9d26eefc1441a (1242538 B, idle 9 h)
-Deleting superseded orcad-qualified-template-v2-github-hosted-945da04cfa1b8ea12225fba23f5b67863d88b608-de8fd0724ff46f44c7e9d24de483dff1ff5778d8-20261201 (42134678 B, idle 6 h)
-Deleting superseded orcad-qualified-template-v2-github-hosted-cb51c69da6b7a8519be1fbcc60fdadde021bb35b-519c2053b5038e05ea2b8b1d19765e523c6be546-20261130 (42120629 B, idle 9 h)
-Removed 4 superseded main caches (0.54 GB)
-##[warning]9 live main caches (0.38 GB) share family orcad-qualified-template-v2-github-hosted
-Cache usage after sweep: 8.21 GB
-##[error]Actions cache usage 8.21 GB exceeds the 7 GB budget
+Deleting superseded orcad-qualified-template-v2-github-hosted-573f4f22a29b2b605d757ee8d393687c98c8f072-4a67ba851f8530fda319af1065ee2117a3c29b4b-20261201 (42080116 B, idle 8 h)
+Deleting superseded native-modules-Windows-win11-vs2026-arm64-ARM64-node-nodev24.22.3-pnpm12.18.0-42cdf8f7d7fb747f08c5099959c14aa78a09786cbc09a09294d05ff10cbb67c0-e56533ed34489242b02635e4b71ae3b71e80e633317888cd93c16c5d…
+Deleting superseded native-modules-Windows-win22-X64-node-nodev24.22.3-pnpm12.18.0-42cdf8f7d7fb747f08c5099959c14aa78a09786cbc09a09294d05ff10cbb67c0-e56533ed34489242b02635e4b71ae3b71e80e633317888cd93c16c5d35ad0ed3 (12278…
+Deleting superseded headless-compiler-v1-linux-x64-v24.22.3-f3bcf7787d44fe2847e77021ca53689ee3b983e7064ee4f756d0eac1bb013904 (4855216 B, idle 9 h)
+Removed 34 superseded main caches (2.09 GB)
+##[warning]8 live main caches (0.34 GB) share family orcad-qualified-template-v2-github-hosted
+Cache usage after sweep: 8.67 GB
+##[error]Actions cache usage 8.67 GB exceeds the 7 GB budget
 ```
 
 </details>
