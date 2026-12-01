@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157053 · **Generated:** 2026-12-01T12:54:35.103Z
+- **Stars:** 157054 · **Generated:** 2026-12-01T18:49:02.622Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +3 more)
+CI: 5 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,10 +20,10 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Deploy Storybook to GitHub Pages (`.github/workflows/deploy-storybook.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/45445024191 — dark (conclusion: `failure`), 2026-11-24 17:07 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46696186712 — dark (conclusion: `failure`), 2026-12-01 16:51 UTC
 - Dark since: 2026-09-16 01:11 UTC (first run of the current streak)
 - Job / step: `Deploy Storybook` → `Deploy to GitHub Pages`
-- Likely cause: Error: Failed to create deployment (status: 400) with build version 6c9aea6f5d5f47a76a25e8e3e1b4779a4f83d522. Request ID 409B:49A4E:19EFC81:51EDA6E:6B05C4DC Responded with: Missing environment. Ensure your workflow's deployment job has an e
+- Likely cause: Error: Failed to create deployment (status: 400) with build version 2a5a4360e4192a658f0a53fdc48f6d0f0acbe4ea. Request ID 7809:C8AB1:F09D44:2F4B2A6:6B0EFBB9 Responded with: Missing environment. Ensure your workflow's deployment job has an en
 
 <details><summary>End of the job log</summary>
 
@@ -31,8 +31,8 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 Found 1 artifact(s)
 Creating Pages deployment with payload:
 {
-	"artifact_id": 14943824757,
-	"pages_build_version": "6c9aea6f5d5f47a76a25e8e3e1b4779a4f83d522",
+	"artifact_id": 15514366886,
+	"pages_build_version": "2a5a4360e4192a658f0a53fdc48f6d0f0acbe4ea",
 	"oidc_token": "***"
 }
 ##[error]Creating Pages deployment failed
@@ -79,28 +79,6 @@ error: failed to push some refs to 'https://github.com/langflow-ai/langflow'
 GitHub's workflow permission check still timed out after 4 attempts.
 + exit 1
 + rm -f /tmp/tmp.HBRlkdYjge
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Mend (`.github/workflows/mend.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46362462061 — dark (conclusion: `failure`), 2026-11-30 05:52 UTC
-- Dark since: 2026-11-27 17:03 UTC (first run of the current streak)
-- Job / step: `mend-scan` → `Export Python deps for Mend`
-- Likely cause: your requirements are unsatisfiable.
-
-<details><summary>End of the job log</summary>
-
-```
-Trying to restore cache from GitHub Actions cache with key: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-26.04-3.12.16-be95da31be1baf32d25a8995254a454b8e8f20dfb3c8162ec547963fb44abd7a
-No GitHub Actions cache found for key: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-26.04-3.12.16-be95da31be1baf32d25a8995254a454b8e8f20dfb3c8162ec547963fb44abd7a
-  × No solution found when resolving dependencies:
-  ╰─▶ Because there is no version of ibm-db{platform_machine != 'aarch64' or
-      sys_platform != 'linux'}==3.2.9 and you require ibm-db{platform_machine
-      != 'aarch64' or sys_platform != 'linux'}==3.2.9, we can conclude that
-      your requirements are unsatisfiable.
 ##[error]Process completed with exit code 1.
 ```
 

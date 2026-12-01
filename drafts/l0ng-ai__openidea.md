@@ -4,28 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 11097 · **Generated:** 2026-12-01T12:54:35.103Z
+- **Stars:** 11183 · **Generated:** 2026-12-01T18:49:02.622Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "Nightly", "Language smoke")
+CI: "Nightly" workflow failing on main since 2026-12-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46646729116 — dark (conclusion: `cancelled`), 2026-12-01 12:30 UTC
-- Dark since: 2026-11-29 04:27 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Nightly (`.github/workflows/nightly.yml`)
+Hi! The **Nightly** workflow (`.github/workflows/nightly.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46607081439 — dark (conclusion: `failure`), 2026-12-01 08:27 UTC
 - Dark since: 2026-12-01 08:27 UTC (first run of the current streak)
@@ -46,12 +37,6 @@ failed to bundle project: invalid version "0.1.57-nightly.20261201": contains in
 ```
 
 </details>
-
-### Language smoke (`.github/workflows/language-smoke.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46646259806 — dark (conclusion: `cancelled`), 2026-12-01 12:27 UTC
-- Dark since: 2026-12-01 12:27 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

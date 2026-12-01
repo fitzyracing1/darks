@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tangency-labs/solidcraft/issues/new
-- **Stars:** 19408 · **Generated:** 2026-12-01T12:54:35.103Z
+- **Stars:** 19458 · **Generated:** 2026-12-01T18:49:02.622Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,16 +19,24 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow getting cancelled on main since 2026-12-01
+CI: 2 workflows dark on main ("CI", "Fillet rig")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-01. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/tangency-labs/solidcraft/actions/runs/46646968720 — dark (conclusion: `cancelled`), 2026-12-01 12:31 UTC
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/tangency-labs/solidcraft/actions/runs/46714641426 — dark (conclusion: `cancelled`), 2026-12-01 18:25 UTC
 - Dark since: 2026-12-01 12:10 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### Fillet rig (`.github/workflows/fillet-rig.yml`)
+
+- Latest run on `main`: https://github.com/tangency-labs/solidcraft/actions/runs/46711150277 — dark (conclusion: `cancelled`), 2026-12-01 18:07 UTC
+- Dark since: 2026-12-01 18:07 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining solidcraft!

@@ -4,36 +4,53 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 35877 · **Generated:** 2026-12-01T12:54:35.103Z
+- **Stars:** 36101 · **Generated:** 2026-12-01T18:49:02.622Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "iOS compile" workflow failing on main since 2026-11-30
+CI: 3 workflows dark on main ("iOS compile", "CI", "OHOS compile")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been failing since 2026-11-30. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/46634411906 — dark (conclusion: `failure`), 2026-12-01 11:13 UTC
+### iOS compile (`.github/workflows/ios-compile.yml`)
+
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/46715977578 — dark (conclusion: `cancelled`), 2026-12-01 18:32 UTC
 - Dark since: 2026-11-30 06:44 UTC (first run of the current streak)
-- Job / step: `engine` → `Exercise Swift phone and companion voice contracts`
-- Likely cause: searchd EXC_CRASH SIGABRT  Abort trap: 6 | libsystem_kernel.dylib __pthread_kill+8 | libsystem_pthread.dylib pthread_kill+264 | libsystem_c.dylib abort+116 | libsystem_c.dylib abort_report_np+80 | SpotlightIndex __si_indexingWatchdogInit_bl
+- Job / step: `engine`
+- Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/46716003868 — dark (conclusion: `cancelled`), 2026-12-01 18:32 UTC
+- Dark since: 2026-12-01 18:02 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### OHOS compile (`.github/workflows/ohos-compile.yml`)
+
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/46715977611 — dark (conclusion: `cancelled`), 2026-12-01 18:32 UTC
+- Dark since: 2026-12-01 18:32 UTC (first run of the current streak)
+- Job / step: `compile` → `Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1`
+- Likely cause: Canceling since a higher priority waiting request for ohos-compile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-Test session results, code coverage, and logs:
-	/Users/runner/work/_temp/swift-contracts.xcresult
-Failing tests:
-	IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption()
-** TEST FAILED **
-Testing started
-##[notice]IOSPhoneSelfRunnerTests 16, IOSPhonePairingStoreTests 13, IOSPhoneCoreDeviceTests 37, IOSPhoneScreenTests 38, IOSPhoneDDIBackgroundTests 4, IOSPhoneOperationTests 36, IOSPhoneApprovalTests 8, IOSPhoneClipboard…
-##[error]IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption() Failed IOSAudioSessionCoordinatorTests.swift:837: Asynchronous wait failed: Exceeded timeout of 2 seconds, wit…
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Download action repository 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9' (SHA:55cc8345863c7cc4c66a329aec7e433d2d1c52a9)
+Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+Complete job name: compile
+##[error]The operation was canceled.
 ```
 
 </details>

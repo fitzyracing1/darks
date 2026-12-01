@@ -4,43 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ruvnet/ruflo/issues/new
-- **Stars:** 82731 · **Generated:** 2026-12-01T12:54:35.103Z
+- **Stars:** 82740 · **Generated:** 2026-12-01T18:49:02.622Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CVE Audit Gate", "Clone Tracker (14-day rolling)")
+CI: "Clone Tracker (14-day rolling)" workflow failing on main since 2026-12-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### CVE Audit Gate (`.github/workflows/cve-audit.yml`)
-
-- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/46582079053 — dark (conclusion: `failure`), 2026-12-01 05:19 UTC
-- Dark since: 2026-12-01 05:19 UTC (first run of the current streak)
-- Job / step: `Audit v3 (critical-blocking)` → `npm audit v3 — critical gate (must be 0)`
-- Likely cause: undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor - https://github.com/advisories/GHSA-55wc-3pg8-jfw6
-
-<details><summary>End of the job log</summary>
-
-```
-  Depends on vulnerable versions of zod
-  node_modules/@claude-flow/plugin-gastown-bridge
-116 vulnerabilities (2 low, 82 moderate, 31 high, 1 critical)
-To address issues that do not require attention, run:
-  npm audit fix
-To address all issues (including breaking changes), run:
-  npm audit fix --force
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Clone Tracker (14-day rolling) (`.github/workflows/clone-tracker.yml`)
+Hi! The **Clone Tracker (14-day rolling)** workflow (`.github/workflows/clone-tracker.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/46592437736 — dark (conclusion: `failure`), 2026-12-01 06:41 UTC
 - Dark since: 2026-12-01 06:41 UTC (first run of the current streak)
