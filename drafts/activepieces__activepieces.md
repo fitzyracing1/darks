@@ -4,41 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25835 · **Generated:** 2026-12-02T06:59:43.589Z
+- **Stars:** 25841 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Sync AI Model Catalog", "Chat Evals", "DAST (ZAP) — Staging")
+CI: 2 workflows dark on main ("Chat Evals", "DAST (ZAP) — Staging")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Sync AI Model Catalog (`.github/workflows/sync-model-catalog.yml`)
-
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/46366224417 — dark (conclusion: `failure`), 2026-11-30 06:25 UTC
-- Dark since: 2026-11-30 06:25 UTC (first run of the current streak)
-- Job / step: `sync` → `Regenerate catalog`
-- Likely cause: refusing to write: provider(s) lost models upstream — mistral 36 -> 26, qwen 53 -> 38
-
-<details><summary>End of the job log</summary>
-
-```
-+ webpack@5.104.1
-+ webpack-cli@5.1.4
-+ jsonwebtoken@9.0.1
-3152 packages installed [248.30s]
-> activepieces@0.95.0 sync-model-catalog
-> npx tsx tools/scripts/sync-model-catalog.ts
-refusing to write: provider(s) lost models upstream — mistral 36 -> 26, qwen 53 -> 38
-##[error]Process completed with exit code 1.
-```
-
-</details>
 
 ### Chat Evals (`.github/workflows/agent-evals.yml`)
 

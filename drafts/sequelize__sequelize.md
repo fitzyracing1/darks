@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/sequelize/sequelize/issues/new
-- **Stars:** 30351 · **Generated:** 2026-12-02T06:59:43.589Z
+- **Stars:** 30352 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

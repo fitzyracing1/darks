@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9647 · **Generated:** 2026-12-02T06:59:43.589Z
+- **Stars:** 9650 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI Rust", "CI Pdfium Scheduled", "CI Mobile")
+CI: 3 workflows dark on main ("CI Rust", "CI Pdfium Scheduled", "CI Lint")
 <!-- END TITLE -->
 
 ## Body
@@ -62,24 +62,24 @@ Finished in 394.29s
 
 </details>
 
-### CI Mobile (`.github/workflows/ci-mobile.yaml`)
+### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46712938203 — dark (conclusion: `failure`), 2026-12-01 18:17 UTC
-- Dark since: 2026-12-01 07:54 UTC (first run of the current streak)
-- Job / step: `Android cargo check (x86_64)` → `cargo ndk check xberg-dart`
-- Likely cause: note: If the build failed due to a missing target, you can run this command:
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46840038804 — dark (conclusion: `failure`), 2026-12-02 08:18 UTC
+- Dark since: 2026-12-02 06:45 UTC (first run of the current streak)
+- Job / step: `validate / Validate (poly)` → `Lint`
+- Likely cause: [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/NoPluginFoundForPrefixException
 
 <details><summary>End of the job log</summary>
 
 ```
-     3: build_script_build::main
-     4: <fn() as core::ops::function::FnOnce<()>>::call_once
-  note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
-warning: build failed, waiting for other jobs to finish...
-note: If the build failed due to a missing target, you can run this command:
-note:
-note:     rustup target install x86_64-linux-android
-##[error]Process completed with exit code 101.
+      [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+      [ERROR]
+      [ERROR] For more information about the errors and possible solutions, please read the following articles:
+      [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/NoPluginFoundForPrefixException
+  ✓ credo
+  ✓ golangci-lint
+  ✓ pyrefly
+##[error]Process completed with exit code 1.
 ```
 
 </details>

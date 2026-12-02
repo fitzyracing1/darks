@@ -4,60 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/prisma/prisma-cli/issues/new
-- **Stars:** 26 · **Generated:** 2026-12-02T06:59:43.589Z
+- **Stars:** 26 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Publish to npm", "Test")
+CI: "Publish to npm" workflow failing on main since 2026-11-27
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Publish to npm** workflow (`.github/workflows/publish.yml`) on `main` has been failing since 2026-11-27. Here is what I saw, in case it's useful:
 
-### Publish to npm (`.github/workflows/publish.yml`)
-
-- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/46820786080 — dark (conclusion: `failure`), 2026-12-02 05:56 UTC
+- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/46869028398 — dark (conclusion: `failure`), 2026-12-02 11:13 UTC
 - Dark since: 2026-11-27 08:09 UTC (first run of the current streak)
-- Job / step: `Publish packages to npm` → `Check the dev version`
-- Likely cause: AssertionError: expected [ 'migration ref policy delete', …(2) ] to deeply equal [] (packages/cli/tests/mount-coverage.test.ts:197)
+- Job / step: `Publish the dev build` → `Check the dev version`
+- Likely cause: command (/home/runner/work/prisma-cli/prisma-cli/packages/cli) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run conformance exited (1)
 
 <details><summary>End of the job log</summary>
 
 ```
-ℹ dist/payload-B88Qvzxk-CrtTXSOe.js    1.60 kB │ gzip:   0.76 kB
-ℹ 3 files, total: 634.72 kB
-✔ Build complete in 159ms
-@prisma/cli:check:grammar
-cache bypass, force executing 9d5a19035bedd279
-$ vitest run tests/mount-coverage.test.ts
- RUN  v4.1.8 /home/runner/work/prisma-cli/prisma-cli/packages/cli
-##[error]command (/home/runner/work/prisma-cli/prisma-cli/packages/cli) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run check:grammar exited (1)
-```
-
-</details>
-
-### Test (`.github/workflows/test.yml`)
-
-- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/46820786051 — dark (conclusion: `failure`), 2026-12-02 05:56 UTC
-- Dark since: 2026-12-02 05:56 UTC (first run of the current streak)
-- Job / step: `test (windows-latest)` → `Enable pnpm`
-- Likely cause: [cause]: Error: read ECONNRESET
-
-<details><summary>End of the job log</summary>
-
-```
-      at TLSWrap.onStreamRead (node:internal/stream_base_commons:221:20) {
-    errno: -4077,
-    code: 'ECONNRESET',
-    syscall: 'read'
-  }
-}
-Node.js v24.22.3
-##[error]Process completed with exit code 1.
+  ✔ bumps the minor for `minor`, zeroing the patch — the pre-1.0 breaking bump (1.077285ms)
+  ✔ bumps the patch for `patch` — the pre-1.0 compatible bump (0.161072ms)
+  ✔ accepts an explicit version that moves forward (0.15495ms)
+  ✔ refuses an explicit version that goes backward or nowhere — npm versions are immutable (0.666737ms)
+  ✔ refuses anything that is not patch, minor, or an exact X.Y.Z (0.337691ms)
+  ✔ refuses a current version that is not an exact X.Y.Z — the engine's line has no pre-releases (0.335488ms)
+✔ computeNextEngineVersion (4.189403ms)
+##[error]The check could not run: Error: boom
 ```
 
 </details>

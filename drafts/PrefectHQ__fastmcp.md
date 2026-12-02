@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28845 · **Generated:** 2026-12-02T06:59:43.589Z
+- **Stars:** 28849 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,7 +19,7 @@ CI: "PBT campaign" workflow getting cancelled on main since 2026-11-25
 <!-- BEGIN BODY -->
 Hi! The **PBT campaign** workflow (`.github/workflows/pbt-campaign.yml`) on `main` has been getting cancelled since 2026-11-25. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/46599253426 — dark (conclusion: `cancelled`), 2026-12-01 07:32 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/46833546190 — dark (conclusion: `cancelled`), 2026-12-02 07:32 UTC
 - Dark since: 2026-11-25 07:22 UTC (first run of the current streak)
 - Job / step: `campaign` → `Hunt`
 - Likely cause: The job has exceeded the maximum execution time of 20m0s
@@ -30,8 +30,8 @@ Hi! The **PBT campaign** workflow (`.github/workflows/pbt-campaign.yml`) on `mai
  + watchfiles==1.2.0
  + wcwidth==0.8.2
  + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=3611]
-Cache not found for input keys: pbt-db-46599253426-1, pbt-db-
+##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4332]
+Cache not found for input keys: pbt-db-46833546190-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.

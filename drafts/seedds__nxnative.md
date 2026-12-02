@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/seedds/nxnative/issues/new
-- **Stars:** 17130 · **Generated:** 2026-12-02T06:59:43.589Z
+- **Stars:** 17148 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("tests", "lint-c", "fuzz", +1 more)
+CI: 3 workflows dark on main ("tests", "fuzz", "lint-python")
 <!-- END TITLE -->
 
 ## Body
@@ -21,14 +21,8 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### tests (`.github/workflows/tests.yml`)
 
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46824471619 — dark (conclusion: `cancelled`), 2026-12-02 06:25 UTC
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46881882488 — dark (conclusion: `cancelled`), 2026-12-02 12:31 UTC
 - Dark since: 2026-11-29 23:11 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### lint-c (`.github/workflows/lint-c.yml`)
-
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46821070902 — dark (conclusion: `cancelled`), 2026-12-02 05:58 UTC
-- Dark since: 2026-12-02 01:50 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### fuzz (`.github/workflows/fuzz.yml`)
@@ -55,10 +49,10 @@ artifact_prefix='findings/uepak/'; Test unit written to findings/uepak/crash-3c5
 
 ### lint-python (`.github/workflows/lint-python.yml`)
 
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46825415246 — dark (conclusion: `failure`), 2026-12-02 06:32 UTC
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46882237244 — dark (conclusion: `failure`), 2026-12-02 12:33 UTC
 - Dark since: 2026-12-02 06:25 UTC (first run of the current streak)
 - Job / step: `ruff and pyright (ratchet)` → `ruff and pyright against the baseline`
-- Likely cause: Cannot access attribute "errno" for class "KeyboardInterrupt" Attribute "errno" is unknown (dm/tools/tests/test_romfs_image.py:157)
+- Likely cause: Argument of type "str | None" cannot be assigned to parameter "env_spec" of type "str" in function "resolve_exefs_patches" Type "str | None" is not assignable to type "str" "None" is not assignable to "str" (scripts/build_ipa_from_nsp.py:4071)
 
 <details><summary>End of the job log</summary>
 
@@ -70,7 +64,7 @@ Using cached nodeenv-1.12.0-py3-none-any.whl (39 kB)
 Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
 Installing collected packages: typing-extensions, ruff, nodeenv, lz4, fonttools, capstone, pyright
 Successfully installed capstone-5.0.9 fonttools-4.67.0 lz4-4.4.5 nodeenv-1.12.0 pyright-1.1.414 ruff-0.17.2 typing-extensions-4.16.0
-##[error]Function definition does not bind loop variable `err`
+##[error]Argument of type "str | None" cannot be assigned to parameter "env_spec" of type "str" in function "resolve_exefs_patches" Type "str | None" is not assignable to type "str" "None" is not assignable to "str"
 ```
 
 </details>

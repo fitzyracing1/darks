@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 82565 · **Generated:** 2026-12-02T06:59:43.589Z
+- **Stars:** 82615 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "PhotoCraft unsigned nightly", +1 more)
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -21,22 +21,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46562317993 — dark (conclusion: `cancelled`), 2026-12-01 02:36 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46796313315 — dark (conclusion: `failure`), 2026-12-02 02:36 UTC
 - Dark since: 2026-11-18 02:26 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
-- Likely cause: The job has exceeded the maximum execution time of 5h0m0s
+- Likely cause: The action has timed out.
 
 <details><summary>End of the job log</summary>
 
 ```
-test move_shift_click_tests::point_clicks_toggle_members_but_keep_the_singleton_and_plain_multi_selection ... ok
-test move_shift_click_tests::shift_click_adds_shape_layers_one_after_another ... ok
-test move_shift_click_tests::shift_drag_moves_the_layers_selected_after_the_press ... ok
-test move_shift_click_tests::transparent_canvas_empty_marquee_preserves_selection ... ok
-test move_shift_diagonal_tests::shift_drag_locks_to_the_eight_directions_and_alt_copies_along_them ... ok
-test move_target_default_tests::a_saved_choice_is_kept_and_only_a_missing_key_gets_layer ... ok
-test move_target_default_tests::fresh_options_and_reset_tool_give_auto_select_on_with_the_layer_target ... ok
-##[error]The operation was canceled.
+test gpu_memo::tests::changing_any_identity_field_invalidates_a_failure ... ok
+test gpu_memo::tests::rejects_corrupt_oversized_and_unknown_versions ... ok
+test gpu_memo::tests::retains_only_eight_newest_entries ... ok
+test gpu_memo::tests::round_trip_and_remove ... ok
+test gpu_status::tests::failed_preference_save_keeps_recovery_warning_open ... ok
+test gpu_status::tests::gpu_tests::out_of_memory_rebuilds_the_gpu_canvas_by_itself ... ok
+test gpu_status::tests::gpu_tests::retry_gpu_after_an_error_rebuilds_the_canvas_without_a_restart ... ok
+##[error]The action 'Build and test' has timed out after 260 minutes.
 ```
 
 </details>
@@ -63,31 +63,9 @@ test move_target_default_tests::fresh_options_and_reset_tool_give_auto_select_on
 
 </details>
 
-### PhotoCraft unsigned nightly (`.github/workflows/nightly.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46814304370 — dark (conclusion: `failure`), 2026-12-02 05:03 UTC
-- Dark since: 2026-12-02 05:03 UTC (first run of the current streak)
-- Job / step: `unsigned / Linux Flatpak aarch64` → `Install flatpak-builder`
-- Likely cause: E: Some index files failed to download. They have been ignored, or old ones used instead.
-
-<details><summary>End of the job log</summary>
-
-```
-   Hashes of expected file:
-    - Filesize:249064 [weak]
-    - SHA256:d222955cca68712d33506dd69bad760a1fe52369ee344def2161f91ba5c9438b
-    - SHA1:841fbf86510f85146a3537fefcce6c4a2f6d3ef3 [weak]
-    - MD5Sum:117523c1c979ac21b8b47164a015d8d7 [weak]
-   Release file created at: Wed, 02 Dec 2026 04:41:35 +0000
-E: Some index files failed to download. They have been ignored, or old ones used instead.
-##[error]Process completed with exit code 100.
-```
-
-</details>
-
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46818421363 — dark (conclusion: `failure`), 2026-12-02 05:37 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46864859700 — dark (conclusion: `failure`), 2026-12-02 10:48 UTC
 - Dark since: 2026-12-02 05:37 UTC (first run of the current streak)
 - Job / step: `gate / test 4/4 (artcraft-k8s-main)` → `Gate`
 - Likely cause: skip  panic_hunt

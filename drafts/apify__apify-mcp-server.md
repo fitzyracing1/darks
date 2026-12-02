@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/apify/apify-mcp-server/issues/new
-- **Stars:** 18855 · **Generated:** 2026-12-02T06:59:43.589Z
+- **Stars:** 18899 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "CI (master)" workflow failing on master since 2026-11-26
 <!-- BEGIN BODY -->
 Hi! The **CI (master)** workflow (`.github/workflows/on_master.yaml`) on `master` has been failing since 2026-11-26. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/apify/apify-mcp-server/actions/runs/46748594672 — dark (conclusion: `failure`), 2026-12-01 21:25 UTC
+- Latest run on `master`: https://github.com/apify/apify-mcp-server/actions/runs/46875727638 — dark (conclusion: `failure`), 2026-12-02 11:53 UTC
 - Dark since: 2026-11-26 14:40 UTC (first run of the current streak)
 - Job / step: `Integration tests / Integration tests` → `Integration tests`
-- Likely cause: Tests  1 failed | 487 passed | 33 skipped (521)
+- Likely cause: Tests  2 failed | 486 passed | 33 skipped (521)
 
 <details><summary>End of the job log</summary>
 
 ```
- ❯ Timeout.timeoutHandler node_modules/.pnpm/@modelcontextprotocol+client@2.3.1/node_modules/@modelcontextprotocol/core-internal/src/shared/protocol.ts:1583:48
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
- Test Files  1 failed | 3 passed (4)
-      Tests  1 failed | 487 passed | 33 skipped (521)
-   Start at  21:25:31
-   Duration  153.50s (transform 2.73s, setup 0ms, import 7.79s, tests 356.59s, environment 0ms)
+ ❯ Timeout.timeoutHandler node_modules/.pnpm/@modelcontextprotocol+sdk@1.32.1_zod@4.6.7/node_modules/@modelcontextprotocol/sdk/src/shared/protocol.ts:1249:57
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+ Test Files  2 failed | 2 passed (4)
+      Tests  2 failed | 486 passed | 33 skipped (521)
+   Start at  11:54:30
+   Duration  206.29s (transform 3.59s, setup 0ms, import 11.90s, tests 454.64s, environment 1ms)
 [ELIFECYCLE] Command failed with exit code 1.
 ##[error]Process completed with exit code 1.
 ```

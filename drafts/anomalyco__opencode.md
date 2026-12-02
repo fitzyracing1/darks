@@ -4,36 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 230530 · **Generated:** 2026-12-02T06:59:43.589Z
+- **Stars:** 230585 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "check-cli-rs" workflow failing on dev since 2026-12-02
+CI: "nightly-beta" workflow failing on dev since 2026-12-02
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **check-cli-rs** workflow (`.github/workflows/check-cli-rs.yml`) on `dev` has been failing since 2026-12-02. Here is what I saw, in case it's useful:
+Hi! The **nightly-beta** workflow (`.github/workflows/nightly-beta.yml`) on `dev` has been failing since 2026-12-02. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46813442409 — dark (conclusion: `failure`), 2026-12-02 04:56 UTC
-- Dark since: 2026-12-02 02:17 UTC (first run of the current streak)
-- Job / step: `check` → `Run bun run cargo test --locked --workspace --no-fail-fast`
-- Likely cause: error: 1 target failed:
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/46851606373 — dark (conclusion: `failure`), 2026-12-02 09:30 UTC
+- Dark since: 2026-12-02 09:30 UTC (first run of the current streak)
+- Job / step: `dispatch` → `Dispatch beta test runs`
+- Likely cause: could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
 
 <details><summary>End of the job log</summary>
 
 ```
-all doctests ran in 0.09s; merged doctests compilation took 0.09s
-   Doc-tests opencode_util
-running 0 tests
-test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-error: 1 target failed:
-    `-p opencode-tui --test all`
-error: script "cargo" exited with code 101
-##[error]Process completed with exit code 101.
+Metadata: read
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Complete job name: dispatch
+could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
+##[error]Process completed with exit code 1.
 ```
 
 </details>
