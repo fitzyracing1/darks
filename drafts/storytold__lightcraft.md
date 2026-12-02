@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16626 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 16636 · **Generated:** 2026-12-02T06:59:43.589Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("SonarCloud", "Release", "FreeBSD", +2 more)
+CI: 3 workflows dark on main ("SonarCloud", "FreeBSD", "CI (Windows)")
 <!-- END TITLE -->
 
 ## Body
@@ -21,35 +21,29 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46772584551 — dark (conclusion: `cancelled`), 2026-12-01 23:44 UTC
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46772644974 — dark (conclusion: `failure`), 2026-12-01 23:44 UTC
 - Dark since: 2026-11-18 23:57 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Release (`.github/workflows/release.yml`)
-
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46560802631 — dark (conclusion: `failure`), 2026-12-01 02:24 UTC
-- Dark since: 2026-12-01 02:24 UTC (first run of the current streak)
-- Job / step: `release / Web (wasm)` → `Run storytold/craft-common-actions/actions/install-trunk@main`
-- Likely cause: curl: (22) The requested URL returned error: 618
+- Job / step: `sonarcloud / Tests 1/8` → `Run this shard's tests`
+- Likely cause: The job has exceeded the maximum execution time of 2h0m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-  - /home/runner/work/lightcraft/lightcraft/crates/ui-egui/Cargo.toml
-  - /home/runner/work/lightcraft/lightcraft/crates/wincolor/Cargo.toml
-  - /home/runner/work/lightcraft/lightcraft/xtask/Cargo.toml
-... Restoring cache ...
-No cache found.
-##[start-action display=Install trunk;id=__storytold_craft-common-actions.__run]
-curl: (22) The requested URL returned error: 618
-##[error]Process completed with exit code 22.
+        SLOW [>5040.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_browse_through_dot_dot_reads_again_while_its_spelling_is_being_read
+        SLOW [>5100.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_browse_through_dot_dot_reads_again_while_its_spelling_is_being_read
+        SLOW [>5160.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_browse_through_dot_dot_reads_again_while_its_spelling_is_being_read
+        SLOW [>5220.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_browse_through_dot_dot_reads_again_while_its_spelling_is_being_read
+        SLOW [>5280.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_browse_through_dot_dot_reads_again_while_its_spelling_is_being_read
+        SLOW [>5340.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_browse_through_dot_dot_reads_again_while_its_spelling_is_being_read
+        SLOW [>5400.000s] (───────) lightcraft-ui-egui tests::scan_probes::a_browse_through_dot_dot_reads_again_while_its_spelling_is_being_read
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46575387874 — dark (conclusion: `failure`), 2026-12-01 04:23 UTC
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46809504773 — dark (conclusion: `failure`), 2026-12-02 04:23 UTC
 - Dark since: 2026-12-01 04:23 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: error: test failed, to rerun pass '-p lightcraft-engine --lib'
@@ -58,11 +52,11 @@ curl: (22) The requested URL returned error: 618
 
 ```
 assertion `left == right` failed: a read that goes on is not stalled (it ran for 2.4s, the stall time is 500ms)
-  left: Some(StalledRead { what: "job0", waited: 2.128008452s })
+  left: Some(StalledRead { what: "job0", waited: 2.111828745s })
  right: None
 failures:
     import::tests_pool::a_slow_read_that_keeps_progressing_is_never_named
-test result: FAILED. 2062 passed; 1 failed; 8 ignored; 0 measured; 0 filtered out; finished in 211.96s
+test result: FAILED. 2089 passed; 1 failed; 8 ignored; 0 measured; 0 filtered out; finished in 139.83s
 error: test failed, to rerun pass `-p lightcraft-engine --lib`
 ##[error]Process completed with exit code 101.
 ```
@@ -87,28 +81,6 @@ test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 error: 1 target failed:
     `-p lightcraft-ui-egui --lib`
 ##[error]Process completed with exit code 101.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46772644971 — dark (conclusion: `failure`), 2026-12-01 23:44 UTC
-- Dark since: 2026-12-01 23:44 UTC (first run of the current streak)
-- Job / step: `gate / gate (ubuntu-24.04)` → `Gate`
-- Likely cause: error: ci failed at 'test'
-
-<details><summary>End of the job log</summary>
-
-```
-      1× ru: built without a craft-fonts face for Cyrl (lightcraft_ui_egui::i18n::tests::catalog_characters_are_paintable)
-      1× uk: built without a craft-fonts face for Cyrl (lightcraft_ui_egui::i18n::tests::catalog_characters_are_paintable)
-  system (2): needs what the operating system provides
-      1× no system ICC profiles (codecs/it::corpus::system_icc_profiles)
-      1× this disk tells `B` from `b`, so `a/b` is no folder (lightcraft_engine::tests::relocate::a_place_inside_the_folder_in_other_letter_case_is_the_same_place)
-error: ci failed at `test`
-Report: target/ci/report.json; to paste into a PR: target/ci/summary.md (or run with --summary-md)
-##[error]Process completed with exit code 1.
 ```
 
 </details>

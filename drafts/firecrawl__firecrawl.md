@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/firecrawl/firecrawl/issues/new
-- **Stars:** 214551 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 214751 · **Generated:** 2026-12-02T06:59:43.589Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,18 +17,48 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Publish JS SDK" workflow getting cancelled on main since 2026-11-30
+CI: 5 workflows dark on main ("Publish JS SDK", "Publish Java SDK", "Publish Go SDK", +2 more)
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Publish JS SDK** workflow (`.github/workflows/publish-js-sdk.yml`) on `main` has been getting cancelled since 2026-11-30. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### Publish JS SDK (`.github/workflows/publish-js-sdk.yml`)
 
 - Latest run on `main`: https://github.com/firecrawl/firecrawl/actions/runs/46513660767 — dark (conclusion: `cancelled`), 2026-11-30 21:09 UTC
 - Dark since: 2026-11-30 21:09 UTC (first run of the current streak)
 - Job / step: `Publish`
 - Likely cause: run cancelled in job "Publish"
+
+### Publish Java SDK (`.github/workflows/publish-java-sdk.yml`)
+
+- Latest run on `main`: https://github.com/firecrawl/firecrawl/actions/runs/46513661176 — dark (conclusion: `cancelled`), 2026-11-30 21:09 UTC
+- Dark since: 2026-11-30 21:09 UTC (first run of the current streak)
+- Job / step: `Publish to Maven Central`
+- Likely cause: run cancelled in job "Publish to Maven Central"
+
+### Publish Go SDK (`.github/workflows/publish-go-sdk.yml`)
+
+- Latest run on `main`: https://github.com/firecrawl/firecrawl/actions/runs/46513661050 — dark (conclusion: `cancelled`), 2026-11-30 21:09 UTC
+- Dark since: 2026-11-30 21:09 UTC (first run of the current streak)
+- Job / step: `Tag and index on pkg.go.dev`
+- Likely cause: run cancelled in job "Tag and index on pkg.go.dev"
+
+### Publish PHP SDK (`.github/workflows/publish-php-sdk.yml`)
+
+- Latest run on `main`: https://github.com/firecrawl/firecrawl/actions/runs/46513661096 — dark (conclusion: `cancelled`), 2026-11-30 21:09 UTC
+- Dark since: 2026-11-30 21:09 UTC (first run of the current streak)
+- Job / step: `Publish to Packagist`
+- Likely cause: run cancelled in job "Publish to Packagist"
+
+### Publish Ruby SDK (`.github/workflows/publish-ruby-sdk.yml`)
+
+- Latest run on `main`: https://github.com/firecrawl/firecrawl/actions/runs/46513661041 — dark (conclusion: `cancelled`), 2026-11-30 21:09 UTC
+- Dark since: 2026-11-30 21:09 UTC (first run of the current streak)
+- Job / step: `Publish to RubyGems`
+- Likely cause: run cancelled in job "Publish to RubyGems"
 
 If this is already known or expected, feel free to close. Thanks for maintaining firecrawl!
 

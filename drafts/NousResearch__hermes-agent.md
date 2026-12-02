@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/NousResearch/hermes-agent/issues/new
-- **Stars:** 267531 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 267600 · **Generated:** 2026-12-02T06:59:43.589Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

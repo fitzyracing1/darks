@@ -4,22 +4,26 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 81275 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 81301 · **Generated:** 2026-12-02T06:59:43.589Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- Security (`.github/workflows/security.yml`): [issue #4783](https://github.com/headroomlabs-ai/headroom/issues/4783) "BUG Several security-related tests cannot catch the defect they describe (loopback gating, rate-limit key, bypass header, CORS, upstream sweep, trust_remote_code scan, live marker)"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("PR Governance", "Stale Triage")
+CI: "PR Governance" workflow getting cancelled on main since 2026-11-25
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### PR Governance (`.github/workflows/pr-health.yml`)
+Hi! The **PR Governance** workflow (`.github/workflows/pr-health.yml`) on `main` has been getting cancelled since 2026-11-25. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/46668489348 — dark (conclusion: `cancelled`), 2026-12-01 14:32 UTC
 - Dark since: 2026-11-25 14:27 UTC (first run of the current streak)
@@ -37,28 +41,6 @@ https://github.com/headroomlabs-ai/headroom/pull/4999
 https://github.com/headroomlabs-ai/headroom/pull/4999
 https://github.com/headroomlabs-ai/headroom/pull/4997
 ##[error]The operation was canceled.
-```
-
-</details>
-
-### Stale Triage (`.github/workflows/stale.yml`)
-
-- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/46678966181 — dark (conclusion: `failure`), 2026-12-01 15:25 UTC
-- Dark since: 2026-12-01 15:25 UTC (first run of the current streak)
-- Job / step: `stale` → `Ensure stale label exists`
-- Likely cause: HTTP 500 (https://api.github.com/repos/headroomlabs-ai/headroom/labels/status:%20stale)
-
-<details><summary>End of the job log</summary>
-
-```
-Cache mode: write
-Prepare workflow directory
-Prepare all required actions
-Getting action download info
-Download action repository 'actions/stale@4391f3da665fdf50b6810c1a66712fb9ba21aa93' (SHA:4391f3da665fdf50b6810c1a66712fb9ba21aa93)
-Complete job name: stale
-HTTP 500 (https://api.github.com/repos/headroomlabs-ai/headroom/labels/status:%20stale)
-##[error]Process completed with exit code 1.
 ```
 
 </details>

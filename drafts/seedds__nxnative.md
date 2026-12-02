@@ -4,24 +4,76 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/seedds/nxnative/issues/new
-- **Stars:** 17118 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 17130 · **Generated:** 2026-12-02T06:59:43.589Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "tests" workflow getting cancelled on main since 2026-11-29
+CI: 4 workflows dark on main ("tests", "lint-c", "fuzz", +1 more)
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **tests** workflow (`.github/workflows/tests.yml`) on `main` has been getting cancelled since 2026-11-29. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46783376408 — dark (conclusion: `cancelled`), 2026-12-02 00:58 UTC
+### tests (`.github/workflows/tests.yml`)
+
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46824471619 — dark (conclusion: `cancelled`), 2026-12-02 06:25 UTC
 - Dark since: 2026-11-29 23:11 UTC (first run of the current streak)
 - Likely cause: run cancelled
+
+### lint-c (`.github/workflows/lint-c.yml`)
+
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46821070902 — dark (conclusion: `cancelled`), 2026-12-02 05:58 UTC
+- Dark since: 2026-12-02 01:50 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### fuzz (`.github/workflows/fuzz.yml`)
+
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46802839373 — dark (conclusion: `failure`), 2026-12-02 03:28 UTC
+- Dark since: 2026-12-02 03:28 UTC (first run of the current streak)
+- Job / step: `Fuzz the file parsers` → `Run each harness`
+- Likely cause: uepak: ==finding== OverflowError@uepak.py:read>zlib_block
+
+<details><summary>End of the job log</summary>
+
+```
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/logging/__init__.py", line 891, in _removeHandlerRef
+TypeError: 'NoneType' object is not callable
+==2382== ERROR: libFuzzer: fuzz target exited
+SUMMARY: libFuzzer: fuzz target exited
+MS: 1 PersAutoDict- DE: "\341\223\220\236"-; base unit: 80eaac768beff044168fdf43258638a3841abe2e
+artifact_prefix='findings/uepak/'; Test unit written to findings/uepak/crash-3c56e819a125571900e243332f003ca8a5440570
+##[error]uepak: ==finding== OverflowError@uepak.py:read>zlib_block
+```
+
+</details>
+
+### lint-python (`.github/workflows/lint-python.yml`)
+
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/46825415246 — dark (conclusion: `failure`), 2026-12-02 06:32 UTC
+- Dark since: 2026-12-02 06:25 UTC (first run of the current streak)
+- Job / step: `ruff and pyright (ratchet)` → `ruff and pyright against the baseline`
+- Likely cause: Cannot access attribute "errno" for class "KeyboardInterrupt" Attribute "errno" is unknown (dm/tools/tests/test_romfs_image.py:157)
+
+<details><summary>End of the job log</summary>
+
+```
+Using cached lz4-4.4.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.4 MB)
+Using cached capstone-5.0.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.5 MB)
+Using cached fonttools-4.67.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.3 MB)
+Using cached nodeenv-1.12.0-py3-none-any.whl (39 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Installing collected packages: typing-extensions, ruff, nodeenv, lz4, fonttools, capstone, pyright
+Successfully installed capstone-5.0.9 fonttools-4.67.0 lz4-4.4.5 nodeenv-1.12.0 pyright-1.1.414 ruff-0.17.2 typing-extensions-4.16.0
+##[error]Function definition does not bind loop variable `err`
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining nxnative!
 

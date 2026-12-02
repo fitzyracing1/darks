@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22314 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 22336 · **Generated:** 2026-12-02T06:59:43.589Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "CI", "Release")
+CI: 2 workflows dark on main ("FreeBSD", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46570390628 — dark (conclusion: `failure`), 2026-12-01 03:41 UTC
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46804164653 — dark (conclusion: `failure`), 2026-12-02 03:39 UTC
 - Dark since: 2026-11-29 03:31 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: The action has timed out.
@@ -29,13 +28,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-running 0 tests
-test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
    Doc-tests pdfcraft_xfdf
 running 0 tests
 test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-error: 1 target failed:
+error: 3 targets failed:
     `-p pdfcraft --bin pdfcraft`
+    `-p pdfcraft-ui-egui --test it`
+    `-p pdfcraft-ui-egui --test page_shadows`
 ##[error]Process completed with exit code 101.
 ```
 
@@ -43,44 +42,22 @@ error: 1 target failed:
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46621347932 — dark (conclusion: `cancelled`), 2026-12-01 09:55 UTC
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46811052046 — dark (conclusion: `failure`), 2026-12-02 04:36 UTC
 - Dark since: 2026-11-30 12:45 UTC (first run of the current streak)
 - Job / step: `gate / gate (windows-latest)` → `Gate`
-- Likely cause: The job has exceeded the maximum execution time of 1h30m0s
+- Likely cause: error: test failed, to rerun pass '-p pdfcraft-ui-egui --test it'
 
 <details><summary>End of the job log</summary>
 
 ```
-test tests::proptests::prop_crop_image_malformed_inputs ... ok
-test tests::q_inside_a_text_object_restores_the_text_matrices ... ok
-test tests::reading_follows_form_xobjects ... ok
-test tests::proptests::prop_is_entire_page_wrapped_arbitrary_bytes ... ok
-test tests::reading_follows_forms_however_their_resources_are_stored ... ok
-test tests::reading_images_stops_at_the_page_record_limit ... ok
-test tests::reading_keeps_dotted_leader_entries_whole_and_in_order ... ok
-##[error]The operation was canceled.
-```
-
-</details>
-
-### Release (`.github/workflows/release.yml`)
-
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46562411307 — dark (conclusion: `failure`), 2026-12-01 02:36 UTC
-- Dark since: 2026-12-01 02:36 UTC (first run of the current streak)
-- Job / step: `release / FreeBSD x86_64` → `Start the FreeBSD VM`
-- Likely cause: ssh exited with code 21
-
-<details><summary>End of the job log</summary>
-
-```
-Exec SSH: mkdir -p /home/runner/work
-Warning: Permanently added '[127.0.0.1]:10022' (ED25519) to the list of known hosts.
-Syncing via Rsync
-[command]/usr/bin/rsync -artopg --rsync-path=sh -c 'PATH=$PATH:/usr/local/bin:/usr/local/sbin:/usr/pkg/bin:/usr/pkg/sbin:/opt/local/bin:/opt/local/sbin exec rsync "$@"' rsync --exclude _actions --exclude _PipelineMappin…
-Warning: Permanently added '[127.0.0.1]:10022' (ED25519) to the list of known hosts.
-Exec SSH: [ -L "$HOME/work" ] || ln -s /home/runner/work $HOME/work
-Warning: Permanently added '[127.0.0.1]:10022' (ED25519) to the list of known hosts.
-##[error]ssh exited with code 21
+   7: core::ops::function::FnOnce::call_once
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\ops\function.rs:250
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+failures:
+    edit::format_text_font_picker_applies_document_font_to_added_text
+test result: FAILED. 1597 passed; 1 failed; 9 ignored; 0 measured; 0 filtered out; finished in 393.68s
+error: test failed, to rerun pass `-p pdfcraft-ui-egui --test it`
+##[error]Process completed with exit code 101.
 ```
 
 </details>

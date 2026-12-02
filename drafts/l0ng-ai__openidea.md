@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 11230 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 11363 · **Generated:** 2026-12-02T06:59:43.589Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Nightly", "CI")
+CI: 3 workflows dark on main ("Nightly", "CI", "Language smoke")
 <!-- END TITLE -->
 
 ## Body
@@ -43,8 +43,14 @@ failed to bundle project: invalid version "0.1.57-nightly.20261201": contains in
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46769925363 — dark (conclusion: `cancelled`), 2026-12-01 23:27 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46827355804 — dark (conclusion: `cancelled`), 2026-12-02 06:47 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### Language smoke (`.github/workflows/language-smoke.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/46825469650 — dark (conclusion: `cancelled`), 2026-12-02 06:32 UTC
+- Dark since: 2026-12-02 05:52 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!

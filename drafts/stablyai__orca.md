@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
-- **Stars:** 149467 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 150120 · **Generated:** 2026-12-02T06:59:43.589Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "Sweep idle branch caches" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **Sweep idle branch caches** workflow (`.github/workflows/ci-branch-cache-sweep.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/46783349213 — dark (conclusion: `failure`), 2026-12-02 00:58 UTC
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/46827449017 — dark (conclusion: `failure`), 2026-12-02 06:47 UTC
 - Dark since: 2026-12-01 01:02 UTC (first run of the current streak)
 - Job / step: `sweep` → `Run actions/github-script@v8`
-- Likely cause: Actions cache usage 9.37 GB exceeds the 7 GB budget
+- Likely cause: Actions cache usage 7.82 GB exceeds the 7 GB budget
 
 <details><summary>End of the job log</summary>
 
 ```
-Deleting refs/heads/brennanb2025/signin-raw-tail-prereq rust-native-macOS-ARM64-00aaa755885977dcc9d435ca958f6845d19e6315e9cd406826db8b09b1815967 (183386818 B, idle 9 h)
-Deleting refs/heads/brennanb2025/signin-raw-tail-prereq rust-native-Linux-X64-00aaa755885977dcc9d435ca958f6845d19e6315e9cd406826db8b09b1815967 (235743475 B, idle 9 h)
-Removed 3 idle branch caches (0.77 GB)
-Deleting superseded native-modules-Linux-ubuntu-24.04-X64-node-nodev24.22.3-pnpm12.18.0-6cf186776fca318f5503eef157341c9a0e30dbc9357fc0e464517755dfb870c6-e56533ed34489242b02635e4b71ae3b71e80e633317888cd93c16c5d35ad0ed3 (…
-Removed 1 superseded main caches (0.00 GB)
-##[warning]12 live main caches (0.51 GB) share family orcad-qualified-template-v2-github-hosted
-Cache usage after sweep: 9.37 GB
-##[error]Actions cache usage 9.37 GB exceeds the 7 GB budget
+Deleting superseded orcad-qualified-template-v2-github-hosted-0b1adc21502f4278b6722f815160fefe9b57502c-7253d35f3ee5deb136255c65f71864ce98c5dbb7-20261201 (41966874 B, idle 8 h)
+Deleting superseded orcad-qualified-template-v2-github-hosted-0b1adc21502f4278b6722f815160fefe9b57502c-158594c28cf0dfe1830ecf86d928cf9750d06980-20261201 (42153623 B, idle 9 h)
+Deleting superseded setup-ruby-bundler-cache-v6-ubuntu-26.04-x64-ruby-3.3.14-wd-/home/runner/work/orca/orca/mobile-with--without--only--Gemfile.lock-9c87068786f338ae0c52e0a7398595b1135d1a45aa0d688157298bf706d28580 (3656…
+Deleting superseded setup-ruby-bundler-cache-v6-macos-18-arm64-ruby-3.3.14-wd-/Users/runner/work/orca/orca/mobile-with--without--only--Gemfile.lock-9c87068786f338ae0c52e0a7398595b1135d1a45aa0d688157298bf706d28580 (26812…
+Removed 91 superseded main caches (1.77 GB)
+##[warning]8 live main caches (0.34 GB) share family orcad-qualified-template-v2-github-hosted
+Cache usage after sweep: 7.82 GB
+##[error]Actions cache usage 7.82 GB exceeds the 7 GB budget
 ```
 
 </details>

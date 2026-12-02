@@ -4,36 +4,60 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16858 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 16862 · **Generated:** 2026-12-02T06:59:43.589Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "🛡️ E2E Tests: Webapp Auth (full)" workflow failing on main since 2026-11-28
+CI: 2 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **🛡️ E2E Tests: Webapp Auth (full)** workflow (`.github/workflows/e2e-webapp-auth-full.yml`) on `main` has been failing since 2026-11-28. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/46572718626 — dark (conclusion: `failure`), 2026-12-01 04:01 UTC
+### 🛡️ E2E Tests: Webapp Auth (full) (`.github/workflows/e2e-webapp-auth-full.yml`)
+
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/46806796904 — dark (conclusion: `failure`), 2026-12-02 04:01 UTC
 - Dark since: 2026-11-28 04:00 UTC (first run of the current streak)
 - Job / step: `🛡️ E2E Auth Tests (full)` → `🛡️ Run Webapp Full Auth E2E Tests`
-- Likely cause: {"traceId":"6a460b1f004c3112345620bc5b3d26de","parentId":"4b29ac55a6ebd089","message":"enqueue","spanId":"cae2a0bb36a1fa26","kind":3,"timestamp":1796097811556000,"duration":599.819,"attributes":{"job_type":"expireRun","…
+- Likely cause: {"traceId":"ad101ae30d2e7af8df9700ff78d5a954","message":"sessionsRepository.listSessions","spanId":"00c61248dc6ba977","kind":0,"timestamp":1796184253221000,"duration":2045.258,"attributes":{"repository.name":"clickhouse…
 
 <details><summary>End of the job log</summary>
 
 ```
-{"traceId":"b9e6c6043eb7265bd497b0a74bb87d43","message":"api_auth.tenant_usage","spanId":"11047bbcaac4e44d","kind":0,"timestamp":1796097813140000,"duration":3.316,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"36321a62ccf648ad5a859f4081c4022f","message":"api_auth.tenant_usage","spanId":"ab399868ac08f299","kind":0,"timestamp":1796097813140000,"duration":3.256,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"351884838d7c056f3f96250feb4ad8b3","message":"api_auth.tenant_usage","spanId":"7b36a5400f8347ea","kind":0,"timestamp":1796097813140000,"duration":3.337,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"9d8697824a796d15a96beefd5a718772","message":"api_auth.tenant_usage","spanId":"01b1efaa5d087f6f","kind":0,"timestamp":1796097813140000,"duration":3.306,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"ac18f7d4c5a636e38ca8e5caeed56b4f","message":"api_auth.tenant_usage","spanId":"5e226f5a1875e838","kind":0,"timestamp":1796097813140000,"duration":3.286,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"daf5d5d93a1f396df71b922f775a5574","message":"api_auth.tenant_usage","spanId":"607bfe04565071b1","kind":0,"timestamp":1796097813140000,"duration":3.306,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"b39088494dee1de182c342f93a5aedea","message":"api_auth.tenant_usage","spanId":"99da02330eabb5c0","kind":0,"timestamp":1796097813140000,"duration":3.376,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"8e434af1fa361955030cfeeecb671464","message":"api_auth.tenant_usage","spanId":"280f3611de8e3592","kind":0,"timestamp":1796184253689000,"duration":4.849,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"09302bf69b22f008352fa94e6aedc989","message":"api_auth.tenant_usage","spanId":"64195758964e0e72","kind":0,"timestamp":1796184253689000,"duration":4.157,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"5b984613684cd9231fa72458df83eb50","message":"api_auth.tenant_usage","spanId":"f00e055fa2252a71","kind":0,"timestamp":1796184253689000,"duration":3.998,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"4b1ae0ee7055e3e82c06242e552a7a12","message":"api_auth.tenant_usage","spanId":"f311d666cf34d5c7","kind":0,"timestamp":1796184253689000,"duration":3.817,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"6717e54e98142dd2cc8262670ad77ebc","message":"api_auth.tenant_usage","spanId":"d62dab5e1677012a","kind":0,"timestamp":1796184253689000,"duration":4.188,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"32c7ba32b9ad9e266c8f8dcf64aa4363","message":"api_auth.tenant_usage","spanId":"b3c5a2eb98124e42","kind":0,"timestamp":1796184253689000,"duration":4.058,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"6f0f90436c1de5c58209f50230a9d1bd","message":"api_auth.tenant_usage","spanId":"af293d4ee19fc054","kind":0,"timestamp":1796184253689000,"duration":4.649,"attributes":{"forceRecording":true,"tenant_usage.organi…
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### 🗺️ Observability Map (`.github/workflows/observability-map.yml`)
+
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/46802709521 — dark (conclusion: `failure`), 2026-12-02 03:27 UTC
+- Dark since: 2026-12-02 03:27 UTC (first run of the current streak)
+- Job / step: `🧬 Mutation corpus` → `🧬 Run the corpus`
+- Likely cause: AssertionError: expected 26.95479204339964 to be less than or equal to 26.864376131198917 (internal-packages/observability-map/src/mutationCorpus.test.ts:351)
+
+<details><summary>End of the job log</summary>
+
+```
+    352|
+    353|       // Per route, for the preserving half. The deleting half is exem…
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+ Test Files  1 failed (1)
+      Tests  2 failed | 54 passed | 2 expected fail (58)
+   Start at  03:28:34
+   Duration  135.82s (transform 111ms, setup 0ms, import 250ms, tests 135.49s, environment 0ms)
+##[error]AssertionError: expected 26.95479204339964 to be less than or equal to 26.864376131198917
 ```
 
 </details>

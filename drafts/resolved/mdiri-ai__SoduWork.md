@@ -1,8 +1,8 @@
 <!-- dark-draft: mdiri-ai/SoduWork -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: mdiri-ai/SoduWork
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-02); nothing to file
 - **Would be filed at:** https://github.com/mdiri-ai/SoduWork/issues/new
 - **Stars:** 9472 · **Generated:** 2026-12-02T01:08:21.090Z
 - Nothing in this file has been sent anywhere.
