@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ItsNotRexed/Leonida/issues/new
-- **Stars:** 27081 · **Generated:** 2026-12-01T18:49:02.622Z
+- **Stars:** 27081 · **Generated:** 2026-12-02T01:08:21.090Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 

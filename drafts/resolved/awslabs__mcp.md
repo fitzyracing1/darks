@@ -1,8 +1,8 @@
 <!-- dark-draft: awslabs/mcp -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: awslabs/mcp
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-02); nothing to file
 - **Would be filed at:** https://github.com/awslabs/mcp/issues/new
 - **Stars:** 9978 · **Generated:** 2026-12-01T18:49:02.622Z
 - Nothing in this file has been sent anywhere.

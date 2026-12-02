@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16617 · **Generated:** 2026-12-01T18:49:02.622Z
+- **Stars:** 16626 · **Generated:** 2026-12-02T01:08:21.090Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("SonarCloud", "Release", "FreeBSD")
+CI: 5 workflows dark on main ("SonarCloud", "Release", "FreeBSD", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,25 +21,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46628894589 — dark (conclusion: `failure`), 2026-12-01 10:40 UTC
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46772584551 — dark (conclusion: `cancelled`), 2026-12-01 23:44 UTC
 - Dark since: 2026-11-18 23:57 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 8 tests failed (exit 100); analysis was still uploaded
-
-<details><summary>End of the job log</summary>
-
-```
-13:39:27.370 INFO  Successfully sent architecture data
-13:39:27.370 INFO  ------------- Upload SCA dependency files
-13:39:29.403 INFO  Sensor cache published successfully
-13:39:31.514 INFO  Analysis total time: 2:12.924 min
-13:39:31.516 INFO  SonarScanner Engine completed successfully
-13:39:31.909 INFO  EXECUTION SUCCESS
-13:39:31.910 INFO  Total time: 2:19.592s
-##[error]Coverage shard 2 tests failed (exit 100); analysis was still uploaded
-```
-
-</details>
+- Likely cause: run cancelled
 
 ### Release (`.github/workflows/release.yml`)
 
@@ -80,6 +65,50 @@ failures:
 test result: FAILED. 2062 passed; 1 failed; 8 ignored; 0 measured; 0 filtered out; finished in 211.96s
 error: test failed, to rerun pass `-p lightcraft-engine --lib`
 ##[error]Process completed with exit code 101.
+```
+
+</details>
+
+### CI (Windows) (`.github/workflows/ci-windows.yml`)
+
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46772645104 — dark (conclusion: `failure`), 2026-12-01 23:44 UTC
+- Dark since: 2026-12-01 23:43 UTC (first run of the current streak)
+- Job / step: `gate-windows / gate (windows-latest)` → `Gate`
+- Likely cause: error: 1 target failed:
+
+<details><summary>End of the job log</summary>
+
+```
+test tests::hostile_handles_never_crash ... ok
+test tests::an_unreadable_advanced_colour_state_is_unknown_rather_than_a_profile ... ok
+test tests::utf16_text_stops_at_its_nul ... ok
+test tests::the_desktop_monitor_names_a_profile_that_exists_or_windows_manages_colour ... ok
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+error: 1 target failed:
+    `-p lightcraft-ui-egui --lib`
+##[error]Process completed with exit code 101.
+```
+
+</details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/46772644971 — dark (conclusion: `failure`), 2026-12-01 23:44 UTC
+- Dark since: 2026-12-01 23:44 UTC (first run of the current streak)
+- Job / step: `gate / gate (ubuntu-24.04)` → `Gate`
+- Likely cause: error: ci failed at 'test'
+
+<details><summary>End of the job log</summary>
+
+```
+      1× ru: built without a craft-fonts face for Cyrl (lightcraft_ui_egui::i18n::tests::catalog_characters_are_paintable)
+      1× uk: built without a craft-fonts face for Cyrl (lightcraft_ui_egui::i18n::tests::catalog_characters_are_paintable)
+  system (2): needs what the operating system provides
+      1× no system ICC profiles (codecs/it::corpus::system_icc_profiles)
+      1× this disk tells `B` from `b`, so `a/b` is no folder (lightcraft_engine::tests::relocate::a_place_inside_the_folder_in_other_letter_case_is_the_same_place)
+error: ci failed at `test`
+Report: target/ci/report.json; to paste into a PR: target/ci/summary.md (or run with --summary-md)
+##[error]Process completed with exit code 1.
 ```
 
 </details>

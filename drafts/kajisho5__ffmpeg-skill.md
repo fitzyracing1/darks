@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/kajisho5/ffmpeg-skill/issues/new
-- **Stars:** 13318 · **Generated:** 2026-12-01T18:49:02.622Z
+- **Stars:** 13384 · **Generated:** 2026-12-02T01:08:21.090Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
@@ -19,22 +19,22 @@ CI: "pages" workflow getting cancelled on main since 2026-11-26
 <!-- BEGIN BODY -->
 Hi! The **pages** workflow (`.github/workflows/pages.yml`) on `main` has been getting cancelled since 2026-11-26. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/46614571745 — dark (conclusion: `cancelled`), 2026-12-01 09:15 UTC
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/46720439318 — dark (conclusion: `cancelled`), 2026-12-01 18:55 UTC
 - Dark since: 2026-11-26 11:03 UTC (first run of the current streak)
-- Job / step: `build` → `Run actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9`
+- Job / step: `build`
 - Likely cause: Canceling since a higher priority waiting request for pages exists
 
 <details><summary>End of the job log</summary>
 
 ```
-Uploaded bytes 8388608
-Uploaded bytes 16777216
-Uploaded bytes 25165824
-Uploaded bytes 31674084
+Uploaded bytes 31675671
 Finished uploading artifact content to blob storage!
-SHA256 digest of uploaded artifact is 4561c7c3f92f97b97943275cfc96b5b219882baa8340a1c458ed911df3f7480c
+SHA256 digest of uploaded artifact is d423087fdb9b018cf7bb3937923df399dff493b350f0216161f4cc6df1c46010
 Finalizing artifact upload
-##[error]The operation was canceled.
+Artifact github-pages successfully finalized. Artifact ID 15525818375
+Artifact github-pages has been successfully uploaded! Final size is 31675671 bytes. Artifact ID is 15525818375
+Artifact download URL: https://github.com/kajisho5/ffmpeg-skill/actions/runs/46720439318/artifacts/15525818375
+##[end-action id=__actions_upload-pages-artifact.upload-artifact;outcome=success;conclusion=success;duration_ms=2250]
 ```
 
 </details>
