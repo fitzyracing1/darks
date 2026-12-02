@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19948 · **Generated:** 2026-12-02T12:54:34.382Z
+- **Stars:** 19945 · **Generated:** 2026-12-02T18:51:00.767Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on develop ("check-externals", "Sync LLM Models", "OS Matrix — compile + test")
+CI: 2 workflows dark on develop ("check-externals", "OS Matrix — compile + test")
 <!-- END TITLE -->
 
 ## Body
@@ -35,28 +35,6 @@ Hi! A few workflows on `develop` have been dark recently. Details below, in case
 /home/runner/work/rocketride-server/rocketride-server/dist/server/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next…
   warnings.warn(
 libc++abi: terminating due to uncaught exception of type pybind11::attribute_error: module 'matplotlib.ft2font' has no attribute '__path__'
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Sync LLM Models (`.github/workflows/sync-models.yml`)
-
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/46356995194 — dark (conclusion: `failure`), 2026-11-30 05:02 UTC
-- Dark since: 2026-11-30 05:02 UTC (first run of the current streak)
-- Job / step: `sync` → `Fail if a sync step reported findings`
-- Likely cause: A sync step exited non-zero — a provider failed to sync, or the catalogue gate found a profile sending its context window as max_tokens. See the step logs and the PR body.
-
-<details><summary>End of the job log</summary>
-
-```
-- `llm_anthropic` — `claude-sonnet-4-6` (128,000 / 128,000)
-### Profiles with `modelOutputTokens` equal to `modelTotalTokens`
-Legitimate where the provider has no separate completion limit. Confirm one by adding it to `model_output_tokens.overrides`.
-- `llm_deepseek` — `deepseek-flash` (393,216)
-- `llm_xai` — `grok-4-20-0309-non-reasoning` (1,000,000)
-- `llm_xai` — `grok-4-20-0309-reasoning` (1,000,000)
-- `llm_mistral` — `codestral-latest` (8,191)
 ##[error]Process completed with exit code 1.
 ```
 

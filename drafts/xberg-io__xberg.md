@@ -4,13 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9650 · **Generated:** 2026-12-02T12:54:34.382Z
+- **Stars:** 9651 · **Generated:** 2026-12-02T18:51:00.767Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI Rust", "CI Pdfium Scheduled", "CI Lint")
+CI: 7 workflows dark on main ("CI Rust", "CI Pdfium Scheduled", "CI Lint", +4 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,25 +22,10 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46712938035 — dark (conclusion: `failure`), 2026-12-01 18:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46896477325 — dark (conclusion: `cancelled`), 2026-12-02 13:54 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04)` → `Run tests`
-- Likely cause: [rust:test:ci] ERROR task failed
-
-<details><summary>End of the job log</summary>
-
-```
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   57G   88G  40% /
-Cargo environment:
-cargo 1.100.0 (3acc79c0c 2026-11-05)
-rustc 1.100.0 (0ef1bc386 2026-11-09)
-Finished in 8952.82s
-[rust:test:ci] ERROR task failed
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Job / step: `Rust pdfium gating (no library)`
+- Likely cause: cause not readable (GET /repos/xberg-io/xberg/actions/runs/46896477325/jobs?filter=latest&per_page=5)
 
 ### CI Pdfium Scheduled (`.github/workflows/ci-pdfium-scheduled.yaml`)
 
@@ -64,25 +51,38 @@ Finished in 394.29s
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46840038804 — dark (conclusion: `failure`), 2026-12-02 08:18 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46896478464 — dark (conclusion: `cancelled`), 2026-12-02 13:54 UTC
 - Dark since: 2026-12-02 06:45 UTC (first run of the current streak)
-- Job / step: `validate / Validate (poly)` → `Lint`
-- Likely cause: [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/NoPluginFoundForPrefixException
+- Job / step: `Toolchain baseline`
+- Likely cause: Canceling since a higher priority waiting request for ci-lint-refs/heads/main exists
 
-<details><summary>End of the job log</summary>
+### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-```
-      [ERROR] Re-run Maven using the -X switch to enable full debug logging.
-      [ERROR]
-      [ERROR] For more information about the errors and possible solutions, please read the following articles:
-      [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/NoPluginFoundForPrefixException
-  ✓ credo
-  ✓ golangci-lint
-  ✓ pyrefly
-##[error]Process completed with exit code 1.
-```
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46896477309 — dark (conclusion: `cancelled`), 2026-12-02 13:54 UTC
+- Dark since: 2026-12-02 07:29 UTC (first run of the current streak)
+- Job / step: `Build FFI (aarch64-unknown-linux-gnu)`
+- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
-</details>
+### CI Integrations (`.github/workflows/ci-integrations.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46896476998 — dark (conclusion: `cancelled`), 2026-12-02 13:54 UTC
+- Dark since: 2026-12-02 13:54 UTC (first run of the current streak)
+- Job / step: `Build local integration bindings`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
+
+### CI Mobile (`.github/workflows/ci-mobile.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46896477239 — dark (conclusion: `cancelled`), 2026-12-02 13:54 UTC
+- Dark since: 2026-12-02 13:54 UTC (first run of the current streak)
+- Job / step: `iOS cargo check (aarch64-apple-ios)`
+- Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
+
+### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46896477336 — dark (conclusion: `cancelled`), 2026-12-02 13:54 UTC
+- Dark since: 2026-12-02 13:54 UTC (first run of the current streak)
+- Job / step: `Shipped license graphs`
+- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining xberg!
 

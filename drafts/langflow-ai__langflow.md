@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157065 · **Generated:** 2026-12-02T12:54:34.382Z
+- **Stars:** 157069 · **Generated:** 2026-12-02T18:51:00.767Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +3 more)
+CI: 7 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +4 more)
 <!-- END TITLE -->
 
 ## Body
@@ -130,6 +130,28 @@ playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Mend (`.github/workflows/mend.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46913594362 — dark (conclusion: `failure`), 2026-12-02 15:21 UTC
+- Dark since: 2026-12-02 15:21 UTC (first run of the current streak)
+- Job / step: `mend-scan` → `Run Mend Scan`
+- Likely cause: [ERROR] [2026-12-02 15:25:42,253 +0000] - Process finished with exit code ERROR (-1)
+
+<details><summary>End of the job log</summary>
+
+```
+======================================================================================================================================================
+Fetch Configuration                                  COMPLETED                  00:00:00.334               --------
+======================================================================================================================================================
+Elapsed running time:                                                           00:00:00.334
+======================================================================================================================================================
+Process finished with exit code ERROR (-1)
+[ERROR] [2026-12-02 15:25:42,253 +0000] - Process finished with exit code ERROR (-1)
+##[error]Process completed with exit code 255.
 ```
 
 </details>

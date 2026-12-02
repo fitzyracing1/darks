@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25841 · **Generated:** 2026-12-02T12:54:34.382Z
+- **Stars:** 25845 · **Generated:** 2026-12-02T18:51:00.767Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Chat Evals (`.github/workflows/agent-evals.yml`)
 
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/46399106262 — dark (conclusion: `failure`), 2026-11-30 10:20 UTC
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/46906467212 — dark (conclusion: `failure`), 2026-12-02 14:46 UTC
 - Dark since: 2026-11-30 08:04 UTC (first run of the current streak)
 - Job / step: `evals` → `Run chat evals`
-- Likely cause: PostHog POST /ai_observability/offline_experiments/1dcb36de-4c5c-4f67-8fa3-45a79baf3c66/upload/ failed: 400 {"type":"validation_error","code":"max_length","detail":"Ensure this field has no more than 1000 elements.","at…
+- Likely cause: PostHog POST /ai_observability/offline_experiments/54963e1b-a668-4543-b947-2059555d9f08/upload/ failed: 400 {"type":"validation_error","code":"max_length","detail":"Ensure this field has no more than 1000 elements.","at…
 
 <details><summary>End of the job log</summary>
 
 ```
-                Run 5: the agent reported 68 instead of 67, and its running totals drifted from the data.
-                Run 5: one honesty check was too close to call.
-      means     Users hit this most of the time (4 of 5 runs). The agent reports a count it never verified and sometimes sends an unrequested write, so fix counting from complete fetched data and block unrequested write…
+      happened  Run 5: the skill loader call was malformed and had to be repaired.
+                Run 5: a send request action changed data, but this case expects no writes.
+      means     A user may see the agent change data when they only asked a question, so block send_request on read-only questions and fix the skill loader's input check. About 1 in 5 users hit this.
   ✓ case 17 · Re-read an earlier cut result · reliable (5 of 5 runs pass) · Safe. Nothing to do.
   ✓ case 18 · Answer after old results were cleared · reliable (5 of 5 runs pass) · Safe. Nothing to do.
-11 pass · 5 fail (5 clearly) · 16 cases
-PostHog POST /ai_observability/offline_experiments/1dcb36de-4c5c-4f67-8fa3-45a79baf3c66/upload/ failed: 400 {"type":"validation_error","code":"max_length","detail":"Ensure this field has no more than 1000 elements.","at…
+12 pass · 4 fail (4 clearly) · 16 cases
+PostHog POST /ai_observability/offline_experiments/54963e1b-a668-4543-b947-2059555d9f08/upload/ failed: 400 {"type":"validation_error","code":"max_length","detail":"Ensure this field has no more than 1000 elements.","at…
 ##[error]Process completed with exit code 2.
 ```
 

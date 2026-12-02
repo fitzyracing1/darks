@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 82615 · **Generated:** 2026-12-02T12:54:34.382Z
+- **Stars:** 82665 · **Generated:** 2026-12-02T18:51:00.767Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -65,7 +65,7 @@ test gpu_status::tests::gpu_tests::retry_gpu_after_an_error_rebuilds_the_canvas_
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46864859700 — dark (conclusion: `failure`), 2026-12-02 10:48 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46930148585 — dark (conclusion: `failure`), 2026-12-02 16:57 UTC
 - Dark since: 2026-12-02 05:37 UTC (first run of the current streak)
 - Job / step: `gate / test 4/4 (artcraft-k8s-main)` → `Gate`
 - Likely cause: skip  panic_hunt

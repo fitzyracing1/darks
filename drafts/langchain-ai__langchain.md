@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150287 · **Generated:** 2026-12-02T12:54:34.382Z
+- **Stars:** 150303 · **Generated:** 2026-12-02T18:51:00.767Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/46652931102 — dark (conclusion: `failure`), 2026-12-01 13:06 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/46887829496 — dark (conclusion: `failure`), 2026-12-02 13:05 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.14: libs/partners/aws` → `🚀 Run Integration Tests`
-- Likely cause: = 248 failed, 258 passed, 266 skipped, 12 xfailed, 5 xpassed, 89 warnings in 166.15s (0:02:46) =
+- Job / step: `🐍 Python 3.14: libs/partners/xai` → `🚀 Run Integration Tests`
+- Likely cause: ======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 4 warnings in 27.91s =======
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_both_system_tools - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_reasoning_with_different_effort_levels - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_chunk_content_structure - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_string_tool_names - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_empty_chunks_handling - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-= 248 failed, 258 passed, 266 skipped, 12 xfailed, 5 xpassed, 89 warnings in 166.15s (0:02:46) =
-make: *** [Makefile:33: integration_tests] Error 1
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_message_with_name - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argument', 'error…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model1] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argument', 'erro…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argum…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argument', 'erro…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argument', 'er…
+======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 4 warnings in 27.91s =======
+make: *** [Makefile:22: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```
 

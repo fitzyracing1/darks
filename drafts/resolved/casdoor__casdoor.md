@@ -1,8 +1,8 @@
 <!-- dark-draft: casdoor/casdoor -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: casdoor/casdoor
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-02); nothing to file
 - **Would be filed at:** https://github.com/casdoor/casdoor/issues/new
 - **Stars:** 15012 · **Generated:** 2026-12-02T12:54:34.382Z
 - Nothing in this file has been sent anywhere.

@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22355 · **Generated:** 2026-12-02T12:54:34.382Z
+- **Stars:** 22377 · **Generated:** 2026-12-02T18:51:00.767Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -43,22 +42,22 @@ error: 3 targets failed:
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46868528777 — dark (conclusion: `cancelled`), 2026-12-02 11:10 UTC
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46893652894 — dark (conclusion: `failure`), 2026-12-02 13:38 UTC
 - Dark since: 2026-11-30 12:45 UTC (first run of the current streak)
-- Job / step: `gate / gate (windows-latest)` → `Gate`
-- Likely cause: The job has exceeded the maximum execution time of 1h30m0s
+- Job / step: `gate-windows / gate (windows-latest)` → `Gate`
+- Likely cause: error: test failed, to rerun pass '-p pdfcraft-ui-egui --test it'
 
 <details><summary>End of the job log</summary>
 
 ```
-test paste_ownership::leaving_image_controller_cannot_leave_hidden_image_owning_delete ... ok
-test paste_ownership::legacy_text_delete_survives_switching_out_of_the_image_tool ... ok
-test pageboxes::set_page_boxes_dialog_applies_margins_to_the_chosen_pages ... ok
-test paste_ownership::whole_page_actions_do_not_require_a_selection ... ok
-test paste_ownership::original_image_selection_owns_delete_over_hidden_added_image ... ok
-test paste_ownership::shared_xobject_original_occurrence_owns_delete ... ok
-test paste_ownership::whole_page_actions_still_require_copy_permission ... ok
-##[error]The operation was canceled.
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\ops\function.rs:250
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+failures:
+    edit::format_text_font_picker_applies_document_font_to_added_text
+test result: FAILED. 1611 passed; 1 failed; 9 ignored; 0 measured; 0 filtered out; finished in 459.05s
+error: test failed, to rerun pass `-p pdfcraft-ui-egui --test it`
+##[error]Process completed with exit code 101.
 ```
 
 </details>
