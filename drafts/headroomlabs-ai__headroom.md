@@ -4,9 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 81411 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 81425 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- rust (`.github/workflows/rust.yml`): [issue #5087](https://github.com/headroomlabs-ai/headroom/issues/5087) "BUG CodeAwareCompressor: exported JS/TS classes skip the class path, so their methods are never compressed (Python and Rust)", [issue #4912](https://github.com/headroomlabs-ai/headroom/issues/4912) "BUG ANSI-colored logs (Rust tracing-subscriber) are routed as grep output and the log compressor drops every ERROR line"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 

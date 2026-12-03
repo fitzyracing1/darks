@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22415 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 22438 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46804164653 — dark (conclusion: `failure`), 2026-12-02 03:39 UTC
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/47029365476 — dark (conclusion: `failure`), 2026-12-03 03:39 UTC
 - Dark since: 2026-11-29 03:31 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
-- Likely cause: The action has timed out.
+- Likely cause: error: 1 target failed:
 
 <details><summary>End of the job log</summary>
 
 ```
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
    Doc-tests pdfcraft_xfdf
 running 0 tests
 test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-error: 3 targets failed:
-    `-p pdfcraft --bin pdfcraft`
+error: 1 target failed:
     `-p pdfcraft-ui-egui --test it`
-    `-p pdfcraft-ui-egui --test page_shadows`
 ##[error]Process completed with exit code 101.
 ```
 

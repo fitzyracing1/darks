@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16666 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 16675 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,22 +20,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47028278985 — dark (conclusion: `failure`), 2026-12-03 03:31 UTC
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47044541337 — dark (conclusion: `failure`), 2026-12-03 05:42 UTC
 - Dark since: 2026-11-18 23:57 UTC (first run of the current streak)
 - Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 7 tests failed (exit 100); analysis was still uploaded
+- Likely cause: Coverage shard 6 tests failed (exit 100); analysis was still uploaded
 
 <details><summary>End of the job log</summary>
 
 ```
-05:10:08.087 INFO  Successfully sent architecture data
-05:10:08.087 INFO  ------------- Upload SCA dependency files
-05:10:10.120 INFO  Sensor cache published successfully
-05:10:12.145 INFO  Analysis total time: 2:02.205 min
-05:10:12.146 INFO  SonarScanner Engine completed successfully
-05:10:12.622 INFO  EXECUTION SUCCESS
-05:10:12.622 INFO  Total time: 2:08.255s
-##[error]Coverage shard 7 tests failed (exit 100); analysis was still uploaded
+07:35:04.997 INFO  Successfully sent architecture data
+07:35:04.998 INFO  ------------- Upload SCA dependency files
+07:35:06.831 INFO  Sensor cache published successfully
+07:35:08.780 INFO  Analysis total time: 1:51.325 min
+07:35:08.786 INFO  SonarScanner Engine completed successfully
+07:35:09.277 INFO  EXECUTION SUCCESS
+07:35:09.279 INFO  Total time: 1:56.168s
+##[error]Coverage shard 6 tests failed (exit 100); analysis was still uploaded
 ```
 
 </details>

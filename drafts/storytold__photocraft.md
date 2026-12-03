@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 82734 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 82786 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "Release", +1 more)
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -80,28 +80,6 @@ pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https:
 pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
 pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
 error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard library must match the compiler
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47031564746 — dark (conclusion: `failure`), 2026-12-03 03:57 UTC
-- Dark since: 2026-12-03 02:53 UTC (first run of the current streak)
-- Job / step: `gate / test 4/4 (artcraft-k8s-main)` → `Gate`
-- Likely cause: skip  panic_hunt
-
-<details><summary>End of the job log</summary>
-
-```
-    test cmd::retouch_cmds::patch::patch_content_aware_fill_tests::content_aware_patch_fills_the_black_spot_with_its_grey_surroundings_for_every_structure_and_color has been running for over 60 seconds
-    (test timed out)
-error: test run failed
-error: ci failed at `test`
-CI summary:
-  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
-  skip  panic_hunt
 ##[error]Process completed with exit code 1.
 ```
 

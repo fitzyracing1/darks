@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 9368 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 9395 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -20,22 +21,22 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/47009211961 — dark (conclusion: `failure`), 2026-12-03 01:09 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/47054725773 — dark (conclusion: `cancelled`), 2026-12-03 07:02 UTC
 - Dark since: 2026-12-02 07:01 UTC (first run of the current streak)
-- Job / step: `windows-tests` → `Run unit test suites (WARP)`
-- Likely cause: error: 3 targets failed:
+- Job / step: `linux-tests` → `Run unit test suites (lavapipe)`
+- Likely cause: The job has exceeded the maximum execution time of 1h30m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-test layout::tabular::tests::differential_sweep_inter_tnum_all_digits_positions_and_formats ... ok
-test quality_tests::four_hundred_scales_never_exhaust_the_atlas_or_poison_glyphs ... ok
-test result: ok. 411 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 5.39s
-error: 3 targets failed:
-    `-p rune --lib`
-    `-p rune-core --lib`
-    `-p rune-kit --lib`
-##[error]Process completed with exit code 1.
+test window::wayland_wake::tests::window_with_no_layer_overlay_never_sets_wake_flag_or_wakes ... ok
+test window::wm_state::tests::app_that_never_reads_wm_state_does_no_extra_work_when_wm_state_changes ... ok
+test window::wm_state::tests::bits_stays_within_17_bits_and_distinguishes_every_state_transition ... ok
+test window::wm_state::tests::tiled_edges_helpers_report_any_and_empty ... ok
+test window::wm_state::tests::wm_state_rebuilds_reading_view_and_memos_only_on_change_and_clears_for_staged_subviews ... ok
+test window::tests::a_frame_that_draws_the_same_pixels_is_the_same ... ok
+test window::retire::tests::give_back_all_returns_while_gpu_work_is_in_flight_and_retires_it_on_later_turns ... ok
+##[error]The operation was canceled.
 ```
 
 </details>

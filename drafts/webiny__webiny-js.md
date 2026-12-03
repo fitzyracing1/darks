@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8062 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 8062 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
@@ -64,9 +65,25 @@ Waiting 11 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/46978111245 — dark (conclusion: `failure`), 2026-12-02 21:47 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47106144152 — dark (conclusion: `cancelled`), 2026-12-03 12:29 UTC
 - Dark since: 2026-11-20 14:34 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
+- Job / step: `E2E - Publish to Verdaccio` → `Version and publish to Verdaccio`
+- Likely cause: Canceling since a higher priority waiting request for push-refs/heads/next exists
+
+<details><summary>End of the job log</summary>
+
+```
+webiny info: Published @webiny/tenant-manager
+webiny info: Published @webiny/webhooks
+webiny info: Published webiny
+webiny info: Published @webiny/website-builder-vue
+webiny info: Published @webiny/website-builder-sdk
+webiny info: Packages were published to NPM under local-npm dist-tag, with version 0.0.0-local-npm.8932ce85
+webiny success: Release process has finished successfully!
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining webiny-js!
 

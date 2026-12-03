@@ -4,49 +4,40 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 37181 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 37357 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("iOS compile", "CI")
+CI: "iOS compile" workflow getting cancelled on main since 2026-11-30
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-11-30. Here is what I saw, in case it's useful:
 
-### iOS compile (`.github/workflows/ios-compile.yml`)
-
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47051374447 — dark (conclusion: `cancelled`), 2026-12-03 06:36 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47102448715 — dark (conclusion: `cancelled`), 2026-12-03 12:07 UTC
 - Dark since: 2026-11-30 06:44 UTC (first run of the current streak)
-- Job / step: `phone-protocol` → `Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1`
+- Job / step: `engine` → `Drive other apps with the phone runner`
 - Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-hint: 'development'. The just-created branch can be renamed via this command:
-hint:
-hint: 	git branch -m <name>
-hint:
-hint: Disable this message with "git config set advice.defaultBranchName false"
-Initialized empty Git repository in /home/runner/work/dsh-Go/dsh-Go/.git/
+##[notice]/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAZaADAAQAAAABAAAA3AAAAAD/wAARCADcAGUDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAA…
+##[notice]pvkQ4K7Bg0vkQnqg4GKAJBtYZXB+lOwKRVVRtUYFOoAKKKKAP//U7ilpKWrAKKKKAFpaSloAKWkpaQBRRRQAtLSUtABRRRQB/9k=
+getpwuid_r did not find a match for uid 501
+##[notice]The real app is still running 30 seconds after launch.
+##[notice]Thread_189746   DispatchQueue_1: com.apple.main-thread  (serial): mach_msg2_trap  (in libsystem_kernel.dylib) < mach_msg2_internal  (in libsystem_kernel.dylib) < mach_msg_overwrite  (in libsystem_kernel.dylib)…
+Thread_190008: __workq_kernreturn  (in libsystem_kernel.dylib) < _pthread_wqthread  (in libsystem_pthread.dylib) < start_wqthread  (in libsystem_pthread.dylib)
+Thread_190076: com.apple.uikit.eventfetch-thread: mach_msg2_trap  (in libsystem_kernel.dylib) < mach_msg2_internal  (in libsystem_kernel.dylib) < mach_msg_overwrite  (in libsystem_kernel.dylib) < mach_msg  (in libsystem…
 ##[error]The operation was canceled.
 ```
 
 </details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47051374571 — dark (conclusion: `cancelled`), 2026-12-03 06:36 UTC
-- Dark since: 2026-12-03 06:36 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining dsh-Go!
 

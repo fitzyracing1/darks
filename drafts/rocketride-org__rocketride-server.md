@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19946 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 19944 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on develop ("check-externals", "OS Matrix — compile + test")
+CI: "check-externals" workflow failing on develop since 2026-11-19
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `develop` have been dark recently. Details below, in case they're useful:
-
-### check-externals (`.github/workflows/check-externals.yml`)
+Hi! The **check-externals** workflow (`.github/workflows/check-externals.yml`) on `develop` has been failing since 2026-11-19. Here is what I saw, in case it's useful:
 
 - Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/47025777455 — dark (conclusion: `failure`), 2026-12-03 03:11 UTC
 - Dark since: 2026-11-19 03:09 UTC (first run of the current streak)
@@ -35,28 +33,6 @@ Hi! A few workflows on `develop` have been dark recently. Details below, in case
 /home/runner/work/rocketride-server/rocketride-server/dist/server/lib/python3.12/site-packages/peft/import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next…
   warnings.warn(
 libc++abi: terminating due to uncaught exception of type pybind11::attribute_error: module 'matplotlib.ft2font' has no attribute '__path__'
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### OS Matrix — compile + test (`.github/workflows/os-matrix.yml`)
-
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/46589113839 — dark (conclusion: `failure`), 2026-12-01 06:16 UTC
-- Dark since: 2026-12-01 06:16 UTC (first run of the current streak)
-- Job / step: `ubuntu:22.04` → `Build engine (vcpkg from source)`
-- Likely cause: curl: (22) The requested URL returned error: 618
-
-<details><summary>End of the job log</summary>
-
-```
-Error: Command failed (exit 1):
-Downloading vcpkg-glibc...
-curl: (22) The requested URL returned error: 618
-    at ChildProcess.<anonymous> (/__w/rocketride-server/rocketride-server/scripts/lib/exec.js:266:12)
-    at ChildProcess.emit (node:events:524:28)
-    at maybeClose (node:internal/child_process:1104:16)
-    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
 ##[error]Process completed with exit code 1.
 ```
 

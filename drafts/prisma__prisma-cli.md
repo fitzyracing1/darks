@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/prisma/prisma-cli/issues/new
-- **Stars:** 26 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 26 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Publish to npm" workflow failing on main since 2026-11-27
 <!-- BEGIN BODY -->
 Hi! The **Publish to npm** workflow (`.github/workflows/publish.yml`) on `main` has been failing since 2026-11-27. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/47014810174 — dark (conclusion: `failure`), 2026-12-03 01:50 UTC
+- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/47100549346 — dark (conclusion: `failure`), 2026-12-03 11:55 UTC
 - Dark since: 2026-11-27 08:09 UTC (first run of the current streak)
 - Job / step: `Publish the dev build` → `Check the dev version`
 - Likely cause: command (/home/runner/work/prisma-cli/prisma-cli/packages/cli) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run conformance exited (1)
@@ -26,13 +26,13 @@ Hi! The **Publish to npm** workflow (`.github/workflows/publish.yml`) on `main` 
 <details><summary>End of the job log</summary>
 
 ```
-  ✔ bumps the minor for `minor`, zeroing the patch — the pre-1.0 breaking bump (1.719981ms)
-  ✔ bumps the patch for `patch` — the pre-1.0 compatible bump (0.259865ms)
-  ✔ accepts an explicit version that moves forward (0.266959ms)
-  ✔ refuses an explicit version that goes backward or nowhere — npm versions are immutable (0.797569ms)
-  ✔ refuses anything that is not patch, minor, or an exact X.Y.Z (0.350935ms)
-  ✔ refuses a current version that is not an exact X.Y.Z — the engine's line has no pre-releases (0.27307ms)
-✔ computeNextEngineVersion (5.867992ms)
+  ✔ bumps the minor for `minor`, zeroing the patch — the pre-1.0 breaking bump (1.114444ms)
+  ✔ bumps the patch for `patch` — the pre-1.0 compatible bump (0.169511ms)
+  ✔ accepts an explicit version that moves forward (0.165115ms)
+  ✔ refuses an explicit version that goes backward or nowhere — npm versions are immutable (0.596034ms)
+  ✔ refuses anything that is not patch, minor, or an exact X.Y.Z (0.207809ms)
+  ✔ refuses a current version that is not an exact X.Y.Z — the engine's line has no pre-releases (0.224153ms)
+✔ computeNextEngineVersion (3.771426ms)
 ##[error]The check could not run: Error: boom
 ```
 
