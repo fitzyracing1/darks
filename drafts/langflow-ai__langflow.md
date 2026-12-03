@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157072 · **Generated:** 2026-12-03T01:11:12.118Z
+- **Stars:** 157077 · **Generated:** 2026-12-03T07:01:36.520Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -64,22 +64,22 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46779088707 — dark (conclusion: `failure`), 2026-12-02 00:27 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47003798549 — dark (conclusion: `failure`), 2026-12-03 00:30 UTC
 - Dark since: 2026-11-18 00:22 UTC (first run of the current streak)
-- Job / step: `create-nightly-tag` → `Commit tag`
-- Likely cause: GitHub's workflow permission check still timed out after 4 attempts.
+- Job / step: `Run Backend Unit Tests / Unit Tests (bundles installed) - Python 3.15` → `Install the project with the bundles extra`
+- Likely cause: error: The requested interpreter resolved to Python 3.15.0, which is incompatible with the project's Python requirement: '>=3.11, <3.15'.
 
 <details><summary>End of the job log</summary>
 
 ```
-error: failed to push some refs to 'https://github.com/langflow-ai/langflow'
-+ grep -Fq 'Unable to determine if workflow can be created or updated due to timeout' /tmp/tmp.mLPwMrWToF
-+ (( attempt == max_attempts ))
-+ echo 'GitHub'\''s workflow permission check still timed out after 4 attempts.'
-GitHub's workflow permission check still timed out after 4 attempts.
-+ exit 1
-+ rm -f /tmp/tmp.mLPwMrWToF
-##[error]Process completed with exit code 1.
+Downloading cpython-3.15.0-linux-x86_64-gnu (download) (35.9MiB)
+ Downloaded cpython-3.15.0-linux-x86_64-gnu (download)
+Using CPython 3.15.0
+error: The requested interpreter resolved to Python 3.15.0, which is incompatible with the project's Python requirement: `>=3.11, <3.15`.
+The following `requires-python` declarations do not permit this version:
+- langflow: >=3.11, <3.15
+- langflow-base: >=3.11, <3.15
+##[error]Process completed with exit code 2.
 ```
 
 </details>
@@ -114,7 +114,7 @@ src/backend/tests/unit/test_redis_job_queue_service.py::test_redis_service_owner
 
 ### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46794174888 — dark (conclusion: `failure`), 2026-12-02 02:19 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47018947325 — dark (conclusion: `failure`), 2026-12-03 02:20 UTC
 - Dark since: 2026-12-02 02:19 UTC (first run of the current streak)
 - Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
 - Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
@@ -124,7 +124,7 @@ src/backend/tests/unit/test_redis_job_queue_service.py::test_redis_service_owner
 ```
     )
     ^
-  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/mV_WoL5xtigwAk2M/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/D32dDFpPYeRpvG-V/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
     raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
 playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
 Call log:

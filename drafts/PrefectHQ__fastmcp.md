@@ -4,37 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28858 · **Generated:** 2026-12-03T01:11:12.118Z
+- **Stars:** 28863 · **Generated:** 2026-12-03T07:01:36.520Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "PBT campaign" workflow getting cancelled on main since 2026-11-25
+CI: "Downstream smoke" workflow failing on main since 2026-12-03
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **PBT campaign** workflow (`.github/workflows/pbt-campaign.yml`) on `main` has been getting cancelled since 2026-11-25. Here is what I saw, in case it's useful:
+Hi! The **Downstream smoke** workflow (`.github/workflows/run-downstream-smoke.yml`) on `main` has been failing since 2026-12-03. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/46833546190 — dark (conclusion: `cancelled`), 2026-12-02 07:32 UTC
-- Dark since: 2026-11-25 07:22 UTC (first run of the current streak)
-- Job / step: `campaign` → `Hunt`
-- Likely cause: The job has exceeded the maximum execution time of 20m0s
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/47021778525 — dark (conclusion: `failure`), 2026-12-03 02:41 UTC
+- Dark since: 2026-12-03 02:41 UTC (first run of the current streak)
+- Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
+- Likely cause: 2 failed
 
 <details><summary>End of the job log</summary>
 
 ```
- + watchfiles==1.2.0
- + wcwidth==0.8.2
- + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4332]
-Cache not found for input keys: pbt-db-46833546190-1, pbt-db-
-bringing up nodes...
-bringing up nodes...
-##[error]The operation was canceled.
+│  tests/test…  │  TestMCPToo…  │  858          │  890         │  TimeoutErr…  │
+└───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
+Results (633.92s):
+         2 failed
+       245 passed
+         2 skipped
+         1 deselected
+##[error]Process completed with exit code 1.
 ```
 
 </details>

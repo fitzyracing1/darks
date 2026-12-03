@@ -4,25 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22390 · **Generated:** 2026-12-03T01:11:12.118Z
+- **Stars:** 22415 · **Generated:** 2026-12-03T07:01:36.520Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- SonarCloud (`.github/workflows/sonarcloud.yml`): [issue #7225](https://github.com/storytold/pdfcraft/issues/7225) "SonarCloud coverage runs without the gate's craft-fonts, so glyph tests fail there"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "FreeBSD" workflow failing on main since 2026-11-29
+CI: 2 workflows dark on main ("FreeBSD", "Release")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **FreeBSD** workflow (`.github/workflows/freebsd.yml`) on `main` has been failing since 2026-11-29. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### FreeBSD (`.github/workflows/freebsd.yml`)
 
 - Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46804164653 — dark (conclusion: `failure`), 2026-12-02 03:39 UTC
 - Dark since: 2026-11-29 03:31 UTC (first run of the current streak)
@@ -40,6 +36,28 @@ error: 3 targets failed:
     `-p pdfcraft-ui-egui --test it`
     `-p pdfcraft-ui-egui --test page_shadows`
 ##[error]Process completed with exit code 101.
+```
+
+</details>
+
+### Release (`.github/workflows/release.yml`)
+
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/47021330461 — dark (conclusion: `failure`), 2026-12-03 02:38 UTC
+- Dark since: 2026-12-03 02:38 UTC (first run of the current streak)
+- Job / step: `release / FreeBSD aarch64` → `Set up the aarch64 cross toolchain`
+- Likely cause: error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard library must match the compiler
+
+<details><summary>End of the job log</summary>
+
+```
+pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
+pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
+pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
+pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
+pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
+pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
+error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard library must match the compiler
+##[error]Process completed with exit code 1.
 ```
 
 </details>

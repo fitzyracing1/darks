@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9652 · **Generated:** 2026-12-03T01:11:12.118Z
+- **Stars:** 9652 · **Generated:** 2026-12-03T07:01:36.520Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 7 workflows dark on main ("CI Rust", "CI Pdfium Scheduled", "CI Lint", +4 more)
+CI: 5 workflows dark on main ("CI Rust", "CI Pdfium Scheduled", "CI Lint", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,10 +20,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46978898116 — dark (conclusion: `cancelled`), 2026-12-02 21:51 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46989089853 — dark (conclusion: `failure`), 2026-12-02 22:51 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust tract-only (no-ORT)`
-- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
+- Job / step: `Rust (ubuntu-24.04)` → `Verify NLI qualification contracts and runtime`
+- Likely cause: [nli:ci] ERROR task failed
+
+<details><summary>End of the job log</summary>
+
+```
+Verified host Tesseract dynamic linking at runtime without vendor-cache access: api::live_engine_tests::clear_reaches_the_linked_native_implementation_without_initialization (1 passed)
+Finished in 62.36s
+[nli:ci] $ ~/work/xberg/xberg/mise-tasks/nli/ci.sh
+    Updating crates.io index
+error: cannot update the lock file /home/runner/work/xberg/xberg/tools/benchmark-harness/nli_qualification/Cargo.lock because --locked was passed to prevent this
+help: to generate the lock file without accessing the network, remove the --locked flag and use --offline instead.
+[nli:ci] ERROR task failed
+##[error]Process completed with exit code 101.
+```
+
+</details>
 
 ### CI Pdfium Scheduled (`.github/workflows/ci-pdfium-scheduled.yaml`)
 
@@ -72,39 +86,25 @@ ERROR generated bindings, versions, or snippet coverage are out of date
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46978898382 — dark (conclusion: `cancelled`), 2026-12-02 21:51 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46989088749 — dark (conclusion: `failure`), 2026-12-02 22:51 UTC
 - Dark since: 2026-12-02 07:29 UTC (first run of the current streak)
-- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build FFI library`
-- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
+- Job / step: `E2E (csharp)` → `Run e2e tests`
+- Likely cause: [csharp:e2e] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=similar CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/similar-3.2.1…
-   Compiling jotdown v0.10.0
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=jotdown CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jotdown-0.10.…
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=strsim CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/strsim-0.11.1 …
-OSA, Damerau-Levenshtein, Jaro, Jaro-Winkler, and Sørensen-Dice.
-' CARGO_PKG_HOMEPAGE='https://github.com/rapidfuzz/strsim-rs' CARGO_PKG_LICENSE=MIT CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=strsim CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/rapidfuzz/strsim-rs…
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=xberg CARGO_MANIFEST_DIR=/home/runner/work/xberg/xberg/crates/xberg CARGO_MANIFEST_PATH=/home/runner/work/…
-##[error]The operation was canceled.
+[csharp]    at Xberg.BytesTransportTests.LayoutSelectionAcceptsPdfBytesWithoutMimeHint() in /home/runner/work/xberg/xberg/e2e/csharp/tests/BytesTransportTests.cs:line 148
+[csharp] --- End of stack trace from previous location ---
+[csharp]
+[csharp] Failed!  - Failed:     1, Passed:   116, Skipped:     0, Total:   117, Duration: 4 s - Xberg.E2eTests.dll (net10.0)
+ERROR test failed: csharp — Command failed: dotnet test e2e/csharp (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIVATE_NETWORK, RUST_MIN_STACK)
+ERROR Command failed: dotnet test e2e/csharp (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIVATE_NETWORK, RUST_MIN_STACK)
+[csharp:e2e] ERROR task failed
+##[error]Process completed with exit code 1.
 ```
 
 </details>
-
-### CI Integrations (`.github/workflows/ci-integrations.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46978898112 — dark (conclusion: `cancelled`), 2026-12-02 21:51 UTC
-- Dark since: 2026-12-02 13:54 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings`
-- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
-
-### CI Mobile (`.github/workflows/ci-mobile.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46978898073 — dark (conclusion: `cancelled`), 2026-12-02 21:51 UTC
-- Dark since: 2026-12-02 13:54 UTC (first run of the current streak)
-- Job / step: `iOS cargo check (aarch64-apple-ios-sim)`
-- Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 

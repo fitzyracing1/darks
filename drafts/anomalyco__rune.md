@@ -4,15 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 9346 · **Generated:** 2026-12-03T01:11:12.118Z
+- **Stars:** 9368 · **Generated:** 2026-12-03T07:01:36.520Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("Linux and Windows tests", "www")
+CI: 2 workflows dark on dev ("Linux and Windows tests", "site")
 <!-- END TITLE -->
 
 ## Body
@@ -22,44 +20,44 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/46944843831 — dark (conclusion: `failure`), 2026-12-02 18:52 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/47009211961 — dark (conclusion: `failure`), 2026-12-03 01:09 UTC
 - Dark since: 2026-12-02 07:01 UTC (first run of the current streak)
-- Job / step: `linux-tests` → `Run unit test suites (lavapipe)`
-- Likely cause: The job has exceeded the maximum execution time of 1h30m0s
+- Job / step: `windows-tests` → `Run unit test suites (WARP)`
+- Likely cause: error: 3 targets failed:
 
 <details><summary>End of the job log</summary>
 
 ```
-test window::wayland_wake::tests::pending_event_wakes_loop_once_coalesces_while_in_flight_and_returns_to_idle ... ok
-test window::wayland_wake::tests::window_with_no_layer_overlay_never_sets_wake_flag_or_wakes ... ok
-test window::wm_state::tests::bits_stays_within_17_bits_and_distinguishes_every_state_transition ... ok
-test window::wm_state::tests::tiled_edges_helpers_report_any_and_empty ... ok
-test window::wm_state::tests::app_that_never_reads_wm_state_does_no_extra_work_when_wm_state_changes ... ok
-test window::wm_state::tests::wm_state_rebuilds_reading_view_and_memos_only_on_change_and_clears_for_staged_subviews ... ok
-test window::retire::tests::give_back_all_returns_while_gpu_work_is_in_flight_and_retires_it_on_later_turns ... ok
-##[error]The operation was canceled.
+test layout::tabular::tests::differential_sweep_inter_tnum_all_digits_positions_and_formats ... ok
+test quality_tests::four_hundred_scales_never_exhaust_the_atlas_or_poison_glyphs ... ok
+test result: ok. 411 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 5.39s
+error: 3 targets failed:
+    `-p rune --lib`
+    `-p rune-core --lib`
+    `-p rune-kit --lib`
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
-### www (`.github/workflows/www.yml`)
+### site (`.github/workflows/site.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/47007048962 — dark (conclusion: `cancelled`), 2026-12-03 00:54 UTC
-- Dark since: 2026-12-03 00:54 UTC (first run of the current streak)
-- Job / step: `build` → `Run actions/checkout@v5`
-- Likely cause: Canceling since a higher priority waiting request for www-dev exists
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/47040053645 — dark (conclusion: `failure`), 2026-12-03 05:05 UTC
+- Dark since: 2026-12-03 05:05 UTC (first run of the current streak)
+- Job / step: `deploy` → `Run bun run deploy:dev`
+- Likely cause: at new ShellPromise (native:75:16) (native:75)
 
 <details><summary>End of the job log</summary>
 
 ```
-hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-hint: 'development'. The just-created branch can be renamed via this command:
-hint:
-hint: 	git branch -m <name>
-hint:
-hint: Disable this message with "git config set advice.defaultBranchName false"
-Initialized empty Git repository in /home/runner/work/rune/rune/.git/
-##[error]The operation was canceled.
+}
+ShellError: Failed with exit code 1
+ exitCode: 1,
+   stdout: "\u001B[36mvite v8.1.3 \u001B[32mbuilding ssr environment for dev...\u001B[36m\u001B[39m\n\u001B[2K\rtransforming...✓ 5 modules transformed.\nrendering chunks...\ncomputing gzip size...\n.cloudflare/output/v0…
+   stderr: "\u001B[31m✗\u001B[39m Build failed in 74ms\n\u001B[31merror during build:\n\u001B[31mBuild failed with 1 error:\n\n[plugin rune-snippets]\nError: snippet \"app-main\": examples/settings/src/main.rs: no line …
+      at new ShellPromise (native:75:16)
+      at BunShell (native:195:35)
+##[error]
 ```
 
 </details>

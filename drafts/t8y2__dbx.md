@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/t8y2/dbx/issues/new
-- **Stars:** 32218 · **Generated:** 2026-12-03T01:11:12.118Z
+- **Stars:** 32267 · **Generated:** 2026-12-03T07:01:36.520Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "CI" workflow failing on main since 2026-12-02
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-02. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/46934024509 — dark (conclusion: `failure`), 2026-12-02 17:37 UTC
+- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/47029531534 — dark (conclusion: `failure`), 2026-12-03 03:41 UTC
 - Dark since: 2026-12-02 03:57 UTC (first run of the current streak)
-- Job / step: `frontend-test (2/2)` → `Run frontend test shard`
-- Likely cause: AssertionError: expected [ 'en', 'es', 'fr', 'it', 'ja', …(4) ] to deeply equal [ 'en', 'es', 'it', 'ja', 'ko', …(3) ] (apps/desktop/src/docs-export/__tests__/exportTranslate.spec.ts:6)
+- Job / step: `frontend-checks` → `Check frontend formatting`
+- Likely cause: Finished in 18502ms on 4323 files using 4 threads.
 
 <details><summary>End of the job log</summary>
 
 ```
-      7|   });
-      8|
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
- Test Files  2 failed | 1197 passed | 1 skipped (1200)
-      Tests  2 failed | 15869 passed | 1 skipped (15872)
-   Start at  17:38:41
-   Duration  399.44s (transform 96.48s, setup 0ms, import 568.05s, tests 618.88s, environment 162.38s)
-##[error]AssertionError: expected 4 to be 3 // Object.is equality
+> node scripts/sync-connection-types.mjs --check
+Validated 89 connection type descriptors and 111 connection profiles.
+Checking formatting...
+apps/desktop/src/components/editor/AiAssistant.vue (1124ms)
+apps/desktop/src/lib/ai/aiAttachments.ts (0ms)
+Format issues found in above 2 files. Run without `--check` to fix.
+Finished in 18502ms on 4323 files using 4 threads.
+##[error]Process completed with exit code 1.
 ```
 
 </details>

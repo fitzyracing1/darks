@@ -4,40 +4,49 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 36976 · **Generated:** 2026-12-03T01:11:12.118Z
+- **Stars:** 37181 · **Generated:** 2026-12-03T07:01:36.520Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "iOS compile" workflow getting cancelled on main since 2026-11-30
+CI: 2 workflows dark on main ("iOS compile", "CI")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-11-30. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/46997748462 — dark (conclusion: `cancelled`), 2026-12-02 23:47 UTC
+### iOS compile (`.github/workflows/ios-compile.yml`)
+
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47051374447 — dark (conclusion: `cancelled`), 2026-12-03 06:36 UTC
 - Dark since: 2026-11-30 06:44 UTC (first run of the current streak)
-- Job / step: `engine` → `Exercise Swift phone and companion voice contracts`
+- Job / step: `phone-protocol` → `Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1`
 - Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-Test Case '-[RunnerTests.IOSPhoneClipboardTests testExternalChangeDuringSnapshotReadRejectsWithoutWriting]' passed (0.010 seconds).
-Test Case '-[RunnerTests.IOSPhoneClipboardTests testExtraRepresentationWithSameMarkerAndTextRefusesPasteAndRestore]' started.
-Test Case '-[RunnerTests.IOSPhoneClipboardTests testExtraRepresentationWithSameMarkerAndTextRefusesPasteAndRestore]' passed (0.001 seconds).
-Test Case '-[RunnerTests.IOSPhoneClipboardTests testFailedTargetFocusPreflightCannotReadOrChangeClipboardOrAskForStaging]' started.
-Test Case '-[RunnerTests.IOSPhoneClipboardTests testFailedTargetFocusPreflightCannotReadOrChangeClipboardOrAskForStaging]' passed (0.002 seconds).
-Test Case '-[RunnerTests.IOSPhoneClipboardTests testForegroundLossAfterTemporaryWriteNeverReadsBackgroundCounterOrMarker]' started.
-Test Case '-[RunnerTests.IOSPhoneClipboardTests testForegroundLossAfterTemporaryWriteNeverReadsBackgroundCounterOrMarker]' passed (0.004 seconds).
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/dsh-Go/dsh-Go/.git/
 ##[error]The operation was canceled.
 ```
 
 </details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47051374571 — dark (conclusion: `cancelled`), 2026-12-03 06:36 UTC
+- Dark since: 2026-12-03 06:36 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining dsh-Go!
 

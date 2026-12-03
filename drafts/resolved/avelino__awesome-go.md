@@ -1,8 +1,8 @@
 <!-- dark-draft: avelino/awesome-go -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: avelino/awesome-go
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-03); nothing to file
 - **Would be filed at:** https://github.com/avelino/awesome-go/issues/new
 - **Stars:** 197268 · **Generated:** 2026-12-03T01:11:12.118Z
 - Nothing in this file has been sent anywhere.
