@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22438 · **Generated:** 2026-12-03T12:53:43.056Z
+- **Stars:** 22466 · **Generated:** 2026-12-03T18:47:38.098Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("FreeBSD", "Release")
+CI: 3 workflows dark on main ("FreeBSD", "Release", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -58,6 +58,28 @@ pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https:
 pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
 error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard library must match the compiler
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/47129118767 — dark (conclusion: `failure`), 2026-12-03 14:39 UTC
+- Dark since: 2026-12-03 14:39 UTC (first run of the current streak)
+- Job / step: `gate-windows / gate (windows-latest)` → `Gate`
+- Likely cause: error: test run failed
+
+<details><summary>End of the job log</summary>
+
+```
+        PASS [   6.519s] (5716/5718) pdfcraft-ui-egui::perf panels_build_only_the_rows_in_view
+        PASS [   1.624s] (5717/5718) pdfcraft-ui-egui::perf wheel_frames_build_only_the_pages_in_view
+        PASS [  26.697s] (5718/5718) pdfcraft-ui-egui::play play_sessions_fetch_paragraph_bugs
+────────────
+     Summary [ 619.466s] 5718 tests run: 5717 passed (1 leaky), 1 failed, 29 skipped
+        FAIL [   0.378s] ( 108/5718) pdfcraft-automation batch::tests::batch_log_reports_success_error_and_escaped_paths
+error: test run failed
+##[error]Process completed with exit code 100.
 ```
 
 </details>

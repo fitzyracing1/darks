@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150341 · **Generated:** 2026-12-03T12:53:43.056Z
+- **Stars:** 150351 · **Generated:** 2026-12-03T18:47:38.098Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/46887829496 — dark (conclusion: `failure`), 2026-12-02 13:05 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/47112234447 — dark (conclusion: `failure`), 2026-12-03 13:06 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.14: libs/partners/xai` → `🚀 Run Integration Tests`
-- Likely cause: ======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 4 warnings in 27.91s =======
+- Job / step: `🐍 Python 3.11: libs/partners/anthropic` → `🚀 Run Integration Tests`
+- Likely cause: = 15 failed, 128 passed, 11 skipped, 7 warnings, 16 retried in 88.91s (0:01:28) =
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_message_with_name - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argument', 'error…
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model1] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argument', 'erro…
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argum…
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argument', 'erro…
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - ***'code': 'invalid-argument', 'er…
-======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 4 warnings in 27.91s =======
-make: *** [Makefile:22: integration_tests] Error 1
+FAILED tests/integration_tests/test_chat_models.py::test_files_api_pdf[anthropic] - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
+FAILED tests/integration_tests/test_chat_models.py::test_async_shared_client - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
+FAILED tests/integration_tests/test_standard.py::TestAnthropicStandard::test_unicode_tool_call_integration - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
+FAILED tests/integration_tests/test_chat_models.py::test_fine_grained_tool_streaming - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
+FAILED tests/integration_tests/test_standard.py::test_native_structured_output[pydantic] - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
+= 15 failed, 128 passed, 11 skipped, 7 warnings, 16 retried in 88.91s (0:01:28) =
+make: *** [Makefile:24: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```
 

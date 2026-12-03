@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9654 · **Generated:** 2026-12-03T12:53:43.056Z
+- **Stars:** 9655 · **Generated:** 2026-12-03T18:47:38.098Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("CI Rust", "CI Pdfium Scheduled", "CI Lint", +2 more)
+CI: 7 workflows dark on main ("CI Rust", "CI Pdfium Scheduled", "CI Lint", +4 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,25 +21,10 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/46989089853 — dark (conclusion: `failure`), 2026-12-02 22:51 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47175001806 — dark (conclusion: `cancelled`), 2026-12-03 18:32 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04)` → `Verify NLI qualification contracts and runtime`
-- Likely cause: [nli:ci] ERROR task failed
-
-<details><summary>End of the job log</summary>
-
-```
-Verified host Tesseract dynamic linking at runtime without vendor-cache access: api::live_engine_tests::clear_reaches_the_linked_native_implementation_without_initialization (1 passed)
-Finished in 62.36s
-[nli:ci] $ ~/work/xberg/xberg/mise-tasks/nli/ci.sh
-    Updating crates.io index
-error: cannot update the lock file /home/runner/work/xberg/xberg/tools/benchmark-harness/nli_qualification/Cargo.lock because --locked was passed to prevent this
-help: to generate the lock file without accessing the network, remove the --locked flag and use --offline instead.
-[nli:ci] ERROR task failed
-##[error]Process completed with exit code 101.
-```
-
-</details>
+- Job / step: `Narrow feature leg (wasm-target, wasm32)`
+- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 ### CI Pdfium Scheduled (`.github/workflows/ci-pdfium-scheduled.yaml`)
 
@@ -64,69 +50,53 @@ Finished in 394.29s
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47073912156 — dark (conclusion: `failure`), 2026-12-03 09:13 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47175002912 — dark (conclusion: `cancelled`), 2026-12-03 18:32 UTC
 - Dark since: 2026-12-02 06:45 UTC (first run of the current streak)
-- Job / step: `Alef-generated bindings freshness` → `Verify alef-generated bindings are current`
-- Likely cause: [alef:verify] ERROR task failed
-
-<details><summary>End of the job log</summary>
-
-```
-  /home/runner/work/xberg/xberg/crates/xberg-php/Cargo.toml
-  /home/runner/work/xberg/xberg/crates/xberg-py/Cargo.toml
-  /home/runner/work/xberg/xberg/packages/swift/rust/Cargo.toml
-Crates whose generation inputs (Rust sources or alef.toml) changed since their last successful `alef generate`/`alef all` run (rerun to see which files, if any, actually changed):
-  xberg
-ERROR generated bindings, versions, or snippet coverage are out of date
-[alef:verify] ERROR task failed
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Job / step: `Alef-generated bindings freshness`
+- Likely cause: Canceling since a higher priority waiting request for ci-lint-refs/heads/main exists
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47073911429 — dark (conclusion: `failure`), 2026-12-03 09:13 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47175001644 — dark (conclusion: `cancelled`), 2026-12-03 18:32 UTC
 - Dark since: 2026-12-02 13:54 UTC (first run of the current streak)
-- Job / step: `Shipped license graphs` → `Check the third-party notice bundle is current`
-- Likely cause: /home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
-
-<details><summary>End of the job log</summary>
-
-```
-ok   xberg-swift (default): 0 errors, 74 warnings, 884 licenses accepted
-ok   xberg-dart (default): 0 errors, 79 warnings, 884 licenses accepted
-ok   xberg_nif (default): 0 errors, 65 warnings, 846 licenses accepted
-ok   xberg-rb (default): 0 errors, 67 warnings, 856 licenses accepted
-ok   xberg-cli --features mcp,mcp-http,api (windows no-heic): 0 errors, 61 warnings, 706 licenses accepted
-checked 13 graphs; 14 license exceptions, each matched by at least one graph
-[notices:check] $ python3 scripts/ci/generate-notices.py --check
-##[error]/home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
-```
-
-</details>
+- Job / step: `Focused pdf-regression-pages`
+- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47073911432 — dark (conclusion: `failure`), 2026-12-03 09:13 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47175001752 — dark (conclusion: `cancelled`), 2026-12-03 18:32 UTC
 - Dark since: 2026-12-03 09:13 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings` → `Build and stage Java binding`
-- Likely cause: [integrations:ci:build:java-binding] ERROR task failed
+- Job / step: `Build local integration bindings`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
+
+### CI E2E (`.github/workflows/ci-e2e.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47175001356 — dark (conclusion: `cancelled`), 2026-12-03 18:32 UTC
+- Dark since: 2026-12-03 16:51 UTC (first run of the current streak)
+- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Run actions/checkout@v7`
+- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-[ERROR]
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR]
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginResolutionException
-[integrations:ci:build:java-binding] ERROR task failed
-##[error]Process completed with exit code 1.
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/xberg/xberg/.git/
+##[error]The operation was canceled.
 ```
 
 </details>
+
+### CI Mobile (`.github/workflows/ci-mobile.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47175001936 — dark (conclusion: `cancelled`), 2026-12-03 18:32 UTC
+- Dark since: 2026-12-03 18:17 UTC (first run of the current streak)
+- Job / step: `Android cargo check (x86_64)`
+- Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining xberg!
 

@@ -1,8 +1,8 @@
 <!-- dark-draft: microsoft/mcp-for-beginners -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: microsoft/mcp-for-beginners
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-03); nothing to file
 - **Would be filed at:** https://github.com/microsoft/mcp-for-beginners/issues/new
 - **Stars:** 17798 · **Generated:** 2026-12-03T12:53:43.056Z
 - Nothing in this file has been sent anywhere.

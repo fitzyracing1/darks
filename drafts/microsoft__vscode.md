@@ -1,26 +1,26 @@
 <!-- dark-draft: microsoft/vscode -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: microsoft/vscode
 
-- **Status:** resolved — lit again (2026-12-02); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/microsoft/vscode/issues/new
-- **Stars:** 195975 · **Generated:** 2026-12-02T01:08:21.090Z
+- **Stars:** 195720 · **Generated:** 2026-12-03T18:47:38.098Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CodeQL" workflow getting cancelled on main since 2026-12-02
+CI: "CodeQL" workflow getting cancelled on main since 2026-12-03
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CodeQL** workflow (`.github/workflows/codeql.yml`) on `main` has been getting cancelled since 2026-12-02. Here is what I saw, in case it's useful:
+Hi! The **CodeQL** workflow (`.github/workflows/codeql.yml`) on `main` has been getting cancelled since 2026-12-03. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/microsoft/vscode/actions/runs/46779639256 — dark (conclusion: `cancelled`), 2026-12-02 00:31 UTC
-- Dark since: 2026-12-02 00:31 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/microsoft/vscode/actions/runs/47175670587 — dark (conclusion: `cancelled`), 2026-12-03 18:36 UTC
+- Dark since: 2026-12-03 18:08 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining vscode!

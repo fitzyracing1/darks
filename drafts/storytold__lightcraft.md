@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16675 · **Generated:** 2026-12-03T12:53:43.056Z
+- **Stars:** 16686 · **Generated:** 2026-12-03T18:47:38.098Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("SonarCloud", "FreeBSD", "Release")
+CI: 4 workflows dark on main ("SonarCloud", "FreeBSD", "Release", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,25 +21,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47044541337 — dark (conclusion: `failure`), 2026-12-03 05:42 UTC
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47128310140 — dark (conclusion: `cancelled`), 2026-12-03 14:34 UTC
 - Dark since: 2026-11-18 23:57 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 6 tests failed (exit 100); analysis was still uploaded
-
-<details><summary>End of the job log</summary>
-
-```
-07:35:04.997 INFO  Successfully sent architecture data
-07:35:04.998 INFO  ------------- Upload SCA dependency files
-07:35:06.831 INFO  Sensor cache published successfully
-07:35:08.780 INFO  Analysis total time: 1:51.325 min
-07:35:08.786 INFO  SonarScanner Engine completed successfully
-07:35:09.277 INFO  EXECUTION SUCCESS
-07:35:09.279 INFO  Total time: 1:56.168s
-##[error]Coverage shard 6 tests failed (exit 100); analysis was still uploaded
-```
-
-</details>
+- Likely cause: run cancelled
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
@@ -83,6 +68,13 @@ error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard libr
 ```
 
 </details>
+
+### CI (Windows) (`.github/workflows/ci-windows.yml`)
+
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47129279977 — dark (conclusion: `failure`), 2026-12-03 14:40 UTC
+- Dark since: 2026-12-03 14:40 UTC (first run of the current streak)
+- Job / step: `gate-windows / gate (windows-latest)` → `Gate`
+- Likely cause: step "Gate" in job "gate-windows / gate (windows-latest)" exited nonzero
 
 If this is already known or expected, feel free to close. Thanks for maintaining lightcraft!
 
