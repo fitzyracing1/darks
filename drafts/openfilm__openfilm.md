@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openfilm/openfilm/issues/new
-- **Stars:** 10163 · **Generated:** 2026-12-02T18:51:00.767Z
+- **Stars:** 10176 · **Generated:** 2026-12-03T01:11:12.118Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "ci" workflow failing on main since 2026-11-27
 <!-- BEGIN BODY -->
 Hi! The **ci** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-11-27. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/openfilm/openfilm/actions/runs/46539368080 — dark (conclusion: `failure`), 2026-11-30 23:45 UTC
+- Latest run on `main`: https://github.com/openfilm/openfilm/actions/runs/46988244749 — dark (conclusion: `failure`), 2026-12-02 22:46 UTC
 - Dark since: 2026-11-27 14:23 UTC (first run of the current streak)
-- Job / step: `macos / shard 1/3` → `Run node scripts/ci-test.mjs 1/3`
+- Job / step: `macos / shard 2/3` → `Run node scripts/ci-test.mjs 2/3`
 - Likely cause: # fail 0
 
 <details><summary>End of the job log</summary>
 
 ```
 # suites 0
-# pass 146
+# pass 185
 # fail 0
 # cancelled 0
-# skipped 2
+# skipped 4
 # todo 0
-# duration_ms 248900.93375
+# duration_ms 374421.5315
 ##[error]Process completed with exit code 1.
 ```
 

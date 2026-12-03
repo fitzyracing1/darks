@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/public-apis/public-apis/issues/new
-- **Stars:** 502626 · **Generated:** 2026-12-02T18:51:00.767Z
+- **Stars:** 502657 · **Generated:** 2026-12-03T01:11:12.118Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Tests of push & pull (`.github/workflows/test_of_push_and_pull.yml`)
 
-- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/46349481296 — dark (conclusion: `failure`), 2026-11-30 03:49 UTC
+- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/46970282001 — dark (conclusion: `failure`), 2026-12-02 21:04 UTC
 - Dark since: 2026-10-02 22:11 UTC (first run of the current streak)
 - Job / step: `Validate README.md changes` → `Set up Python`
 - Likely cause: Version 3.8 with arch x64 not found
@@ -30,11 +30,11 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 ```
 Reset branch 'master'
 branch 'master' set up to track 'origin/master'.
-'471427e76857d584a8e4ee5aaaa74105d4b6ca25'
+'8651fc26f9a37fe2cb2cd257082484691efdc730'
 Version 3.8 was not found in the local cache
-(node:2145) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(node:2862) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-(node:2145) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabili…
+(node:2862) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabili…
 ##[error]Version 3.8 with arch x64 not found
 ```
 
@@ -42,7 +42,7 @@ Version 3.8 was not found in the local cache
 
 ### Validate links (`.github/workflows/validate_links.yml`)
 
-- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/46778206058 — dark (conclusion: `failure`), 2026-12-02 00:21 UTC
+- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/47002964135 — dark (conclusion: `failure`), 2026-12-03 00:24 UTC
 - Dark since: 2026-10-03 00:29 UTC (first run of the current streak)
 - Job / step: `Check all links are working` → `Set up Python`
 - Likely cause: Version 3.8 with arch x64 not found
@@ -52,11 +52,11 @@ Version 3.8 was not found in the local cache
 ```
 Reset branch 'master'
 branch 'master' set up to track 'origin/master'.
-'471427e76857d584a8e4ee5aaaa74105d4b6ca25'
+'8651fc26f9a37fe2cb2cd257082484691efdc730'
 Version 3.8 was not found in the local cache
-(node:2363) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(node:2369) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-(node:2363) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabili…
+(node:2369) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabili…
 ##[error]Version 3.8 with arch x64 not found
 ```
 
@@ -64,7 +64,7 @@ Version 3.8 was not found in the local cache
 
 ### Tests of validate package (`.github/workflows/test_of_validate_package.yml`)
 
-- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/46349481232 — dark (conclusion: `failure`), 2026-11-30 03:49 UTC
+- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/46970282543 — dark (conclusion: `failure`), 2026-12-02 21:04 UTC
 - Dark since: 2026-11-11 16:13 UTC (first run of the current streak)
 - Job / step: `Run tests of validate package` → `Set up Python`
 - Likely cause: Version 3.8 with arch x64 not found
@@ -74,11 +74,11 @@ Version 3.8 was not found in the local cache
 ```
 Reset branch 'master'
 branch 'master' set up to track 'origin/master'.
-'471427e76857d584a8e4ee5aaaa74105d4b6ca25'
+'8651fc26f9a37fe2cb2cd257082484691efdc730'
 Version 3.8 was not found in the local cache
-(node:2160) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(node:2313) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-(node:2160) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabili…
+(node:2313) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabili…
 ##[error]Version 3.8 with arch x64 not found
 ```
 

@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 82665 · **Generated:** 2026-12-02T18:51:00.767Z
+- **Stars:** 82689 · **Generated:** 2026-12-03T01:11:12.118Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
+CI: 2 workflows dark on main ("FreeBSD", "Perf (nightly)")
 <!-- END TITLE -->
 
 ## Body
@@ -59,28 +59,6 @@ test gpu_status::tests::gpu_tests::retry_gpu_after_an_error_rebuilds_the_canvas_
    Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=07c20531f89717e461c0f387dd1f9649553f9321#07c20531)
    Compiling photocraft-testkit v0.23.1 (/Users/runner/work/photocraft/photocraft/crates/testkit)
 ##[error]The operation was canceled.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/46930148585 — dark (conclusion: `failure`), 2026-12-02 16:57 UTC
-- Dark since: 2026-12-02 05:37 UTC (first run of the current streak)
-- Job / step: `gate / test 4/4 (artcraft-k8s-main)` → `Gate`
-- Likely cause: skip  panic_hunt
-
-<details><summary>End of the job log</summary>
-
-```
-    test cmd::retouch_cmds::patch::patch_content_aware_fill_tests::content_aware_patch_fills_the_white_spot_with_its_green_surroundings_for_every_structure_and_color has been running for over 60 seconds
-    (test timed out)
-error: test run failed
-error: ci failed at `test`
-CI summary:
-  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
-  skip  panic_hunt
-##[error]Process completed with exit code 1.
 ```
 
 </details>

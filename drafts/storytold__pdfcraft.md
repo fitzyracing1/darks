@@ -4,21 +4,25 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22377 · **Generated:** 2026-12-02T18:51:00.767Z
+- **Stars:** 22390 · **Generated:** 2026-12-03T01:11:12.118Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- SonarCloud (`.github/workflows/sonarcloud.yml`): [issue #7225](https://github.com/storytold/pdfcraft/issues/7225) "SonarCloud coverage runs without the gate's craft-fonts, so glyph tests fail there"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("FreeBSD", "CI")
+CI: "FreeBSD" workflow failing on main since 2026-11-29
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### FreeBSD (`.github/workflows/freebsd.yml`)
+Hi! The **FreeBSD** workflow (`.github/workflows/freebsd.yml`) on `main` has been failing since 2026-11-29. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46804164653 — dark (conclusion: `failure`), 2026-12-02 03:39 UTC
 - Dark since: 2026-11-29 03:31 UTC (first run of the current streak)
@@ -35,28 +39,6 @@ error: 3 targets failed:
     `-p pdfcraft --bin pdfcraft`
     `-p pdfcraft-ui-egui --test it`
     `-p pdfcraft-ui-egui --test page_shadows`
-##[error]Process completed with exit code 101.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/46893652894 — dark (conclusion: `failure`), 2026-12-02 13:38 UTC
-- Dark since: 2026-11-30 12:45 UTC (first run of the current streak)
-- Job / step: `gate-windows / gate (windows-latest)` → `Gate`
-- Likely cause: error: test failed, to rerun pass '-p pdfcraft-ui-egui --test it'
-
-<details><summary>End of the job log</summary>
-
-```
-   5: core::ops::function::FnOnce::call_once
-             at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\ops\function.rs:250
-note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
-failures:
-    edit::format_text_font_picker_applies_document_font_to_added_text
-test result: FAILED. 1611 passed; 1 failed; 9 ignored; 0 measured; 0 filtered out; finished in 459.05s
-error: test failed, to rerun pass `-p pdfcraft-ui-egui --test it`
 ##[error]Process completed with exit code 101.
 ```
 

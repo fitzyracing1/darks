@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157069 · **Generated:** 2026-12-02T18:51:00.767Z
+- **Stars:** 157072 · **Generated:** 2026-12-03T01:11:12.118Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 7 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +4 more)
+CI: 6 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +3 more)
 <!-- END TITLE -->
 
 ## Body
@@ -42,7 +42,7 @@ Creating Pages deployment with payload:
 
 ### GP Download Translations (`.github/workflows/gp-download.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46765631428 — dark (conclusion: `failure`), 2026-12-01 23:00 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46990709698 — dark (conclusion: `failure`), 2026-12-02 23:01 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
 - Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
 - Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
@@ -55,7 +55,7 @@ Downloading 'pt' translations...
 Downloading 'zh-Hans' translations...
   Error downloading 'zh-Hans': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans
 Downloading 'tr' translations...
-  Error downloading 'tr': 403 Client Error: Forbidden for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
+  Error downloading 'tr': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
 FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 ##[error]Process completed with exit code 1.
 ```
@@ -130,28 +130,6 @@ playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Mend (`.github/workflows/mend.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46913594362 — dark (conclusion: `failure`), 2026-12-02 15:21 UTC
-- Dark since: 2026-12-02 15:21 UTC (first run of the current streak)
-- Job / step: `mend-scan` → `Run Mend Scan`
-- Likely cause: [ERROR] [2026-12-02 15:25:42,253 +0000] - Process finished with exit code ERROR (-1)
-
-<details><summary>End of the job log</summary>
-
-```
-======================================================================================================================================================
-Fetch Configuration                                  COMPLETED                  00:00:00.334               --------
-======================================================================================================================================================
-Elapsed running time:                                                           00:00:00.334
-======================================================================================================================================================
-Process finished with exit code ERROR (-1)
-[ERROR] [2026-12-02 15:25:42,253 +0000] - Process finished with exit code ERROR (-1)
-##[error]Process completed with exit code 255.
 ```
 
 </details>

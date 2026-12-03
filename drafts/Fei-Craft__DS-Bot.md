@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Fei-Craft/DS-Bot/issues/new
-- **Stars:** 9660 · **Generated:** 2026-12-02T18:51:00.767Z
+- **Stars:** 9666 · **Generated:** 2026-12-03T01:11:12.118Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "Test" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/46722775880 — dark (conclusion: `failure`), 2026-12-01 19:07 UTC
+- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/46947794881 — dark (conclusion: `failure`), 2026-12-02 19:08 UTC
 - Dark since: 2026-12-01 19:07 UTC (first run of the current streak)
 - Job / step: `windows-latest · Node 24 (shard 4/4)` → `Run unit tests (Windows shard 4/4)`
-- Likely cause: Error: until: the condition did not hold within 2 s
+- Likely cause: expected: 'C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\dsb-ws-multi-idQCp6\\proj-a',
 
 <details><summary>End of the job log</summary>
 
 ```
-test at test\work-dir.test.js:335:1
-✖ a group's permissions hold for every member there in place of its own, until the user clears them (4417.9969ms)
-  Error: until: the condition did not hold within 2 s
-      at until (file:///D:/a/DS-Bot/DS-Bot/ds-bot/test/work-dir.test.js:159:33)
-      at async TestContext.<anonymous> (file:///D:/a/DS-Bot/DS-Bot/ds-bot/test/work-dir.test.js:374:3)
-      at async Test.run (node:internal/test_runner/test:1409:7)
-      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\dsb-ws-multi-idQCp6\\proj-a',
+    expected: 'C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\dsb-ws-multi-idQCp6\\proj-a',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
 ##[error]Process completed with exit code 1.
 ```
 
