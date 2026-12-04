@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157090 · **Generated:** 2026-12-04T01:34:28.574Z
+- **Stars:** 157094 · **Generated:** 2026-12-04T06:48:52.586Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +3 more)
+CI: 5 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -64,21 +64,21 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47003798549 — dark (conclusion: `failure`), 2026-12-03 00:30 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47236913932 — dark (conclusion: `failure`), 2026-12-04 00:31 UTC
 - Dark since: 2026-11-18 00:22 UTC (first run of the current streak)
-- Job / step: `Run Backend Unit Tests / Unit Tests (bundles installed) - Python 3.15` → `Install the project with the bundles extra`
+- Job / step: `Run Backend Unit Tests / LFX Tests - Python 3.15` → `Run lfx tests`
 - Likely cause: error: The requested interpreter resolved to Python 3.15.0, which is incompatible with the project's Python requirement: '>=3.11, <3.15'.
 
 <details><summary>End of the job log</summary>
 
 ```
-Downloading cpython-3.15.0-linux-x86_64-gnu (download) (35.9MiB)
  Downloaded cpython-3.15.0-linux-x86_64-gnu (download)
 Using CPython 3.15.0
 error: The requested interpreter resolved to Python 3.15.0, which is incompatible with the project's Python requirement: `>=3.11, <3.15`.
 The following `requires-python` declarations do not permit this version:
 - langflow: >=3.11, <3.15
 - langflow-base: >=3.11, <3.15
+make: *** [Makefile:181: lfx_tests] Error 2
 ##[error]Process completed with exit code 2.
 ```
 
@@ -88,14 +88,14 @@ The following `requires-python` declarations do not permit this version:
 
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46365407844 — dark (conclusion: `failure`), 2026-11-30 06:18 UTC
 - Dark since: 2026-11-30 06:18 UTC (first run of the current streak)
-- Likely cause: cause not readable (GET /repos/langflow-ai/langflow/actions/runs/46365407844/jobs?filter=latest&per_)
+- Likely cause: no cause found in annotations
 
 ### Store pytest durations (`.github/workflows/store_pytest_durations.yml`)
 
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46369111544 — dark (conclusion: `failure`), 2026-11-30 06:49 UTC
 - Dark since: 2026-11-30 06:49 UTC (first run of the current streak)
 - Job / step: `measure (main) / Unit Tests - Python 3.14 - Group 8` → `Run unit tests`
-- Likely cause: test_redis_service_owner_local_cancel_flushes_sentinel_to_consumer_before_first_event
+- Likely cause: Event loop is closed
 
 <details><summary>End of the job log</summary>
 
@@ -108,28 +108,6 @@ src/backend/tests/unit/test_process.py::test_apply_tweaks_dict_field_type
 src/backend/tests/unit/test_redis_job_queue_service.py::test_redis_service_owner_local_cancel_flushes_sentinel_to_consumer_before_first_event
 [gw1] [ 93%] PASSED src/backend/tests/unit/test_message_history_pagination.py::test_history_window_bounds[messages/shared-query4-200-0]
 ##[error]test_redis_service_owner_local_cancel_flushes_sentinel_to_consumer_before_first_event
-```
-
-</details>
-
-### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47018947325 — dark (conclusion: `failure`), 2026-12-03 02:20 UTC
-- Dark since: 2026-12-02 02:19 UTC (first run of the current streak)
-- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
-- Likely cause: playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
-
-<details><summary>End of the job log</summary>
-
-```
-    )
-    ^
-  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/D32dDFpPYeRpvG-V/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
-##[error]Process completed with exit code 1.
 ```
 
 </details>

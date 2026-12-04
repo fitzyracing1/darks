@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16869 · **Generated:** 2026-12-04T01:34:28.574Z
+- **Stars:** 16871 · **Generated:** 2026-12-04T06:48:52.586Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 🛡️ E2E Tests: Webapp Auth (full) (`.github/workflows/e2e-webapp-auth-full.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47032006560 — dark (conclusion: `failure`), 2026-12-03 04:00 UTC
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47263348533 — dark (conclusion: `failure`), 2026-12-04 04:00 UTC
 - Dark since: 2026-11-28 04:00 UTC (first run of the current streak)
 - Job / step: `🛡️ E2E Auth Tests (full)` → `🛡️ Run Webapp Full Auth E2E Tests`
-- Likely cause: {"traceId":"9927f6f6602254f3e09d1a3310c39520","parentId":"44dce19c85c7cf5c","message":"enqueue","spanId":"2ebb47b7f648eeae","kind":3,"timestamp":1796270599745000,"duration":4404.07,"attributes":{"job_type":"expireRun","…
+- Likely cause: {"traceId":"44998336cb8d23f63f784760b9b2069a","message":"queryWithStats","spanId":"ab8ece32745130f8","kind":0,"timestamp":1796357008859000,"duration":3027.408,"attributes":{"clickhouse.clientName":"query-clickhouse","cl…
 
 <details><summary>End of the job log</summary>
 
 ```
-{"traceId":"271039d56e27b2d8e57f3158b257e672","message":"api_auth.tenant_usage","spanId":"e8dddeda251ed7e5","kind":0,"timestamp":1796270602414000,"duration":6.392,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"cfcce4d73be9e879ac15c4b05b8c1f98","message":"api_auth.tenant_usage","spanId":"6ccfda77c8ee3a2c","kind":0,"timestamp":1796270602414000,"duration":6.522,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"d4c0b376242d89faab21c8b75f29b7a0","message":"api_auth.tenant_usage","spanId":"6235552b0dc8ec68","kind":0,"timestamp":1796270602414000,"duration":6.242,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"874d845f695bb4965692bf7146df22f2","message":"api_auth.tenant_usage","spanId":"0dfac9f3a57cfdef","kind":0,"timestamp":1796270602414000,"duration":6.683,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"5e9a6d20b55c32dbcb2e8a414acbe669","message":"api_auth.tenant_usage","spanId":"48a2d2b186608710","kind":0,"timestamp":1796270602415000,"duration":7.685,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"c65ef7072537c3e629320394c5873f93","message":"api_auth.tenant_usage","spanId":"55d663a810173e1e","kind":0,"timestamp":1796270602415000,"duration":6.532,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"491cf53a474ca3cf5d2e66a649b236a7","message":"api_auth.tenant_usage","spanId":"3df309a2e9afd023","kind":0,"timestamp":1796270602415000,"duration":6.893,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"de9c1931bd04d0499b2de1f162b23a89","message":"api_auth.tenant_usage","spanId":"01731a0f47269a56","kind":0,"timestamp":1796357009554000,"duration":4.298,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"0c2cc2912c9fa5645406e8e95baa3c46","message":"api_auth.tenant_usage","spanId":"d6170a5f9285924c","kind":0,"timestamp":1796357009554000,"duration":3.747,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"a06e081eb5a08eb25362368d9cde74f4","message":"api_auth.tenant_usage","spanId":"e3c1ddd84caea1e9","kind":0,"timestamp":1796357009554000,"duration":3.767,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"c7482aab7a4e9f9a9961504810a41be7","message":"api_auth.tenant_usage","spanId":"e2a3ce5a704a421c","kind":0,"timestamp":1796357009554000,"duration":3.627,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"72d3182f2dec9f6f391aeecc99c37f1a","message":"api_auth.tenant_usage","spanId":"8dc60008e8d120eb","kind":0,"timestamp":1796357009554000,"duration":3.727,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"01337f878b30e457ae5220480a716c5e","message":"api_auth.tenant_usage","spanId":"632e8b87a1c26ab6","kind":0,"timestamp":1796357009554000,"duration":4.058,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"20d092f4654c23fdb931d5f92256b9fc","message":"api_auth.tenant_usage","spanId":"e1d2b68bbb0aa4a1","kind":0,"timestamp":1796357009554000,"duration":7.074,"attributes":{"forceRecording":true,"tenant_usage.organi…
 ##[error]Process completed with exit code 1.
 ```
 
@@ -42,22 +42,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 🗺️ Observability Map (`.github/workflows/observability-map.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47027901491 — dark (conclusion: `failure`), 2026-12-03 03:28 UTC
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47258699814 — dark (conclusion: `failure`), 2026-12-04 03:22 UTC
 - Dark since: 2026-12-02 03:27 UTC (first run of the current streak)
 - Job / step: `🧬 Mutation corpus` → `🧬 Run the corpus`
-- Likely cause: AssertionError: expected 27.291970802919707 to be less than or equal to 27.2007299280073 (internal-packages/observability-map/src/mutationCorpus.test.ts:351)
+- Likely cause: AssertionError: expected 27.465454545454545 to be less than or equal to 27.374545455545455 (internal-packages/observability-map/src/mutationCorpus.test.ts:351)
 
 <details><summary>End of the job log</summary>
 
 ```
-      Tests  2 failed | 54 passed | 2 expected fail (58)
-    351|       expect(common.after).toBeLessThanOrEqual(common.before + 1e-9);
-   Start at  03:29:01
-       |                            ^
-   Duration  129.42s (transform 110ms, setup 0ms, import 247ms, tests 129.08s, environment 0ms)
+ Test Files  1 failed (1)
     352|
     353|       // Per route, for the preserving half. The deleting half is exem…
-##[error]AssertionError: expected 27.291970802919707 to be less than or equal to 27.2007299280073
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+      Tests  2 failed | 54 passed | 2 expected fail (58)
+   Start at  03:23:20
+   Duration  134.04s (transform 107ms, setup 0ms, import 244ms, tests 133.71s, environment 0ms)
+##[error]AssertionError: expected 27.465454545454545 to be less than or equal to 27.374545455545455
 ```
 
 </details>

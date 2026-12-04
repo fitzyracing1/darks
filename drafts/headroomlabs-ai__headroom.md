@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 81457 · **Generated:** 2026-12-04T01:34:28.574Z
+- **Stars:** 81468 · **Generated:** 2026-12-04T06:48:52.586Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
-- rust (`.github/workflows/rust.yml`): [issue #5087](https://github.com/headroomlabs-ai/headroom/issues/5087) "BUG CodeAwareCompressor: exported JS/TS classes skip the class path, so their methods are never compressed (Python and Rust)", [issue #4912](https://github.com/headroomlabs-ai/headroom/issues/4912) "BUG ANSI-colored logs (Rust tracing-subscriber) are routed as grep output and the log compressor drops every ERROR line"
+- Security (`.github/workflows/security.yml`): [issue #4783](https://github.com/headroomlabs-ai/headroom/issues/4783) "BUG Several security-related tests cannot catch the defect they describe (loopback gating, rate-limit key, bypass header, CORS, upstream sweep, trust_remote_code scan, live marker)"
 
 These workflows are left out of the body below.
 

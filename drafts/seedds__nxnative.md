@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/seedds/nxnative/issues/new
-- **Stars:** 17224 · **Generated:** 2026-12-04T01:34:28.574Z
+- **Stars:** 17238 · **Generated:** 2026-12-04T06:48:52.586Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,13 +21,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### tests (`.github/workflows/tests.yml`)
 
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47242445672 — dark (conclusion: `cancelled`), 2026-12-04 01:19 UTC
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47280171904 — dark (conclusion: `cancelled`), 2026-12-04 06:17 UTC
 - Dark since: 2026-11-29 23:11 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### lint-c (`.github/workflows/lint-c.yml`)
 
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47240657298 — dark (conclusion: `cancelled`), 2026-12-04 01:07 UTC
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47279372557 — dark (conclusion: `cancelled`), 2026-12-04 06:11 UTC
 - Dark since: 2026-12-02 14:09 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

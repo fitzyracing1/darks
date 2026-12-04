@@ -1,8 +1,8 @@
 <!-- dark-draft: DeusData/codebase-memory-mcp -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: DeusData/codebase-memory-mcp
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-04); nothing to file
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
 - **Stars:** 49567 · **Generated:** 2026-12-04T01:34:28.574Z
 - Nothing in this file has been sent anywhere.

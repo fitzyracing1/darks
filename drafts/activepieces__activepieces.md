@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25860 · **Generated:** 2026-12-04T01:34:28.574Z
+- **Stars:** 25862 · **Generated:** 2026-12-04T06:48:52.586Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ PostHog POST /ai_observability/offline_experiments/54963e1b-a668-4543-b947-20595
 
 ### DAST (ZAP) — Staging (`.github/workflows/dast.yml`)
 
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47025578705 — dark (conclusion: `failure`), 2026-12-03 03:10 UTC
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47256905893 — dark (conclusion: `failure`), 2026-12-04 03:08 UTC
 - Dark since: 2026-12-01 03:11 UTC (first run of the current streak)
 - Job / step: `zap-dast` → `Acquire staging JWT`
 - Likely cause: Sign-in to staging failed (no token returned).
@@ -50,13 +50,13 @@ PostHog POST /ai_observability/offline_experiments/54963e1b-a668-4543-b947-20595
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  98% (37483/38247)
-Updating files:  99% (37865/38247)
-Updating files: 100% (38247/38247)
-Updating files: 100% (38247/38247), done.
+Updating files:  98% (37491/38256)
+Updating files:  99% (37874/38256)
+Updating files: 100% (38256/38256)
+Updating files: 100% (38256/38256), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-1bf88f1ab4828982baf6e23ca099de8da85710a7
+e69d2ede8848037037b436ea1b0bd519b097aa95
 ##[error]Sign-in to staging failed (no token returned).
 ```
 

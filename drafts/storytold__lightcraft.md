@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16690 · **Generated:** 2026-12-04T01:34:28.574Z
+- **Stars:** 16696 · **Generated:** 2026-12-04T06:48:52.586Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("FreeBSD", "Release")
+CI: 2 workflows dark on main ("FreeBSD", "SonarCloud")
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47034783665 — dark (conclusion: `failure`), 2026-12-03 04:22 UTC
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47265174219 — dark (conclusion: `failure`), 2026-12-04 04:15 UTC
 - Dark since: 2026-12-01 04:23 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: error: test failed, to rerun pass '-p lightcraft-ui-egui --lib'
@@ -28,36 +28,36 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-thread 'tests::preview_limit::in_the_loupe::a_display_profile_keeps_the_compare_windows_at_one_to_one' (135090) panicked at crates/ui-egui/src/tests/preview_limit.rs:1484:13:
-pane 0: both are painted
+---- tests::preview_limit::in_the_loupe::a_compare_window_lines_up_with_its_pane stdout ----
+thread 'tests::preview_limit::in_the_loupe::a_compare_window_lines_up_with_its_pane' (135619) panicked at crates/ui-egui/src/tests/preview_limit.rs:1592:108:
+tile pixels
 failures:
     tests::preview_limit::in_the_loupe::a_compare_window_lines_up_with_its_pane
-    tests::preview_limit::in_the_loupe::a_display_profile_keeps_the_compare_windows_at_one_to_one
-test result: FAILED. 3226 passed; 2 failed; 7 ignored; 0 measured; 0 filtered out; finished in 2183.20s
+test result: FAILED. 3288 passed; 1 failed; 7 ignored; 0 measured; 0 filtered out; finished in 2907.15s
 error: test failed, to rerun pass `-p lightcraft-ui-egui --lib`
 ##[error]Process completed with exit code 101.
 ```
 
 </details>
 
-### Release (`.github/workflows/release.yml`)
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47019488474 — dark (conclusion: `failure`), 2026-12-03 02:24 UTC
-- Dark since: 2026-12-03 02:24 UTC (first run of the current streak)
-- Job / step: `release / FreeBSD aarch64` → `Set up the aarch64 cross toolchain`
-- Likely cause: error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard library must match the compiler
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47252514521 — dark (conclusion: `failure`), 2026-12-04 02:33 UTC
+- Dark since: 2026-12-04 02:33 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 1 tests failed (exit 100); analysis was still uploaded
 
 <details><summary>End of the job log</summary>
 
 ```
-pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
-pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
-pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
-pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
-pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
-pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
-error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard library must match the compiler
-##[error]Process completed with exit code 1.
+04:31:21.374 INFO  Successfully sent architecture data
+04:31:21.374 INFO  ------------- Upload SCA dependency files
+04:31:22.882 INFO  Sensor cache published successfully
+04:31:24.199 INFO  Analysis total time: 1:31.423 min
+04:31:24.201 INFO  SonarScanner Engine completed successfully
+04:31:24.666 INFO  EXECUTION SUCCESS
+04:31:24.670 INFO  Total time: 1:35.896s
+##[error]Coverage shard 1 tests failed (exit 100); analysis was still uploaded
 ```
 
 </details>
