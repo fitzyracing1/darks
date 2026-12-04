@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150381 · **Generated:** 2026-12-04T12:44:49.524Z
+- **Stars:** 150387 · **Generated:** 2026-12-04T18:40:59.978Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/47112234447 — dark (conclusion: `failure`), 2026-12-03 13:06 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/47340235049 — dark (conclusion: `failure`), 2026-12-04 13:04 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/anthropic` → `🚀 Run Integration Tests`
-- Likely cause: = 15 failed, 128 passed, 11 skipped, 7 warnings, 16 retried in 88.91s (0:01:28) =
+- Job / step: `🐍 Python 3.11: libs/partners/google-genai` → `🚀 Run Integration Tests`
+- Likely cause: = 1 failed, 213 passed, 20 skipped, 2 xfailed, 1 xpassed, 38 warnings, 2 retried in 584.65s (0:09:44) =
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/integration_tests/test_chat_models.py::test_files_api_pdf[anthropic] - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
-FAILED tests/integration_tests/test_chat_models.py::test_async_shared_client - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
-FAILED tests/integration_tests/test_standard.py::TestAnthropicStandard::test_unicode_tool_call_integration - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
-FAILED tests/integration_tests/test_chat_models.py::test_fine_grained_tool_streaming - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
-FAILED tests/integration_tests/test_standard.py::test_native_structured_output[pydantic] - langchain_anthropic.chat_models.AnthropicConnectionError: Connection error.
-= 15 failed, 128 passed, 11 skipped, 7 warnings, 16 retried in 88.91s (0:01:28) =
-make: *** [Makefile:24: integration_tests] Error 1
+	 +  where {'safety_ratings': [], 'model_provider': 'google_genai', 'finish_reason': 'STOP', 'model_name': 'gemini-3.1-pro-preview', ...} = AIMessageChunk(content=[{'type': 'text', 'text': '{"winner":"Spain","final_matc…
+=========================== end of test retry report ===========================
+=========================== short test summary info ============================
+FAILED tests/integration_tests/test_chat_models.py::test_structured_output_with_google_search[google_ai-True] - assert 'grounding_metadata' in {'safety_ratings': [], 'model_provider': 'google_genai', 'finish_reason': 'S…
+ +  where {'safety_ratings': [], 'model_provider': 'google_genai', 'finish_reason': 'STOP', 'model_name': 'gemini-3.1-pro-preview', ...} = AIMessageChunk(content=[{'type': 'text', 'text': '{"winner":"Spain","final_match…
+= 1 failed, 213 passed, 20 skipped, 2 xfailed, 1 xpassed, 38 warnings, 2 retried in 584.65s (0:09:44) =
+make: *** [Makefile:18: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```
 

@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16872 · **Generated:** 2026-12-04T12:44:49.524Z
+- **Stars:** 16876 · **Generated:** 2026-12-04T18:40:59.978Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map", "🚀 Publish Trigger.dev Docker")
+CI: 2 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map")
 <!-- END TITLE -->
 
 ## Body
@@ -58,28 +58,6 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
    Start at  03:23:20
    Duration  134.04s (transform 107ms, setup 0ms, import 244ms, tests 133.71s, environment 0ms)
 ##[error]AssertionError: expected 27.465454545454545 to be less than or equal to 27.374545455545455
-```
-
-</details>
-
-### 🚀 Publish Trigger.dev Docker (`.github/workflows/publish.yml`)
-
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47304840290 — dark (conclusion: `failure`), 2026-12-04 09:15 UTC
-- Dark since: 2026-12-03 20:36 UTC (first run of the current streak)
-- Job / step: `units / e2e-webapp / 🧪 E2E Tests: Webapp` → `🧪 Run Webapp E2E Tests`
-- Likely cause: Tests  5 failed | 262 passed | 1 expected fail | 1 skipped (269)
-
-<details><summary>End of the job log</summary>
-
-```
-     70|   return token;
- ❯ test/patDerivedChildTokens.e2e.test.ts:150:19
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
- Test Files  1 failed | 28 passed (29)
-      Tests  5 failed | 262 passed | 1 expected fail | 1 skipped (269)
-   Start at  09:17:56
-   Duration  96.85s (transform 1.93s, setup 0ms, import 14.21s, tests 690.26s, environment 2ms)
-##[error]Process completed with exit code 1.
 ```
 
 </details>

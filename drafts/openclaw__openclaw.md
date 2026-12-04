@@ -4,31 +4,22 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openclaw/openclaw/issues/new
-- **Stars:** 395639 · **Generated:** 2026-12-04T12:44:49.524Z
+- **Stars:** 395637 · **Generated:** 2026-12-04T18:40:59.978Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Docs")
+CI: "Docs" workflow not completing (runs skipped) on main since 2026-12-02
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Docs** workflow (`.github/workflows/docs.yml`) on `main` has been not completing (runs skipped) since 2026-12-02. Here is what I saw, in case it's useful:
 
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/47169408853 — dark (conclusion: `cancelled`), 2026-12-03 18:03 UTC
-- Dark since: 2026-11-29 11:19 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Docs (`.github/workflows/docs.yml`)
-
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/47169627713 — dark (conclusion: `skipped`), 2026-12-03 18:04 UTC
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/46301455497 — dark (conclusion: `skipped`), 2026-11-29 19:32 UTC
 - Dark since: 2026-12-02 17:28 UTC (first run of the current streak)
 - Likely cause: run skipped
 

@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25869 · **Generated:** 2026-12-04T12:44:49.524Z
+- **Stars:** 25874 · **Generated:** 2026-12-04T18:40:59.978Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Chat Evals", "DAST (ZAP) — Staging", "Warm CI cache")
+CI: 2 workflows dark on main ("Chat Evals", "DAST (ZAP) — Staging")
 <!-- END TITLE -->
 
 ## Body
@@ -58,28 +58,6 @@ Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
 e69d2ede8848037037b436ea1b0bd519b097aa95
 ##[error]Sign-in to staging failed (no token returned).
-```
-
-</details>
-
-### Warm CI cache (`.github/workflows/warm-ci-cache.yml`)
-
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47200885242 — dark (conclusion: `failure`), 2026-12-03 20:54 UTC
-- Dark since: 2026-12-03 20:54 UTC (first run of the current streak)
-- Job / step: `warm` → `Post Run ./.github/actions/setup`
-- Likely cause: fetch failed
-
-<details><summary>End of the job log</summary>
-
-```
-The following environment variables are exported:
-  TURBOGHA_PORT=41230
-  TURBO_API=http://localhost:41230
-  TURBO_TOKEN=[redacted]
-  TURBO_TEAM=turbogha
-##[end-action id=__self.__rharkor_caching-for-turbo;outcome=success;conclusion=success;duration_ms=816]
-##[start-action display=Turbo Cache;id=__b7a95452-c4ad-4d38-8cdc-e6df7e26a9d8.__rharkor_caching-for-turbo]
-##[error]fetch failed
 ```
 
 </details>

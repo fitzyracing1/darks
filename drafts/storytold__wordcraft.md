@@ -4,9 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/wordcraft/issues/new
-- **Stars:** 18959 · **Generated:** 2026-12-04T12:44:49.524Z
+- **Stars:** 18969 · **Generated:** 2026-12-04T18:40:59.978Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- Printing (`.github/workflows/printing.yml`): [issue #7100](https://github.com/storytold/wordcraft/issues/7100) "WordCraft – Duplex Printing Fails on Windows 11 with Print Helper Error", [issue #7072](https://github.com/storytold/wordcraft/issues/7072) "Grayscale printing option is ignored; document prints in color on Linux (Ubuntu 26.10)"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 

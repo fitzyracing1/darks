@@ -4,49 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Fei-Craft/DS-Bot/issues/new
-- **Stars:** 9796 · **Generated:** 2026-12-04T12:44:49.524Z
+- **Stars:** 9810 · **Generated:** 2026-12-04T18:40:59.978Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- Package & Native (`.github/workflows/package.yml`): [issue #3130](https://github.com/Fei-Craft/DS-Bot/issues/3130) "Package 必检红：check-packed material.css 选择器 dsb-classic-bar 在首屏不再匹配（dev 回归，非单个 PR）"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Test", "Nightly Release")
+CI: "Nightly Release" workflow failing on main since 2026-12-03
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Test (`.github/workflows/test.yml`)
-
-- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/47181526704 — dark (conclusion: `failure`), 2026-12-03 19:07 UTC
-- Dark since: 2026-12-03 19:07 UTC (first run of the current streak)
-- Job / step: `windows-latest · Node 24 (shard 3/4)` → `Run unit tests (Windows shard 3/4)`
-- Likely cause: expected: 2,
-
-<details><summary>End of the job log</summary>
-
-```
-    generatedMessage: true,
-    code: 'ERR_ASSERTION',
-    actual: 0,
-    expected: 2,
-    operator: 'strictEqual',
-    diff: 'simple'
-  }
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Nightly Release (`.github/workflows/nightly-release.yml`)
+Hi! The **Nightly Release** workflow (`.github/workflows/nightly-release.yml`) on `main` has been failing since 2026-12-03. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/47191662116 — dark (conclusion: `failure`), 2026-12-03 20:02 UTC
 - Dark since: 2026-12-03 20:02 UTC (first run of the current streak)

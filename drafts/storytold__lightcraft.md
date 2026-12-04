@@ -4,19 +4,22 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16704 · **Generated:** 2026-12-04T12:44:49.524Z
+- **Stars:** 16713 · **Generated:** 2026-12-04T18:40:59.978Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "FreeBSD" workflow failing on main since 2026-12-01
+CI: 2 workflows dark on main ("FreeBSD", "SonarCloud")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **FreeBSD** workflow (`.github/workflows/freebsd.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### FreeBSD (`.github/workflows/freebsd.yml`)
 
 - Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47265174219 — dark (conclusion: `failure`), 2026-12-04 04:15 UTC
 - Dark since: 2026-12-01 04:23 UTC (first run of the current streak)
@@ -37,6 +40,12 @@ error: test failed, to rerun pass `-p lightcraft-ui-egui --lib`
 ```
 
 </details>
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47387842274 — dark (conclusion: `cancelled`), 2026-12-04 17:31 UTC
+- Dark since: 2026-12-04 17:06 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining lightcraft!
 

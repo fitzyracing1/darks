@@ -4,24 +4,40 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 37991 · **Generated:** 2026-12-04T12:44:49.524Z
+- **Stars:** 38139 · **Generated:** 2026-12-04T18:40:59.978Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow getting cancelled on main since 2026-12-03
+CI: "iOS compile" workflow getting cancelled on main since 2026-12-04
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-03. Here is what I saw, in case it's useful:
+Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-12-04. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47327903796 — dark (conclusion: `cancelled`), 2026-12-04 11:44 UTC
-- Dark since: 2026-12-03 18:07 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47393841105 — dark (conclusion: `cancelled`), 2026-12-04 18:04 UTC
+- Dark since: 2026-12-04 12:08 UTC (first run of the current streak)
+- Job / step: `engine` → `Run the engine inside the app`
+- Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+  vector_graphics_compiler 1.3.4 (1.3.8 available)
+  webrtc_interface 1.5.1 (1.6.0 available)
+  windows_file_picker 2.0.1 (2.0.2 available)
+  xml 7.0.1 (7.2.0 available)
+Got dependencies!
+54 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining dsh-Go!
 

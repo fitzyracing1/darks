@@ -1,8 +1,8 @@
 <!-- dark-draft: anefzaoui/misterdownloadmanager -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: anefzaoui/misterdownloadmanager
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-04); nothing to file
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
 - **Stars:** 21162 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
