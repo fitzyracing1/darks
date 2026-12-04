@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8062 · **Generated:** 2026-12-03T18:47:38.098Z
+- **Stars:** 8062 · **Generated:** 2026-12-04T01:34:28.574Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -66,7 +66,7 @@ Waiting 11 seconds before trying again
 
 - Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47155959441 — dark (conclusion: `failure`), 2026-12-03 16:53 UTC
 - Dark since: 2026-11-20 14:34 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
+- Likely cause: cause not readable (GET /repos/webiny/webiny-js/actions/runs/47155959441/jobs?filter=latest&per_page)
 
 If this is already known or expected, feel free to close. Thanks for maintaining webiny-js!
 

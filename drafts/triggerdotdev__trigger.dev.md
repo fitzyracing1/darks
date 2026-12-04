@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16870 · **Generated:** 2026-12-03T18:47:38.098Z
+- **Stars:** 16869 · **Generated:** 2026-12-04T01:34:28.574Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map")
+CI: 3 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map", "🚀 Publish Trigger.dev Docker")
 <!-- END TITLE -->
 
 ## Body
@@ -58,6 +58,28 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
     352|
     353|       // Per route, for the preserving half. The deleting half is exem…
 ##[error]AssertionError: expected 27.291970802919707 to be less than or equal to 27.2007299280073
+```
+
+</details>
+
+### 🚀 Publish Trigger.dev Docker (`.github/workflows/publish.yml`)
+
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47211780839 — dark (conclusion: `failure`), 2026-12-03 21:55 UTC
+- Dark since: 2026-12-03 20:36 UTC (first run of the current streak)
+- Job / step: `scan-webapp / Scan` → `Run Trivy image scan`
+- Likely cause: 2026-12-03T22:10:14Z	FATAL	Fatal error	run error: image scan error: scan error: scan failed: failed analysis: analyze error: pipeline error: context deadline exceeded
+
+<details><summary>End of the job log</summary>
+
+```
+2026-12-03T22:02:57Z	WARN	[secret] The size of the scanned file is too large. It is recommended to use `--skip-files` for this file to avoid high memory consumption.	file_path="triggerdotdev/internal-packages/database/g…
+2026-12-03T22:07:36Z	WARN	[secret] The size of the scanned file is too large. It is recommended to use `--skip-files` for this file to avoid high memory consumption.	file_path="triggerdotdev/apps/webapp/build/server/ass…
+📣 Notices:
+  - Version 0.77.0 of Trivy is now available, current version is 0.70.0
+To suppress version checks, run Trivy scans with the --skip-version-check flag
+2026-12-03T22:10:14Z	WARN	Provide a higher timeout value, see https://trivy.dev/docs/v0.70/guide/references/troubleshooting#timeout
+2026-12-03T22:10:14Z	FATAL	Fatal error	run error: image scan error: scan error: scan failed: failed analysis: analyze error: pipeline error: context deadline exceeded
+##[error]Process completed with exit code 1.
 ```
 
 </details>

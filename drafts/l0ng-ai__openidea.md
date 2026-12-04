@@ -4,9 +4,10 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 12329 · **Generated:** 2026-12-03T18:47:38.098Z
+- **Stars:** 12390 · **Generated:** 2026-12-04T01:34:28.574Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
@@ -21,15 +22,31 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47172935458 — dark (conclusion: `cancelled`), 2026-12-03 18:21 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47241236735 — dark (conclusion: `cancelled`), 2026-12-04 01:13 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47172935267 — dark (conclusion: `cancelled`), 2026-12-03 18:21 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47242218417 — dark (conclusion: `cancelled`), 2026-12-04 01:17 UTC
 - Dark since: 2026-12-03 06:19 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Build`
+- Likely cause: Canceling since a higher priority waiting request for language-smoke-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+   Compiling ide-terminal v0.1.57 (/home/runner/work/openidea/openidea/crates/ide-terminal)
+   Compiling ide-build v0.1.57 (/home/runner/work/openidea/openidea/crates/ide-build)
+   Compiling ide-plugin v0.1.57 (/home/runner/work/openidea/openidea/crates/ide-plugin)
+   Compiling ide-spell v0.1.57 (/home/runner/work/openidea/openidea/crates/ide-spell)
+   Compiling ide-docker v0.1.57 (/home/runner/work/openidea/openidea/crates/ide-docker)
+   Compiling ide-web v0.1.57 (/home/runner/work/openidea/openidea/crates/ide-web)
+   Compiling ide-host v0.1.57 (/home/runner/work/openidea/openidea/crates/ide-host)
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/pdfcraft/issues/new
-- **Stars:** 22466 · **Generated:** 2026-12-03T18:47:38.098Z
+- **Stars:** 22484 · **Generated:** 2026-12-04T01:34:28.574Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -64,20 +64,20 @@ error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard libr
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/47129118767 — dark (conclusion: `failure`), 2026-12-03 14:39 UTC
+- Latest run on `main`: https://github.com/storytold/pdfcraft/actions/runs/47231305960 — dark (conclusion: `failure`), 2026-12-03 23:52 UTC
 - Dark since: 2026-12-03 14:39 UTC (first run of the current streak)
 - Job / step: `gate-windows / gate (windows-latest)` → `Gate`
-- Likely cause: error: test run failed
+- Likely cause: Process completed with exit code 100.
 
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   6.519s] (5716/5718) pdfcraft-ui-egui::perf panels_build_only_the_rows_in_view
-        PASS [   1.624s] (5717/5718) pdfcraft-ui-egui::perf wheel_frames_build_only_the_pages_in_view
-        PASS [  26.697s] (5718/5718) pdfcraft-ui-egui::play play_sessions_fetch_paragraph_bugs
+        PASS [   5.338s] (5716/5718) pdfcraft-ui-egui::perf panels_build_only_the_rows_in_view
+        PASS [   1.294s] (5717/5718) pdfcraft-ui-egui::perf wheel_frames_build_only_the_pages_in_view
+        PASS [  35.995s] (5718/5718) pdfcraft-ui-egui::play play_sessions_fetch_paragraph_bugs
 ────────────
-     Summary [ 619.466s] 5718 tests run: 5717 passed (1 leaky), 1 failed, 29 skipped
-        FAIL [   0.378s] ( 108/5718) pdfcraft-automation batch::tests::batch_log_reports_success_error_and_escaped_paths
+     Summary [ 582.056s] 5718 tests run: 5717 passed (1 leaky), 1 failed, 29 skipped
+        FAIL [   0.174s] ( 106/5718) pdfcraft-automation batch::tests::batch_log_reports_success_error_and_escaped_paths
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```

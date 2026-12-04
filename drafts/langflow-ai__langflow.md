@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157086 · **Generated:** 2026-12-03T18:47:38.098Z
+- **Stars:** 157090 · **Generated:** 2026-12-04T01:34:28.574Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Creating Pages deployment with payload:
 
 ### GP Download Translations (`.github/workflows/gp-download.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46990709698 — dark (conclusion: `failure`), 2026-12-02 23:01 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47223399308 — dark (conclusion: `failure`), 2026-12-03 23:01 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
 - Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
 - Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
@@ -51,11 +51,11 @@ Creating Pages deployment with payload:
 
 ```
 Downloading 'pt' translations...
-  Error downloading 'pt': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/pt
+  Error downloading 'pt': HTTPSConnectionPool(host='g11n-pipeline-api.straker.global', port=443): Max retries exceeded with url: /translate/rest/langflow-test/v2/bundles/langflow-ui/pt (Caused by ConnectTimeoutError(<HT…
 Downloading 'zh-Hans' translations...
-  Error downloading 'zh-Hans': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans
+  Error downloading 'zh-Hans': HTTPSConnectionPool(host='g11n-pipeline-api.straker.global', port=443): Max retries exceeded with url: /translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans (Caused by ConnectTimeou…
 Downloading 'tr' translations...
-  Error downloading 'tr': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
+  Error downloading 'tr': HTTPSConnectionPool(host='g11n-pipeline-api.straker.global', port=443): Max retries exceeded with url: /translate/rest/langflow-test/v2/bundles/langflow-ui/tr (Caused by ConnectTimeoutError(<HT…
 FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 ##[error]Process completed with exit code 1.
 ```
@@ -88,14 +88,14 @@ The following `requires-python` declarations do not permit this version:
 
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46365407844 — dark (conclusion: `failure`), 2026-11-30 06:18 UTC
 - Dark since: 2026-11-30 06:18 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
+- Likely cause: cause not readable (GET /repos/langflow-ai/langflow/actions/runs/46365407844/jobs?filter=latest&per_)
 
 ### Store pytest durations (`.github/workflows/store_pytest_durations.yml`)
 
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46369111544 — dark (conclusion: `failure`), 2026-11-30 06:49 UTC
 - Dark since: 2026-11-30 06:49 UTC (first run of the current streak)
 - Job / step: `measure (main) / Unit Tests - Python 3.14 - Group 8` → `Run unit tests`
-- Likely cause: Event loop is closed
+- Likely cause: test_redis_service_owner_local_cancel_flushes_sentinel_to_consumer_before_first_event
 
 <details><summary>End of the job log</summary>
 
@@ -117,7 +117,7 @@ src/backend/tests/unit/test_redis_job_queue_service.py::test_redis_service_owner
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47018947325 — dark (conclusion: `failure`), 2026-12-03 02:20 UTC
 - Dark since: 2026-12-02 02:19 UTC (first run of the current streak)
 - Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
-- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
+- Likely cause: playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
 
 <details><summary>End of the job log</summary>
 

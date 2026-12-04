@@ -4,26 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/lightcraft/issues/new
-- **Stars:** 16686 · **Generated:** 2026-12-03T18:47:38.098Z
+- **Stars:** 16690 · **Generated:** 2026-12-04T01:34:28.574Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("SonarCloud", "FreeBSD", "Release", +1 more)
+CI: 2 workflows dark on main ("FreeBSD", "Release")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### SonarCloud (`.github/workflows/sonarcloud.yml`)
-
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47128310140 — dark (conclusion: `cancelled`), 2026-12-03 14:34 UTC
-- Dark since: 2026-11-18 23:57 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
@@ -68,13 +61,6 @@ error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard libr
 ```
 
 </details>
-
-### CI (Windows) (`.github/workflows/ci-windows.yml`)
-
-- Latest run on `main`: https://github.com/storytold/lightcraft/actions/runs/47129279977 — dark (conclusion: `failure`), 2026-12-03 14:40 UTC
-- Dark since: 2026-12-03 14:40 UTC (first run of the current streak)
-- Job / step: `gate-windows / gate (windows-latest)` → `Gate`
-- Likely cause: step "Gate" in job "gate-windows / gate (windows-latest)" exited nonzero
 
 If this is already known or expected, feel free to close. Thanks for maintaining lightcraft!
 

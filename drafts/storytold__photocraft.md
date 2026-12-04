@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 82830 · **Generated:** 2026-12-03T18:47:38.098Z
+- **Stars:** 82865 · **Generated:** 2026-12-04T01:34:28.574Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "Release", +1 more)
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -46,7 +46,7 @@ error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard libr
 - Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47029060786 — dark (conclusion: `cancelled`), 2026-12-03 03:37 UTC
 - Dark since: 2026-11-18 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
-- Likely cause: The job has exceeded the maximum execution time of 2h0m0s
+- Likely cause: The operation was canceled.
 
 <details><summary>End of the job log</summary>
 
@@ -81,28 +81,6 @@ pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https:
 pkg: SRV lookup failed for '_https._tcp.pkg.freebsd.org', falling back to https://pkg.freebsd.org
 error: lang/rust is 1.98.1_1 for amd64 but 1.98.1 for aarch64; the standard library must match the compiler
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47135847526 — dark (conclusion: `cancelled`), 2026-12-03 15:13 UTC
-- Dark since: 2026-12-03 14:37 UTC (first run of the current streak)
-- Job / step: `gate / build (artcraft-k8s-main)`
-- Likely cause: The job has exceeded the maximum execution time of 1h40m0s
-
-<details><summary>End of the job log</summary>
-
-```
-Beginning upload of artifact content to blob storage
-Uploaded bytes 180
-Finished uploading artifact content to blob storage!
-SHA256 digest of uploaded artifact is 1b2fde5d3aa4a83c52a4502c60385db5a281d1bc6b4be4e11876e2215d7d0696
-Finalizing artifact upload
-Artifact gate-build-artcraft-k8s-main successfully finalized. Artifact ID 15750827750
-Artifact gate-build-artcraft-k8s-main has been successfully uploaded! Final size is 180 bytes. Artifact ID is 15750827750
-Artifact download URL: https://github.com/storytold/photocraft/actions/runs/47135847526/artifacts/15750827750
 ```
 
 </details>
