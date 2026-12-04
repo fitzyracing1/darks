@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 13577 · **Generated:** 2026-12-04T06:48:52.586Z
+- **Stars:** 13646 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,7 +19,7 @@ CI: "CI" workflow getting cancelled on main since 2026-12-03
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-03. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/47218265983 — dark (conclusion: `cancelled`), 2026-12-03 22:31 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/47319203532 — dark (conclusion: `cancelled`), 2026-12-04 10:47 UTC
 - Dark since: 2026-12-03 16:47 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

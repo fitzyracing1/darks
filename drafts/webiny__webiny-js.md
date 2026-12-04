@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8062 · **Generated:** 2026-12-04T06:48:52.586Z
+- **Stars:** 8061 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -64,7 +64,7 @@ GraphQL: Your token has not been granted the required scopes to execute this que
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47155959441 — dark (conclusion: `failure`), 2026-12-03 16:53 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47331306415 — dark (conclusion: `failure`), 2026-12-04 12:07 UTC
 - Dark since: 2026-11-20 14:34 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 

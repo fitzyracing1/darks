@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 82897 · **Generated:** 2026-12-04T06:48:52.586Z
+- **Stars:** 82932 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "SonarCloud")
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -63,27 +64,34 @@ Caused by:
 
 </details>
 
-### SonarCloud (`.github/workflows/sonarcloud.yml`)
+### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47273319510 — dark (conclusion: `failure`), 2026-12-04 05:21 UTC
-- Dark since: 2026-12-04 05:21 UTC (first run of the current streak)
-- Job / step: `sonarcloud / Tests 2/4` → `Install Linux build dependencies`
-- Likely cause: install-apt-packages: downloading the packages failed 3 times
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47296943039 — dark (conclusion: `failure`), 2026-12-04 08:22 UTC
+- Dark since: 2026-12-04 08:22 UTC (first run of the current streak)
+- Job / step: `windows / test 3/6 (windows-latest)` → `Gate`
+- Likely cause: skip  panic_hunt
 
 <details><summary>End of the job log</summary>
 
 ```
-  libsmartcols1 libuuid1 login mesa-libgallium mount util-linux
-  util-linux-extra uuid-runtime
-26 upgraded, 161 newly installed, 0 to remove and 36 not upgraded.
-Need to get 23.2 MB/103 MB of archives.
-After this operation, 406 MB of additional disk space will be used.
-Get:1 file:/etc/apt/craft-apt-mirrors.txt Mirrorlist [241 B]
-Get:2 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 mesa-vulkan-drivers amd64 26.2.4-1ubuntu1~26.04.1 [23.1 MB]
-##[error]install-apt-packages: downloading the packages failed 3 times
+    stack backtrace:
+    note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+error: test run failed
+CI summary:
+  FAIL  test: cargo nextest run --profile ci --binaries-metadata D:\a\photocraft\photocraft\target\nextest-archive\target\nextest\binaries-metadata.json --cargo-metadata D:\a\photocraft\photocraft\target\nextest-archive…
+error: ci failed at `test`
+  skip  panic_hunt
+##[error]Process completed with exit code 1.
 ```
 
 </details>
+
+### Documentation (`.github/workflows/docs.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47329038171 — dark (conclusion: `cancelled`), 2026-12-04 11:52 UTC
+- Dark since: 2026-12-04 11:26 UTC (first run of the current streak)
+- Job / step: `mdBook build / gate (artcraft-k8s-main)`
+- Likely cause: Canceling since a higher priority waiting request for docs-refs/heads/main exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining photocraft!
 

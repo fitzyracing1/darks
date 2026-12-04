@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16871 · **Generated:** 2026-12-04T06:48:52.586Z
+- **Stars:** 16872 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -64,21 +64,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 🚀 Publish Trigger.dev Docker (`.github/workflows/publish.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47211780839 — dark (conclusion: `failure`), 2026-12-03 21:55 UTC
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47304840290 — dark (conclusion: `failure`), 2026-12-04 09:15 UTC
 - Dark since: 2026-12-03 20:36 UTC (first run of the current streak)
-- Job / step: `scan-webapp / Scan` → `Run Trivy image scan`
-- Likely cause: 2026-12-03T22:10:14Z	FATAL	Fatal error	run error: image scan error: scan error: scan failed: failed analysis: analyze error: pipeline error: context deadline exceeded
+- Job / step: `units / e2e-webapp / 🧪 E2E Tests: Webapp` → `🧪 Run Webapp E2E Tests`
+- Likely cause: Tests  5 failed | 262 passed | 1 expected fail | 1 skipped (269)
 
 <details><summary>End of the job log</summary>
 
 ```
-2026-12-03T22:02:57Z	WARN	[secret] The size of the scanned file is too large. It is recommended to use `--skip-files` for this file to avoid high memory consumption.	file_path="triggerdotdev/internal-packages/database/g…
-2026-12-03T22:07:36Z	WARN	[secret] The size of the scanned file is too large. It is recommended to use `--skip-files` for this file to avoid high memory consumption.	file_path="triggerdotdev/apps/webapp/build/server/ass…
-📣 Notices:
-  - Version 0.77.0 of Trivy is now available, current version is 0.70.0
-To suppress version checks, run Trivy scans with the --skip-version-check flag
-2026-12-03T22:10:14Z	WARN	Provide a higher timeout value, see https://trivy.dev/docs/v0.70/guide/references/troubleshooting#timeout
-2026-12-03T22:10:14Z	FATAL	Fatal error	run error: image scan error: scan error: scan failed: failed analysis: analyze error: pipeline error: context deadline exceeded
+     70|   return token;
+ ❯ test/patDerivedChildTokens.e2e.test.ts:150:19
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+ Test Files  1 failed | 28 passed (29)
+      Tests  5 failed | 262 passed | 1 expected fail | 1 skipped (269)
+   Start at  09:17:56
+   Duration  96.85s (transform 1.93s, setup 0ms, import 14.21s, tests 690.26s, environment 2ms)
 ##[error]Process completed with exit code 1.
 ```
 

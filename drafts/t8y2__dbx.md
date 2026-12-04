@@ -4,9 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/t8y2/dbx/issues/new
-- **Stars:** 32384 · **Generated:** 2026-12-04T06:48:52.586Z
+- **Stars:** 32421 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -19,10 +19,9 @@ CI: "CI" workflow getting cancelled on main since 2026-12-02
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-02. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/47281336507 — dark (conclusion: `cancelled`), 2026-12-04 06:26 UTC
+- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/47334106898 — dark (conclusion: `cancelled`), 2026-12-04 12:25 UTC
 - Dark since: 2026-12-02 03:57 UTC (first run of the current streak)
-- Job / step: `changes`
-- Likely cause: Canceling since a higher priority waiting request for CI-refs/heads/main exists
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining dbx!
 

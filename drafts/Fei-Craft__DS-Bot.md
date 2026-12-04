@@ -4,41 +4,25 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Fei-Craft/DS-Bot/issues/new
-- **Stars:** 9773 · **Generated:** 2026-12-04T06:48:52.586Z
+- **Stars:** 9796 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- Package & Native (`.github/workflows/package.yml`): [issue #3130](https://github.com/Fei-Craft/DS-Bot/issues/3130) "Package 必检红：check-packed material.css 选择器 dsb-classic-bar 在首屏不再匹配（dev 回归，非单个 PR）"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Package & Native", "Test", "Nightly Release")
+CI: 2 workflows dark on main ("Test", "Nightly Release")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Package & Native (`.github/workflows/package.yml`)
-
-- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/47181111877 — dark (conclusion: `failure`), 2026-12-03 19:05 UTC
-- Dark since: 2026-12-03 19:05 UTC (first run of the current streak)
-- Job / step: `Desktop app package (macOS x64)` → `Install from the zip and check`
-- Likely cause: check-packed: FAILED: src/material.css no longer matches the page: body:not([data-bt-material="off"]):not([data-bt-bg]) .dsb-main[data-classic] .dsb-classic-bar:not([data-blank]); mock model log: <missing>
-
-<details><summary>End of the job log</summary>
-
-```
-DS Bot: start window: handoffShow at ready + 1069 ms
-DS Bot: start window: cross-fade at ready + 1072 ms
-DS Bot: start window: handoffDone at handoffShow + 428 ms
-DS Bot: start window: team window shown (focused) at ready + 1870 ms
-check-packed: FAILED: src/material.css no longer matches the page: body:not([data-bt-material="off"]):not([data-bt-bg]) .dsb-main[data-classic] .dsb-classic-bar:not([data-blank]); mock model log: <missing>
-Debugger ending on ws://127.0.0.1:49241/6fece333-33af-4bd8-b2a6-811b2a67ccb7
-For help, see: https://nodejs.org/learn/getting-started/debugging
-##[error]Process completed with exit code 1.
-```
-
-</details>
 
 ### Test (`.github/workflows/test.yml`)
 

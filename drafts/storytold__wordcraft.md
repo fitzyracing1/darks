@@ -4,36 +4,37 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/wordcraft/issues/new
-- **Stars:** 18948 · **Generated:** 2026-12-04T06:48:52.586Z
+- **Stars:** 18959 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Release" workflow failing on main since 2026-12-03
+CI: "Release" workflow getting cancelled on main since 2026-12-03
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Release** workflow (`.github/workflows/release.yml`) on `main` has been failing since 2026-12-03. Here is what I saw, in case it's useful:
+Hi! The **Release** workflow (`.github/workflows/release.yml`) on `main` has been getting cancelled since 2026-12-03. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/storytold/wordcraft/actions/runs/47026383978 — dark (conclusion: `failure`), 2026-12-03 03:16 UTC
+- Latest run on `main`: https://github.com/storytold/wordcraft/actions/runs/47257493603 — dark (conclusion: `cancelled`), 2026-12-04 03:13 UTC
 - Dark since: 2026-12-03 03:16 UTC (first run of the current streak)
-- Job / step: `release / Linux riscv64` → `Build and package (deb, rpm, tar.gz)`
-- Likely cause: /home/runner/work/wordcraft/wordcraft/target/linux-package/root/usr/bin/wordcraft-cli: 1: Syntax error: word unexpected (expecting ")")
+- Job / step: `release / FreeBSD aarch64` → `Build and package`
+- Likely cause: The job has exceeded the maximum execution time of 5h0m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-✔ Validation was successful.
-wrote /home/runner/work/wordcraft/wordcraft/dist/release/wordcraft-0.18.1-linux-riscv64.tar.gz
-using deb packager...
-created package: /home/runner/work/wordcraft/wordcraft/dist/release/wordcraft-0.18.1-linux-riscv64.deb
-using rpm packager...
-created package: /home/runner/work/wordcraft/wordcraft/dist/release/wordcraft-0.18.1-linux-riscv64.rpm
-/home/runner/work/wordcraft/wordcraft/target/linux-package/root/usr/bin/wordcraft-cli: 1: Syntax error: word unexpected (expecting ")")
-##[error]Process completed with exit code 2.
+warning: wordcraft-ui-egui@0.20.0: craft-fonts: /home/runner/work/wordcraft/wordcraft/craft-i18n/locales/zh-hant/wordcraft.tsv has 885 characters no embedded face covers (繁體中文全部（無 …); system fonts will draw them.
+   Compiling egui_extras v0.37.0 (https://github.com/storytold/egui.git?rev=399fc6e0ea65059e37de680f11ebbd177bf7d4ff#399fc6e0)
+   Compiling craft-mcp-server v0.1.0 (https://github.com/storytold/craft-libs?rev=5299d8d97dc04648dff735d1bd6f60bd18f10b35#5299d8d9)
+   Compiling wordcraft-mcp v0.20.0 (/home/runner/work/wordcraft/wordcraft/crates/mcp)
+   Compiling wordcraft-validate v0.20.0 (/home/runner/work/wordcraft/wordcraft/crates/validate)
+   Compiling craft-nightly v0.1.0 (https://github.com/storytold/craft-libs?rev=5299d8d97dc04648dff735d1bd6f60bd18f10b35#5299d8d9)
+   Compiling wordcraft-cli v0.20.0 (/home/runner/work/wordcraft/wordcraft/apps/wordcraft-cli)
+##[error]The operation was canceled.
 ```
 
 </details>

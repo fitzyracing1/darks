@@ -4,49 +4,45 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
-- **Stars:** 21093 · **Generated:** 2026-12-04T06:48:52.586Z
+- **Stars:** 21162 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
+
+## Skipped: upstream already tracking
+
+- Android (`.github/workflows/android.yml`): [issue #2492](https://github.com/anefzaoui/misterdownloadmanager/issues/2492) "Android: TalkBack can't read the app's screens (AccessKit tree never reaches Android)", [issue #2458](https://github.com/anefzaoui/misterdownloadmanager/issues/2458) "Android browser: broken icons (the reload button and others)", [issue #2478](https://github.com/anefzaoui/misterdownloadmanager/issues/2478) "Android browser: ignores Look = Dark (toolbar and bars stay light)", [issue #2516](https://github.com/anefzaoui/misterdownloadmanager/issues/2516) "i18n: texts in crates/app/src/android/*.rs are never extracted", [issue #2466](https://github.com/anefzaoui/misterdownloadmanager/issues/2466) "Android: design refinement (palette, colour use, components, type, icons, motion, accessibility)"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Website")
+CI: "CI" workflow failing on main since 2026-12-03
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-03. Here is what I saw, in case it's useful:
 
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/47249899763 — dark (conclusion: `failure`), 2026-12-04 02:13 UTC
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/47267973235 — dark (conclusion: `failure`), 2026-12-04 04:37 UTC
 - Dark since: 2026-12-03 16:27 UTC (first run of the current streak)
-- Job / step: `macos-latest` → `Tests`
+- Job / step: `ubuntu-latest` → `Tests`
 - Likely cause: error: test failed, to rerun pass '-p mdm-engine --test e2e'
 
 <details><summary>End of the job log</summary>
 
 ```
-  left: 2
+  left: 1
  right: 0
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 failures:
     a_busy_disk_at_the_start_does_not_stop_the_transfer
-test result: FAILED. 111 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 36.62s
+test result: FAILED. 111 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 50.06s
 error: test failed, to rerun pass `-p mdm-engine --test e2e`
 ##[error]Process completed with exit code 101.
 ```
 
 </details>
-
-### Website (`.github/workflows/pages.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/47266257798 — dark (conclusion: `cancelled`), 2026-12-04 04:23 UTC
-- Dark since: 2026-12-04 04:23 UTC (first run of the current streak)
-- Job / step: `build`
-- Likely cause: Canceling since a higher priority waiting request for pages exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining misterdownloadmanager!
 

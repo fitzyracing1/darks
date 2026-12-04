@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/clash-verge-rev/clash-verge-rev/issues/new
-- **Stars:** 162367 · **Generated:** 2026-12-04T06:48:52.586Z
+- **Stars:** 162431 · **Generated:** 2026-12-04T12:44:49.524Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "Auto Build" workflow failing on dev since 2026-12-03
 <!-- BEGIN BODY -->
 Hi! The **Auto Build** workflow (`.github/workflows/autobuild.yml`) on `dev` has been failing since 2026-12-03. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/clash-verge-rev/clash-verge-rev/actions/runs/47212994281 — dark (conclusion: `failure`), 2026-12-03 22:01 UTC
+- Latest run on `dev`: https://github.com/clash-verge-rev/clash-verge-rev/actions/runs/47311993429 — dark (conclusion: `failure`), 2026-12-04 10:01 UTC
 - Dark since: 2026-12-03 10:01 UTC (first run of the current streak)
-- Job / step: `Autobuild ARM Linux (ubuntu-22.04, aarch64-unknown-linux-gnu, arm64)` → `Tauri Build for Linux`
-- Likely cause: Error Found version mismatched Tauri packages. Make sure the NPM package and Rust crate versions are on the same major/minor releases:
+- Job / step: `Autobuild x86 Windows, MacOS and Linux (windows-latest, aarch64-pc-windows-msvc)` → `Pnpm install and check`
+- Likely cause: Error: clash_verge_service_ipc dependency must declare an inline version
 
 <details><summary>End of the job log</summary>
 
 ```
-tauri-plugin-fs (v2.8.0) : @tauri-apps/plugin-fs (v2.7.1)
-tauri-plugin-dialog (v2.9.0) : @tauri-apps/plugin-dialog (v2.8.4)
-       Error Found version mismatched Tauri packages. Make sure the NPM package and Rust crate versions are on the same major/minor releases:
-tauri-plugin-http (v2.10.0) : @tauri-apps/plugin-http (v2.9.0)
-tauri-plugin-fs (v2.8.0) : @tauri-apps/plugin-fs (v2.7.1)
-tauri-plugin-dialog (v2.9.0) : @tauri-apps/plugin-dialog (v2.8.4)
+          ^
+Error: clash_verge_service_ipc dependency must declare an inline version
+    at resolveServiceRelease (file:///D:/a/clash-verge-rev/clash-verge-rev/scripts/service-release.mjs:10:11)
+    at Object.resolveServiceBundle [as func] (file:///D:/a/clash-verge-rev/clash-verge-rev/scripts/prebuild.mjs:623:40)
+    at async runTask (file:///D:/a/clash-verge-rev/clash-verge-rev/scripts/prebuild.mjs:787:7)
+Node.js v26.14.0
 [ELIFECYCLE] Command failed with exit code 1.
 ##[error]Process completed with exit code 1.
 ```
