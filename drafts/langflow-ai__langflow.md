@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157102 · **Generated:** 2026-12-04T18:40:59.978Z
+- **Stars:** 157102 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build", +2 more)
+CI: 3 workflows dark on main ("Deploy Storybook to GitHub Pages", "GP Download Translations", "Nightly Build")
 <!-- END TITLE -->
 
 ## Body
@@ -42,7 +42,7 @@ Creating Pages deployment with payload:
 
 ### GP Download Translations (`.github/workflows/gp-download.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47223399308 — dark (conclusion: `failure`), 2026-12-03 23:01 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47443169767 — dark (conclusion: `failure`), 2026-12-04 23:00 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
 - Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
 - Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
@@ -51,11 +51,11 @@ Creating Pages deployment with payload:
 
 ```
 Downloading 'pt' translations...
-  Error downloading 'pt': HTTPSConnectionPool(host='g11n-pipeline-api.straker.global', port=443): Max retries exceeded with url: /translate/rest/langflow-test/v2/bundles/langflow-ui/pt (Caused by ConnectTimeoutError(<HT…
+  Error downloading 'pt': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/pt
 Downloading 'zh-Hans' translations...
-  Error downloading 'zh-Hans': HTTPSConnectionPool(host='g11n-pipeline-api.straker.global', port=443): Max retries exceeded with url: /translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans (Caused by ConnectTimeou…
+  Error downloading 'zh-Hans': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans
 Downloading 'tr' translations...
-  Error downloading 'tr': HTTPSConnectionPool(host='g11n-pipeline-api.straker.global', port=443): Max retries exceeded with url: /translate/rest/langflow-test/v2/bundles/langflow-ui/tr (Caused by ConnectTimeoutError(<HT…
+  Error downloading 'tr': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
 FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 ##[error]Process completed with exit code 1.
 ```
@@ -80,34 +80,6 @@ The following `requires-python` declarations do not permit this version:
 - langflow-base: >=3.11, <3.15
 make: *** [Makefile:181: lfx_tests] Error 2
 ##[error]Process completed with exit code 2.
-```
-
-</details>
-
-### Cross-Bundle Test (`.github/workflows/cross-bundle-test.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46365407844 — dark (conclusion: `failure`), 2026-11-30 06:18 UTC
-- Dark since: 2026-11-30 06:18 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
-
-### Store pytest durations (`.github/workflows/store_pytest_durations.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/46369111544 — dark (conclusion: `failure`), 2026-11-30 06:49 UTC
-- Dark since: 2026-11-30 06:49 UTC (first run of the current streak)
-- Job / step: `measure (main) / Unit Tests - Python 3.14 - Group 8` → `Run unit tests`
-- Likely cause: Event loop is closed
-
-<details><summary>End of the job log</summary>
-
-```
-[gw0] [ 93%] PASSED src/backend/tests/unit/test_process.py::test_tweak_no_node_id_numeric
-src/backend/tests/unit/test_process.py::test_tweaks_schema_accepts_numerics
-[gw0] [ 93%] PASSED src/backend/tests/unit/test_process.py::test_tweaks_schema_accepts_numerics
-src/backend/tests/unit/test_process.py::test_apply_tweaks_dict_field_type
-[gw0] [ 93%] PASSED src/backend/tests/unit/test_process.py::test_apply_tweaks_dict_field_type
-src/backend/tests/unit/test_redis_job_queue_service.py::test_redis_service_owner_local_cancel_flushes_sentinel_to_consumer_before_first_event
-[gw1] [ 93%] PASSED src/backend/tests/unit/test_message_history_pagination.py::test_history_window_bounds[messages/shared-query4-200-0]
-##[error]test_redis_service_owner_local_cancel_flushes_sentinel_to_consumer_before_first_event
 ```
 
 </details>

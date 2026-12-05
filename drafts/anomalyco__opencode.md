@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 231040 · **Generated:** 2026-12-04T18:40:59.978Z
+- **Stars:** 231068 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "check-test" workflow failing on dev since 2026-12-04
 <!-- BEGIN BODY -->
 Hi! The **check-test** workflow (`.github/workflows/check-test.yml`) on `dev` has been failing since 2026-12-04. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47394959373 — dark (conclusion: `failure`), 2026-12-04 18:10 UTC
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47454334992 — dark (conclusion: `failure`), 2026-12-05 00:26 UTC
 - Dark since: 2026-12-04 18:10 UTC (first run of the current streak)
 - Job / step: `unit (windows)` → `Run unit tests`
-- Likely cause: @opencode/server#test: command (C:\runner\_work\opencode\opencode\packages\server) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+- Likely cause: @opencode/client#test: command (C:\runner\_work\opencode\opencode\packages\client) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 
 <details><summary>End of the job log</summary>
 
 ```
-}
-[18:13:03.064] INFO (#92066): database migration started {
-  migration: "20260804233008_loose_psylocke",
-}
-[18:13:03.065] INFO (#92066): database migration completed {
-  migration: "20260804233008_loose_psylocke",
-  durationMs: 1,
-##[error]@opencode/server#test: command (C:\runner\_work\opencode\opencode\packages\server) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+cache miss, executing 1caaec4db1261f3c
+cache miss, executing e4450464c6ebd672
+$ bun test --timeout 30000 --only-failures
+bun test v1.4.4 (38afee6c8)
+cache miss, executing 710c3e8e2eb34621
+$ bun test --timeout 30000 --only-failures
+bun test v1.4.4 (38afee6c8)
+##[error]@opencode/client#test: command (C:\runner\_work\opencode\opencode\packages\client) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 ```
 
 </details>

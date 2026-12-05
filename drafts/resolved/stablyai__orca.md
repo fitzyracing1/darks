@@ -1,8 +1,8 @@
 <!-- dark-draft: stablyai/orca -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: stablyai/orca
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-05); nothing to file
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
 - **Stars:** 156190 · **Generated:** 2026-12-04T18:40:59.978Z
 - Nothing in this file has been sent anywhere.

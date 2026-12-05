@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66032 · **Generated:** 2026-12-04T18:40:59.978Z
+- **Stars:** 66031 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,16 +18,16 @@ CI: "Github Actions" workflow failing on main since 2026-12-04
 <!-- BEGIN BODY -->
 Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-04. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/47372302093 — dark (conclusion: `failure`), 2026-12-04 16:06 UTC
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/47423851112 — dark (conclusion: `failure`), 2026-12-04 20:57 UTC
 - Dark since: 2026-12-04 16:06 UTC (first run of the current streak)
 - Job / step: `unit` → `Run yarn cover:unit --ci --cacheDirectory .jest-cache`
-- Likely cause: Snapshots:   2 failed, 126199 passed, 126201 total
+- Likely cause: Test Suites: 4 failed, 202 passed, 206 total
 
 <details><summary>End of the job log</summary>
 
 ```
-Snapshots:   2 failed, 126199 passed, 126201 total
-Time:        601.063 s
+Snapshots:   111959 passed, 111959 total
+Time:        621.606 s
 Ran all test suites.
 error Command failed with exit code 1.
 info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

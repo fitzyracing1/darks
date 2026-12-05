@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/wordcraft/issues/new
-- **Stars:** 18969 · **Generated:** 2026-12-04T18:40:59.978Z
+- **Stars:** 18974 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
-- Printing (`.github/workflows/printing.yml`): [issue #7100](https://github.com/storytold/wordcraft/issues/7100) "WordCraft – Duplex Printing Fails on Windows 11 with Print Helper Error", [issue #7072](https://github.com/storytold/wordcraft/issues/7072) "Grayscale printing option is ignored; document prints in color on Linux (Ubuntu 26.10)"
+- SonarCloud (`.github/workflows/sonarcloud.yml`): [issue #6512](https://github.com/storytold/wordcraft/issues/6512) "SonarCloud coverage runs without the gate's craft-fonts, so glyph tests fail there", [issue #3772](https://github.com/storytold/wordcraft/issues/3772) "A13-1358b SonarCloud workflow uses `secrets: inherit` on a mutable `@main` shared workflow, handing it every repository secret when it only needs `SONAR_TOKEN`"
 
 These workflows are left out of the body below.
 

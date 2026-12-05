@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/babel/babel-loader/issues/new
-- **Stars:** 4832 · **Generated:** 2026-12-04T18:40:59.978Z
+- **Stars:** 4832 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

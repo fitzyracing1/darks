@@ -1,27 +1,27 @@
 <!-- dark-draft: langgenius/dify -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: langgenius/dify
 
-- **Status:** resolved — lit again (2026-12-03); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 162331 · **Generated:** 2026-12-03T07:01:36.520Z
+- **Stars:** 162429 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Post-Merge Checks" workflow failing on main since 2026-12-02
+CI: "Post-Merge Checks" workflow failing on main since 2026-12-04
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Post-Merge Checks** workflow (`.github/workflows/post-merge.yml`) on `main` has been failing since 2026-12-02. Here is what I saw, in case it's useful:
+Hi! The **Post-Merge Checks** workflow (`.github/workflows/post-merge.yml`) on `main` has been failing since 2026-12-04. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/47049947237 — dark (conclusion: `failure`), 2026-12-03 06:25 UTC
-- Dark since: 2026-12-02 22:10 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/47448982254 — dark (conclusion: `failure`), 2026-12-04 23:43 UTC
+- Dark since: 2026-12-04 23:43 UTC (first run of the current streak)
 - Job / step: `External Runtime E2E / Web Full-Stack E2E` → `Run prepared and external runtime E2E tests`
-- Likely cause: 477 steps (470 passed, 6 skipped, 1 failed)
+- Likely cause: 477 steps (472 passed, 4 skipped, 1 failed)
 
 <details><summary>End of the job log</summary>
 
@@ -29,8 +29,8 @@ Hi! The **Post-Merge Checks** workflow (`.github/workflows/post-merge.yml`) on `
  Container docker-ssrf_proxy-1  Removing
  Container docker-ssrf_proxy-1  Removed
  Container docker-sandbox-1  Removed
- Network docker_default  Removing
  Network docker_ssrf_proxy_network  Removing
+ Network docker_default  Removing
  Network docker_default  Removed
  Network docker_ssrf_proxy_network  Removed
 ##[error]Process completed with exit code 1.

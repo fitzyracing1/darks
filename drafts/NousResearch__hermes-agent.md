@@ -1,13 +1,51 @@
 <!-- dark-draft: NousResearch/hermes-agent -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: ready -->
 # Upstream issue draft: NousResearch/hermes-agent
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/NousResearch/hermes-agent/issues/new
-- **Stars:** 268304 · **Generated:** 2026-12-04T18:40:59.978Z
+- **Stars:** 268367 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
 
 - Docker Build, Test, and Publish (`.github/workflows/docker.yml`): [issue #155129](https://github.com/NousResearch/hermes-agent/issues/155129) "Docker Build, Test, and Publish on main stuck since Nov 5 — run 42066863849 holds the concurrency group (publish jobs waiting on never-evaluated container-publish deployments)"
-- Nix flake check (`.github/workflows/nix.yml`): [issue #141750](https://github.com/NousResearch/hermes-agent/issues/141750) "nix flake check --no-build fails: uv2nix reads the filtered Python source at eval time"
+
+These workflows are left out of the body below.
+
+## Suggested title
+
+<!-- BEGIN TITLE -->
+CI: "Deploy Site" workflow failing on main since 2026-12-04
+<!-- END TITLE -->
+
+## Body
+
+<!-- BEGIN BODY -->
+Hi! The **Deploy Site** workflow (`.github/workflows/deploy-site.yml`) on `main` has been failing since 2026-12-04. Here is what I saw, in case it's useful:
+
+- Latest run on `main`: https://github.com/NousResearch/hermes-agent/actions/runs/47437781195 — dark (conclusion: `failure`), 2026-12-04 22:24 UTC
+- Dark since: 2026-12-04 22:24 UTC (first run of the current streak)
+- Job / step: `deploy-docs` → `Deploy to GitHub Pages`
+- Likely cause: Deployment failed, try again later.
+
+<details><summary>End of the job log</summary>
+
+```
+{
+	"artifact_id": 15895759450,
+	"pages_build_version": "748600bffe26774373816926246710b2f2475cde",
+	"oidc_token": "***"
+}
+Created deployment for 748600bffe26774373816926246710b2f2475cde, ID: 748600bffe26774373816926246710b2f2475cde
+Getting Pages deployment status...
+##[error]Deployment failed, try again later.
+```
+
+</details>
+
+If this is already known or expected, feel free to close. Thanks for maintaining hermes-agent!
+
+---
+<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
+<!-- END BODY -->

@@ -4,37 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 38139 · **Generated:** 2026-12-04T18:40:59.978Z
+- **Stars:** 38206 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "iOS compile" workflow getting cancelled on main since 2026-12-04
+CI: "CI" workflow failing on main since 2026-12-04
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-12-04. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-04. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47393841105 — dark (conclusion: `cancelled`), 2026-12-04 18:04 UTC
-- Dark since: 2026-12-04 12:08 UTC (first run of the current streak)
-- Job / step: `engine` → `Run the engine inside the app`
-- Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47440880396 — dark (conclusion: `failure`), 2026-12-04 22:44 UTC
+- Dark since: 2026-12-04 20:45 UTC (first run of the current streak)
+- Job / step: `Flutter 0` → `Test this shard's files one by one`
+- Likely cause: 1686 tests passed, 1 failed, 3 skipped.
 
 <details><summary>End of the job log</summary>
 
 ```
-  vector_graphics_compiler 1.3.4 (1.3.8 available)
-  webrtc_interface 1.5.1 (1.6.0 available)
-  windows_file_picker 2.0.1 (2.0.2 available)
-  xml 7.0.1 (7.2.0 available)
-Got dependencies!
-54 packages have newer versions incompatible with dependency constraints.
-Try `flutter pub outdated` for more information.
-##[error]The operation was canceled.
+Companion screen line screen:old-screen-session:fe252ba3-59c6-4bc7-9298-3cff698467df was not delivered to old-screen-session: DshRemoteException(companion/invalid-request): /dsh-go/v1/companion/screen-lines: HTTP 400
+Companion screen line screen:old-screen-session:d6fa9920-3ead-4fed-a6b2-fd58f3ee1ec8 was not delivered to old-screen-session: DshRemoteException(companion/invalid-request): /dsh-go/v1/companion/screen-lines: HTTP 400
+Companion screen line screen:old-screen-session:ae93511b-7d67-41d5-939d-b2311d0d87d7 was not delivered to old-screen-session: DshRemoteException(companion/invalid-request): /dsh-go/v1/companion/screen-lines: HTTP 400
+Companion screen line screen:old-screen-session:110fa4ec-38b2-48f3-a540-77107c866d0f was not delivered to old-screen-session: DshRemoteException(companion/http-503): /dsh-go/v1/companion/screen-lines: HTTP 503
+Companion screen line screen:old-screen-session:8650b7a0-4cc9-4f00-a7d9-b53d1fb1b05e deferred: session changed
+Companion screen line screen:old-screen-session:cef84013-89e3-4739-b9dc-1f68e8d4f690 was not delivered to old-screen-session: DshRemoteException(companion/http-503): /dsh-go/v1/companion/screen-lines: HTTP 503
+Companion screen line screen:old-screen-session:b6a111b7-c149-4ec7-8147-ff9a67028f92 deferred: session changed
+##[error]1686 tests passed, 1 failed, 3 skipped.
 ```
 
 </details>

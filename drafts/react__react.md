@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 252729 · **Generated:** 2026-12-04T18:40:59.978Z
+- **Stars:** 252397 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "(DevTools) Regression Tests" workflow failing on main since 2026-11-20
 <!-- BEGIN BODY -->
 Hi! The **(DevTools) Regression Tests** workflow (`.github/workflows/devtools_regression_tests.yml`) on `main` has been failing since 2026-11-20. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/react/react/actions/runs/47233063434 — dark (conclusion: `failure`), 2026-12-04 00:04 UTC
+- Latest run on `main`: https://github.com/react/react/actions/runs/47451470969 — dark (conclusion: `failure`), 2026-12-05 00:03 UTC
 - Dark since: 2026-11-20 00:03 UTC (first run of the current streak)
 - Job / step: `Run DevTools e2e tests for versions (17.0)` → `Run ./scripts/ci/download_devtools_regression_build.js 17.0`
 - Likely cause: Error: Cannot find module 'child-process-promise'

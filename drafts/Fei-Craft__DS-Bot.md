@@ -4,35 +4,59 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Fei-Craft/DS-Bot/issues/new
-- **Stars:** 9810 · **Generated:** 2026-12-04T18:40:59.978Z
+- **Stars:** 9815 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Nightly Release" workflow failing on main since 2026-12-03
+CI: 2 workflows dark on main ("Nightly Release", "Test")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Nightly Release** workflow (`.github/workflows/nightly-release.yml`) on `main` has been failing since 2026-12-03. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/47191662116 — dark (conclusion: `failure`), 2026-12-03 20:02 UTC
+### Nightly Release (`.github/workflows/nightly-release.yml`)
+
+- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/47414354432 — dark (conclusion: `failure`), 2026-12-04 20:01 UTC
 - Dark since: 2026-12-03 20:02 UTC (first run of the current streak)
-- Job / step: `Nightly package (Linux x64)` → `Check packaged Linux app`
-- Likely cause: [3049:1203/201237.193068:ERROR:ui/gfx/x/connection.cc:66] X connection error received.
+- Job / step: `Verify ds-bot (dev)` → `Run npm test`
+- Likely cause: expected: true,
 
 <details><summary>End of the job log</summary>
 
 ```
-DS Bot: start window: handoffShow at ready + 804 ms
-DS Bot: start window: cross-fade at ready + 804 ms
-DS Bot: start window: team window shown (focused) at ready + 1036 ms
-check-packed: FAILED: src/material.css no longer matches the page: body:not([data-bt-material="off"]):not([data-bt-bg]) .dsb-main[data-classic] .dsb-classic-bar:not([data-blank]); mock model log: <missing>
-Waiting for the debugger to disconnect...
-[3049:1203/201237.192206:ERROR:ui/gfx/x/connection.cc:66] X connection error received.
-[3049:1203/201237.193068:ERROR:ui/gfx/x/connection.cc:66] X connection error received.
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Test (`.github/workflows/test.yml`)
+
+- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/47404641857 — dark (conclusion: `failure`), 2026-12-04 19:05 UTC
+- Dark since: 2026-12-04 19:05 UTC (first run of the current streak)
+- Job / step: `windows-latest · Node 24 (shard 1/4)` → `Run unit tests (Windows shard 1/4)`
+- Likely cause: expected: true,
+
+<details><summary>End of the job log</summary>
+
+```
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
 ##[error]Process completed with exit code 1.
 ```
 
