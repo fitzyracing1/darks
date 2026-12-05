@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/f/prompts.chat/issues/new
-- **Stars:** 179274 · **Generated:** 2026-12-05T00:54:11.061Z
+- **Stars:** 179286 · **Generated:** 2026-12-05T06:43:45.518Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Update Contributors" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **Update Contributors** workflow (`.github/workflows/update-contributors.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/f/prompts.chat/actions/runs/47257304996 — dark (conclusion: `failure`), 2026-12-04 03:11 UTC
+- Latest run on `main`: https://github.com/f/prompts.chat/actions/runs/47471694370 — dark (conclusion: `failure`), 2026-12-05 03:09 UTC
 - Dark since: 2026-12-01 03:14 UTC (first run of the current streak)
 - Job / step: `update-contributors` → `Run contributor generation script`
 - Likely cause: Error: Script failed with exit code 1

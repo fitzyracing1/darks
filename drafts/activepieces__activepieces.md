@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25876 · **Generated:** 2026-12-05T00:54:11.061Z
+- **Stars:** 25876 · **Generated:** 2026-12-05T06:43:45.518Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ PostHog POST /ai_observability/offline_experiments/54963e1b-a668-4543-b947-20595
 
 ### DAST (ZAP) — Staging (`.github/workflows/dast.yml`)
 
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47256905893 — dark (conclusion: `failure`), 2026-12-04 03:08 UTC
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47471422244 — dark (conclusion: `failure`), 2026-12-05 03:07 UTC
 - Dark since: 2026-12-01 03:11 UTC (first run of the current streak)
 - Job / step: `zap-dast` → `Acquire staging JWT`
 - Likely cause: Sign-in to staging failed (no token returned).
@@ -56,7 +56,7 @@ Updating files: 100% (38256/38256)
 Updating files: 100% (38256/38256), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-e69d2ede8848037037b436ea1b0bd519b097aa95
+67feccd601bbd03481898b3b9d03e6fdfe8dedf0
 ##[error]Sign-in to staging failed (no token returned).
 ```
 

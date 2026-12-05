@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8061 · **Generated:** 2026-12-05T00:54:11.061Z
+- **Stars:** 8060 · **Generated:** 2026-12-05T06:43:45.518Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `next` have been dark recently. Details below, in case th
 
 ### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47263516761 — dark (conclusion: `failure`), 2026-12-04 04:02 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47476441883 — dark (conclusion: `failure`), 2026-12-05 04:02 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -34,7 +34,7 @@ Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.g
 The process '/usr/bin/git' failed with exit code 1
 Waiting 17 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
-Waiting 11 seconds before trying again
+Waiting 13 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
 ```
 

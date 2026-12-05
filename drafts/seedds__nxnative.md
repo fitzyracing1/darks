@@ -4,45 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/seedds/nxnative/issues/new
-- **Stars:** 17281 · **Generated:** 2026-12-05T00:54:11.061Z
+- **Stars:** 17297 · **Generated:** 2026-12-05T06:43:45.518Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("tests", "lint-c")
+CI: "lint-python" workflow failing on main since 2026-12-05
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **lint-python** workflow (`.github/workflows/lint-python.yml`) on `main` has been failing since 2026-12-05. Here is what I saw, in case it's useful:
 
-### tests (`.github/workflows/tests.yml`)
-
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47454665488 — dark (conclusion: `cancelled`), 2026-12-05 00:28 UTC
-- Dark since: 2026-12-04 16:26 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### lint-c (`.github/workflows/lint-c.yml`)
-
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47400629368 — dark (conclusion: `failure`), 2026-12-04 18:42 UTC
-- Dark since: 2026-12-04 16:55 UTC (first run of the current streak)
-- Job / step: `clang-tidy (ratchet)` → `clang-tidy against the baseline`
-- Likely cause: Potential leak of an object of type 'NSArray *' [clang-analyzer-osx.cocoa.RetainCount] (1 in this file, the baseline has 0) (dm/host/tests/t_kbd_hid_mac.m:77)
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47476800679 — dark (conclusion: `failure`), 2026-12-05 04:06 UTC
+- Dark since: 2026-12-05 04:06 UTC (first run of the current streak)
+- Job / step: `ruff and pyright (ratchet)` → `ruff and pyright against the baseline`
+- Likely cause: Function definition does not bind loop variable 'cap' (scripts/build_ipa_from_nsp.py:2132)
 
 <details><summary>End of the job log</summary>
 
 ```
-[467/471] dm/host/tests/t_watch_sample.c: 0 findings
-[468/471] dm/host/tests/t_web_apple.m: 0 findings
-[469/471] dm/host/tests/t_web_stack.c: 0 findings
-[470/471] dm/host/thread.c: 1 findings
-[471/471] dm/host/web_apple.m: 0 findings
-LLVM 23.1.4: 166 findings in 63 files, 97 file/check pairs
-dm/host/tests/t_kbd_hid_mac.m: clang-analyzer-osx.cocoa.RetainCount: 1 findings, the baseline has 0
-##[error]Potential leak of an object of type 'NSArray *' [clang-analyzer-osx.cocoa.RetainCount] (1 in this file, the baseline has 0)
+Using cached lz4-4.4.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.4 MB)
+Using cached capstone-5.0.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.5 MB)
+Using cached fonttools-4.67.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.3 MB)
+Using cached nodeenv-1.12.0-py3-none-any.whl (39 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Installing collected packages: typing-extensions, ruff, nodeenv, lz4, fonttools, capstone, pyright
+Successfully installed capstone-5.0.9 fonttools-4.67.0 lz4-4.4.5 nodeenv-1.12.0 pyright-1.1.414 ruff-0.17.2 typing-extensions-4.16.0
+##[error]Function definition does not bind loop variable `cap`
 ```
 
 </details>

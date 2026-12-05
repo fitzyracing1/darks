@@ -4,45 +4,32 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/NousResearch/hermes-agent/issues/new
-- **Stars:** 268367 · **Generated:** 2026-12-05T00:54:11.061Z
+- **Stars:** 268409 · **Generated:** 2026-12-05T06:43:45.518Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
 - Docker Build, Test, and Publish (`.github/workflows/docker.yml`): [issue #155129](https://github.com/NousResearch/hermes-agent/issues/155129) "Docker Build, Test, and Publish on main stuck since Nov 5 — run 42066863849 holds the concurrency group (publish jobs waiting on never-evaluated container-publish deployments)"
+- CI (`.github/workflows/ci.yaml`): [issue #152690](https://github.com/NousResearch/hermes-agent/issues/152690) "CI: a growing share of ci.yaml runs end at creation with zero jobs ("workflow file issue"), including pushes to main"
+- Nix flake check (`.github/workflows/nix.yml`): [issue #141750](https://github.com/NousResearch/hermes-agent/issues/141750) "nix flake check --no-build fails: uv2nix reads the filtered Python source at eval time"
 
 These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Deploy Site" workflow failing on main since 2026-12-04
+CI: "Deploy Site" workflow getting cancelled on main since 2026-12-04
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Deploy Site** workflow (`.github/workflows/deploy-site.yml`) on `main` has been failing since 2026-12-04. Here is what I saw, in case it's useful:
+Hi! The **Deploy Site** workflow (`.github/workflows/deploy-site.yml`) on `main` has been getting cancelled since 2026-12-04. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/NousResearch/hermes-agent/actions/runs/47437781195 — dark (conclusion: `failure`), 2026-12-04 22:24 UTC
+- Latest run on `main`: https://github.com/NousResearch/hermes-agent/actions/runs/47489541673 — dark (conclusion: `cancelled`), 2026-12-05 06:33 UTC
 - Dark since: 2026-12-04 22:24 UTC (first run of the current streak)
-- Job / step: `deploy-docs` → `Deploy to GitHub Pages`
-- Likely cause: Deployment failed, try again later.
-
-<details><summary>End of the job log</summary>
-
-```
-{
-	"artifact_id": 15895759450,
-	"pages_build_version": "748600bffe26774373816926246710b2f2475cde",
-	"oidc_token": "***"
-}
-Created deployment for 748600bffe26774373816926246710b2f2475cde, ID: 748600bffe26774373816926246710b2f2475cde
-Getting Pages deployment status...
-##[error]Deployment failed, try again later.
-```
-
-</details>
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining hermes-agent!
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 15958 · **Generated:** 2026-12-05T00:54:11.061Z
+- **Stars:** 15958 · **Generated:** 2026-12-05T06:43:45.518Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -16,15 +16,17 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "monitor-slack-link" workflow failing on main since 2026-11-06
+CI: 4 workflows dark on main ("monitor-slack-link", "ci-nightly", "py-cli-e2e-tests-v2", +1 more)
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **monitor-slack-link** workflow (`.github/workflows/monitor-slack-link.yml`) on `main` has been failing since 2026-11-06. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47454387005 — dark (conclusion: `failure`), 2026-12-05 00:26 UTC
+### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
+
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47488068727 — dark (conclusion: `failure`), 2026-12-05 06:16 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -32,14 +34,80 @@ Hi! The **monitor-slack-link** workflow (`.github/workflows/monitor-slack-link.y
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  99% (28650/28939)
-Updating files: 100% (28939/28939)
-Updating files: 100% (28939/28939), done.
+Updating files:  99% (28659/28948)
+Updating files: 100% (28948/28948)
+Updating files: 100% (28948/28948), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-80ea0f217497b530e8c27ed4a24faa3cb77031cd
+602880642f9f02561052a7f7acb0dfa837678529
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+```
+
+</details>
+
+### ci-nightly (`.github/workflows/ci-nightly.yml`)
+
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47459658460 — dark (conclusion: `failure`), 2026-12-05 01:11 UTC
+- Dark since: 2026-12-05 01:11 UTC (first run of the current streak)
+- Job / step: `Build backend image / Build backend image` → `Build and pack backend image`
+- Likely cause: [ERROR]   mvn <args> -rf :openmetadata-mcp
+
+<details><summary>End of the job log</summary>
+
+```
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR]
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+[ERROR]
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :openmetadata-mcp
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### py-cli-e2e-tests-v2 (`.github/workflows/py-cli-e2e-tests-v2.yml`)
+
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47465418784 — dark (conclusion: `failure`), 2026-12-05 02:05 UTC
+- Dark since: 2026-12-05 02:05 UTC (first run of the current streak)
+- Job / step: `backend / Build backend image` → `Build and pack backend image`
+- Likely cause: [ERROR]   mvn <args> -rf :openmetadata-mcp
+
+<details><summary>End of the job log</summary>
+
+```
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR]
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
+[ERROR]
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :openmetadata-mcp
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### SonarCloud UI Nightly (`.github/workflows/ui-sonarcloud-nightly.yml`)
+
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47471050359 — dark (conclusion: `failure`), 2026-12-05 03:03 UTC
+- Dark since: 2026-12-05 03:03 UTC (first run of the current streak)
+- Job / step: `Coverage + Sonar` → `Run Browser Test Coverage`
+- Likely cause: AssertionError: API calls without an MSW handler: expected [ 'GET /api/v1/audit/logs' ] to deeply equal [] (openmetadata-ui/src/main/resources/ui/src/test/browser/setup.ts:99)
+
+<details><summary>End of the job log</summary>
+
+```
+    100|   }
+    101| });
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+ Test Files  2 failed | 274 passed (276)
+      Tests  2 failed | 2022 passed | 154 skipped (2178)
+   Start at  03:24:06
+   Duration  4104.47s (transform 0ms, setup 44.82s, import 114.97s, tests 9694.65s, environment 0ms)
+##[error]AssertionError: API calls without an MSW handler: expected [ 'GET /api/v1/audit/logs' ] to deeply equal []
 ```
 
 </details>

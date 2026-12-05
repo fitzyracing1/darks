@@ -1,8 +1,8 @@
 <!-- dark-draft: HeyPuter/everything -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: HeyPuter/everything
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-05); nothing to file
 - **Would be filed at:** https://github.com/HeyPuter/everything/issues/new
 - **Stars:** 10477 · **Generated:** 2026-12-05T00:54:11.061Z
 - Nothing in this file has been sent anywhere.

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 81508 · **Generated:** 2026-12-05T00:54:11.061Z
+- **Stars:** 81516 · **Generated:** 2026-12-05T06:43:45.518Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,15 +17,13 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("PR Governance", "CI")
+CI: "PR Governance" workflow getting cancelled on main since 2026-11-25
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### PR Governance (`.github/workflows/pr-health.yml`)
+Hi! The **PR Governance** workflow (`.github/workflows/pr-health.yml`) on `main` has been getting cancelled since 2026-11-25. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/47354269205 — dark (conclusion: `cancelled`), 2026-12-04 14:28 UTC
 - Dark since: 2026-11-25 14:27 UTC (first run of the current streak)
@@ -46,12 +44,6 @@ https://github.com/headroomlabs-ai/headroom/pull/5075
 ```
 
 </details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/47450906008 — dark (conclusion: `cancelled`), 2026-12-04 23:58 UTC
-- Dark since: 2026-12-04 23:58 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining headroom!
 
