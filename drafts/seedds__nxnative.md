@@ -4,39 +4,34 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/seedds/nxnative/issues/new
-- **Stars:** 17297 · **Generated:** 2026-12-05T06:43:45.518Z
+- **Stars:** 17315 · **Generated:** 2026-12-05T12:38:43.768Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "lint-python" workflow failing on main since 2026-12-05
+CI: 2 workflows dark on main ("tests", "gui-release")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **lint-python** workflow (`.github/workflows/lint-python.yml`) on `main` has been failing since 2026-12-05. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47476800679 — dark (conclusion: `failure`), 2026-12-05 04:06 UTC
-- Dark since: 2026-12-05 04:06 UTC (first run of the current streak)
-- Job / step: `ruff and pyright (ratchet)` → `ruff and pyright against the baseline`
-- Likely cause: Function definition does not bind loop variable 'cap' (scripts/build_ipa_from_nsp.py:2132)
+### tests (`.github/workflows/tests.yml`)
 
-<details><summary>End of the job log</summary>
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47519799444 — dark (conclusion: `cancelled`), 2026-12-05 12:28 UTC
+- Dark since: 2026-12-05 12:28 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
-```
-Using cached lz4-4.4.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.4 MB)
-Using cached capstone-5.0.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.5 MB)
-Using cached fonttools-4.67.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.3 MB)
-Using cached nodeenv-1.12.0-py3-none-any.whl (39 kB)
-Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
-Installing collected packages: typing-extensions, ruff, nodeenv, lz4, fonttools, capstone, pyright
-Successfully installed capstone-5.0.9 fonttools-4.67.0 lz4-4.4.5 nodeenv-1.12.0 pyright-1.1.414 ruff-0.17.2 typing-extensions-4.16.0
-##[error]Function definition does not bind loop variable `cap`
-```
+### gui-release (`.github/workflows/gui-release.yml`)
 
-</details>
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47519799445 — dark (conclusion: `cancelled`), 2026-12-05 12:28 UTC
+- Dark since: 2026-12-05 12:28 UTC (first run of the current streak)
+- Job / step: `Build and release macOS GUI (.dmg)`
+- Likely cause: Canceling since a higher priority waiting request for gui-release-refs/heads/main exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining nxnative!
 

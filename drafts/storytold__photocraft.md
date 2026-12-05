@@ -4,43 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 83021 · **Generated:** 2026-12-05T06:43:45.518Z
+- **Stars:** 83080 · **Generated:** 2026-12-05T12:38:43.768Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "FreeBSD", "Perf (nightly)")
+CI: 2 workflows dark on main ("FreeBSD", "Perf (nightly)")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47487081105 — dark (conclusion: `cancelled`), 2026-12-05 06:05 UTC
-- Dark since: 2026-12-04 08:22 UTC (first run of the current streak)
-- Job / step: `turn / main CI turn` → `Wait for the turn`
-- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
-
-<details><summary>End of the job log</summary>
-
-```
-✅ Checksum verification passed. checksum=9db01a8e795ffa77e0220de75c37f3fde83ec8e411e1fad8932977a13d49e8d0
-[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/e0078550-e2a8-494f-b3f7-5ba56d2d45ac -f /home/runner/work/_temp/1c21c00d-c8cc-40e1-ade1-18e10157d6b2
-Initialized
-[harden-runner] main-step
-View security insights and recommended policy at:
-https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/47487081105
-##[start-action display=Wait for the turn;id=turn.turn]
-##[error]The operation was canceled.
-```
-
-</details>
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 

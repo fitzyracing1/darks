@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169633 · **Generated:** 2026-12-05T06:43:45.518Z
+- **Stars:** 169641 · **Generated:** 2026-12-05T12:38:43.768Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 7 workflows dark on main ("PR CI", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +4 more)
+CI: 9 workflows dark on main ("PR CI", "Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -25,6 +25,28 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 - Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47419859506 — dark (conclusion: `failure`), 2026-12-04 20:33 UTC
 - Dark since: 2026-12-04 20:33 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
+
+### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47455868502 — dark (conclusion: `failure`), 2026-12-05 00:38 UTC
+- Dark since: 2026-12-05 00:38 UTC (first run of the current streak)
+- Job / step: `Cache Latest Pytorch (AMD) Image` → `Pull and save docker image to cache`
+- Likely cause: failed to save image: invalid output path: stat /mnt/image-cache: no such file or directory
+
+<details><summary>End of the job log</summary>
+
+```
+8dc0dbf7b017: Pull complete
+6620b3952081: Pull complete
+Digest: sha256:1bd85efc178b1c45fd62e8b7e5e319871355f159a17029c6dd1024d9394fa295
+Status: Downloaded newer image for huggingface/transformers-pytorch-amd-gpu:latest
+docker.io/huggingface/transformers-pytorch-amd-gpu:latest
+Saving to temp file: /mnt/image-cache/transformers-pytorch-amd-gpu.tar.tmp
+failed to save image: invalid output path: stat /mnt/image-cache: no such file or directory
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
@@ -50,6 +72,28 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 - Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47467333416 — dark (conclusion: `failure`), 2026-12-05 02:24 UTC
 - Dark since: 2026-12-05 02:24 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
+
+### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47467396856 — dark (conclusion: `failure`), 2026-12-05 02:25 UTC
+- Dark since: 2026-12-05 02:25 UTC (first run of the current streak)
+- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-4xlarge-cache)` → `Run all pipeline tests on GPU`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/transformers/src/transformers/modeling_utils.py", line 4679, in _finalize_model_loading
+    log_state_dict_report(
+  File "/transformers/src/transformers/utils/loading_report.py", line 316, in log_state_dict_report
+    raise RuntimeError(
+RuntimeError: You set `ignore_mismatched_sizes` to `False`, thus raising an error. For details look at the above report!
+===== 40 failed, 250 passed, 12 skipped, 25 warnings in 899.28s (0:14:59) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/6c6fee70-f054-11f1-b1ba-0723411d1e46.sh], exit code 1
+```
+
+</details>
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 

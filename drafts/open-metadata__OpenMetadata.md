@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 15958 · **Generated:** 2026-12-05T06:43:45.518Z
+- **Stars:** 15960 · **Generated:** 2026-12-05T12:38:43.768Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -26,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47488068727 — dark (conclusion: `failure`), 2026-12-05 06:16 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47518459479 — dark (conclusion: `failure`), 2026-12-05 12:13 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -39,7 +39,7 @@ Updating files: 100% (28948/28948)
 Updating files: 100% (28948/28948), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-602880642f9f02561052a7f7acb0dfa837678529
+156ea637e7aa75cc75d3b7b087ce73c114f00bd1
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
 ```

@@ -4,21 +4,25 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Fei-Craft/DS-Bot/issues/new
-- **Stars:** 9826 · **Generated:** 2026-12-05T06:43:45.518Z
+- **Stars:** 9841 · **Generated:** 2026-12-05T12:38:43.768Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- Test (`.github/workflows/test.yml`): [issue #3230](https://github.com/Fei-Craft/DS-Bot/issues/3230) "ci: wire cloud-auth tests into test.yml and fix pre-existing Windows dev CI failures"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Nightly Release", "Test")
+CI: "Nightly Release" workflow failing on main since 2026-12-03
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Nightly Release (`.github/workflows/nightly-release.yml`)
+Hi! The **Nightly Release** workflow (`.github/workflows/nightly-release.yml`) on `main` has been failing since 2026-12-03. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/47414354432 — dark (conclusion: `failure`), 2026-12-04 20:01 UTC
 - Dark since: 2026-12-03 20:02 UTC (first run of the current streak)
@@ -33,28 +37,6 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
     actual: false,
     expected: true,
     operator: '==',
-    diff: 'simple'
-  }
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Test (`.github/workflows/test.yml`)
-
-- Latest run on `main`: https://github.com/Fei-Craft/DS-Bot/actions/runs/47404641857 — dark (conclusion: `failure`), 2026-12-04 19:05 UTC
-- Dark since: 2026-12-04 19:05 UTC (first run of the current streak)
-- Job / step: `windows-latest · Node 24 (shard 1/4)` → `Run unit tests (Windows shard 1/4)`
-- Likely cause: expected: true,
-
-<details><summary>End of the job log</summary>
-
-```
-    generatedMessage: false,
-    code: 'ERR_ASSERTION',
-    actual: false,
-    expected: true,
-    operator: 'strictEqual',
     diff: 'simple'
   }
 ##[error]Process completed with exit code 1.
