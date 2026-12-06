@@ -1,8 +1,8 @@
 <!-- dark-draft: iamkun/dayjs -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: iamkun/dayjs
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-06); nothing to file
 - **Would be filed at:** https://github.com/iamkun/dayjs/issues/new
 - **Stars:** 48626 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.

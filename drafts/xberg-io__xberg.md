@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9661 · **Generated:** 2026-12-06T06:43:27.750Z
+- **Stars:** 9662 · **Generated:** 2026-12-06T12:40:03.728Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CI Rust", "CI E2E", "CI Lint", +1 more)
+CI: 8 workflows dark on main ("CI Rust", "CI E2E", "CI Lint", +5 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,69 +22,24 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47592335833 — dark (conclusion: `failure`), 2026-12-06 01:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296476 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04)` → `Run tests`
-- Likely cause: [rust:test:ci] ERROR task failed
-
-<details><summary>End of the job log</summary>
-
-```
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   57G   88G  40% /
-Cargo environment:
-cargo 1.100.0 (3acc79c0c 2026-11-05)
-rustc 1.100.0 (0ef1bc386 2026-11-09)
-Finished in 8923.28s
-[rust:test:ci] ERROR task failed
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Job / step: `xberg-cli feature leg (paddle-ocr)`
+- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47592335862 — dark (conclusion: `failure`), 2026-12-06 01:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296497 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `E2E (zig)` → `Run e2e tests`
-- Likely cause: [zig:e2e] ERROR task failed
-
-<details><summary>End of the job log</summary>
-
-```
-[zig] +- run test validator_management_test transitive failure
-[zig]    +- compile test validator_management_test debug native failure
-[zig]    +- run test url_test (+2 more reused dependencies)
-[zig]
-ERROR test failed: zig — Command failed: bash scripts/e2e/run-with-mock-server.sh bash -c 'cd e2e/zig && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && …
-ERROR Command failed: bash scripts/e2e/run-with-mock-server.sh bash -c 'cd e2e/zig && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && zig build test -Dff…
-[zig:e2e] ERROR task failed
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Job / step: `Build FFI (aarch64-unknown-linux-gnu)`
+- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47592336167 — dark (conclusion: `failure`), 2026-12-06 01:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296859 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
 - Dark since: 2026-12-05 13:21 UTC (first run of the current streak)
-- Job / step: `Alef-generated bindings freshness` → `Verify alef-generated bindings are current`
-- Likely cause: [alef:verify] ERROR task failed
-
-<details><summary>End of the job log</summary>
-
-```
-  tree walk: 10870 file(s) opened, 973 never examined (name and extension outside the ownership walk's scan set, or not readable as text)
-Stale bindings detected:
-  /home/runner/work/xberg/xberg/e2e/wasm/tests/code.test.ts
-Crates whose generation inputs (Rust sources or alef.toml) changed since their last successful `alef generate`/`alef all` run (rerun to see which files, if any, actually changed):
-  xberg
-ERROR generated bindings, versions, or snippet coverage are out of date
-[alef:verify] ERROR task failed
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Job / step: `Plugin bundle freshness`
+- Likely cause: Canceling since a higher priority waiting request for ci-lint-refs/heads/main exists
 
 ### CI Docker (`.github/workflows/ci-docker.yaml`)
 
@@ -91,6 +47,49 @@ ERROR generated bindings, versions, or snippet coverage are out of date
 - Dark since: 2026-12-05 15:28 UTC (first run of the current streak)
 - Job / step: `Docker (full)`
 - Likely cause: The run was canceled by @Goldziher.
+
+### CI Integrations (`.github/workflows/ci-integrations.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296543 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
+- Dark since: 2026-12-06 08:34 UTC (first run of the current streak)
+- Job / step: `Build local integration bindings`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
+
+### CI Mobile (`.github/workflows/ci-mobile.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296519 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
+- Dark since: 2026-12-06 12:26 UTC (first run of the current streak)
+- Job / step: `iOS cargo check (aarch64-apple-ios)`
+- Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
+
+### CI Docs (`.github/workflows/ci-docs.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296903 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
+- Dark since: 2026-12-06 12:26 UTC (first run of the current streak)
+- Job / step: `docs / Build`
+- Likely cause: Canceling since a higher priority waiting request for ci-docs-refs/heads/main exists
+
+### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296468 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
+- Dark since: 2026-12-06 12:26 UTC (first run of the current streak)
+- Job / step: `Shipped license graphs` → `Check every shipped graph against deny.toml`
+- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
+
+<details><summary>End of the job log</summary>
+
+```
+  "PATH": "/home/runner/.local/share/mise/bin:/home/runner/.local/share/mise/installs/cargo-deny/0.22.1/cargo-deny-0.22.1-x86_64-unknown-linux-musl:/home/runner/.local/share/mise/shims:/snap/bin:/home/runner/.local/bin:…
+}
+Adding /home/runner/.local/share/mise/installs/cargo-deny/0.22.1/cargo-deny-0.22.1-x86_64-unknown-linux-musl to PATH
+##[end-action id=__xberg-io_actions_2.__jdx_mise-action;outcome=success;conclusion=success;duration_ms=3807]
+##[start-action display=Install the requested tools;id=__xberg-io_actions_2.__run_2]
+##[end-action id=__xberg-io_actions_2.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+[rust:check:licenses] $ bash scripts/ci/check-licenses.sh
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining xberg!
 

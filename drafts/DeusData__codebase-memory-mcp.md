@@ -4,19 +4,22 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49670 · **Generated:** 2026-12-06T06:43:27.750Z
+- **Stars:** 49685 · **Generated:** 2026-12-06T12:40:03.728Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "test-impact-artifact" workflow failing on main since 2026-12-05
+CI: 2 workflows dark on main ("test-impact-artifact", "Nightly Soak")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **test-impact-artifact** workflow (`.github/workflows/test-impact-artifact.yml`) on `main` has been failing since 2026-12-05. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
 - Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/47603584287 — dark (conclusion: `failure`), 2026-12-06 03:30 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
@@ -34,6 +37,28 @@ grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.1 s
 map: 10935 tests, 318 incomplete, 29577 functions -> /tmp/tmp.ZCTt5B5Q6L/coverage
 test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 207 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Nightly Soak (`.github/workflows/nightly-soak.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/47596333118 — dark (conclusion: `cancelled`), 2026-12-06 02:04 UTC
+- Dark since: 2026-12-06 02:04 UTC (first run of the current streak)
+- Job / step: `soak / soak-quick (macos-15, darwin, arm64, cc, c++)` → `Soak legs (quick,query-leak, 240 min each)`
+- Likely cause: The job has exceeded the maximum execution time of 6h0m0s
+
+<details><summary>End of the job log</summary>
+
+```
+Generating test project (~200 files)...
+OK: 377 files in test project
+--- Phase 1: start server ---
+OK: server running (pid=50118)
+--- Phase 2: initial index ---
+OK: baseline RSS=8716288 FDs=21
+--- Phase 3: workload loop (240m) ---
+##[error]The operation was canceled.
 ```
 
 </details>

@@ -1,26 +1,26 @@
 <!-- dark-draft: react/react -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: react/react
 
-- **Status:** resolved — lit again (2026-12-05); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 252411 · **Generated:** 2026-12-05T06:43:45.518Z
+- **Stars:** 252454 · **Generated:** 2026-12-06T12:40:03.728Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "(DevTools) Regression Tests" workflow failing on main since 2026-11-20
+CI: "(DevTools) Regression Tests" workflow failing on main since 2026-12-06
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **(DevTools) Regression Tests** workflow (`.github/workflows/devtools_regression_tests.yml`) on `main` has been failing since 2026-11-20. Here is what I saw, in case it's useful:
+Hi! The **(DevTools) Regression Tests** workflow (`.github/workflows/devtools_regression_tests.yml`) on `main` has been failing since 2026-12-06. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/react/react/actions/runs/47451470969 — dark (conclusion: `failure`), 2026-12-05 00:03 UTC
-- Dark since: 2026-11-20 00:03 UTC (first run of the current streak)
-- Job / step: `Run DevTools e2e tests for versions (17.0)` → `Run ./scripts/ci/download_devtools_regression_build.js 17.0`
+- Latest run on `main`: https://github.com/react/react/actions/runs/47585656282 — dark (conclusion: `failure`), 2026-12-06 00:03 UTC
+- Dark since: 2026-12-06 00:03 UTC (first run of the current streak)
+- Job / step: `Run DevTools e2e tests for versions (16.0)` → `Run ./scripts/ci/download_devtools_regression_build.js 16.0`
 - Likely cause: Error: Cannot find module 'child-process-promise'
 
 <details><summary>End of the job log</summary>

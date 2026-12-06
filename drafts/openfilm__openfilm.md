@@ -4,35 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openfilm/openfilm/issues/new
-- **Stars:** 10395 · **Generated:** 2026-12-06T06:43:27.750Z
+- **Stars:** 10417 · **Generated:** 2026-12-06T12:40:03.728Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "ci" workflow failing on main since 2026-11-27
+CI: "release" workflow failing on main since 2026-12-06
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **ci** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-11-27. Here is what I saw, in case it's useful:
+Hi! The **release** workflow (`.github/workflows/release.yml`) on `main` has been failing since 2026-12-06. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/openfilm/openfilm/actions/runs/47011617306 — dark (conclusion: `failure`), 2026-12-03 01:26 UTC
-- Dark since: 2026-11-27 14:23 UTC (first run of the current streak)
-- Job / step: `windows / shard 2/3` → `Run node scripts/ci-test.mjs 2/3`
-- Likely cause: # fail 0
+- Latest run on `main`: https://github.com/openfilm/openfilm/actions/runs/47642887149 — dark (conclusion: `failure`), 2026-12-06 11:16 UTC
+- Dark since: 2026-12-06 11:16 UTC (first run of the current streak)
+- Job / step: `release` → `Run pnpm test`
+- Likely cause: ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @openfilm/e2e@ test: 'node --test --test-concurrency=1 --test-timeout=600000 src/*.test.mjs src/color/*.test.mjs studio/server/*.test.mjs studio/*.test.mjs'
 
 <details><summary>End of the job log</summary>
 
 ```
-# suites 0
-# pass 174
-# fail 0
-# cancelled 0
-# skipped 6
+# skipped 26
 # todo 0
-# duration_ms 293257.9863
+# duration_ms 539121.041381
+/home/runner/work/openfilm/openfilm/e2e:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @openfilm/e2e@ test: `node --test --test-concurrency=1 --test-timeout=600000 src/*.test.mjs src/color/*.test.mjs studio/server/*.test.mjs studio/*.test.mjs`
+Exit status 1
+ ELIFECYCLE  Test failed. See above for more details.
 ##[error]Process completed with exit code 1.
 ```
 

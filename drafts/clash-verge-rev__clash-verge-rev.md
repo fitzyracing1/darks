@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/clash-verge-rev/clash-verge-rev/issues/new
-- **Stars:** 162729 · **Generated:** 2026-12-06T06:43:27.750Z
+- **Stars:** 162779 · **Generated:** 2026-12-06T12:40:03.728Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,9 +18,9 @@ CI: "Auto Build" workflow failing on dev since 2026-12-03
 <!-- BEGIN BODY -->
 Hi! The **Auto Build** workflow (`.github/workflows/autobuild.yml`) on `dev` has been failing since 2026-12-03. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/clash-verge-rev/clash-verge-rev/actions/runs/47574445707 — dark (conclusion: `failure`), 2026-12-05 22:01 UTC
+- Latest run on `dev`: https://github.com/clash-verge-rev/clash-verge-rev/actions/runs/47636187549 — dark (conclusion: `failure`), 2026-12-06 10:01 UTC
 - Dark since: 2026-12-03 10:01 UTC (first run of the current streak)
-- Job / step: `Autobuild x86 and ARM Windows with WebView2 (windows-latest, x86_64-pc-windows-msvc, x64)` → `Pnpm install and check`
+- Job / step: `Autobuild ARM Linux (ubuntu-22.04, armv7-unknown-linux-gnueabihf, armhf)` → `Pnpm install and check`
 - Likely cause: Error: clash_verge_service_ipc dependency must declare an inline version
 
 <details><summary>End of the job log</summary>
@@ -28,9 +28,9 @@ Hi! The **Auto Build** workflow (`.github/workflows/autobuild.yml`) on `dev` has
 ```
           ^
 Error: clash_verge_service_ipc dependency must declare an inline version
-    at resolveServiceRelease (file:///D:/a/clash-verge-rev/clash-verge-rev/scripts/service-release.mjs:10:11)
-    at Object.resolveServiceBundle [as func] (file:///D:/a/clash-verge-rev/clash-verge-rev/scripts/prebuild.mjs:623:40)
-    at async runTask (file:///D:/a/clash-verge-rev/clash-verge-rev/scripts/prebuild.mjs:787:7)
+    at resolveServiceRelease (file:///home/runner/work/clash-verge-rev/clash-verge-rev/scripts/service-release.mjs:10:11)
+    at Object.resolveServiceBundle [as func] (file:///home/runner/work/clash-verge-rev/clash-verge-rev/scripts/prebuild.mjs:623:40)
+    at async runTask (file:///home/runner/work/clash-verge-rev/clash-verge-rev/scripts/prebuild.mjs:787:7)
 Node.js v26.14.0
 [ELIFECYCLE] Command failed with exit code 1.
 ##[error]Process completed with exit code 1.

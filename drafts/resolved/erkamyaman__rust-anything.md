@@ -1,8 +1,8 @@
 <!-- dark-draft: erkamyaman/rust-anything -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: erkamyaman/rust-anything
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-06); nothing to file
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
 - **Stars:** 14456 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.

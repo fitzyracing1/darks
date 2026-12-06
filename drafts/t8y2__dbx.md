@@ -4,39 +4,25 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/t8y2/dbx/issues/new
-- **Stars:** 32496 · **Generated:** 2026-12-06T06:43:27.750Z
+- **Stars:** 32511 · **Generated:** 2026-12-06T12:40:03.728Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow failing on main since 2026-12-06
+CI: "CI" workflow getting cancelled on main since 2026-12-06
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-06. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-06. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/47612375575 — dark (conclusion: `failure`), 2026-12-06 05:17 UTC
+- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/47648081848 — dark (conclusion: `cancelled`), 2026-12-06 12:13 UTC
 - Dark since: 2026-12-06 02:16 UTC (first run of the current streak)
-- Job / step: `rust-test (workspace)` → `Nextest`
-- Likely cause: Compiling ***-web v0.6.77 (/home/runner/work/***/***/crates/***-web)
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling ***-drivers v0.1.0 (/home/runner/work/***/***/crates/***-drivers)
-   Compiling ***-core v0.1.0 (/home/runner/work/***/***/crates/***-core)
-   Compiling ***-mcp v0.4.148 (/home/runner/work/***/***/crates/***-mcp)
-   Compiling ***-tauri-schema v0.1.0 (/home/runner/work/***/***/crates/***-tauri-schema)
-   Compiling ***-tauri-consul v0.1.0 (/home/runner/work/***/***/crates/***-tauri-consul)
-   Compiling ***-cli v0.4.148 (/home/runner/work/***/***/crates/***-cli)
-   Compiling ***-web v0.6.77 (/home/runner/work/***/***/crates/***-web)
-##[error]Process completed with exit code 143.
-```
-
-</details>
+- Job / step: `frontend-test (1/2)`
+- Likely cause: Canceling since a higher priority waiting request for CI-refs/heads/main exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining dbx!
 
