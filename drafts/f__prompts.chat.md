@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/f/prompts.chat/issues/new
-- **Stars:** 179348 · **Generated:** 2026-12-06T12:40:03.728Z
+- **Stars:** 179361 · **Generated:** 2026-12-06T18:38:05.019Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

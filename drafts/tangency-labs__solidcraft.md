@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tangency-labs/solidcraft/issues/new
-- **Stars:** 20108 · **Generated:** 2026-12-06T12:40:03.728Z
+- **Stars:** 20146 · **Generated:** 2026-12-06T18:38:05.019Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -27,7 +27,7 @@ CI: "CI" workflow getting cancelled on main since 2026-12-06
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-06. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/tangency-labs/solidcraft/actions/runs/47649388710 — dark (conclusion: `cancelled`), 2026-12-06 12:27 UTC
+- Latest run on `main`: https://github.com/tangency-labs/solidcraft/actions/runs/47684470986 — dark (conclusion: `cancelled`), 2026-12-06 18:18 UTC
 - Dark since: 2026-12-06 12:21 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

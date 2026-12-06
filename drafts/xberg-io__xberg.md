@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9662 · **Generated:** 2026-12-06T12:40:03.728Z
+- **Stars:** 9663 · **Generated:** 2026-12-06T18:38:05.019Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 8 workflows dark on main ("CI Rust", "CI E2E", "CI Lint", +5 more)
+CI: 3 workflows dark on main ("CI Rust", "CI E2E", "CI Focused PR")
 <!-- END TITLE -->
 
 ## Body
@@ -22,71 +21,66 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296476 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649381314 — dark (conclusion: `failure`), 2026-12-06 12:27 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `xberg-cli feature leg (paddle-ocr)`
-- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
-
-### CI E2E (`.github/workflows/ci-e2e.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296497 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
-- Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (aarch64-unknown-linux-gnu)`
-- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
-
-### CI Lint (`.github/workflows/ci-lint.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296859 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
-- Dark since: 2026-12-05 13:21 UTC (first run of the current streak)
-- Job / step: `Plugin bundle freshness`
-- Likely cause: Canceling since a higher priority waiting request for ci-lint-refs/heads/main exists
-
-### CI Docker (`.github/workflows/ci-docker.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994279 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
-- Dark since: 2026-12-05 15:28 UTC (first run of the current streak)
-- Job / step: `Docker (full)`
-- Likely cause: The run was canceled by @Goldziher.
-
-### CI Integrations (`.github/workflows/ci-integrations.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296543 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
-- Dark since: 2026-12-06 08:34 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings`
-- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
-
-### CI Mobile (`.github/workflows/ci-mobile.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296519 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
-- Dark since: 2026-12-06 12:26 UTC (first run of the current streak)
-- Job / step: `iOS cargo check (aarch64-apple-ios)`
-- Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
-
-### CI Docs (`.github/workflows/ci-docs.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296903 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
-- Dark since: 2026-12-06 12:26 UTC (first run of the current streak)
-- Job / step: `docs / Build`
-- Likely cause: Canceling since a higher priority waiting request for ci-docs-refs/heads/main exists
-
-### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649296468 — dark (conclusion: `cancelled`), 2026-12-06 12:26 UTC
-- Dark since: 2026-12-06 12:26 UTC (first run of the current streak)
-- Job / step: `Shipped license graphs` → `Check every shipped graph against deny.toml`
-- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
+- Job / step: `Rust (windows-latest)` → `Clippy Windows ORT surface`
+- Likely cause: for loop over a single element (crates/xberg/tests/pdf_page_limit.rs:508)
 
 <details><summary>End of the job log</summary>
 
 ```
-  "PATH": "/home/runner/.local/share/mise/bin:/home/runner/.local/share/mise/installs/cargo-deny/0.22.1/cargo-deny-0.22.1-x86_64-unknown-linux-musl:/home/runner/.local/share/mise/shims:/snap/bin:/home/runner/.local/bin:…
-}
-Adding /home/runner/.local/share/mise/installs/cargo-deny/0.22.1/cargo-deny-0.22.1-x86_64-unknown-linux-musl to PATH
-##[end-action id=__xberg-io_actions_2.__jdx_mise-action;outcome=success;conclusion=success;duration_ms=3807]
-##[start-action display=Install the requested tools;id=__xberg-io_actions_2.__run_2]
-##[end-action id=__xberg-io_actions_2.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
-[rust:check:licenses] $ bash scripts/ci/check-licenses.sh
-##[error]The operation was canceled.
+    Checking wiremock v0.6.5
+    Checking tokio-test v0.4.6
+    Checking qrcode v0.15.0
+    Checking xberg-child-test v0.0.0 (D:\a\xberg\xberg\crates\xberg\tests\support\child-process)
+    Checking dotenvy v0.15.7
+    Checking jpeg-encoder v0.7.1
+error: for loop over a single element
+##[error]   --> crates\xberg\tests\pdf_page_limit.rs:508:5
+```
+
+</details>
+
+### CI E2E (`.github/workflows/ci-e2e.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47649381253 — dark (conclusion: `failure`), 2026-12-06 12:27 UTC
+- Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
+- Job / step: `E2E (dart)` → `Run e2e tests`
+- Likely cause: The operation was canceled.
+
+<details><summary>End of the job log</summary>
+
+```
+   Compiling delegate-attr v0.3.1
+   Compiling fs2 v0.4.3
+   Compiling minijinja v3.1.0
+   Compiling xberg-dart v1.6.0 (/home/runner/work/xberg/xberg/packages/dart/rust)
+   Compiling org v0.3.1
+   Compiling jotdown v0.10.0
+   Compiling similar v3.2.1
+##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
+```
+
+</details>
+
+### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47669439050 — dark (conclusion: `failure`), 2026-12-06 15:51 UTC
+- Dark since: 2026-12-06 12:26 UTC (first run of the current streak)
+- Job / step: `Focused pdf-regression-pages` → `Run exact regression tests`
+- Likely cause: [rust:test:focused-pr] ERROR task failed
+
+<details><summary>End of the job log</summary>
+
+```
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+failures:
+    regression_pages_match_their_markdown_snapshots
+test result: FAILED. 24 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.98s
+error: test failed, to rerun pass `-p xberg --test pdf_regression_pages`
+Finished in 117.96s
+[rust:test:focused-pr] ERROR task failed
+##[error]Process completed with exit code 101.
 ```
 
 </details>

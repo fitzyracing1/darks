@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169678 · **Generated:** 2026-12-06T12:40:03.728Z
+- **Stars:** 169695 · **Generated:** 2026-12-06T18:38:05.019Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 8 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "vLLM Integration Tests", "SGLang Integration Tests", +5 more)
+CI: 9 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "vLLM Integration Tests", "SGLang Integration Tests", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -22,7 +22,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47597874588 — dark (conclusion: `startup_failure`), 2026-12-06 02:22 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47659984273 — dark (conclusion: `startup_failure`), 2026-12-06 14:17 UTC
 - Dark since: 2026-12-05 02:21 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
@@ -66,6 +66,28 @@ FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScal
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle::test_tied_embedding_plan_normalizes - Exception: retry() exceed maximum number of retries.
 ======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 8.93s =========
 ##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/c4113050-f129-11f1-b6ca-6d8e34f99cee.sh], exit code 1
+```
+
+</details>
+
+### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47589110889 — dark (conclusion: `failure`), 2026-12-06 00:41 UTC
+- Dark since: 2026-12-06 00:41 UTC (first run of the current streak)
+- Job / step: `Cache Latest Pytorch (AMD) Image` → `Pull and save docker image to cache`
+- Likely cause: failed to save image: invalid output path: stat /mnt/image-cache: no such file or directory
+
+<details><summary>End of the job log</summary>
+
+```
+c7f830e82576: Pull complete
+495e5d07262c: Pull complete
+Digest: sha256:e9a0315211e9138cbec44cf20bbac8f3fc6886063b764eab6a7720a32624ad2b
+Status: Downloaded newer image for huggingface/transformers-pytorch-amd-gpu:latest
+docker.io/huggingface/transformers-pytorch-amd-gpu:latest
+Saving to temp file: /mnt/image-cache/transformers-pytorch-amd-gpu.tar.tmp
+failed to save image: invalid output path: stat /mnt/image-cache: no such file or directory
+##[error]Process completed with exit code 1.
 ```
 
 </details>

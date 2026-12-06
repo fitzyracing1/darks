@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/homarr-labs/dashboard-icons/issues/new
-- **Stars:** 9221 · **Generated:** 2026-12-06T12:40:03.728Z
+- **Stars:** 9223 · **Generated:** 2026-12-06T18:38:05.019Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "Main CI" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **Main CI** workflow (`.github/workflows/docker.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/homarr-labs/dashboard-icons/actions/runs/46941158988 — dark (conclusion: `failure`), 2026-12-02 18:31 UTC
+- Latest run on `main`: https://github.com/homarr-labs/dashboard-icons/actions/runs/47668845443 — dark (conclusion: `failure`), 2026-12-06 15:45 UTC
 - Dark since: 2026-12-01 19:45 UTC (first run of the current streak)
-- Job / step: `build-images / merge` → `Run docker/login-action@v3`
-- Likely cause: Error response from daemon: Get "https://ghcr.io/v2/": EOF
+- Job / step: `build-and-push` → `Back up PocketBase before updating its image or schema`
+- Likely cause: Deployment incomplete. Check backend startup/schema verification before retrying the frontend rollout.
 
 <details><summary>End of the job log</summary>
 
 ```
-  "driver": "docker-container",
-  "lastActivity": "2026-12-02T18:35:24.000Z"
-}
-builder-d5c723b7-df7f-4caa-aed2-21935762f1280: v0.35.1
-Logging into ghcr.io...
-(node:2515) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-(Use `node --trace-deprecation ...` to show where the warning was created)
-##[error]Error response from daemon: Get "https://ghcr.io/v2/": EOF
+{"applicationId":"PdUPAcRs8hiqTSqIiqv6E","image":"ghcr.io/homarr-labs/dashboard-icons@sha256:12ff2a61e3eeb226face63ad2330fb0d64dc5cfd10b2a3ea534827708a3d9e9f","status":"done","replicas":3,"update":"completed","tasks":[{…
+{"proposalsRelation":true,"uniqueName":false,"galleryTarget":true,"dashboardWorkspace":true,"submissionIndexes":["CREATE INDEX idx_dashboard_submissions_updated ON submissions (updated DESC, id DESC)","CREATE INDEX idx_…
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+[DOMException [TimeoutError]: The operation was aborted due to timeout]
+Node.js v24.22.3
+##[error]Process completed with exit code 1.
 ```
 
 </details>

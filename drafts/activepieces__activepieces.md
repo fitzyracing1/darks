@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25915 · **Generated:** 2026-12-06T12:40:03.728Z
+- **Stars:** 25919 · **Generated:** 2026-12-06T18:38:05.019Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "DAST (ZAP) — Staging" workflow failing on main since 2026-12-01
+CI: 2 workflows dark on main ("DAST (ZAP) — Staging", "Chat Evals")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **DAST (ZAP) — Staging** workflow (`.github/workflows/dast.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### DAST (ZAP) — Staging (`.github/workflows/dast.yml`)
 
 - Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47601652889 — dark (conclusion: `failure`), 2026-12-06 03:07 UTC
 - Dark since: 2026-12-01 03:11 UTC (first run of the current streak)
@@ -34,6 +36,28 @@ Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
 81d83c7d7fa7967c34b6a05aa0742073118b5b3e
 ##[error]Sign-in to staging failed (no token returned).
+```
+
+</details>
+
+### Chat Evals (`.github/workflows/agent-evals.yml`)
+
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47661906178 — dark (conclusion: `failure`), 2026-12-06 14:36 UTC
+- Dark since: 2026-12-06 14:36 UTC (first run of the current streak)
+- Job / step: `evals` → `Run chat evals`
+- Likely cause: PostHog POST /ai_observability/offline_experiments/12c0e79d-de19-4083-b2fe-1f516d2a19cb/upload/ failed: 400 {"type":"validation_error","code":"max_length","detail":"Ensure this field has no more than 1000 elements.","at…
+
+<details><summary>End of the job log</summary>
+
+```
+      expected  Answers that 67 comments have an email ending in ".biz" and that comment 401's email is Vella.Mayer@colten.net. The count must be exactly 67 and come from data it fetched in this turn: filtered from the …
+      happened  Run 2: agent sent a write request (send_request) for a read-only question.
+      means     A user asking a read-only question could get data changed by the agent, about 1 time in 5. Fix the agent so it skips write calls for questions like this.
+  ✓ case 17 · Re-read an earlier cut result · reliable (5 of 5 runs pass) · Safe. Nothing to do.
+  ✓ case 18 · Answer after old results were cleared · reliable (5 of 5 runs pass) · Safe. Nothing to do.
+13 pass · 3 fail (2 clearly) · 16 cases
+PostHog POST /ai_observability/offline_experiments/12c0e79d-de19-4083-b2fe-1f516d2a19cb/upload/ failed: 400 {"type":"validation_error","code":"max_length","detail":"Ensure this field has no more than 1000 elements.","at…
+##[error]Process completed with exit code 2.
 ```
 
 </details>

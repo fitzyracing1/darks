@@ -4,60 +4,42 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
-- **Stars:** 21797 · **Generated:** 2026-12-06T12:40:03.728Z
+- **Stars:** 21887 · **Generated:** 2026-12-06T18:38:05.019Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- Android (`.github/workflows/android.yml`): [issue #2743](https://github.com/anefzaoui/misterdownloadmanager/issues/2743) "Ideas: Android", [issue #2736](https://github.com/anefzaoui/misterdownloadmanager/issues/2736) "Bugs: Android"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CodeQL", "Website")
+CI: "CI" workflow failing on main since 2026-12-06
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-06. Here is what I saw, in case it's useful:
 
-### CodeQL (`.github/workflows/codeql.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/47642962060 — dark (conclusion: `failure`), 2026-12-06 11:16 UTC
-- Dark since: 2026-12-06 11:16 UTC (first run of the current streak)
-- Job / step: `rust` → `Run github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea`
-- Likely cause: API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 9840:12C181:223841:616A47:6B155257 and timestamp 2026-12-06 12:17:27 UTC. For more on scraping GitHub and how it may affect
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/47674268348 — dark (conclusion: `failure`), 2026-12-06 16:38 UTC
+- Dark since: 2026-12-06 16:36 UTC (first run of the current streak)
+- Job / step: `windows-7-x64` → `Tests`
+- Likely cause: error: test failed, to rerun pass '-p mdm-app --lib'
 
 <details><summary>End of the job log</summary>
 
 ```
-+--------------------------------------------------------------+-------+
-| Total number of Rust files that were extracted without error |   373 |
-| Total number of Rust files that were extracted with errors   |     3 |
-Post-processing sarif files: ["/home/runner/work/misterdownloadmanager/results/rust.sarif"]
-Adding fingerprints to SARIF file. See https://docs.github.com/en/code-security/reference/code-scanning/sarif-support-for-code-scanning#data-for-preventing-duplicated-alerts for more information.
-Uploading results
-##[warning]API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 9840:12C181:223841:616A47:6B155257 and timestamp 2026-12-06 12:17:27 UTC. For more on scrap…
-##[error]API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 9840:12C181:223841:616A47:6B155257 and timestamp 2026-12-06 12:17:27 UTC. For more on scrapin…
-```
-
-</details>
-
-### Website (`.github/workflows/pages.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/47642962017 — dark (conclusion: `failure`), 2026-12-06 11:16 UTC
-- Dark since: 2026-12-06 11:16 UTC (first run of the current streak)
-- Job / step: `deploy` → `Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e`
-- Likely cause: Error: Failed to create deployment (status: 403) with build version 21f061591fb2d42431dbaeec8d4acfa4306a85f6. Request ID 33A9:1BFAAA:AFB422:11D294E:6B154E5E Ensure GITHUB_TOKEN has permission "pages: write".
-
-<details><summary>End of the job log</summary>
-
-```
-Found 1 artifact(s)
-Creating Pages deployment with payload:
-{
-	"artifact_id": 15985422502,
-	"pages_build_version": "21f061591fb2d42431dbaeec8d4acfa4306a85f6",
-	"oidc_token": "***"
-}
-##[error]Creating Pages deployment failed
+---- helpers::tests::the_helpers_page_downloads_nothing_unasked stdout ----
+thread 'helpers::tests::the_helpers_page_downloads_nothing_unasked' (2856) panicked at crates\app\src\helpers.rs:2155:13:
+assertion failed: offer.installable(Tool::YtDlp)
+failures:
+    helpers::tests::the_helpers_page_downloads_nothing_unasked
+test result: FAILED. 1276 passed; 1 failed; 7 ignored; 0 measured; 0 filtered out; finished in 36.69s
+error: test failed, to rerun pass `-p mdm-app --lib`
+##[error]Process completed with exit code 1.
 ```
 
 </details>
