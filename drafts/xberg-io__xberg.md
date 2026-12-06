@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9661 · **Generated:** 2026-12-06T00:56:59.879Z
+- **Stars:** 9661 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 8 workflows dark on main ("CI Rust", "CI Integrations", "CI E2E", +5 more)
+CI: 4 workflows dark on main ("CI Rust", "CI E2E", "CI Lint", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,94 +21,65 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47552397067 — dark (conclusion: `failure`), 2026-12-05 18:13 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47592335833 — dark (conclusion: `failure`), 2026-12-06 01:17 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04-arm)` → `Run tests`
+- Job / step: `Rust (ubuntu-24.04)` → `Run tests`
 - Likely cause: [rust:test:ci] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   49G   97G  34% /
+/dev/root       145G   57G   88G  40% /
 Cargo environment:
 cargo 1.100.0 (3acc79c0c 2026-11-05)
 rustc 1.100.0 (0ef1bc386 2026-11-09)
-Finished in 16020.77s
+Finished in 8923.28s
 [rust:test:ci] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 
 </details>
 
-### CI Integrations (`.github/workflows/ci-integrations.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994276 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
-- Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
-- Likely cause: The run was canceled by @Goldziher.
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling lru v0.19.2
-   Compiling jotdown v0.10.0
-   Compiling similar v3.2.1
-   Compiling org v0.3.1
-   Compiling minijinja v3.1.0
-   Compiling xberg-py v1.6.0 (/home/runner/work/xberg/xberg/crates/xberg-py)
-   Compiling pyo3-async-runtimes v0.30.0
-##[error]The operation was canceled.
-```
-
-</details>
-
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994250 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47592335862 — dark (conclusion: `failure`), 2026-12-06 01:17 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build FFI library`
-- Likely cause: The run was canceled by @Goldziher.
+- Job / step: `E2E (zig)` → `Run e2e tests`
+- Likely cause: [zig:e2e] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=similar CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/similar-3.2.1…
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=xberg CARGO_MANIFEST_DIR=/home/runner/work/xberg/xberg/crates/xberg CARGO_MANIFEST_PATH=/home/runner/work/…
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CFG_FEATURE=analysis,api,api-types,archives,auto-rotate,auto-rotate-types,captioning,chunking,chunking-tokenizers,cla…
-[xberg-ffi 1.6.0] cargo:rerun-if-changed=src
-[xberg-ffi 1.6.0] cargo:rerun-if-changed=cbindgen.toml
-[xberg-ffi 1.6.0] cargo:rerun-if-env-changed=ALEF_EXPORT_GENERATED_HEADERS
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=xberg_ffi CARGO_MANIFEST_DIR=/home/runner/work/xberg/xberg/crates/xberg-ffi CARGO_MANIFEST_PATH=/home/runn…
-##[error]The operation was canceled.
+[zig] +- run test validator_management_test transitive failure
+[zig]    +- compile test validator_management_test debug native failure
+[zig]    +- run test url_test (+2 more reused dependencies)
+[zig]
+ERROR test failed: zig — Command failed: bash scripts/e2e/run-with-mock-server.sh bash -c 'cd e2e/zig && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && …
+ERROR Command failed: bash scripts/e2e/run-with-mock-server.sh bash -c 'cd e2e/zig && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && zig build test -Dff…
+[zig:e2e] ERROR task failed
+##[error]Process completed with exit code 1.
 ```
 
 </details>
-
-### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994298 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
-- Dark since: 2026-12-05 06:22 UTC (first run of the current streak)
-- Job / step: `Focused office-pages`
-- Likely cause: The run was canceled by @Goldziher.
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47552397671 — dark (conclusion: `failure`), 2026-12-05 18:13 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47592336167 — dark (conclusion: `failure`), 2026-12-06 01:17 UTC
 - Dark since: 2026-12-05 13:21 UTC (first run of the current streak)
-- Job / step: `Generated e2e suites freshness` → `Verify generated e2e suites are current`
-- Likely cause: [e2e:verify] ERROR task failed
+- Job / step: `Alef-generated bindings freshness` → `Verify alef-generated bindings are current`
+- Likely cause: [alef:verify] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
- // This file is auto-generated by alef — DO NOT EDIT.
--// alef:hash:0e09a792834c172eae3dda90f1fea7ca47b86292cff388229ddc781b0195959e
-+// alef:hash:b57e611882ac3f0ca43838c54ea9293fe6d68c215b97773d456b5600f803e137
- // To regenerate: alef e2e generate
- // To verify freshness: alef verify
- import { describe, it } from "vitest";
-[e2e:verify] ERROR task failed
+  tree walk: 10870 file(s) opened, 973 never examined (name and extension outside the ownership walk's scan set, or not readable as text)
+Stale bindings detected:
+  /home/runner/work/xberg/xberg/e2e/wasm/tests/code.test.ts
+Crates whose generation inputs (Rust sources or alef.toml) changed since their last successful `alef generate`/`alef all` run (rerun to see which files, if any, actually changed):
+  xberg
+ERROR generated bindings, versions, or snippet coverage are out of date
+[alef:verify] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 
@@ -120,35 +91,6 @@ Finished in 16020.77s
 - Dark since: 2026-12-05 15:28 UTC (first run of the current streak)
 - Job / step: `Docker (full)`
 - Likely cause: The run was canceled by @Goldziher.
-
-### CI Docs (`.github/workflows/ci-docs.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994631 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
-- Dark since: 2026-12-05 16:12 UTC (first run of the current streak)
-- Job / step: `docs / Deploy`
-- Likely cause: The run was canceled by @Goldziher.
-
-### CI Mobile (`.github/workflows/ci-mobile.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994301 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
-- Dark since: 2026-12-05 17:13 UTC (first run of the current streak)
-- Job / step: `Android cargo check (arm64-v8a)` → `cargo ndk check xberg-ffi`
-- Likely cause: The run was canceled by @Goldziher.
-
-<details><summary>End of the job log</summary>
-
-```
-    Checking axum-core v0.5.6
-    Checking secrecy v0.10.3
-    Checking jsonwebtoken v12.0.0
-   Compiling axum-macros v0.5.1
-    Checking liter-llm v2.8.1
-    Checking crawlberg v1.13.7
-    Checking axum v0.8.9
-##[error]The operation was canceled.
-```
-
-</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining xberg!
 

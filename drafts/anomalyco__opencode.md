@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 231251 · **Generated:** 2026-12-06T00:56:59.879Z
+- **Stars:** 231284 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ could not create workflow dispatch event: HTTP 422: No ref found for: beta (http
 
 ### check-cli-rs (`.github/workflows/check-cli-rs.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47574939843 — dark (conclusion: `failure`), 2026-12-05 22:06 UTC
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47616875253 — dark (conclusion: `failure`), 2026-12-06 06:13 UTC
 - Dark since: 2026-12-05 21:01 UTC (first run of the current streak)
 - Job / step: `check` → `Run bun run check:drift`
 - Likely cause: keymap: 1936 cases, 5 errors
@@ -52,7 +52,7 @@ could not create workflow dispatch event: HTTP 422: No ref found for: beta (http
 ```
 drift: bun run oracle/U.6-motion.ts
 oracle: U.6 16 motions x 546 instants
-drift: 2 file(s) no longer match TypeScript (50.8 s):
+drift: 2 file(s) no longer match TypeScript (46.0 s):
   packages/cli-rs/crates/api-types/src/types.rs
   packages/cli-rs/crates/plugin/src/script/opencode-plugin.d.ts
 drift: commit the regenerated files, or fix the Rust side if the TypeScript change was intended.

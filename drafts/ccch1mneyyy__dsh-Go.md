@@ -4,36 +4,37 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 38900 · **Generated:** 2026-12-06T00:56:59.879Z
+- **Stars:** 39102 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow failing on main since 2026-12-05
+CI: "iOS compile" workflow getting cancelled on main since 2026-12-06
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-05. Here is what I saw, in case it's useful:
+Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-12-06. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47579394238 — dark (conclusion: `failure`), 2026-12-05 22:53 UTC
-- Dark since: 2026-12-05 22:53 UTC (first run of the current streak)
-- Job / step: `Flutter 3` → `Test this shard's files one by one`
-- Likely cause: 1327 tests passed, 10 failed, 125 skipped.
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47611547477 — dark (conclusion: `cancelled`), 2026-12-06 05:07 UTC
+- Dark since: 2026-12-06 01:54 UTC (first run of the current streak)
+- Job / step: `engine` → `Exercise Swift phone and companion voice contracts`
+- Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache absent or missing-mode preview capability refuses before the create POST
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache create sends the requested mode and accepts the unchanged declaration
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache a create response that drops the mode is unknown after exactly one POST
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache legacy lossy text is shown first, then refresh omits its ETag and restores preview fields
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache an unsolicited 304 cannot mark a legacy lossy copy as upgraded
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache a current cache for a legitimate entry without an image continues to use 304
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache dropping the legacy ETag does not drop its known withdrawal history
-##[error]1327 tests passed, 10 failed, 125 skipped.
+Test session results, code coverage, and logs:
+	/Users/runner/work/_temp/swift-contracts.xcresult
+Failing tests:
+	IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption()
+** TEST FAILED **
+Testing started
+##[notice]IOSPhoneSelfRunnerTests 16, IOSPhonePairingStoreTests 13, IOSPhoneCoreDeviceTests 37, IOSPhoneScreenTests 38, IOSPhoneDDIBackgroundTests 4, IOSPhoneOperationTests 36, IOSPhoneApprovalTests 8, IOSPhoneClipboard…
+##[error]IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption() Failed IOSAudioSessionCoordinatorTests.swift:837: Asynchronous wait failed: Exceeded timeout of 2 seconds, wit…
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/tangency-labs/solidcraft/issues/new
-- **Stars:** 20035 · **Generated:** 2026-12-06T00:56:59.879Z
+- **Stars:** 20035 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

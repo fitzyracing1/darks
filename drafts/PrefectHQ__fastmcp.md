@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28867 · **Generated:** 2026-12-06T00:56:59.879Z
+- **Stars:** 28868 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/47468056931 — dark (conclusion: `failure`), 2026-12-05 02:31 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/47598746625 — dark (conclusion: `failure`), 2026-12-06 02:32 UTC
 - Dark since: 2026-12-05 02:31 UTC (first run of the current streak)
 - Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
 - Likely cause: 2 failed
@@ -31,7 +31,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 ```
 │  tests/test…  │  TestMCPToo…  │  861          │  893         │  TimeoutErr…  │
 └───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
-Results (634.15s):
+Results (635.96s):
          2 failed
        261 passed
          2 skipped

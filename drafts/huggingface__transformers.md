@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169662 · **Generated:** 2026-12-06T00:56:59.879Z
+- **Stars:** 169670 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "vLLM Integration Tests", "SGLang Integration Tests")
+CI: 8 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "vLLM Integration Tests", "SGLang Integration Tests", +5 more)
 <!-- END TITLE -->
 
 ## Body
@@ -22,35 +22,35 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47529672101 — dark (conclusion: `startup_failure`), 2026-12-05 14:17 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47597874588 — dark (conclusion: `startup_failure`), 2026-12-06 02:22 UTC
 - Dark since: 2026-12-05 02:21 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47471660137 — dark (conclusion: `failure`), 2026-12-05 03:09 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47601913556 — dark (conclusion: `failure`), 2026-12-06 03:10 UTC
 - Dark since: 2026-12-05 03:09 UTC (first run of the current streak)
-- Job / step: `Test vLLM multimodal processing (shard 3 / 4)` → `Test: multimodal processing (shard 3 / 4)`
+- Job / step: `Test vLLM multimodal processing (shard 0 / 4)` → `Test: multimodal processing (shard 0 / 4)`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
-tests/models/multimodal/processing/test_transformers_audio.py::test_audio_multimodal_processor[microsoft/VibeVoice-ASR-HF]
-  /opt/venv312/lib/python3.12/site-packages/torch/backends/mkldnn/__init__.py:96: UserWarning: TF32 acceleration on top of oneDNN is available for Intel GPUs. The current Torch version does not have Intel GPU Support. (…
-    torch._C._set_onednn_allow_tf32(_allow_tf32)
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=========================== short test summary info ============================
-FAILED tests/models/multimodal/processing/test_glm4_1v.py::test_get_max_video_frames_matches_glm_resize[47040000-30000-24] - assert 23 == 24
-===== 1 failed, 586 passed, 24 skipped, 324 warnings in 2343.82s (0:39:03) =====
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/01071400-f05a-11f1-9f76-81cee0d02cf6.sh], exit code 1
+FAILED tests/models/multimodal/processing/test_glm4_1v.py::test_get_max_video_frames_matches_glm_resize[100352000-124988-21] - assert 79 == 21
+FAILED tests/models/multimodal/processing/test_qwen3_vl.py::test_dummy_video_covers_request_when_shortest_edge_floor_exceeds_cap - assert 6 >= 8
+ +  where 6 = get_num_embeds()
+ +    where get_num_embeds = PlaceholderRange(offset=0, length=22, is_embed=tensor([False, False, False, False, False, False, False,  True,  True,  True,\n        False, False, False, False, False, False, False, False, …
+ +  and   8 = get_num_embeds()
+ +    where get_num_embeds = PlaceholderRange(offset=0, length=24, is_embed=tensor([False, False, False, False, False, False, False,  True,  True,  True,\n         True, False, False, False, False, False, False, False, …
+===== 2 failed, 555 passed, 24 skipped, 292 warnings in 2360.84s (0:39:20) =====
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/8b7f67f0-f126-11f1-9c7e-c1812b1b71f0.sh], exit code 1
 ```
 
 </details>
 
 ### SGLang Integration Tests (`.github/workflows/sglang-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47471902190 — dark (conclusion: `failure`), 2026-12-05 03:12 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47602114821 — dark (conclusion: `failure`), 2026-12-06 03:13 UTC
 - Dark since: 2026-12-05 03:12 UTC (first run of the current streak)
 - Job / step: `SGLang integration (processors-and-mappings)` → `Run canonical SGLang integration tests`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
@@ -64,8 +64,71 @@ FAILED tests/models/multimodal/processing/test_glm4_1v.py::test_get_max_video_fr
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_dict_without_rope_type - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_non_dict_rope_scaling - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle::test_tied_embedding_plan_normalizes - Exception: retry() exceed maximum number of retries.
-======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 8.85s =========
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/93a1ed00-f062-11f1-a2a6-43da5636059c.sh], exit code 1
+======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 8.93s =========
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/c4113050-f129-11f1-b6ca-6d8e34f99cee.sh], exit code 1
+```
+
+</details>
+
+### Self-hosted runner (Intel Gaudi3 scheduled CI caller) (`.github/workflows/self-scheduled-intel-gaudi3-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47597910796 — dark (conclusion: `failure`), 2026-12-06 02:22 UTC
+- Dark since: 2026-12-06 02:22 UTC (first run of the current streak)
+- Job / step: `DeepSpeed CI / Intel Gaudi deepspeed tests (2gaudi)`
+- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-2gaudi' not found
+
+### Doctests (`.github/workflows/doctests.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47598019608 — dark (conclusion: `failure`), 2026-12-06 02:24 UTC
+- Dark since: 2026-12-06 02:24 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
+
+### Nvidia CI - Flash Attn (`.github/workflows/self-scheduled-flash-attn-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47598126659 — dark (conclusion: `failure`), 2026-12-06 02:25 UTC
+- Dark since: 2026-12-06 02:25 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
+
+### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47598193027 — dark (conclusion: `failure`), 2026-12-06 02:26 UTC
+- Dark since: 2026-12-06 02:26 UTC (first run of the current streak)
+- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-12xlarge-cache)` → `Run all pipeline tests on GPU`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/transformers/src/transformers/modeling_utils.py", line 4679, in _finalize_model_loading
+    log_state_dict_report(
+  File "/transformers/src/transformers/utils/loading_report.py", line 316, in log_state_dict_report
+    raise RuntimeError(
+RuntimeError: You set `ignore_mismatched_sizes` to `False`, thus raising an error. For details look at the above report!
+===== 40 failed, 251 passed, 11 skipped, 25 warnings in 810.99s (0:13:30) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/2e3c37c0-f11d-11f1-b6cd-ebc2496977f9.sh], exit code 1
+```
+
+</details>
+
+### vLLM Integration Tests (GPU) (`.github/workflows/vllm-ci-gpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47601711762 — dark (conclusion: `failure`), 2026-12-06 03:08 UTC
+- Dark since: 2026-12-06 03:08 UTC (first run of the current streak)
+- Job / step: `Test vLLM vs transformers outputs (shard 3 / 4)` → `Test: beam search`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+        29889,
+  -     402,
+  ?     ^^
+  +     323,
+  ?     ^ +
+    ]
+============================== 1 failed in 57.72s ==============================
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/26afd410-f124-11f1-99b5-1711ac785b0a.sh], exit code 1
 ```
 
 </details>

@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157113 · **Generated:** 2026-12-06T00:56:59.879Z
+- **Stars:** 157117 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans")
+CI: 2 workflows dark on main ("GP Download Translations", "Nightly Build")
 <!-- END TITLE -->
 
 ## Body
@@ -42,44 +42,22 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47453833072 — dark (conclusion: `failure`), 2026-12-05 00:22 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47587500035 — dark (conclusion: `failure`), 2026-12-06 00:23 UTC
 - Dark since: 2026-11-18 00:22 UTC (first run of the current streak)
-- Job / step: `Run Frontend Tests - Linux / Live provider smoke tests` → `Run live-provider smoke tests`
-- Likely cause: 1 failed
+- Job / step: `Run Backend Unit Tests / LFX Tests - Python 3.15` → `Run lfx tests`
+- Likely cause: error: The requested interpreter resolved to Python 3.15.0, which is incompatible with the project's Python requirement: '>=3.11, <3.15'.
 
 <details><summary>End of the job log</summary>
 
 ```
-Removing the temp database
-tempDbPath /home/runner/work/langflow/langflow/src/frontend/temp
-Temp database directory does not exist, skipping removal
-  1 failed
-    [chromium] › tests/live/admin-upgrade-repair.spec.ts:16:5 › distinguishes report imports and explains running-version history @release @database
-  2 skipped
-  4 passed (4.9m)
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47466290142 — dark (conclusion: `failure`), 2026-12-05 02:14 UTC
-- Dark since: 2026-12-05 02:14 UTC (first run of the current streak)
-- Job / step: `Playwright scan runner (shard 1)` → `Run IBM Equal Access Scans`
-- Likely cause: [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-signup-error-toast (dark) @release @workspace
-
-<details><summary>End of the job log</summary>
-
-```
-    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-login-validation (dark) @release @workspace
-    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-login-error-toast (dark) @release @workspace
-    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-signup-empty (dark) @release @workspace
-    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-signup-mobile (dark) @release @workspace
-    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-signup-mismatch (dark) @release @workspace
-    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-signup-error-toast (dark) @release @workspace
-  13 passed (20.9m)
-##[error]Process completed with exit code 1.
+ Downloaded cpython-3.15.0-linux-x86_64-gnu (download)
+Using CPython 3.15.0
+error: The requested interpreter resolved to Python 3.15.0, which is incompatible with the project's Python requirement: `>=3.11, <3.15`.
+The following `requires-python` declarations do not permit this version:
+- langflow: >=3.11, <3.15
+- langflow-base: >=3.11, <3.15
+make: *** [Makefile:181: lfx_tests] Error 2
+##[error]Process completed with exit code 2.
 ```
 
 </details>

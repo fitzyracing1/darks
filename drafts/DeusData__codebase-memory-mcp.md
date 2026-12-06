@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49659 · **Generated:** 2026-12-06T00:56:59.879Z
+- **Stars:** 49670 · **Generated:** 2026-12-06T06:43:27.750Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "test-impact-artifact" workflow failing on main since 2026-12-05
 <!-- BEGIN BODY -->
 Hi! The **test-impact-artifact** workflow (`.github/workflows/test-impact-artifact.yml`) on `main` has been failing since 2026-12-05. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/47570030795 — dark (conclusion: `failure`), 2026-12-05 21:14 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/47603584287 — dark (conclusion: `failure`), 2026-12-06 03:30 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
 - Job / step: `publish` → `Publish the bundle`
 - Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 207 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
@@ -27,11 +27,11 @@ Hi! The **test-impact-artifact** workflow (`.github/workflows/test-impact-artifa
 
 ```
 grammar_probe_c: 42 tests, 0 incomplete, exit 0, 0.6 s
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 2.2 s
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 2.1 s
 grammar_probe_e: 56 tests, 0 incomplete, exit 0, 1.4 s
 grammar_probe_f: 206 tests, 0 incomplete, exit 0, 16.7 s
 grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.1 s
-map: 10935 tests, 318 incomplete, 29577 functions -> /tmp/tmp.7oWPpE7ZqA/coverage
+map: 10935 tests, 318 incomplete, 29577 functions -> /tmp/tmp.ZCTt5B5Q6L/coverage
 test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 207 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 ##[error]Process completed with exit code 1.
 ```
