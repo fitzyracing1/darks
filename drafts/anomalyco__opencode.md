@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 231170 · **Generated:** 2026-12-05T12:38:43.768Z
+- **Stars:** 231251 · **Generated:** 2026-12-06T00:56:59.879Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "nightly-beta" workflow failing on dev since 2026-12-05
+CI: 2 workflows dark on dev ("nightly-beta", "check-cli-rs")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **nightly-beta** workflow (`.github/workflows/nightly-beta.yml`) on `dev` has been failing since 2026-12-05. Here is what I saw, in case it's useful:
+Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
+
+### nightly-beta (`.github/workflows/nightly-beta.yml`)
 
 - Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47503850462 — dark (conclusion: `failure`), 2026-12-05 09:21 UTC
 - Dark since: 2026-12-05 09:21 UTC (first run of the current streak)
@@ -33,6 +35,28 @@ Prepare workflow directory
 Prepare all required actions
 Complete job name: dispatch
 could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### check-cli-rs (`.github/workflows/check-cli-rs.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47574939843 — dark (conclusion: `failure`), 2026-12-05 22:06 UTC
+- Dark since: 2026-12-05 21:01 UTC (first run of the current streak)
+- Job / step: `check` → `Run bun run check:drift`
+- Likely cause: keymap: 1936 cases, 5 errors
+
+<details><summary>End of the job log</summary>
+
+```
+drift: bun run oracle/U.6-motion.ts
+oracle: U.6 16 motions x 546 instants
+drift: 2 file(s) no longer match TypeScript (50.8 s):
+  packages/cli-rs/crates/api-types/src/types.rs
+  packages/cli-rs/crates/plugin/src/script/opencode-plugin.d.ts
+drift: commit the regenerated files, or fix the Rust side if the TypeScript change was intended.
+error: script "check:drift" exited with code 1
 ##[error]Process completed with exit code 1.
 ```
 

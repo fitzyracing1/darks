@@ -1,8 +1,8 @@
 <!-- dark-draft: Fei-Craft/DS-Bot -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: Fei-Craft/DS-Bot
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-06); nothing to file
 - **Would be filed at:** https://github.com/Fei-Craft/DS-Bot/issues/new
 - **Stars:** 9841 · **Generated:** 2026-12-05T12:38:43.768Z
 - Nothing in this file has been sent anywhere.

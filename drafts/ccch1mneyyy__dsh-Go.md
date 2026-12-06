@@ -4,36 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 38588 · **Generated:** 2026-12-05T12:38:43.768Z
+- **Stars:** 38900 · **Generated:** 2026-12-06T00:56:59.879Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "iOS compile" workflow failing on main since 2026-12-05
+CI: "CI" workflow failing on main since 2026-12-05
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been failing since 2026-12-05. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-05. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47502965316 — dark (conclusion: `failure`), 2026-12-05 09:11 UTC
-- Dark since: 2026-12-05 08:09 UTC (first run of the current streak)
-- Job / step: `engine` → `Drive other apps with the phone runner`
-- Likely cause: tapping General didn't open it: 屏幕 s7｜com.apple.Preferences
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47579394238 — dark (conclusion: `failure`), 2026-12-05 22:53 UTC
+- Dark since: 2026-12-05 22:53 UTC (first run of the current streak)
+- Job / step: `Flutter 3` → `Test this shard's files one by one`
+- Likely cause: 1327 tests passed, 10 failed, 125 skipped.
 
 <details><summary>End of the job log</summary>
 
 ```
-[38] 元素 "Vertical scroll bar, 2 pages" = "0%"
-[39] 元素 "Vertical scroll bar, 2 pages" = "0%"
-[40] 元素 "Toolbar"
-[41] 搜索框 "Search"
-[42] 按钮 "Dictate"
-[43] 图片 "Search"
-[44] 按钮 "Dictate"
-##[error]tapping General didn't open it: 屏幕 s7｜com.apple.Preferences
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache absent or missing-mode preview capability refuses before the create POST
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache create sends the requested mode and accepts the unchanged declaration
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache a create response that drops the mode is unknown after exactly one POST
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache legacy lossy text is shown first, then refresh omits its ETag and restores preview fields
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache an unsolicited 304 cannot mark a legacy lossy copy as upgraded
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache a current cache for a legitimate entry without an image continues to use 304
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workshop/workshop_preview_test.dart: real client with controlled HTTP and private cache dropping the legacy ETag does not drop its known withdrawal history
+##[error]1327 tests passed, 10 failed, 125 skipped.
 ```
 
 </details>

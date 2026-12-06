@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9656 · **Generated:** 2026-12-05T12:38:43.768Z
+- **Stars:** 9661 · **Generated:** 2026-12-06T00:56:59.879Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CI Rust", "CI Integrations", "CI E2E", +1 more)
+CI: 8 workflows dark on main ("CI Rust", "CI Integrations", "CI E2E", +5 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,39 +21,39 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47507008616 — dark (conclusion: `failure`), 2026-12-05 09:59 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47552397067 — dark (conclusion: `failure`), 2026-12-05 18:13 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (windows-latest, static-embeddings link)` → `Build xberg test harness (ocr + static-embeddings, real MSVC link)`
-- Likely cause: function 'empty_dbf' is never used (crates/xberg/src/core/mime.rs:2621)
+- Job / step: `Rust (ubuntu-24.04-arm)` → `Run tests`
+- Likely cause: [rust:test:ci] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling jpeg-encoder v0.7.1
-   Compiling hex v0.4.3
-   Compiling memmap2 v0.9.12
-   Compiling xberg-child-test v0.0.0 (D:\a\xberg\xberg\crates\xberg\tests\support\child-process)
-   Compiling jotdown v0.10.0
-   Compiling dotenvy v0.15.7
-error: function `empty_dbf` is never used
-##[error]    --> crates\xberg\src\core\mime.rs:2621:8
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   49G   97G  34% /
+Cargo environment:
+cargo 1.100.0 (3acc79c0c 2026-11-05)
+rustc 1.100.0 (0ef1bc386 2026-11-09)
+Finished in 16020.77s
+[rust:test:ci] ERROR task failed
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47503875073 — dark (conclusion: `cancelled`), 2026-12-05 09:21 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994276 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
 - Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
-- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
+- Likely cause: The run was canceled by @Goldziher.
 
 <details><summary>End of the job log</summary>
 
 ```
    Compiling lru v0.19.2
-   Compiling similar v3.2.1
    Compiling jotdown v0.10.0
+   Compiling similar v3.2.1
    Compiling org v0.3.1
    Compiling minijinja v3.1.0
    Compiling xberg-py v1.6.0 (/home/runner/work/xberg/xberg/crates/xberg-py)
@@ -65,21 +65,21 @@ error: function `empty_dbf` is never used
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47503875050 — dark (conclusion: `cancelled`), 2026-12-05 09:21 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994250 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build CLI`
-- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
+- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build FFI library`
+- Likely cause: The run was canceled by @Goldziher.
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling darling_macro v0.20.11
-   Compiling futures v0.3.34
-   Compiling symphonia-core v0.6.1
-   Compiling bstr v1.14.0
-   Compiling crossbeam-channel v0.5.17
-   Compiling iana-time-zone v0.1.65
-   Compiling typewit v1.15.2
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=similar CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/similar-3.2.1…
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=xberg CARGO_MANIFEST_DIR=/home/runner/work/xberg/xberg/crates/xberg CARGO_MANIFEST_PATH=/home/runner/work/…
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CFG_FEATURE=analysis,api,api-types,archives,auto-rotate,auto-rotate-types,captioning,chunking,chunking-tokenizers,cla…
+[xberg-ffi 1.6.0] cargo:rerun-if-changed=src
+[xberg-ffi 1.6.0] cargo:rerun-if-changed=cbindgen.toml
+[xberg-ffi 1.6.0] cargo:rerun-if-env-changed=ALEF_EXPORT_GENERATED_HEADERS
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=xberg_ffi CARGO_MANIFEST_DIR=/home/runner/work/xberg/xberg/crates/xberg-ffi CARGO_MANIFEST_PATH=/home/runn…
 ##[error]The operation was canceled.
 ```
 
@@ -87,22 +87,65 @@ error: function `empty_dbf` is never used
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47507008652 — dark (conclusion: `failure`), 2026-12-05 09:59 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994298 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
 - Dark since: 2026-12-05 06:22 UTC (first run of the current streak)
-- Job / step: `Focused pdf-table-paint` → `Run exact regression tests`
-- Likely cause: function 'empty_dbf' is never used (crates/xberg/src/core/mime.rs:2621)
+- Job / step: `Focused office-pages`
+- Likely cause: The run was canceled by @Goldziher.
+
+### CI Lint (`.github/workflows/ci-lint.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47552397671 — dark (conclusion: `failure`), 2026-12-05 18:13 UTC
+- Dark since: 2026-12-05 13:21 UTC (first run of the current streak)
+- Job / step: `Generated e2e suites freshness` → `Verify generated e2e suites are current`
+- Likely cause: [e2e:verify] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
-   Compiling jotdown v0.10.0
-   Compiling jpeg-encoder v0.7.1
-   Compiling dotenvy v0.15.7
-   Compiling hex v0.4.3
-   Compiling pastey v0.2.3
-error: function `empty_dbf` is never used
-##[error]    --> crates/xberg/src/core/mime.rs:2621:8
+ // This file is auto-generated by alef — DO NOT EDIT.
+-// alef:hash:0e09a792834c172eae3dda90f1fea7ca47b86292cff388229ddc781b0195959e
++// alef:hash:b57e611882ac3f0ca43838c54ea9293fe6d68c215b97773d456b5600f803e137
+ // To regenerate: alef e2e generate
+ // To verify freshness: alef verify
+ import { describe, it } from "vitest";
+[e2e:verify] ERROR task failed
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI Docker (`.github/workflows/ci-docker.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994279 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
+- Dark since: 2026-12-05 15:28 UTC (first run of the current streak)
+- Job / step: `Docker (full)`
+- Likely cause: The run was canceled by @Goldziher.
+
+### CI Docs (`.github/workflows/ci-docs.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994631 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
+- Dark since: 2026-12-05 16:12 UTC (first run of the current streak)
+- Job / step: `docs / Deploy`
+- Likely cause: The run was canceled by @Goldziher.
+
+### CI Mobile (`.github/workflows/ci-mobile.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47547994301 — dark (conclusion: `cancelled`), 2026-12-05 17:28 UTC
+- Dark since: 2026-12-05 17:13 UTC (first run of the current streak)
+- Job / step: `Android cargo check (arm64-v8a)` → `cargo ndk check xberg-ffi`
+- Likely cause: The run was canceled by @Goldziher.
+
+<details><summary>End of the job log</summary>
+
+```
+    Checking axum-core v0.5.6
+    Checking secrecy v0.10.3
+    Checking jsonwebtoken v12.0.0
+   Compiling axum-macros v0.5.1
+    Checking liter-llm v2.8.1
+    Checking crawlberg v1.13.7
+    Checking axum v0.8.9
+##[error]The operation was canceled.
 ```
 
 </details>

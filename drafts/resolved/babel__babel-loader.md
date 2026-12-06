@@ -1,8 +1,8 @@
 <!-- dark-draft: babel/babel-loader -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: babel/babel-loader
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** resolved — lit again (2026-12-06); nothing to file
 - **Would be filed at:** https://github.com/babel/babel-loader/issues/new
 - **Stars:** 4832 · **Generated:** 2026-12-05T12:38:43.768Z
 - Nothing in this file has been sent anywhere.

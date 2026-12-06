@@ -4,34 +4,39 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/seedds/nxnative/issues/new
-- **Stars:** 17315 · **Generated:** 2026-12-05T12:38:43.768Z
+- **Stars:** 17330 · **Generated:** 2026-12-06T00:56:59.879Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("tests", "gui-release")
+CI: "lint-c" workflow failing on main since 2026-12-05
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **lint-c** workflow (`.github/workflows/lint-c.yml`) on `main` has been failing since 2026-12-05. Here is what I saw, in case it's useful:
 
-### tests (`.github/workflows/tests.yml`)
+- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47547861863 — dark (conclusion: `failure`), 2026-12-05 17:26 UTC
+- Dark since: 2026-12-05 17:26 UTC (first run of the current streak)
+- Job / step: `clang-tidy (ratchet)` → `clang-tidy against the baseline`
+- Likely cause: bugprone-suspicious-memory-comparison: 2 findings, the baseline still has 5: shrink it (python3 dm/tools/lint_c.py tidy --update) (dm/gfx/nvn/nvn_mtl.m)
 
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47519799444 — dark (conclusion: `cancelled`), 2026-12-05 12:28 UTC
-- Dark since: 2026-12-05 12:28 UTC (first run of the current streak)
-- Likely cause: run cancelled
+<details><summary>End of the job log</summary>
 
-### gui-release (`.github/workflows/gui-release.yml`)
+```
+[469/474] dm/host/tests/t_vorbis.c: 0 findings
+[470/474] dm/host/tests/t_watch_sample.c: 0 findings
+[471/474] dm/host/tests/t_web_apple.m: 0 findings
+[472/474] dm/host/tests/t_web_stack.c: 0 findings
+[473/474] dm/host/thread.c: 1 findings
+[474/474] dm/host/web_apple.m: 0 findings
+LLVM 23.1.4: 162 findings in 62 files, 96 file/check pairs
+##[error]bugprone-suspicious-memory-comparison: 2 findings, the baseline still has 5: shrink it (python3 dm/tools/lint_c.py tidy --update)
+```
 
-- Latest run on `main`: https://github.com/seedds/nxnative/actions/runs/47519799445 — dark (conclusion: `cancelled`), 2026-12-05 12:28 UTC
-- Dark since: 2026-12-05 12:28 UTC (first run of the current streak)
-- Job / step: `Build and release macOS GUI (.dmg)`
-- Likely cause: Canceling since a higher priority waiting request for gui-release-refs/heads/main exists
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining nxnative!
 

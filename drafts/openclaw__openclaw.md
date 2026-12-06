@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openclaw/openclaw/issues/new
-- **Stars:** 395664 · **Generated:** 2026-12-05T12:38:43.768Z
+- **Stars:** 395699 · **Generated:** 2026-12-06T00:56:59.879Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
@@ -22,13 +22,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Docs (`.github/workflows/docs.yml`)
 
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/46301584532 — dark (conclusion: `skipped`), 2026-11-29 19:33 UTC
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/46593843162 — dark (conclusion: `skipped`), 2026-12-01 06:52 UTC
 - Dark since: 2026-12-04 23:25 UTC (first run of the current streak)
 - Likely cause: run skipped
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/46301226456 — dark (conclusion: `cancelled`), 2026-11-29 19:30 UTC
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/46593594437 — dark (conclusion: `cancelled`), 2026-12-01 06:50 UTC
 - Dark since: 2026-12-04 23:29 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
