@@ -4,40 +4,54 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 13054 · **Generated:** 2026-12-06T18:38:05.019Z
+- **Stars:** 13085 · **Generated:** 2026-12-07T00:56:25.347Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow getting cancelled on main since 2026-12-01
+CI: 3 workflows dark on main ("CI", "Nightly", "Language smoke")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-01. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47676468398 — dark (conclusion: `cancelled`), 2026-12-06 17:00 UTC
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47723735895 — dark (conclusion: `cancelled`), 2026-12-07 00:38 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
-- Job / step: `Rust (windows-latest)` → `Run cargo nextest run --workspace --no-fail-fast`
-- Likely cause: run cancelled in job "Rust (windows-latest)"
+- Likely cause: run cancelled
+
+### Nightly (`.github/workflows/nightly.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47683718943 — dark (conclusion: `cancelled`), 2026-12-06 18:11 UTC
+- Dark since: 2026-12-06 18:11 UTC (first run of the current streak)
+- Job / step: `release / binaries / Build (macOS arm64)` → `Build (signed)`
+- Likely cause: The run was canceled by @l0ng-ai.
 
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   0.451s] (7585/7587) openidea::export_bindings export_bindings
-        PASS [  44.283s] (7586/7587) ide-vfs watch::tests::pending_compaction_matches_uncompressed_change_sequences
-        PASS [  59.233s] (7587/7587) ide-vcs::patch_user_config patches_and_shelves_do_not_depend_on_the_user_s_git_config
-────────────
-     Summary [1118.761s] 7587 tests run: 7586 passed (7 slow), 1 failed, 273 skipped
-        FAIL [  11.351s] ( 712/7587) ide-build jbuild::tests::a_generated_source_follows_the_source_it_was_generated_from
-error: test run failed
-##[error]Process completed with exit code 1.
+   Compiling ide-fonts v0.1.58-nightly.20261206 (/Users/runner/work/openidea/openidea/crates/ide-fonts)
+   Compiling ide-host v0.1.58-nightly.20261206 (/Users/runner/work/openidea/openidea/crates/ide-host)
+   Compiling ide-profiler v0.1.58-nightly.20261206 (/Users/runner/work/openidea/openidea/crates/ide-profiler)
+   Compiling tauri-plugin-single-instance v2.5.4
+   Compiling ide-cli v0.1.58-nightly.20261206 (/Users/runner/work/openidea/openidea/crates/ide-cli)
+   Compiling ide-drag-out v0.1.58-nightly.20261206 (/Users/runner/work/openidea/openidea/crates/ide-drag-out)
+   Compiling ide-clipboard v0.1.58-nightly.20261206 (/Users/runner/work/openidea/openidea/crates/ide-clipboard)
+##[error]The operation was canceled.
 ```
 
 </details>
+
+### Language smoke (`.github/workflows/language-smoke.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47723269095 — dark (conclusion: `cancelled`), 2026-12-07 00:34 UTC
+- Dark since: 2026-12-07 00:33 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

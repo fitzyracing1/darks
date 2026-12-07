@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/kajisho5/ffmpeg-skill/issues/new
-- **Stars:** 14695 · **Generated:** 2026-12-06T18:38:05.019Z
+- **Stars:** 14745 · **Generated:** 2026-12-07T00:56:25.347Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("pages", "release")
+CI: 3 workflows dark on main ("pages", "release", "tests")
 <!-- END TITLE -->
 
 ## Body
@@ -21,44 +21,51 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### pages (`.github/workflows/pages.yml`)
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/47497186889 — dark (conclusion: `cancelled`), 2026-12-05 08:04 UTC
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/47724788007 — dark (conclusion: `cancelled`), 2026-12-07 00:47 UTC
 - Dark since: 2026-12-03 13:19 UTC (first run of the current streak)
-- Job / step: `build` → `Run actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697`
+- Job / step: `deploy`
 - Likely cause: Canceling since a higher priority waiting request for pages exists
-
-<details><summary>End of the job log</summary>
-
-```
-/home/runner/work/_temp/git-credentials-e28aaabb-21bd-422f-89f7-4bb7931b5559.config
-/home/runner/work/_temp/git-credentials-e28aaabb-21bd-422f-89f7-4bb7931b5559.config
-/github/runner_temp/git-credentials-e28aaabb-21bd-422f-89f7-4bb7931b5559.config
-/github/runner_temp/git-credentials-e28aaabb-21bd-422f-89f7-4bb7931b5559.config
-Removing credentials config '/home/runner/work/_temp/git-credentials-e28aaabb-21bd-422f-89f7-4bb7931b5559.config'
-build_pages: 18 pages, 86 assets -> _pages
-##[command]/usr/bin/docker run --name ghcrioactionsjekyllbuildpagesv1013_d81dea --label 472931 --workdir /github/workspace --rm -e "GITHUB_PAGES" -e "INPUT_SOURCE" -e "INPUT_DESTINATION" -e "INPUT_FUTURE" -e "INPUT_BUIL…
-##[error]The operation was canceled.
-```
-
-</details>
 
 ### release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/47572302515 — dark (conclusion: `failure`), 2026-12-05 21:38 UTC
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/47724788045 — dark (conclusion: `failure`), 2026-12-07 00:47 UTC
 - Dark since: 2026-12-05 21:38 UTC (first run of the current streak)
 - Job / step: `release` → `Publish to npm`
-- Likely cause: npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-05T21_39_14_590Z-debug-0.log
+- Likely cause: npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-07T00_48_29_752Z-debug-0.log
 
 <details><summary>End of the job log</summary>
 
 ```
 npm error 404 Not Found - PUT https://registry.npmjs.org/ffmpeg-skill - Not found
 npm error 404
-npm error 404  'ffmpeg-skill@4.40.9' is not in this registry.
+npm error 404  'ffmpeg-skill@4.40.10' is not in this registry.
 npm error 404
 npm error 404 Note that you can also install from a
 npm error 404 tarball, folder, http url, or git url.
-npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-05T21_39_14_590Z-debug-0.log
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-07T00_48_29_752Z-debug-0.log
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### tests (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/47723733571 — dark (conclusion: `cancelled`), 2026-12-07 00:38 UTC
+- Dark since: 2026-12-07 00:38 UTC (first run of the current streak)
+- Job / step: `test (debian-trixie container, py3.13, ffmpeg 7.1 apt, 1/3)` → `Run python3 tests/run_parallel.py --part 1/3 --first git:HEAD^1`
+- Likely cause: Canceling since a higher priority waiting request for tests-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+Uploaded bytes 17137
+Finished uploading artifact content to blob storage!
+SHA256 digest of uploaded artifact is 4d7ac1e0e524b4e96cc0d85f0c6948b03fa69348d175ae419aad6f0e9e8c9ea9
+Finalizing artifact upload
+Artifact ffmpeg-listings-debian-trixie-ffmpeg7-1 successfully finalized. Artifact ID 16019055167
+Artifact ffmpeg-listings-debian-trixie-ffmpeg7-1 has been successfully uploaded! Final size is 17137 bytes. Artifact ID is 16019055167
+Artifact download URL: https://github.com/kajisho5/ffmpeg-skill/actions/runs/47723733571/artifacts/16019055167
+##[error]The operation was canceled.
 ```
 
 </details>

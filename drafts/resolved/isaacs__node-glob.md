@@ -1,8 +1,8 @@
 <!-- dark-draft: isaacs/node-glob -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: isaacs/node-glob
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-07); nothing to file
 - **Would be filed at:** https://github.com/isaacs/node-glob/issues/new
 - **Stars:** 8717 · **Generated:** 2026-12-06T18:38:05.019Z
 - Nothing in this file has been sent anywhere.

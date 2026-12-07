@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/firecrawl/firecrawl/issues/new
-- **Stars:** 217521 · **Generated:** 2026-12-06T18:38:05.019Z
+- **Stars:** 217594 · **Generated:** 2026-12-07T00:56:25.347Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

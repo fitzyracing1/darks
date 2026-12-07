@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mksglu/context-mode/issues/new
-- **Stars:** 34901 · **Generated:** 2026-12-06T18:38:05.019Z
+- **Stars:** 34919 · **Generated:** 2026-12-07T00:56:25.347Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

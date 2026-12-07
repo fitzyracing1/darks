@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169695 · **Generated:** 2026-12-06T18:38:05.019Z
+- **Stars:** 169702 · **Generated:** 2026-12-07T00:56:25.347Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 9 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "vLLM Integration Tests", "SGLang Integration Tests", +6 more)
+CI: 10 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "vLLM Integration Tests", "SGLang Integration Tests", +7 more)
 <!-- END TITLE -->
 
 ## Body
@@ -129,6 +129,28 @@ failed to save image: invalid output path: stat /mnt/image-cache: no such file o
 RuntimeError: You set `ignore_mismatched_sizes` to `False`, thus raising an error. For details look at the above report!
 ===== 40 failed, 251 passed, 11 skipped, 25 warnings in 810.99s (0:13:30) ======
 ##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/2e3c37c0-f11d-11f1-b6cd-ebc2496977f9.sh], exit code 1
+```
+
+</details>
+
+### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/47598320895 — dark (conclusion: `failure`), 2026-12-06 02:27 UTC
+- Dark since: 2026-12-06 02:27 UTC (first run of the current streak)
+- Job / step: `Pipeline CI / PyTorch pipelines (single-gpu) / Tests (single-gpu, 0)` → `Run the tests (single-gpu)`
+- Likely cause: [03:01:20] done in 1731 s
+
+<details><summary>End of the job log</summary>
+
+```
+overlay              587G   24G  563G   5% /
+10.61.112.146:/vol1  984G  778G  156G  84% /mnt/cache
+tmpfs                 16G     0   16G   0% /dev/shm
+Hub cache on the local disk (563 GB free)
+[02:32:29] single-gpu: 1 folders, 4 worker(s)
+[03:01:20] worker 0: pipelines took 1731 s, exit code 1, 0 left
+[03:01:20] done in 1731 s
+##[error]Process completed with exit code 1.
 ```
 
 </details>

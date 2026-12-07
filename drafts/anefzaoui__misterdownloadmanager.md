@@ -4,45 +4,32 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
-- **Stars:** 21887 · **Generated:** 2026-12-06T18:38:05.019Z
+- **Stars:** 21918 · **Generated:** 2026-12-07T00:56:25.347Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- Android (`.github/workflows/android.yml`): [issue #2743](https://github.com/anefzaoui/misterdownloadmanager/issues/2743) "Ideas: Android", [issue #2736](https://github.com/anefzaoui/misterdownloadmanager/issues/2736) "Bugs: Android"
-
-These workflows are left out of the body below.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow failing on main since 2026-12-06
+CI: 2 workflows dark on main ("CI", "CodeQL")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-06. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/47674268348 — dark (conclusion: `failure`), 2026-12-06 16:38 UTC
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/47709519318 — dark (conclusion: `cancelled`), 2026-12-06 22:20 UTC
 - Dark since: 2026-12-06 16:36 UTC (first run of the current streak)
-- Job / step: `windows-7-x64` → `Tests`
-- Likely cause: error: test failed, to rerun pass '-p mdm-app --lib'
+- Likely cause: run cancelled
 
-<details><summary>End of the job log</summary>
+### CodeQL (`.github/workflows/codeql.yml`)
 
-```
----- helpers::tests::the_helpers_page_downloads_nothing_unasked stdout ----
-thread 'helpers::tests::the_helpers_page_downloads_nothing_unasked' (2856) panicked at crates\app\src\helpers.rs:2155:13:
-assertion failed: offer.installable(Tool::YtDlp)
-failures:
-    helpers::tests::the_helpers_page_downloads_nothing_unasked
-test result: FAILED. 1276 passed; 1 failed; 7 ignored; 0 measured; 0 filtered out; finished in 36.69s
-error: test failed, to rerun pass `-p mdm-app --lib`
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/47709734868 — dark (conclusion: `cancelled`), 2026-12-06 22:22 UTC
+- Dark since: 2026-12-06 22:22 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining misterdownloadmanager!
 

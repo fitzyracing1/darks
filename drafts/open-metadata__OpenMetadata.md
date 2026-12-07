@@ -4,8 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 15966 · **Generated:** 2026-12-06T18:38:05.019Z
+- **Stars:** 15966 · **Generated:** 2026-12-07T00:56:25.347Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- security-scan (`.github/workflows/security-scan.yml`): [issue #38522](https://github.com/open-metadata/OpenMetadata/issues/38522) "security-scan fails on ubuntu-latest (Ubuntu 26.04): E: Package 'wkhtmltopdf' has no installation candidate"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -20,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47683641044 — dark (conclusion: `failure`), 2026-12-06 18:10 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47722706418 — dark (conclusion: `failure`), 2026-12-07 00:29 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -28,12 +34,12 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  99% (28660/28949)
-Updating files: 100% (28949/28949)
-Updating files: 100% (28949/28949), done.
+Updating files:  99% (29582/29880)
+Updating files: 100% (29880/29880)
+Updating files: 100% (29880/29880), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-15fca860364982010a1fb9f16958b4aa5a15ee4f
+419dcdb6bb642f602d6e69424b1017f587098ca6
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
 ```

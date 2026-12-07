@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25919 · **Generated:** 2026-12-06T18:38:05.019Z
+- **Stars:** 25925 · **Generated:** 2026-12-07T00:56:25.347Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("DAST (ZAP) — Staging", "Chat Evals")
+CI: 3 workflows dark on main ("DAST (ZAP) — Staging", "Chat Evals", "Generate Translation Files for Community Pieces and UI")
 <!-- END TITLE -->
 
 ## Body
@@ -58,6 +58,28 @@ branch 'main' set up to track 'origin/main'.
 13 pass · 3 fail (2 clearly) · 16 cases
 PostHog POST /ai_observability/offline_experiments/12c0e79d-de19-4083-b2fe-1f516d2a19cb/upload/ failed: 400 {"type":"validation_error","code":"max_length","detail":"Ensure this field has no more than 1000 elements.","at…
 ##[error]Process completed with exit code 2.
+```
+
+</details>
+
+### Generate Translation Files for Community Pieces and UI (`.github/workflows/generate-translations.yml`)
+
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47665257884 — dark (conclusion: `failure`), 2026-12-06 15:10 UTC
+- Dark since: 2026-12-06 15:10 UTC (first run of the current streak)
+- Job / step: `finalize / finalize` → `Finish the Crowdin renames after the sync`
+- Likely cause: | ai | fr, es-ES, de, ja, nl, zh-CN, zh-TW, pt-BR | 55 | error: pre-translation still in_progress after 15 minutes |
+
+<details><summary>End of the job log</summary>
+
+```
+## Crowdin rename after the sync
+Translations put back on re-created strings: 0. Kept by the sync: 0. Not synced yet: 0. Pre-translation runs finished: 1. Failed: 1.
+### Pre-translation of the languages the renames left untranslated
+| Method | Languages | Files | Result |
+|---|---|---|---|
+| tm | fr, es-ES, de, ja, nl, zh-CN, zh-TW, pt-BR | 55 | finished |
+| ai | fr, es-ES, de, ja, nl, zh-CN, zh-TW, pt-BR | 55 | error: pre-translation still in_progress after 15 minutes |
+##[error]Process completed with exit code 1.
 ```
 
 </details>
