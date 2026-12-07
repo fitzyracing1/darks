@@ -4,43 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tonhowtf/omniget/issues/new
-- **Stars:** 14863 · **Generated:** 2026-12-07T00:56:25.347Z
+- **Stars:** 14867 · **Generated:** 2026-12-07T06:57:43.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Security", "dead-code")
+CI: "dead-code" workflow failing on main since 2026-11-23
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Security (`.github/workflows/security.yml`)
-
-- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/46368232982 — dark (conclusion: `failure`), 2026-11-30 06:42 UTC
-- Dark since: 2026-11-23 06:40 UTC (first run of the current streak)
-- Job / step: `RustSec advisories (cargo-deny)` → `Run EmbarkStudios/cargo-deny-action@17aeb3c839e42274e2b8adf721c8c65edfdc74dd`
-- Likely cause: advisories FAILED
-
-<details><summary>End of the job log</summary>
-
-```
-      │   │   └── wacore-noise v0.7.0
-      │   │       └── wacore v0.7.0 (*)
-      │   ├── wacore-noise v0.7.0 (*)
-      │   └── whatsapp-rust v0.7.0 (*)
-      └── ssh-cipher v0.3.0
-          └── ssh-key v0.7.0-rc.12
-              └── russh v0.65.4 (*)
-advisories FAILED
-```
-
-</details>
-
-### dead-code (`.github/workflows/dead-code.yml`)
+Hi! The **dead-code** workflow (`.github/workflows/dead-code.yml`) on `main` has been failing since 2026-11-23. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/46389243390 — dark (conclusion: `failure`), 2026-11-30 09:18 UTC
 - Dark since: 2026-11-23 09:17 UTC (first run of the current streak)

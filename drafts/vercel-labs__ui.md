@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/vercel-labs/ui/issues/new
-- **Stars:** 8691 · **Generated:** 2026-12-07T00:56:25.347Z
+- **Stars:** 8703 · **Generated:** 2026-12-07T06:57:43.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

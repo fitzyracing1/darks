@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/new
-- **Stars:** 159928 · **Generated:** 2026-12-07T00:56:25.347Z
+- **Stars:** 160063 · **Generated:** 2026-12-07T06:57:43.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/47652828225 — dark (conclusion: `failure`), 2026-12-06 13:04 UTC
+- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/47746689893 — dark (conclusion: `failure`), 2026-12-07 04:04 UTC
 - Dark since: 2026-10-03 16:05 UTC (first run of the current streak)
 - Job / step: `Semantic release` → `Run semantic-release`
 - Likely cause: at default (file:///home/runner/.npm/_npx/63271f8df082dd7b/node_modules/@semantic-release/npm/lib/get-error.js:7:10)
@@ -42,7 +42,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Refresh upstream catalogs (`.github/workflows/refresh-catalogs.yml`)
 
-- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/46347122460 — dark (conclusion: `failure`), 2026-11-30 03:26 UTC
+- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/47742349911 — dark (conclusion: `failure`), 2026-12-07 03:26 UTC
 - Dark since: 2026-10-05 03:42 UTC (first run of the current streak)
 - Job / step: `Build review-only catalog candidates` → `Report refresh validation failure`
 - Likely cause: A catalog candidate failed validation; inspect the uploaded review artifact.
@@ -51,11 +51,11 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ```
 Finished uploading artifact content to blob storage!
-SHA256 digest of uploaded artifact zip is 514739f8c7c453868dd009ff6bda0505dd09894bb8513055d44d85156ad6ec21
+SHA256 digest of uploaded artifact zip is eb1a5672caa7317289ca1b82fb8ade7956d7d6dd1322dc498c15184ccfcb35ad
 Finalizing artifact upload
-Artifact catalog-refresh-review-46347122460.zip successfully finalized. Artifact ID 15343804910
-Artifact catalog-refresh-review-46347122460 has been successfully uploaded! Final size is 144150 bytes. Artifact ID is 15343804910
-Artifact download URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/46347122460/artifacts/15343804910
+Artifact catalog-refresh-review-47742349911.zip successfully finalized. Artifact ID 16026935654
+Artifact catalog-refresh-review-47742349911 has been successfully uploaded! Final size is 144148 bytes. Artifact ID is 16026935654
+Artifact download URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/47742349911/artifacts/16026935654
 A catalog candidate failed validation; inspect the uploaded review artifact.
 ##[error]Process completed with exit code 1.
 ```

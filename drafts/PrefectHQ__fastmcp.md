@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28882 · **Generated:** 2026-12-07T00:56:25.347Z
+- **Stars:** 28887 · **Generated:** 2026-12-07T06:57:43.839Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,21 +21,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/47598746625 — dark (conclusion: `failure`), 2026-12-06 02:32 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/47736412158 — dark (conclusion: `failure`), 2026-12-07 02:33 UTC
 - Dark since: 2026-12-05 02:31 UTC (first run of the current streak)
-- Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
-- Likely cause: 2 failed
+- Job / step: `pydantic-ai smoke` → `Resolve pydantic-ai environment`
+- Likely cause: and pydantic-ai-slim[mcp]>=2.79.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.79.0 cannot be used.
 
 <details><summary>End of the job log</summary>
 
 ```
-│  tests/test…  │  TestMCPToo…  │  861          │  893         │  TimeoutErr…  │
-└───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
-Results (635.96s):
-         2 failed
-       261 passed
-         2 skipped
-         1 deselected
+Download artifact has finished successfully
+error: No solution found when resolving `--with` dependencies
+  cause: Because only the following versions of fastmcp-slim[client] are available:
+             fastmcp-slim[client]<3.3.0
+             fastmcp-slim[client]>=4.2.6
+         and pydantic-ai-slim[mcp]>=2.79.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.79.0 cannot be used.
+         And because you require pydantic-ai-slim[mcp]==2.79.0, we can conclude that your requirements are unsatisfiable.
 ##[error]Process completed with exit code 1.
 ```
 

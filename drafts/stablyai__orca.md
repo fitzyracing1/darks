@@ -4,36 +4,60 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
-- **Stars:** 160201 · **Generated:** 2026-12-07T00:56:25.347Z
+- **Stars:** 161238 · **Generated:** 2026-12-07T06:57:43.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Sweep idle branch caches" workflow failing on main since 2026-12-06
+CI: 2 workflows dark on main ("Sweep idle branch caches", "Hourly macOS Dev Build")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Sweep idle branch caches** workflow (`.github/workflows/ci-branch-cache-sweep.yml`) on `main` has been failing since 2026-12-06. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/47724586056 — dark (conclusion: `failure`), 2026-12-07 00:46 UTC
+### Sweep idle branch caches (`.github/workflows/ci-branch-cache-sweep.yml`)
+
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/47766499521 — dark (conclusion: `failure`), 2026-12-07 06:46 UTC
 - Dark since: 2026-12-06 12:30 UTC (first run of the current streak)
 - Job / step: `sweep` → `Run actions/github-script@v8`
-- Likely cause: Actions cache usage 8.04 GB exceeds the 7 GB budget
+- Likely cause: Actions cache usage 8.11 GB exceeds the 7 GB budget
 
 <details><summary>End of the job log</summary>
 
 ```
-Deleting closed PR #56950 native-modules-Linux-ubuntu-22.04-X64-node-nodev24.22.3-pnpm12.18.0-2fb0c72e94f7327f136a958fece8025c779d8b3409f10a6160329c2fa568e704-c8075b6dc92caf6382570723f746b0490a445824a4c5a32271e9f7ef7cc5…
-Deleting closed PR #56950 pnpm-lockfile-verified-Linux-x64-7058ef52db7b9983388b10877f5ad8d1eb34147d13bcd377d73db6968b29c9fb (618 B)
-Deleting closed PR #56391 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.22.3-pnpm12.18.0-2fb0c72e94f7327f136a958fece8025c779d8b3409f10a6160329c2fa568e704-c8075b6dc92caf6382570723f746b0490a445824a4c5a32271e9f7ef7c…
-Deleting closed PR #56391 pnpm-lockfile-verified-Linux-x64-28ae86515984ff00c1771555cbed8e6a74c0e6f2623333132cd82f217559e1ae (790 B)
-Deleting closed PR #56391 pnpm-lockfile-verified-Linux-x64-7058ef52db7b9983388b10877f5ad8d1eb34147d13bcd377d73db6968b29c9fb (617 B)
-Removed 22 closed PR caches (0.00 GB)
-Cache usage after sweep: 8.04 GB
-##[error]Actions cache usage 8.04 GB exceeds the 7 GB budget
+Deleting closed PR #59016 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.22.3-pnpm12.18.0-dc6a2f0e13aa5b8a95936120053140c630dcfe87dc869aab68527368c7b1df5f-6b3dee0cb201812e1339d8e094a3d9c4b4443ac70b741a92ca1ab224cd…
+Deleting closed PR #58843 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.22.3-pnpm12.18.0-dc6a2f0e13aa5b8a95936120053140c630dcfe87dc869aab68527368c7b1df5f-6b3dee0cb201812e1339d8e094a3d9c4b4443ac70b741a92ca1ab224cd…
+Deleting closed PR #58964 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.22.3-pnpm12.18.0-dc6a2f0e13aa5b8a95936120053140c630dcfe87dc869aab68527368c7b1df5f-6b3dee0cb201812e1339d8e094a3d9c4b4443ac70b741a92ca1ab224cd…
+Deleting closed PR #58949 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.22.3-pnpm12.18.0-dc6a2f0e13aa5b8a95936120053140c630dcfe87dc869aab68527368c7b1df5f-6b3dee0cb201812e1339d8e094a3d9c4b4443ac70b741a92ca1ab224cd…
+Deleting closed PR #56890 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.22.3-pnpm12.18.0-dc6a2f0e13aa5b8a95936120053140c630dcfe87dc869aab68527368c7b1df5f-6b3dee0cb201812e1339d8e094a3d9c4b4443ac70b741a92ca1ab224cd…
+Removed 27 closed PR caches (0.00 GB)
+Cache usage after sweep: 8.11 GB
+##[error]Actions cache usage 8.11 GB exceeds the 7 GB budget
+```
+
+</details>
+
+### Hourly macOS Dev Build (`.github/workflows/hourly-mac-build.yml`)
+
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/47760676349 — dark (conclusion: `failure`), 2026-12-07 06:02 UTC
+- Dark since: 2026-12-07 06:02 UTC (first run of the current streak)
+- Job / step: `orcad-template / desktop_template` → `Wait for every template qualification lane`
+- Likely cause: Unhandled error: HttpError: API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 8C30:BA88C:A09E0:1BE968:6B164E0F and timestamp 2026-12-07 06:11:27 UTC. For more on scraping Gi
+
+<details><summary>End of the job log</summary>
+
+```
+      fetch: [Function: proxyFetch],
+      retries: 3,
+      hook: [Function: bound bound register],
+      retryCount: 3
+    }
+  }
+}
+##[error]Unhandled error: HttpError: API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 8C30:BA88C:A09E0:1BE968:6B164E0F and timestamp 2026-12-07 06:11:2…
 ```
 
 </details>

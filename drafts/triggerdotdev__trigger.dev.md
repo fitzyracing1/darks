@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16907 · **Generated:** 2026-12-07T00:56:25.347Z
+- **Stars:** 16908 · **Generated:** 2026-12-07T06:57:43.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 🛡️ E2E Tests: Webapp Auth (full) (`.github/workflows/e2e-webapp-auth-full.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47606045604 — dark (conclusion: `failure`), 2026-12-06 04:00 UTC
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47746216948 — dark (conclusion: `failure`), 2026-12-07 04:00 UTC
 - Dark since: 2026-11-28 04:00 UTC (first run of the current streak)
 - Job / step: `🛡️ E2E Auth Tests (full)` → `🛡️ Run Webapp Full Auth E2E Tests`
-- Likely cause: {"traceId":"9790f72ff68dda8e3fd2ecbd5ed5592f","message":"runsRepository.countRuns","spanId":"26648c19260d7636","kind":0,"timestamp":1796529768007000,"duration":40795.294,"attributes":{"repository.name":"clickhouse","org…
+- Likely cause: {"traceId":"5b20a09e8dae6cf1307d3fcde777f8b5","message":"ApiRunListPresenter.call","spanId":"ba6ccbddae188ae2","kind":1,"timestamp":1796616191227000,"duration":7211.092,"attributes":{"db.datasource":"control-plane-write…
 
 <details><summary>End of the job log</summary>
 
 ```
-{"traceId":"4361b4ac1c7e65c8ebd8cd698278e0eb","message":"api_auth.tenant_usage","spanId":"ae52977dbb57a6c4","kind":0,"timestamp":1796529770108000,"duration":6.403,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"c9d493ef40791e5db19bd8704446a96b","message":"api_auth.tenant_usage","spanId":"995e99e1a70c3b78","kind":0,"timestamp":1796529770108000,"duration":9.087,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"5f7aa84e9b4535e93bca61ff460c5bcd","message":"api_auth.tenant_usage","spanId":"48f8a17a309af078","kind":0,"timestamp":1796529770108000,"duration":3.737,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"84e223fc65c3f19d039bc1c5089a4edd","message":"api_auth.tenant_usage","spanId":"550a3e512fb34c79","kind":0,"timestamp":1796529770108000,"duration":3.266,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"7e8e1657bf01547e00e9cd82965ec453","message":"api_auth.tenant_usage","spanId":"ab9a0b41fed7d4bb","kind":0,"timestamp":1796529770108000,"duration":3.106,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"66a44bb4374f562f8eb283be0983f560","message":"api_auth.tenant_usage","spanId":"fadc5cd8466c4455","kind":0,"timestamp":1796529770108000,"duration":5.25,"attributes":{"forceRecording":true,"tenant_usage.organiz…
-{"traceId":"ad0ccf51dc2c1bd38c30b5fa5c778a18","message":"api_auth.tenant_usage","spanId":"9d27903498810c18","kind":0,"timestamp":1796529770108000,"duration":5.34,"attributes":{"forceRecording":true,"tenant_usage.organiz…
+{"traceId":"2bb427e00054e2310e905e4a1b29862b","message":"api_auth.tenant_usage","spanId":"e8f519f53372b7a4","kind":0,"timestamp":1796616192952000,"duration":4.148,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"34274b05327ccaa8fe42a5f06748fd56","message":"api_auth.tenant_usage","spanId":"e49fbfe25249ab5b","kind":0,"timestamp":1796616192952000,"duration":6.142,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"d3734861eee432cd0daba460d254ce62","message":"api_auth.tenant_usage","spanId":"b8f556435b262109","kind":0,"timestamp":1796616192952000,"duration":5.851,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"71d34831f2131b6e28dc9b56cef34028","message":"api_auth.tenant_usage","spanId":"5d82870434905376","kind":0,"timestamp":1796616192952000,"duration":8.526,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"335eb325347278fc443fe8861a1660d4","message":"api_auth.tenant_usage","spanId":"d8f1f27d797568de","kind":0,"timestamp":1796616192952000,"duration":6.883,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"d98656fedf6916ca8db837169646b389","message":"api_auth.tenant_usage","spanId":"c52c13366387f179","kind":0,"timestamp":1796616192952000,"duration":6.242,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"0104e33911ab4c30b5e35f4a7c9eb5b1","message":"api_auth.tenant_usage","spanId":"9526811d089b1017","kind":0,"timestamp":1796616192952000,"duration":6.112,"attributes":{"forceRecording":true,"tenant_usage.organi…
 ##[error]Process completed with exit code 1.
 ```
 
@@ -42,7 +42,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 🗺️ Observability Map (`.github/workflows/observability-map.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47602846944 — dark (conclusion: `failure`), 2026-12-06 03:21 UTC
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47742116052 — dark (conclusion: `failure`), 2026-12-07 03:24 UTC
 - Dark since: 2026-12-02 03:27 UTC (first run of the current streak)
 - Job / step: `🧬 Mutation corpus` → `🧬 Run the corpus`
 - Likely cause: AssertionError: expected 27.465454545454545 to be less than or equal to 27.374545455545455 (internal-packages/observability-map/src/mutationCorpus.test.ts:351)
@@ -52,11 +52,11 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 ```
     352|
     353|       // Per route, for the preserving half. The deleting half is exem…
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
  Test Files  1 failed (1)
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
       Tests  2 failed | 54 passed | 2 expected fail (58)
-   Start at  03:22:15
-   Duration  107.71s (transform 100ms, setup 0ms, import 221ms, tests 107.41s, environment 0ms)
+   Start at  03:24:33
+   Duration  142.93s (transform 110ms, setup 0ms, import 247ms, tests 142.59s, environment 0ms)
 ##[error]AssertionError: expected 27.465454545454545 to be less than or equal to 27.374545455545455
 ```
 

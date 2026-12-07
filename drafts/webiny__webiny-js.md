@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8062 · **Generated:** 2026-12-07T00:56:25.347Z
+- **Stars:** 8062 · **Generated:** 2026-12-07T06:57:43.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on next ("Rebuild Global Cache ("dev" branch)", "Record E2E replay steps", "Push")
+CI: 2 workflows dark on next ("Rebuild Global Cache ("dev" branch)", "Push")
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `next` have been dark recently. Details below, in case th
 
 ### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47606187115 — dark (conclusion: `failure`), 2026-12-06 04:02 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47746419765 — dark (conclusion: `failure`), 2026-12-07 04:02 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -32,32 +32,10 @@ hint:
 hint: Disable this message with "git config set advice.defaultBranchName false"
 Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.git/
 The process '/usr/bin/git' failed with exit code 1
-Waiting 14 seconds before trying again
+Waiting 13 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
-Waiting 20 seconds before trying again
+Waiting 13 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
-```
-
-</details>
-
-### Record E2E replay steps (`.github/workflows/recordReplayCache.yml`)
-
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47248302905 — dark (conclusion: `failure`), 2026-12-04 02:01 UTC
-- Dark since: 2026-11-04 02:01 UTC (first run of the current streak)
-- Job / step: `Open the replay recordings PR` → `Commit recordings and open the PR`
-- Likely cause: GraphQL: Your token has not been granted the required scopes to execute this query. The 'login' field requires one of the following scopes: ['read:org'], but your token has only been granted the: ['repo'] scopes. Please…
-
-<details><summary>End of the job log</summary>
-
-```
-Updating files:  99% (21448/21664)
-Updating files: 100% (21664/21664)
-Updating files: 100% (21664/21664), done.
-Switched to a new branch 'next'
-branch 'next' set up to track 'origin/next'.
-5f34118ef9a364301b5312b81b7146350d40f216
-GraphQL: Your token has not been granted the required scopes to execute this query. The 'login' field requires one of the following scopes: ['read:org'], but your token has only been granted the: ['repo'] scopes. Please…
-##[error]Process completed with exit code 1.
 ```
 
 </details>
