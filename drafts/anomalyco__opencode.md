@@ -4,36 +4,61 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 231471 · **Generated:** 2026-12-07T06:57:43.839Z
+- **Stars:** 231542 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "check-test" workflow failing on dev since 2026-12-07
+CI: 2 workflows dark on dev ("nightly-beta", "Process daemon")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **check-test** workflow (`.github/workflows/check-test.yml`) on `dev` has been failing since 2026-12-07. Here is what I saw, in case it's useful:
+Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47759083698 — dark (conclusion: `failure`), 2026-12-07 05:49 UTC
-- Dark since: 2026-12-07 05:49 UTC (first run of the current streak)
-- Job / step: `unit (windows)` → `Run unit tests`
-- Likely cause: @opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (3)
+### nightly-beta (`.github/workflows/nightly-beta.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47790000518 — dark (conclusion: `failure`), 2026-12-07 09:26 UTC
+- Dark since: 2026-12-07 09:26 UTC (first run of the current streak)
+- Job / step: `dispatch` → `Dispatch beta test runs`
+- Likely cause: could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
 
 <details><summary>End of the job log</summary>
 
 ```
-[05:50:49.389] INFO (#49122): watcher subscribe {
-  path: "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\oc-s0-UvibqB\\tmp\\opencode-core-test-otwwhH\\AGENTS.md",
-  type: "file",
-  ignores: 0,
-}
-[05:50:49.389] INFO (#49122): watcher subscribe {
-  path: "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\oc-s0-UvibqB\\tmp\\opencode-core-test-otwwhH\\CLAUDE.md",
-##[error]@opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (3)
+Metadata: read
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Complete job name: dispatch
+could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Process daemon (`.github/workflows/check-process-daemon.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47790975133 — dark (conclusion: `cancelled`), 2026-12-07 09:32 UTC
+- Dark since: 2026-12-07 09:32 UTC (first run of the current streak)
+- Job / step: `Windows (arm64)` → `Check Clippy`
+- Likely cause: The job has exceeded the maximum execution time of 45m0s
+
+<details><summary>End of the job log</summary>
+
+```
+    Checking downcast-rs v1.2.1
+   Compiling serde_derive v1.0.229
+    Checking portable-pty v0.9.0
+    Checking crossbeam-channel v0.5.16
+    Checking rand v0.9.5
+    Checking fs2 v0.4.3
+    Checking base64 v0.22.1
+##[error]The operation was canceled.
 ```
 
 </details>

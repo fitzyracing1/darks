@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ReactiveX/rxjs/issues/new
-- **Stars:** 31732 · **Generated:** 2026-12-07T06:57:43.839Z
+- **Stars:** 31731 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -43,20 +43,20 @@ Could not find 'scripts/release/authorize-stage.test.mjs, scripts/release/instal
 
 ### OSV vulnerability policy (`.github/workflows/osv.yml`)
 
-- Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/46375777235 — dark (conclusion: `failure`), 2026-11-30 07:42 UTC
+- Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/47773909169 — dark (conclusion: `failure`), 2026-12-07 07:41 UTC
 - Dark since: 2026-11-23 07:41 UTC (first run of the current streak)
 - Job / step: `No unreviewed release-reachable vulnerabilities` → `Run full OSV scan with only reviewed docs-tooling exceptions`
-- Likely cause: Filtered 373 vulnerabilities from output
+- Likely cause: - GHSA-86w9-cpqp-85rv
 
 <details><summary>End of the job log</summary>
 
 ```
-GHSA-96hv-2xvq-fx4p and 1 alias have been filtered out because: workspace=apps/rxjs.dev; owner=benlesh; tracking=docs/security/LEGACY_DOCS_VULNERABILITIES.md; reviewed=2026-11-19; unreachable=apps/rxjs.dev is excluded f…
-GHSA-3h5v-q93c-6h6q and 1 alias have been filtered out because: workspace=apps/rxjs.dev; owner=benlesh; tracking=docs/security/LEGACY_DOCS_VULNERABILITIES.md; reviewed=2026-11-19; unreachable=apps/rxjs.dev is excluded f…
 GHSA-58qx-3vcg-4xpx and 1 alias have been filtered out because: workspace=apps/rxjs.dev; owner=benlesh; tracking=docs/security/LEGACY_DOCS_VULNERABILITIES.md; reviewed=2026-11-19; unreachable=apps/rxjs.dev is excluded f…
 GHSA-96hv-2xvq-fx4p and 1 alias have been filtered out because: workspace=apps/rxjs.dev; owner=benlesh; tracking=docs/security/LEGACY_DOCS_VULNERABILITIES.md; reviewed=2026-11-19; unreachable=apps/rxjs.dev is excluded f…
 GHSA-776f-qx25-q3cc and 1 alias have been filtered out because: workspace=apps/rxjs.dev; owner=benlesh; tracking=docs/security/LEGACY_DOCS_VULNERABILITIES.md; reviewed=2026-11-19; unreachable=apps/rxjs.dev is excluded f…
-Filtered 373 vulnerabilities from output
+Filtered 371 vulnerabilities from output
+osv-scanner.toml has unused ignores:
+ - GHSA-86w9-cpqp-85rv
 Exit code: 1
 ##[warning]No files were found with the provided path: .security. No artifacts will be uploaded.
 ```

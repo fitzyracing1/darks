@@ -4,21 +4,23 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 39792 · **Generated:** 2026-12-07T06:57:43.839Z
+- **Stars:** 39955 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow failing on main since 2026-12-07
+CI: 2 workflows dark on main ("CI", "iOS compile")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-07. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47755843779 — dark (conclusion: `failure`), 2026-12-07 05:22 UTC
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47801113051 — dark (conclusion: `failure`), 2026-12-07 10:32 UTC
 - Dark since: 2026-12-07 05:22 UTC (first run of the current streak)
 - Job / step: `Dart packages` → `Analyze and test the packages side by side`
 - Likely cause: packages/dsh_client failed; its log is in the group above
@@ -34,6 +36,28 @@ Skip: set DSH_LIVE_URL to run live tests
 ⏭️ test/live_test.dart: live dsh web credentials set/describe/unset on a scratch ref (skipped)
 Skip: set DSH_LIVE_URL to run live tests
 ##[error]2496 tests passed, 1 failed, 31 skipped.
+```
+
+</details>
+
+### iOS compile (`.github/workflows/ios-compile.yml`)
+
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/47801112918 — dark (conclusion: `failure`), 2026-12-07 10:32 UTC
+- Dark since: 2026-12-07 09:33 UTC (first run of the current streak)
+- Job / step: `engine` → `Run real guest tools through the simulator approval chain`
+- Likely cause: searchd EXC_CRASH SIGABRT  Abort trap: 6 | libsystem_kernel.dylib __pthread_kill+8 | libsystem_pthread.dylib pthread_kill+264 | libsystem_c.dylib abort+116 | libsystem_c.dylib abort_report_np+80 | SpotlightIndex __si_indexingWatchdogInit_bl
+
+<details><summary>End of the job log</summary>
+
+```
+      "pendingBytes": 0,
+      "pendingOversized": false,
+      "pendingTextWithheld": false
+    }
+  },
+  "error": "mux-close"
+}
+##[error]Process completed with exit code 1.
 ```
 
 </details>

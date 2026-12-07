@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Gentleman-Programming/engram/issues/new
-- **Stars:** 8428 · **Generated:** 2026-12-07T06:57:43.839Z
+- **Stars:** 8434 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Stable release gap audit" workflow failing on main since 2026-11-09
 <!-- BEGIN BODY -->
 Hi! The **Stable release gap audit** workflow (`.github/workflows/release-gap-audit.yml`) on `main` has been failing since 2026-11-09. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/Gentleman-Programming/engram/actions/runs/46390708981 — dark (conclusion: `failure`), 2026-11-30 09:27 UTC
+- Latest run on `main`: https://github.com/Gentleman-Programming/engram/actions/runs/47789958362 — dark (conclusion: `failure`), 2026-12-07 09:26 UTC
 - Dark since: 2026-11-09 09:25 UTC (first run of the current streak)
 - Job / step: `audit` → `Compare published stable releases with main`
 - Likely cause: - **Pi npm latest: gap after pi-v0.8.0.** 9 relevant path(s) changed on main: '"plugin/pi/cli.js"', '"plugin/pi/index.ts"', '"plugin/pi/runtime-contract.js"', '"plugin/pi/test/index-source.test.mjs"', '"plugin/pi/test/p…
@@ -28,7 +28,7 @@ Hi! The **Stable release gap audit** workflow (`.github/workflows/release-gap-au
 ```
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 50.824649
+ℹ duration_ms 49.510408
 ## Stable release gap audit
 Path changes are a release-lag signal, not proof of a fix.
 - **Pi npm latest: gap after pi-v0.8.0.** 9 relevant path(s) changed on main: `"plugin/pi/cli.js"`, `"plugin/pi/index.ts"`, `"plugin/pi/runtime-contract.js"`, `"plugin/pi/test/index-source.test.mjs"`, `"plugin/pi/test/p…

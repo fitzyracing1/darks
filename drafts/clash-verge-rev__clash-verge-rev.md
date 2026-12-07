@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/clash-verge-rev/clash-verge-rev/issues/new
-- **Stars:** 162904 · **Generated:** 2026-12-07T06:57:43.839Z
+- **Stars:** 162968 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Auto Build" workflow failing on dev since 2026-12-03
 <!-- BEGIN BODY -->
 Hi! The **Auto Build** workflow (`.github/workflows/autobuild.yml`) on `dev` has been failing since 2026-12-03. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/clash-verge-rev/clash-verge-rev/actions/runs/47707435113 — dark (conclusion: `failure`), 2026-12-06 22:01 UTC
+- Latest run on `dev`: https://github.com/clash-verge-rev/clash-verge-rev/actions/runs/47795895856 — dark (conclusion: `failure`), 2026-12-07 10:01 UTC
 - Dark since: 2026-12-03 10:01 UTC (first run of the current streak)
 - Job / step: `Autobuild ARM Linux (ubuntu-22.04, armv7-unknown-linux-gnueabihf, armhf)` → `Pnpm install and check`
 - Likely cause: Error: clash_verge_service_ipc dependency must declare an inline version

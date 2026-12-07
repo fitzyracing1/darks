@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28887 · **Generated:** 2026-12-07T06:57:43.839Z
+- **Stars:** 28889 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -43,7 +43,7 @@ error: No solution found when resolving `--with` dependencies
 
 ### PBT campaign (`.github/workflows/pbt-campaign.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/47622325211 — dark (conclusion: `cancelled`), 2026-12-06 07:19 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/47771601319 — dark (conclusion: `cancelled`), 2026-12-07 07:25 UTC
 - Dark since: 2026-12-05 07:20 UTC (first run of the current streak)
 - Job / step: `campaign` → `Hunt`
 - Likely cause: The job has exceeded the maximum execution time of 20m0s
@@ -54,8 +54,8 @@ error: No solution found when resolving `--with` dependencies
  + watchfiles==1.2.0
  + wcwidth==0.8.2
  + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=3687]
-Cache not found for input keys: pbt-db-47622325211-1, pbt-db-
+##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=3471]
+Cache not found for input keys: pbt-db-47771601319-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.

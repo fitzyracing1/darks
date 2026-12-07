@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157123 · **Generated:** 2026-12-07T06:57:43.839Z
+- **Stars:** 157137 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("GP Download Translations", "Nightly Build")
+CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "Store pytest durations")
 <!-- END TITLE -->
 
 ## Body
@@ -42,22 +42,28 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47587500035 — dark (conclusion: `failure`), 2026-12-06 00:23 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47722064373 — dark (conclusion: `failure`), 2026-12-07 00:23 UTC
 - Dark since: 2026-11-18 00:22 UTC (first run of the current streak)
-- Job / step: `Run Backend Unit Tests / LFX Tests - Python 3.15` → `Run lfx tests`
-- Likely cause: error: The requested interpreter resolved to Python 3.15.0, which is incompatible with the project's Python requirement: '>=3.11, <3.15'.
+- Likely cause: no cause found in annotations
+
+### Store pytest durations (`.github/workflows/store_pytest_durations.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47766801609 — dark (conclusion: `failure`), 2026-12-07 06:49 UTC
+- Dark since: 2026-12-07 06:49 UTC (first run of the current streak)
+- Job / step: `measure (release-1.14.0) / Unit Tests - Python 3.14 - Group 3` → `Run unit tests`
+- Likely cause: test_registered_listener_adapter_baselines_delivers_dedupes_and_pauses (src/backend/tests/unit/services/triggers/test_confluence_lifecycle.py:364)
 
 <details><summary>End of the job log</summary>
 
 ```
- Downloaded cpython-3.15.0-linux-x86_64-gnu (download)
-Using CPython 3.15.0
-error: The requested interpreter resolved to Python 3.15.0, which is incompatible with the project's Python requirement: `>=3.11, <3.15`.
-The following `requires-python` declarations do not permit this version:
-- langflow: >=3.11, <3.15
-- langflow-base: >=3.11, <3.15
-make: *** [Makefile:181: lfx_tests] Error 2
-##[error]Process completed with exit code 2.
+[gw0] [ 80%] PASSED src/backend/tests/unit/services/warm_registry/test_warm_registry_reconcile.py::test_enabled_lifespan_warms_and_cancels_loop
+src/backend/tests/unit/test_api_key_source.py::TestCheckKeyFromEnv::test_unicode_in_key
+[gw0] [ 80%] PASSED src/backend/tests/unit/test_api_key_source.py::TestCheckKeyFromEnv::test_unicode_in_key
+src/backend/tests/unit/test_async_helpers.py::TestRunUntilComplete::test_run_until_complete_nested_async_operations
+[gw0] [ 80%] PASSED src/backend/tests/unit/test_async_helpers.py::TestRunUntilComplete::test_run_until_complete_nested_async_operations
+src/backend/tests/unit/test_auth_jwt_algorithms.py::TestAuthSettingsAlgorithms::test_rs256_generates_rsa_key_pair
+[gw0] [ 80%] PASSED src/backend/tests/unit/test_auth_jwt_algorithms.py::TestAuthSettingsAlgorithms::test_rs256_generates_rsa_key_pair
+##[error]test_registered_listener_adapter_baselines_delivers_dedupes_and_pauses
 ```
 
 </details>

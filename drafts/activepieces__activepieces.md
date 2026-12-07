@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25926 · **Generated:** 2026-12-07T06:57:43.839Z
+- **Stars:** 25929 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("DAST (ZAP) — Staging", "Chat Evals", "Generate Translation Files for Community Pieces and UI", +1 more)
+CI: 5 workflows dark on main ("DAST (ZAP) — Staging", "Chat Evals", "Generate Translation Files for Community Pieces and UI", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -102,6 +102,28 @@ Translations put back on re-created strings: 0. Kept by the sync: 0. Not synced 
 > npx tsx tools/scripts/sync-model-catalog.ts
 refusing to write: provider(s) lost models upstream — nvidia 43 -> 31
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Continuous Delivery — Cloud (`.github/workflows/continuous-delivery-cloud.yml`)
+
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47776846538 — dark (conclusion: `failure`), 2026-12-07 08:03 UTC
+- Dark since: 2026-12-07 08:03 UTC (first run of the current streak)
+- Job / step: `e2e-matrix / e2e (ee, shared, db, code sandbox)` → `Run E2E tests`
+- Likely cause: 2) [@activepieces/ee] › scenarios/project/automations-flows.spec.ts:103:3 › Automations › flows › the flows table pages, filters and searches by the spec prefix @feature:flows-list @surface (fixtures/api.ts:268)
+
+<details><summary>End of the job log</summary>
+
+```
+✓ Installed @activepieces/piece-manual-trigger@0.0.10 from its archive
+✓ Installed @activepieces/piece-store@0.7.0 from its archive
+✓ Installed @activepieces/piece-subflows@0.9.0 from its archive
+✓ Installed @activepieces/piece-mcp@0.1.0 from its archive
+✓ Global setup completed successfully
+Running 168 tests using 4 workers
+············································×··×F
+##[error]  1) [@activepieces/ee] › scenarios/ee/admin/users-roles.spec.ts:96:3 › Users and project roles › a users list with no rows shows the empty state @feature:users @surface
 ```
 
 </details>

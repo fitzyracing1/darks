@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tonhowtf/omniget/issues/new
-- **Stars:** 14867 · **Generated:** 2026-12-07T06:57:43.839Z
+- **Stars:** 14871 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "dead-code" workflow failing on main since 2026-11-23
 <!-- BEGIN BODY -->
 Hi! The **dead-code** workflow (`.github/workflows/dead-code.yml`) on `main` has been failing since 2026-11-23. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/46389243390 — dark (conclusion: `failure`), 2026-11-30 09:18 UTC
+- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/47788402736 — dark (conclusion: `failure`), 2026-12-07 09:17 UTC
 - Dark since: 2026-11-23 09:17 UTC (first run of the current streak)
 - Job / step: `scan` → `Unused files and dependencies (knip)`
 - Likely cause: src/lib/icons/errors.test.ts
@@ -26,11 +26,11 @@ Hi! The **dead-code** workflow (`.github/workflows/dead-code.yml`) on `main` has
 <details><summary>End of the job log</summary>
 
 ```
-src/lib/superpowers/pins.test.ts
-src/lib/superpowers/search.test.ts
-src/lib/test-dom.ts
 src/lib/transfer/helpers.test.ts
 src/lib/tube/dash.test.ts
+src/lib/tube/ui.svelte.test.ts
+src/lib/visibility.test.ts
+src/lib/web-bridge/index.test.ts
 src/routes/(windows)/_kitchen-sink/page.test.ts
  ELIFECYCLE  Command failed with exit code 2.
 ##[error]Process completed with exit code 2.
