@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28889 · **Generated:** 2026-12-07T12:45:08.988Z
+- **Stars:** 28892 · **Generated:** 2026-12-07T18:41:48.851Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,21 +21,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/47736412158 — dark (conclusion: `failure`), 2026-12-07 02:33 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/47891447929 — dark (conclusion: `failure`), 2026-12-07 18:30 UTC
 - Dark since: 2026-12-05 02:31 UTC (first run of the current streak)
-- Job / step: `pydantic-ai smoke` → `Resolve pydantic-ai environment`
-- Likely cause: and pydantic-ai-slim[mcp]>=2.79.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.79.0 cannot be used.
+- Job / step: `Phoenix test suite` → `Run Phoenix's MCP tests`
+- Likely cause: 5 failed, 2313 passed, 508 skipped, 81 warnings in 47.95s
 
 <details><summary>End of the job log</summary>
 
 ```
-Download artifact has finished successfully
-error: No solution found when resolving `--with` dependencies
-  cause: Because only the following versions of fastmcp-slim[client] are available:
-             fastmcp-slim[client]<3.3.0
-             fastmcp-slim[client]>=4.2.6
-         and pydantic-ai-slim[mcp]>=2.79.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.79.0 cannot be used.
-         And because you require pydantic-ai-slim[mcp]==2.79.0, we can conclude that your requirements are unsatisfiable.
+SKIPPED [3] unit/server/test_anonymous_cors.py:67: Skipping Postgres tests (--db sqlite)
+FAILED unit/server/agents/capabilities/test_phoenix_mcp.py::TestLifespanStateReachesV1::test_dispatch_injects_the_published_lifespan_state - pydantic_ai.exceptions.ModelRetry: Error calling tool 'read_marker_v1_marker_g…
+FAILED unit/server/agents/capabilities/test_phoenix_mcp.py::TestPrincipalPropagation::test_bound_principal_reaches_the_v1_dispatch - pydantic_ai.exceptions.ModelRetry: Error calling tool 'whoami_v1_whoami_get': get_logg…
+FAILED unit/server/agents/capabilities/test_phoenix_mcp.py::TestPrincipalPropagation::test_without_a_principal_the_dispatch_carries_none - pydantic_ai.exceptions.ModelRetry: Error calling tool 'whoami_v1_whoami_get': ge…
+FAILED unit/server/agents/capabilities/test_phoenix_mcp.py::TestCodeMode::test_principal_reaches_v1_through_guest_code - pydantic_ai.exceptions.ModelRetry: Error calling tool 'execute': Exception: call_tool('whoami_v1_w…
+FAILED unit/server/agents/capabilities/test_phoenix_mcp.py::TestPrincipalPropagation::test_interleaved_toolsets_do_not_share_a_principal - pydantic_ai.exceptions.ModelRetry: Error calling tool 'whoami_v1_whoami_get': ge…
+5 failed, 2313 passed, 508 skipped, 81 warnings in 47.95s
 ##[error]Process completed with exit code 1.
 ```
 

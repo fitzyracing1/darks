@@ -4,9 +4,10 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 83459 · **Generated:** 2026-12-07T12:45:08.988Z
+- **Stars:** 83519 · **Generated:** 2026-12-07T18:41:48.851Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
@@ -65,22 +66,22 @@ Caused by:
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47810900890 — dark (conclusion: `failure`), 2026-12-07 11:31 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47882604714 — dark (conclusion: `cancelled`), 2026-12-07 17:45 UTC
 - Dark since: 2026-12-07 11:31 UTC (first run of the current streak)
-- Job / step: `windows / test 6/6 (windows-latest)` → `Gate`
-- Likely cause: skip  panic_hunt
+- Job / step: `turn / main CI turn` → `Wait for the turn`
+- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
 
 <details><summary>End of the job log</summary>
 
 ```
-    stack backtrace:
-    note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
-error: test run failed
-CI summary:
-error: ci failed at `test`
-  FAIL  test: cargo nextest run --profile ci --binaries-metadata D:\a\photocraft\photocraft\target\nextest-archive\target\nextest\binaries-metadata.json --cargo-metadata D:\a\photocraft\photocraft\target\nextest-archive…
-  skip  panic_hunt
-##[error]Process completed with exit code 1.
+✅ Checksum verification passed. checksum=9db01a8e795ffa77e0220de75c37f3fde83ec8e411e1fad8932977a13d49e8d0
+[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/1924c66d-3830-49ff-96ce-2e20ff60f849 -f /home/runner/work/_temp/6cef7c46-bd96-4c67-b740-f4029f9444b7
+Initialized
+[harden-runner] main-step
+View security insights and recommended policy at:
+https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/47882604714
+##[start-action display=Wait for the turn;id=turn.turn]
+##[error]The operation was canceled.
 ```
 
 </details>

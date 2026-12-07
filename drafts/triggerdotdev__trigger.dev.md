@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16910 · **Generated:** 2026-12-07T12:45:08.988Z
+- **Stars:** 16912 · **Generated:** 2026-12-07T18:41:48.851Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map")
+CI: 3 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map", "CodeQL")
 <!-- END TITLE -->
 
 ## Body
@@ -58,6 +59,28 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
    Start at  03:24:33
    Duration  142.93s (transform 110ms, setup 0ms, import 247ms, tests 142.59s, environment 0ms)
 ##[error]AssertionError: expected 27.465454545454545 to be less than or equal to 27.374545455545455
+```
+
+</details>
+
+### CodeQL (`.github/workflows/codeql.yml`)
+
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47888531620 — dark (conclusion: `cancelled`), 2026-12-07 18:15 UTC
+- Dark since: 2026-12-07 18:15 UTC (first run of the current streak)
+- Job / step: `Analyze (javascript-typescript)` → `Perform CodeQL Analysis`
+- Likely cause: Canceling since a higher priority waiting request for CodeQL-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+[2026-12-07 18:17:33] [build-stdout] Extracting /home/runner/work/trigger.dev/trigger.dev/apps/webapp/app/routes/resources.orgs.$organizationSlug.audit-log.summary.ts
+[2026-12-07 18:17:33] [build-stdout] Done extracting /home/runner/work/trigger.dev/trigger.dev/apps/webapp/app/routes/resources.orgs.$organizationSlug.audit-log.summary.ts (6 ms)
+[2026-12-07 18:17:33] [build-stdout] Extracting /home/runner/work/trigger.dev/trigger.dev/apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.alerts.analyze-query.ts
+[2026-12-07 18:17:33] [build-stdout] Done extracting /home/runner/work/trigger.dev/trigger.dev/apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.alerts.analyze-query.ts (6 ms)
+[2026-12-07 18:17:33] [build-stdout] Extracting /home/runner/work/trigger.dev/trigger.dev/apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.alerts.error-groups.ts
+[2026-12-07 18:17:33] [build-stdout] Done extracting /home/runner/work/trigger.dev/trigger.dev/apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.alerts.error-groups.ts (9 ms)
+[2026-12-07 18:17:33] [build-stdout] Extracting /home/runner/work/trigger.dev/trigger.dev/apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.alerts.preview-query.ts
+##[error]The operation was canceled.
 ```
 
 </details>

@@ -1,8 +1,8 @@
 <!-- dark-draft: ly05010419/MacNativeGames -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: ly05010419/MacNativeGames
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-07); nothing to file
 - **Would be filed at:** https://github.com/ly05010419/MacNativeGames/issues/new
 - **Stars:** 8567 · **Generated:** 2026-12-07T12:45:08.988Z
 - Nothing in this file has been sent anywhere.

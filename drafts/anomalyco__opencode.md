@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 231542 · **Generated:** 2026-12-07T12:45:08.988Z
+- **Stars:** 231606 · **Generated:** 2026-12-07T18:41:48.851Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("nightly-beta", "Process daemon")
+CI: 3 workflows dark on dev ("nightly-beta", "Process daemon", "check-test")
 <!-- END TITLE -->
 
 ## Body
@@ -59,6 +59,28 @@ could not create workflow dispatch event: HTTP 422: No ref found for: beta (http
     Checking fs2 v0.4.3
     Checking base64 v0.22.1
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### check-test (`.github/workflows/check-test.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/47875164753 — dark (conclusion: `failure`), 2026-12-07 17:08 UTC
+- Dark since: 2026-12-07 17:08 UTC (first run of the current streak)
+- Job / step: `e2e (linux, app-2)` → `Run app e2e tests against production build`
+- Likely cause: 1 failed
+
+<details><summary>End of the job log</summary>
+
+```
+  1 failed
+    [chromium] › e2e/regression/timeline-stream.spec.ts:1183:3 › background work › shows the shortcut for a blocking shell and lists background work in the capsule
+  2 flaky
+    [chromium] › e2e/regression/tabs.spec.ts:1903:1 › ⌘W past the side panel's last tab keeps the session tab
+    [chromium] › e2e/regression/tabs.spec.ts:1916:1 › ⌘W past the side panel's last tab closes the session tab once ⌘W has rested
+  403 passed (5.0m)
+error: script "test:e2e:built" exited with code 1
+##[error]Process completed with exit code 1.
 ```
 
 </details>

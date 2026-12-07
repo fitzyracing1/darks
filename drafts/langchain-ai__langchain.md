@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150468 · **Generated:** 2026-12-07T12:45:08.988Z
+- **Stars:** 150478 · **Generated:** 2026-12-07T18:41:48.851Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/47652758134 — dark (conclusion: `failure`), 2026-12-06 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/47826683090 — dark (conclusion: `failure`), 2026-12-07 13:05 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.14: libs/partners/openai` → `🚀 Run Integration Tests`
-- Likely cause: = 12 failed, 438 passed, 138 skipped, 2 xpassed, 28 warnings in 408.86s (0:06:48) =
+- Job / step: `🐍 Python 3.11: libs/partners/xai` → `🚀 Run Integration Tests`
+- Likely cause: ============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 27.73s =============
 
 <details><summary>End of the job log</summary>
 
 ```
-No match for the request (<Request (GET) https://openaipublic.blob.core.windows.net/encodings/cl100k_base.tiktoken>) was found.
-No similar requests, that have not been played, found.
-FAILED tests/integration_tests/embeddings/test_base_standard.py::TestOpenAIStandard::test_aembed_documents - vcr.errors.CannotOverwriteExistingCassetteException: Can't overwrite existing cassette ('tests/cassettes/test_…
-No match for the request (<Request (GET) https://openaipublic.blob.core.windows.net/encodings/cl100k_base.tiktoken>) was found.
-No similar requests, that have not been played, found.
-= 12 failed, 438 passed, 138 skipped, 2 xpassed, 28 warnings in 408.86s (0:06:48) =
-make: *** [Makefile:38: integration_tests] Error 1
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_message_with_name - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error':…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model1] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error'…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'erro…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error'…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argumen…
+============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 27.73s =============
+make: *** [Makefile:22: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```
 

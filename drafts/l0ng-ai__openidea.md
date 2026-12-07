@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 13278 · **Generated:** 2026-12-07T12:45:08.988Z
+- **Stars:** 13303 · **Generated:** 2026-12-07T18:41:48.851Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "Nightly", "Language smoke")
+CI: 2 workflows dark on main ("CI", "Nightly")
 <!-- END TITLE -->
 
 ## Body
@@ -21,9 +21,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47817143490 — dark (conclusion: `cancelled`), 2026-12-07 12:09 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47853143712 — dark (conclusion: `failure`), 2026-12-07 15:21 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Rust (windows-latest)` → `Run cargo nextest run --workspace --no-fail-fast`
+- Likely cause: error: test run failed
+
+<details><summary>End of the job log</summary>
+
+```
+        PASS [   0.325s] (7647/7649) openidea::export_bindings export_bindings
+        PASS [  29.824s] (7648/7649) ide-vfs watch::tests::pending_compaction_matches_uncompressed_change_sequences
+        PASS [  49.955s] (7649/7649) ide-vcs::patch_user_config patches_and_shelves_do_not_depend_on_the_user_s_git_config
+────────────
+     Summary [ 919.715s] 7649 tests run: 7648 passed (4 slow), 1 failed, 275 skipped
+        FAIL [   2.994s] (3353/7649) ide-host::integration trust_vcs_sweep::restricted_vcs_commands_run_no_program_of_the_repository
+error: test run failed
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### Nightly (`.github/workflows/nightly.yml`)
 
@@ -46,12 +62,6 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 ```
 
 </details>
-
-### Language smoke (`.github/workflows/language-smoke.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/47813052256 — dark (conclusion: `cancelled`), 2026-12-07 11:44 UTC
-- Dark since: 2026-12-07 10:36 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

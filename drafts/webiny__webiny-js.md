@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8061 · **Generated:** 2026-12-07T12:45:08.988Z
+- **Stars:** 8061 · **Generated:** 2026-12-07T18:41:48.851Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Waiting 13 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47696140857 — dark (conclusion: `failure`), 2026-12-06 20:12 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/47833322063 — dark (conclusion: `failure`), 2026-12-07 13:41 UTC
 - Dark since: 2026-11-20 14:34 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
