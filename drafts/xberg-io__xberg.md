@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9668 · **Generated:** 2026-12-08T00:53:55.442Z
+- **Stars:** 9670 · **Generated:** 2026-12-08T06:46:47.360Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47884594743 — dark (conclusion: `failure`), 2026-12-07 17:55 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47940823282 — dark (conclusion: `failure`), 2026-12-07 23:05 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
 - Job / step: `Rust (ubuntu-24.04-arm)` → `Run tests`
 - Likely cause: The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
@@ -33,8 +33,8 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
      Running `sccache /home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/rustc --crate-name xberg --edition=2024 crates/xberg/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,f…
      Running `sccache /home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/rustc --crate-name xberg --edition=2024 crates/xberg/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,f…
      Running `sccache /home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/rustc --crate-name chunking_scaling --edition=2024 crates/xberg/benches/chunking_scaling.rs --error-format=json --json=diagnost…
-     Running `sccache /home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/rustc --crate-name engine_noop_cache_batch --edition=2024 crates/xberg/benches/engine_noop_cache_batch.rs --error-format=json -…
      Running `sccache /home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/rustc --crate-name concurrency_scaling --edition=2024 crates/xberg/benches/concurrency_scaling.rs --error-format=json --json=di…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.0-aarch64-unknown-linux-gnu/bin/rustc --crate-name engine_noop_cache_batch --edition=2024 crates/xberg/benches/engine_noop_cache_batch.rs --error-format=json -…
 ##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
 ```
 
@@ -42,7 +42,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47884594651 — dark (conclusion: `failure`), 2026-12-07 17:55 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47940823392 — dark (conclusion: `failure`), 2026-12-07 23:05 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
 - Job / step: `E2E (ruby)` → `Run e2e tests`
 - Likely cause: [ruby:e2e] ERROR task failed

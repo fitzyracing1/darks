@@ -4,37 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/t8y2/dbx/issues/new
-- **Stars:** 32622 · **Generated:** 2026-12-08T00:53:55.442Z
+- **Stars:** 32663 · **Generated:** 2026-12-08T06:46:47.360Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow getting cancelled on main since 2026-12-07
+CI: "CI" workflow failing on main since 2026-12-07
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-07. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-07. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/47871582499 — dark (conclusion: `cancelled`), 2026-12-07 16:51 UTC
+- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/47992614550 — dark (conclusion: `failure`), 2026-12-08 05:13 UTC
 - Dark since: 2026-12-07 16:51 UTC (first run of the current streak)
-- Job / step: `changes`
-- Likely cause: Canceling since a higher priority waiting request for CI-refs/heads/main exists
+- Job / step: `rust-fmt-clippy` → `Cargo clippy`
+- Likely cause: warning: build failed, waiting for other jobs to finish...
 
 <details><summary>End of the job log</summary>
 
 ```
-    "infrastructure": false,
-    "dependency_input": false,
-    "desktop_dependency": false,
-    "unknown_rust": false,
-    "unknown_member": false
-  },
-  "fast": false
-}
+1351 |         .map(|name| source_detail_map.get(name.as_str()).map(|detail| RenameTableFingerprint::new(*detail)))
+     |                                                                                                   ^^^^^^^ help: try: `detail`
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.97.0/index.html#explicit_***_deref
+error: could not compile `***-sql-schema` (lib) due to 3 previous errors
+warning: build failed, waiting for other jobs to finish...
+      Timing report saved to /home/runner/work/***/***/target/cargo-timings/cargo-timing-20261208T052243023Z-734c0d70a3f3fdee.html
+##[error]Process completed with exit code 101.
 ```
 
 </details>

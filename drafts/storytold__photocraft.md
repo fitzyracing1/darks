@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 83554 · **Generated:** 2026-12-08T00:53:55.442Z
+- **Stars:** 83601 · **Generated:** 2026-12-08T06:46:47.360Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47735830466 — dark (conclusion: `failure`), 2026-12-07 02:28 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47970932381 — dark (conclusion: `failure`), 2026-12-08 02:27 UTC
 - Dark since: 2026-12-05 02:26 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: The action has timed out.
@@ -29,13 +29,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-test new_doc_remember_tests::new_document_starts_from_the_last_settings ... ok
-test move_shift_diagonal_tests::shift_drag_locks_to_the_eight_directions_and_alt_copies_along_them ... ok
-test new_layer_button_tests::ctrl_alt_footer_keeps_its_earlier_placement_inside_a_collapsed_artboard ... ok
-test new_layer_button_tests::alt_footer_places_above_a_collapsed_artboard_as_the_menu_does ... ok
+test menus::view_cmds::arrange::arrange_match_location_clamp_tests::matched_location_preserves_the_fitting_screen_axis_when_rotated ... ok
+test menus::view_cmds::arrange::arrange_match_location_clamp_tests::match_location_and_all_keep_a_fully_visible_small_image_off_center has been running for over 60 seconds
+test menus::view_cmds::arrange::arrange_match_location_clamp_tests::match_location_and_all_stop_at_both_large_image_edges_on_a_hidden_tab has been running for over 60 seconds
+test menus::view_cmds::arrange::arrange_match_location_clamp_tests::match_location_clamps_only_the_overflowing_axis_of_a_fully_visible_strip has been running for over 60 seconds
 error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 Caused by:
-  process didn't exit successfully: `/var/tmp/craft-target/debug/build/photocraft-ui-egui/c87c137dfc6b192b/out/photocraft_ui_egui-c87c137dfc6b192b` (signal: 9, SIGKILL: kill)
+  process didn't exit successfully: `/var/tmp/craft-target/debug/build/photocraft-ui-egui/c07cf4bced14a2da/out/photocraft_ui_egui-c07cf4bced14a2da` (signal: 9, SIGKILL: kill)
 ##[error]Process completed with exit code 101.
 ```
 
@@ -43,7 +43,7 @@ Caused by:
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47743058508 — dark (conclusion: `cancelled`), 2026-12-07 03:32 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47979239590 — dark (conclusion: `cancelled`), 2026-12-08 03:29 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -51,13 +51,13 @@ Caused by:
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling photocraft-engine-paint v0.24.2 (/Users/runner/work/photocraft/photocraft/crates/engine-paint)
-   Compiling kittest v0.5.0
    Compiling open v5.4.5
    Compiling memory-stats v1.2.0
-   Compiling photocraft-testkit v0.24.2 (/Users/runner/work/photocraft/photocraft/crates/testkit)
-   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=079906a4e03f06680c1e971808416a25827c6685#079906a4)
-   Compiling photocraft-engine v0.24.2 (/Users/runner/work/photocraft/photocraft/crates/engine)
+   Compiling photocraft-testkit v0.24.3 (/Users/runner/work/photocraft/photocraft/crates/testkit)
+   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=6efc317490d9aaac118cd7a2bc9471b0a2eca96d#6efc3174)
+   Compiling photocraft-engine-paint v0.24.3 (/Users/runner/work/photocraft/photocraft/crates/engine-paint)
+   Compiling photocraft-engine-vector v0.24.3 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
+   Compiling photocraft-engine v0.24.3 (/Users/runner/work/photocraft/photocraft/crates/engine)
 ##[error]The operation was canceled.
 ```
 
@@ -65,9 +65,9 @@ Caused by:
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47932018300 — dark (conclusion: `failure`), 2026-12-07 22:15 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47977786553 — dark (conclusion: `failure`), 2026-12-08 03:18 UTC
 - Dark since: 2026-12-07 11:31 UTC (first run of the current streak)
-- Job / step: `gate / test 4/4 (artcraft-k8s-main)` → `Gate`
+- Job / step: `gate / test 3/4 (artcraft-k8s-main)` → `Gate`
 - Likely cause: skip  panic_hunt
 
 <details><summary>End of the job log</summary>
@@ -78,31 +78,9 @@ Caused by:
     test(=gpu::convert_and_run_honor_gpu_flag_and_preserve_stdout_protocol) |
     test(=gpu::batch_recovers_renderer_after_failed_item_and_preserves_gpu_policy) |
     test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
-  ))) & (not (binary_id(=photocraft-ui-egui)) | (binary_id(=photocraft-ui-egui) & (test(/^app::/) | test(/^artboard_options_bar_tests::/) | test(/^artboards_to_files_background_tests::/) | test(/^background_eraser_toler…
+  ))) & (not (binary_id(=photocraft-ui-egui)) | (binary_id(=photocraft-ui-egui) & (test(/^artboard_options_bar_tests::/) | test(/^artboards_overlap_dialog_tests::/) | test(/^artboards_to_files_types_tests::/) | test(/^a…
   skip  panic_hunt
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### SonarCloud (`.github/workflows/sonarcloud.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47902072358 — dark (conclusion: `failure`), 2026-12-07 19:40 UTC
-- Dark since: 2026-12-07 19:40 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 4 tests failed (exit 100); analysis was still uploaded
-
-<details><summary>End of the job log</summary>
-
-```
-20:40:03.847 INFO  Successfully sent architecture data
-20:40:03.847 INFO  ------------- Upload SCA dependency files
-20:40:05.391 INFO  Sensor cache published successfully
-20:40:07.338 INFO  Analysis total time: 4:49.856 min
-20:40:07.340 INFO  SonarScanner Engine completed successfully
-20:40:07.533 INFO  EXECUTION SUCCESS
-20:40:07.534 INFO  Total time: 4:56.603s
-##[error]Coverage shard 1 tests failed (exit 100); analysis was still uploaded
 ```
 
 </details>

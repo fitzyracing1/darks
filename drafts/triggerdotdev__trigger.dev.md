@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16912 · **Generated:** 2026-12-08T00:53:55.442Z
+- **Stars:** 16912 · **Generated:** 2026-12-08T06:46:47.360Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 🛡️ E2E Tests: Webapp Auth (full) (`.github/workflows/e2e-webapp-auth-full.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47746216948 — dark (conclusion: `failure`), 2026-12-07 04:00 UTC
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47983195435 — dark (conclusion: `failure`), 2026-12-08 04:00 UTC
 - Dark since: 2026-11-28 04:00 UTC (first run of the current streak)
 - Job / step: `🛡️ E2E Auth Tests (full)` → `🛡️ Run Webapp Full Auth E2E Tests`
-- Likely cause: {"traceId":"5b20a09e8dae6cf1307d3fcde777f8b5","message":"ApiRunListPresenter.call","spanId":"ba6ccbddae188ae2","kind":1,"timestamp":1796616191227000,"duration":7211.092,"attributes":{"db.datasource":"control-plane-write…
+- Likely cause: Tests  4 failed | 289 passed (293)
 
 <details><summary>End of the job log</summary>
 
 ```
-{"traceId":"2bb427e00054e2310e905e4a1b29862b","message":"api_auth.tenant_usage","spanId":"e8f519f53372b7a4","kind":0,"timestamp":1796616192952000,"duration":4.148,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"34274b05327ccaa8fe42a5f06748fd56","message":"api_auth.tenant_usage","spanId":"e49fbfe25249ab5b","kind":0,"timestamp":1796616192952000,"duration":6.142,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"d3734861eee432cd0daba460d254ce62","message":"api_auth.tenant_usage","spanId":"b8f556435b262109","kind":0,"timestamp":1796616192952000,"duration":5.851,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"71d34831f2131b6e28dc9b56cef34028","message":"api_auth.tenant_usage","spanId":"5d82870434905376","kind":0,"timestamp":1796616192952000,"duration":8.526,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"335eb325347278fc443fe8861a1660d4","message":"api_auth.tenant_usage","spanId":"d8f1f27d797568de","kind":0,"timestamp":1796616192952000,"duration":6.883,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"d98656fedf6916ca8db837169646b389","message":"api_auth.tenant_usage","spanId":"c52c13366387f179","kind":0,"timestamp":1796616192952000,"duration":6.242,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"0104e33911ab4c30b5e35f4a7c9eb5b1","message":"api_auth.tenant_usage","spanId":"9526811d089b1017","kind":0,"timestamp":1796616192952000,"duration":6.112,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"14a1b06499352ce029a54f483d1dfd1b","message":"api_auth.tenant_usage","spanId":"db2f21a4fdb528a6","kind":0,"timestamp":1796702596762000,"duration":6.532,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"d9a683aa0f1854af419b6f2ee91f6f4f","message":"api_auth.tenant_usage","spanId":"8de2b122815c825a","kind":0,"timestamp":1796702596762000,"duration":12.043,"attributes":{"forceRecording":true,"tenant_usage.organ…
+{"traceId":"885359afde6beca68fb0cfb37769704d","message":"api_auth.tenant_usage","spanId":"5aada169056576b1","kind":0,"timestamp":1796702596762000,"duration":6.783,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"c1e90a18ac2698767baecc2ceb1fe079","message":"api_auth.tenant_usage","spanId":"ea73849956bd9732","kind":0,"timestamp":1796702596762000,"duration":6.192,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"229619b6baa8d36ba54eda7a7de8a2c4","message":"api_auth.tenant_usage","spanId":"d419d5f62df29c7b","kind":0,"timestamp":1796702596762000,"duration":5.39,"attributes":{"forceRecording":true,"tenant_usage.organiz…
+{"traceId":"19e928da8b4b0060b88b4e54c6a99fea","message":"api_auth.tenant_usage","spanId":"d6525a76a2c445c8","kind":0,"timestamp":1796702596762000,"duration":5.43,"attributes":{"forceRecording":true,"tenant_usage.organiz…
+{"traceId":"8954b578f35ffc41405a1a749d6d965c","message":"api_auth.tenant_usage","spanId":"6f819ed75ac2cdef","kind":0,"timestamp":1796702596762000,"duration":7.414,"attributes":{"forceRecording":true,"tenant_usage.organi…
 ##[error]Process completed with exit code 1.
 ```
 
@@ -42,22 +42,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 🗺️ Observability Map (`.github/workflows/observability-map.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47742116052 — dark (conclusion: `failure`), 2026-12-07 03:24 UTC
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47978150428 — dark (conclusion: `failure`), 2026-12-08 03:21 UTC
 - Dark since: 2026-12-02 03:27 UTC (first run of the current streak)
 - Job / step: `🧬 Mutation corpus` → `🧬 Run the corpus`
-- Likely cause: AssertionError: expected 27.465454545454545 to be less than or equal to 27.374545455545455 (internal-packages/observability-map/src/mutationCorpus.test.ts:351)
+- Likely cause: AssertionError: expected 27.72826086956522 to be less than or equal to 27.63768116042029 (internal-packages/observability-map/src/mutationCorpus.test.ts:351)
 
 <details><summary>End of the job log</summary>
 
 ```
     352|
     353|       // Per route, for the preserving half. The deleting half is exem…
- Test Files  1 failed (1)
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+ Test Files  1 failed (1)
       Tests  2 failed | 54 passed | 2 expected fail (58)
-   Start at  03:24:33
-   Duration  142.93s (transform 110ms, setup 0ms, import 247ms, tests 142.59s, environment 0ms)
-##[error]AssertionError: expected 27.465454545454545 to be less than or equal to 27.374545455545455
+   Start at  03:22:08
+   Duration  132.86s (transform 107ms, setup 0ms, import 247ms, tests 132.53s, environment 0ms)
+##[error]AssertionError: expected 27.72826086956522 to be less than or equal to 27.63768116042029
 ```
 
 </details>

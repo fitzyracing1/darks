@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157148 · **Generated:** 2026-12-08T00:53:55.442Z
+- **Stars:** 157153 · **Generated:** 2026-12-08T06:46:47.360Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("GP Download Translations", "Store pytest durations")
+CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans")
 <!-- END TITLE -->
 
 ## Body
@@ -40,24 +40,30 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 </details>
 
-### Store pytest durations (`.github/workflows/store_pytest_durations.yml`)
+### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47766801609 — dark (conclusion: `failure`), 2026-12-07 06:49 UTC
-- Dark since: 2026-12-07 06:49 UTC (first run of the current streak)
-- Job / step: `measure (release-1.14.0) / Unit Tests - Python 3.14 - Group 3` → `Run unit tests`
-- Likely cause: test_registered_listener_adapter_baselines_delivers_dedupes_and_pauses (src/backend/tests/unit/services/triggers/test_confluence_lifecycle.py:364)
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47952995034 — dark (conclusion: `failure`), 2026-12-08 00:21 UTC
+- Dark since: 2026-12-08 00:21 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
+
+### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47969274938 — dark (conclusion: `failure`), 2026-12-08 02:15 UTC
+- Dark since: 2026-12-08 02:15 UTC (first run of the current streak)
+- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
+- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
 
 <details><summary>End of the job log</summary>
 
 ```
-[gw0] [ 80%] PASSED src/backend/tests/unit/services/warm_registry/test_warm_registry_reconcile.py::test_enabled_lifespan_warms_and_cancels_loop
-src/backend/tests/unit/test_api_key_source.py::TestCheckKeyFromEnv::test_unicode_in_key
-[gw0] [ 80%] PASSED src/backend/tests/unit/test_api_key_source.py::TestCheckKeyFromEnv::test_unicode_in_key
-src/backend/tests/unit/test_async_helpers.py::TestRunUntilComplete::test_run_until_complete_nested_async_operations
-[gw0] [ 80%] PASSED src/backend/tests/unit/test_async_helpers.py::TestRunUntilComplete::test_run_until_complete_nested_async_operations
-src/backend/tests/unit/test_auth_jwt_algorithms.py::TestAuthSettingsAlgorithms::test_rs256_generates_rsa_key_pair
-[gw0] [ 80%] PASSED src/backend/tests/unit/test_auth_jwt_algorithms.py::TestAuthSettingsAlgorithms::test_rs256_generates_rsa_key_pair
-##[error]test_registered_listener_adapter_baselines_delivers_dedupes_and_pauses
+    )
+    ^
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/0Z_fZhDtekpdYNka/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
+##[error]Process completed with exit code 1.
 ```
 
 </details>
