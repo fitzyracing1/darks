@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 83519 · **Generated:** 2026-12-07T18:41:48.851Z
+- **Stars:** 83554 · **Generated:** 2026-12-08T00:53:55.442Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -66,22 +65,44 @@ Caused by:
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47882604714 — dark (conclusion: `cancelled`), 2026-12-07 17:45 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47932018300 — dark (conclusion: `failure`), 2026-12-07 22:15 UTC
 - Dark since: 2026-12-07 11:31 UTC (first run of the current streak)
-- Job / step: `turn / main CI turn` → `Wait for the turn`
-- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
+- Job / step: `gate / test 4/4 (artcraft-k8s-main)` → `Gate`
+- Likely cause: skip  panic_hunt
 
 <details><summary>End of the job log</summary>
 
 ```
-✅ Checksum verification passed. checksum=9db01a8e795ffa77e0220de75c37f3fde83ec8e411e1fad8932977a13d49e8d0
-[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/1924c66d-3830-49ff-96ce-2e20ff60f849 -f /home/runner/work/_temp/6cef7c46-bd96-4c67-b740-f4029f9444b7
-Initialized
-[harden-runner] main-step
-View security insights and recommended policy at:
-https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/47882604714
-##[start-action display=Wait for the turn;id=turn.turn]
-##[error]The operation was canceled.
+  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
+    test(=gpu::explicit_flags_override_environment) |
+    test(=gpu::convert_and_run_honor_gpu_flag_and_preserve_stdout_protocol) |
+    test(=gpu::batch_recovers_renderer_after_failed_item_and_preserves_gpu_policy) |
+    test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
+  ))) & (not (binary_id(=photocraft-ui-egui)) | (binary_id(=photocraft-ui-egui) & (test(/^app::/) | test(/^artboard_options_bar_tests::/) | test(/^artboards_to_files_background_tests::/) | test(/^background_eraser_toler…
+  skip  panic_hunt
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47902072358 — dark (conclusion: `failure`), 2026-12-07 19:40 UTC
+- Dark since: 2026-12-07 19:40 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 4 tests failed (exit 100); analysis was still uploaded
+
+<details><summary>End of the job log</summary>
+
+```
+20:40:03.847 INFO  Successfully sent architecture data
+20:40:03.847 INFO  ------------- Upload SCA dependency files
+20:40:05.391 INFO  Sensor cache published successfully
+20:40:07.338 INFO  Analysis total time: 4:49.856 min
+20:40:07.340 INFO  SonarScanner Engine completed successfully
+20:40:07.533 INFO  EXECUTION SUCCESS
+20:40:07.534 INFO  Total time: 4:56.603s
+##[error]Coverage shard 1 tests failed (exit 100); analysis was still uploaded
 ```
 
 </details>

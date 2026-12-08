@@ -4,43 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9639 · **Generated:** 2026-12-07T18:41:48.851Z
+- **Stars:** 9683 · **Generated:** 2026-12-08T00:53:55.442Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CodeQL alert gate", "Chaos")
+CI: "Chaos" workflow failing on main since 2026-12-07
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### CodeQL alert gate (`.github/workflows/codeql-alert-gate.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/47875805694 — dark (conclusion: `failure`), 2026-12-07 17:11 UTC
-- Dark since: 2026-12-07 14:14 UTC (first run of the current streak)
-- Job / step: `Zero open CodeQL alerts` → `Gate — main`
-- Likely cause: FAIL — 3 finding(s):
-
-<details><summary>End of the job log</summary>
-
-```
-  analysed       python                   2026-12-07T17:23:07+00:00  (0d ago)
-open CodeQL alerts   3 (every severity, `note` included)
-dismissed        59 — audited accepted risk, not gated here
-FAIL — 3 finding(s):
-  [open-alert] #1207 py/import-and-import-from [note] services/agents/tests/test_router_context_bundle.py:104
-  [open-alert] #1206 py/unused-local-variable [note] services/agents/tests/test_router_context_bundle.py:139
-  [open-alert] #1205 py/unused-local-variable [note] services/agents/tests/test_router_context_bundle.py:139
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Chaos (`.github/workflows/chaos.yml`)
+Hi! The **Chaos** workflow (`.github/workflows/chaos.yml`) on `main` has been failing since 2026-12-07. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/47843329472 — dark (conclusion: `failure`), 2026-12-07 14:33 UTC
 - Dark since: 2026-12-07 14:33 UTC (first run of the current streak)

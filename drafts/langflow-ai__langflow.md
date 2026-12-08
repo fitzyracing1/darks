@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157143 · **Generated:** 2026-12-07T18:41:48.851Z
+- **Stars:** 157148 · **Generated:** 2026-12-08T00:53:55.442Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "Store pytest durations")
+CI: 2 workflows dark on main ("GP Download Translations", "Store pytest durations")
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### GP Download Translations (`.github/workflows/gp-download.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47713552385 — dark (conclusion: `failure`), 2026-12-06 23:00 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47940026918 — dark (conclusion: `failure`), 2026-12-07 23:00 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
 - Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
 - Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
@@ -39,12 +39,6 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 ```
 
 </details>
-
-### Nightly Build (`.github/workflows/nightly_build.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47722064373 — dark (conclusion: `failure`), 2026-12-07 00:23 UTC
-- Dark since: 2026-11-18 00:22 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
 
 ### Store pytest durations (`.github/workflows/store_pytest_durations.yml`)
 

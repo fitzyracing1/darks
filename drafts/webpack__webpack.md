@@ -4,23 +4,25 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66031 · **Generated:** 2026-12-07T18:41:48.851Z
+- **Stars:** 66037 · **Generated:** 2026-12-08T00:53:55.442Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Github Actions" workflow failing on main since 2026-12-07
+CI: "Github Actions" workflow getting cancelled on main since 2026-12-07
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-07. Here is what I saw, in case it's useful:
+Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been getting cancelled since 2026-12-07. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/47789524755 — dark (conclusion: `failure`), 2026-12-07 09:23 UTC
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/47815826016 — dark (conclusion: `cancelled`), 2026-12-07 12:01 UTC
 - Dark since: 2026-12-07 09:16 UTC (first run of the current streak)
-- Likely cause: step "Run yarn test:deno --maxWorkers=100% --ci" in job "runtimes (deno)" exited nonzero
+- Job / step: `integration (macos-latest, 22.x)`
+- Likely cause: The job has exceeded the maximum execution time of 1h0m0s
 
 If this is already known or expected, feel free to close. Thanks for maintaining webpack!
 

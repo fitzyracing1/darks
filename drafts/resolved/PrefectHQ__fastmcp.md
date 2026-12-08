@@ -1,8 +1,8 @@
 <!-- dark-draft: PrefectHQ/fastmcp -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: PrefectHQ/fastmcp
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-08); nothing to file
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
 - **Stars:** 28892 · **Generated:** 2026-12-07T18:41:48.851Z
 - Nothing in this file has been sent anywhere.

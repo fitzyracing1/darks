@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 15973 · **Generated:** 2026-12-07T18:41:48.851Z
+- **Stars:** 15976 · **Generated:** 2026-12-08T00:53:55.442Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47887916119 — dark (conclusion: `failure`), 2026-12-07 18:12 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47953772386 — dark (conclusion: `failure`), 2026-12-08 00:26 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -42,20 +42,20 @@ Version 3.9 was not found in the local cache
 
 ### UI Browser Tests (`.github/workflows/ui-browser-tests.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47885789833 — dark (conclusion: `failure`), 2026-12-07 18:01 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/47950080678 — dark (conclusion: `failure`), 2026-12-08 00:02 UTC
 - Dark since: 2026-12-07 18:01 UTC (first run of the current streak)
-- Job / step: `browser tests + coverage (shard 2)` → `Fail if tests failed`
-- Likely cause: Tests  1 failed | 671 passed | 19 skipped (691)
+- Job / step: `browser tests + coverage (shard 4)` → `Fail if tests failed`
+- Likely cause: Tests  4 failed | 534 passed | 37 skipped (575)
 
 <details><summary>End of the job log</summary>
 
 ```
  % Coverage report from istanbul
 =============================== Coverage summary ===============================
-Statements   : 53.96% ( 50204/93028 )
-Branches     : 36.14% ( 20965/58010 )
-Functions    : 44.32% ( 11903/26852 )
-Lines        : 54.31% ( 49229/90628 )
+Statements   : 50.49% ( 42248/83664 )
+Branches     : 32.79% ( 16871/51451 )
+Functions    : 41.84% ( 10087/24108 )
+Lines        : 50.89% ( 41507/81553 )
 ================================================================================
 ##[error]Process completed with exit code 1.
 ```

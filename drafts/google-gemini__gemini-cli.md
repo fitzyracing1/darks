@@ -4,23 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/google-gemini/gemini-cli/issues/new
-- **Stars:** 109744 · **Generated:** 2026-12-07T18:41:48.851Z
+- **Stars:** 109748 · **Generated:** 2026-12-08T00:53:55.442Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("📋 Gemini Scheduled Issue Triage", "Performance Tests: Nightly")
+CI: "📋 Gemini Scheduled Issue Triage" workflow failing on main since 2026-11-11
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **📋 Gemini Scheduled Issue Triage** workflow (`.github/workflows/gemini-scheduled-issue-triage.yml`) on `main` has been failing since 2026-11-11. Here is what I saw, in case it's useful:
 
-### 📋 Gemini Scheduled Issue Triage (`.github/workflows/gemini-scheduled-issue-triage.yml`)
-
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/47887176477 — dark (conclusion: `failure`), 2026-12-07 18:08 UTC
+- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/47952503568 — dark (conclusion: `failure`), 2026-12-08 00:18 UTC
 - Dark since: 2026-11-11 14:07 UTC (first run of the current streak)
 - Job / step: `triage-issues` → `Run Standard Triage Analysis`
 - Likely cause: google-github-actions/auth failed with: failed to generate Google Cloud federated token for //iam.googleapis.com/projects/710019748844/locations/global/workloadIdentityPools/github-29fc077a/providers/gh-29fc077a: {"error":"invalid_target","
@@ -28,36 +26,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-##[end-action id=gemini_standard_issue_analysis.sanitize_workflow_name;outcome=success;conclusion=success;duration_ms=18]
+##[end-action id=gemini_standard_issue_analysis.sanitize_workflow_name;outcome=success;conclusion=success;duration_ms=15]
 ##[start-action display=Configure Gemini CLI;id=gemini_standard_issue_analysis.__run]
-##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=13]
+##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=12]
 ##[start-action display=Install Custom Commands;id=gemini_standard_issue_analysis.__run_2]
 ##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=14]
 ##[start-action display=Authenticate to Google Cloud;id=gemini_standard_issue_analysis.auth]
-Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-5188c27a56b2aedf.json"
+Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-d473a6c4abc4ca09.json"
 ##[error]google-github-actions/auth failed with: failed to generate Google Cloud federated token for //iam.googleapis.com/projects/710019748844/locations/global/workloadIdentityPools/github-29fc077a/providers/gh-29fc077…
-```
-
-</details>
-
-### Performance Tests: Nightly (`.github/workflows/perf-nightly.yml`)
-
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/47741086741 — dark (conclusion: `failure`), 2026-12-07 03:15 UTC
-- Dark since: 2026-12-07 03:15 UTC (first run of the current streak)
-- Job / step: `Run Performance Usage Tests` → `Run Performance Tests`
-- Likely cause: 29|     throw new Error('Failed to download ripgrep binary');
-
-<details><summary>End of the job log</summary>
-
-```
- ❯ Vitest.initializeGlobalSetup ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:9724:35
- ❯ ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:9636:5
- ❯ Vitest.runFiles ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:9666:10
- ❯ Vitest.start ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:9554:18
- ❯ startVitest ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:10510:8
- ❯ start ../node_modules/vitest/dist/chunks/cac.Cb-PYCCB.js:1412:15
- ❯ CAC.run ../node_modules/vitest/dist/chunks/cac.Cb-PYCCB.js:1391:2
-##[error]Process completed with exit code 1.
 ```
 
 </details>

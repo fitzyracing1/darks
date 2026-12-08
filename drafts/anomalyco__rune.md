@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 9820 · **Generated:** 2026-12-07T18:41:48.851Z
+- **Stars:** 9846 · **Generated:** 2026-12-08T00:53:55.442Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
