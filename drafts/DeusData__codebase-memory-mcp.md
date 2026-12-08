@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49801 · **Generated:** 2026-12-08T12:45:02.939Z
+- **Stars:** 49813 · **Generated:** 2026-12-08T18:40:28.576Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("test-impact-artifact", "Nightly Soak", "Release")
+CI: 4 workflows dark on main ("test-impact-artifact", "Nightly Soak", "Release", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,25 +22,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/47948745996 — dark (conclusion: `failure`), 2026-12-07 23:53 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48124929254 — dark (conclusion: `cancelled`), 2026-12-08 18:00 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
-- Job / step: `publish` → `Publish the bundle`
-- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 211 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
-
-<details><summary>End of the job log</summary>
-
-```
-grammar_probe_c: 42 tests, 0 incomplete, exit 0, 0.6 s
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 2.0 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 1.3 s
-grammar_probe_f: 206 tests, 0 incomplete, exit 0, 16.7 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.1 s
-map: 11004 tests, 319 incomplete, 29751 functions -> /tmp/tmp.7CUnlghXMd/coverage
-test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 211 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: run cancelled
 
 ### Nightly Soak (`.github/workflows/nightly-soak.yml`)
 
@@ -81,6 +66,28 @@ rm: cannot remove '/c/Users/runneradmin/cbm-mw.ynMsGf/rt/cbm-daemon-c888acc3ae36
 rm: cannot remove '/c/Users/runneradmin/cbm-mw.ynMsGf/rt/cbm-daemon-c888acc3ae367a1e/cbm-version-cohort-daemon-v1.lock': Device or resource busy
 rm: cannot remove '/c/Users/runneradmin/cbm-mw.ynMsGf/rt/cbm-daemon-c888acc3ae367a1e/cbm-version-cohort-lifetime-v1.lock': Device or resource busy
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CodeQL SAST (`.github/workflows/codeql.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48124929130 — dark (conclusion: `cancelled`), 2026-12-08 18:00 UTC
+- Dark since: 2026-12-08 17:48 UTC (first run of the current streak)
+- Job / step: `analyze (python, none, codeql-py)` → `Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1`
+- Likely cause: Canceling since a higher priority waiting request for codeql-python-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /home/runner/work/codebase-memory-mcp/codebase-memory-mcp/.git/
+##[error]The operation was canceled.
 ```
 
 </details>

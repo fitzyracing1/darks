@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16914 · **Generated:** 2026-12-08T12:45:02.939Z
+- **Stars:** 16919 · **Generated:** 2026-12-08T18:40:28.576Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map", "🚀 Publish Trigger.dev Docker")
+CI: 3 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map", "CodeQL")
 <!-- END TITLE -->
 
 ## Body
@@ -63,11 +63,27 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 </details>
 
-### 🚀 Publish Trigger.dev Docker (`.github/workflows/publish.yml`)
+### CodeQL (`.github/workflows/codeql.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/48058082097 — dark (conclusion: `cancelled`), 2026-12-08 12:17 UTC
-- Dark since: 2026-12-08 12:17 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/48127338670 — dark (conclusion: `cancelled`), 2026-12-08 18:12 UTC
+- Dark since: 2026-12-08 18:00 UTC (first run of the current streak)
+- Job / step: `Analyze (javascript-typescript)` → `Perform CodeQL Analysis`
+- Likely cause: Canceling since a higher priority waiting request for CodeQL-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+Cleaning up existing TRAP files after import...
+TRAP files cleaned up (2ms).
+Cleaning up scratch directory...
+Scratch directory cleaned up (0ms).
+[command]/opt/hostedtoolcache/CodeQL/2.27.6/x64/codeql/codeql database bundle /home/runner/work/_temp/codeql_databases/javascript --output=/home/runner/work/_temp/codeql_databases/javascript.zip --name=javascript
+Creating bundle metadata for /home/runner/work/_temp/codeql_databases/javascript...
+Creating zip file at /home/runner/work/_temp/codeql_databases/javascript.zip.
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining trigger.dev!
 

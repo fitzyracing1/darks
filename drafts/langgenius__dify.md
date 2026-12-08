@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 162640 · **Generated:** 2026-12-08T12:45:02.939Z
+- **Stars:** 162657 · **Generated:** 2026-12-08T18:40:28.576Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("DB Compatibility Matrix", "Build and Push API & Web")
+CI: "DB Compatibility Matrix" workflow failing on main since 2026-12-08
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### DB Compatibility Matrix (`.github/workflows/db-compatibility-matrix.yml`)
+Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibility-matrix.yml`) on `main` has been failing since 2026-12-08. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/langgenius/dify/actions/runs/47968937456 — dark (conclusion: `failure`), 2026-12-08 02:12 UTC
 - Dark since: 2026-12-08 02:12 UTC (first run of the current streak)
@@ -36,28 +34,6 @@ FAILED api/tests/e2e_tests/containers/repositories/knowledge/test_dataset_creati
 (Background on this error at: https://sqlalche.me/e/20/e3q8)
 ==== 1 failed, 2075 passed, 31 skipped, 343 warnings in 1943.21s (0:32:23) =====
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Build and Push API & Web (`.github/workflows/build-push.yml`)
-
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/48047272473 — dark (conclusion: `failure`), 2026-12-08 11:11 UTC
-- Dark since: 2026-12-08 10:51 UTC (first run of the current streak)
-- Job / step: `build (build-agent-local-sandbox-amd64, DIFY_AGENT_LOCAL_SANDBOX_IMAGE_NAME, local-sandbox, {{def...` → `Build Docker image`
-- Likely cause: The strategy configuration was canceled because "build.build-web-amd64_DIFY_WEB_" failed
-
-<details><summary>End of the job log</summary>
-
-```
-      ]
-    }
-  }
-}
-[command]/opt/hostedtoolcache/depot/latest/x64/depot version
-depot version 2.103.40 (2026-12-08)
-https://github.com/depot/cli/releases/tag/v2.103.40
-##[error]Step canceled by GitHub (see: https://depot.dev/docs/github-actions/troubleshooting#error-step-canceled-by-github)
 ```
 
 </details>

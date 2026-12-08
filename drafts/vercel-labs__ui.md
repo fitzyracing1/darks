@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/vercel-labs/ui/issues/new
-- **Stars:** 8776 · **Generated:** 2026-12-08T12:45:02.939Z
+- **Stars:** 8787 · **Generated:** 2026-12-08T18:40:28.576Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

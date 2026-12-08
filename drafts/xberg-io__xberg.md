@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9674 · **Generated:** 2026-12-08T12:45:02.939Z
+- **Stars:** 9676 · **Generated:** 2026-12-08T18:40:28.576Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -21,20 +20,20 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48006623933 — dark (conclusion: `failure`), 2026-12-08 06:58 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48057750753 — dark (conclusion: `failure`), 2026-12-08 12:15 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (macos-26)` → `Run tests`
+- Job / step: `Rust (ubuntu-24.04)` → `Run tests`
 - Likely cause: [rust:test:ci] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
-/dev/disk2s5   320Gi   221Gi    76Gi    75%    2.1M  800M    0%   /System/Volumes/Data
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/cow-root  145G   54G   91G  38% /
 Cargo environment:
 cargo 1.100.0 (3acc79c0c 2026-11-05)
 rustc 1.100.0 (0ef1bc386 2026-11-09)
-Finished in 11514.04s
+Finished in 7129.28s
 [rust:test:ci] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
@@ -43,21 +42,21 @@ Finished in 11514.04s
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/47940823392 — dark (conclusion: `failure`), 2026-12-07 23:05 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48057750829 — dark (conclusion: `failure`), 2026-12-08 12:15 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `E2E (ruby)` → `Run e2e tests`
-- Likely cause: [ruby:e2e] ERROR task failed
+- Job / step: `E2E (wasm)` → `Run e2e tests`
+- Likely cause: [wasm:e2e] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-[ruby] Failed examples:
-[ruby]
-[ruby] rspec /home/runner/work/xberg/xberg/e2e/ruby/spec/pdf_page_limit_spec.rb:9 # Xberg::ExtractInputWithOptions rejects fractional PDF page limits before converting them to integers
-[ruby]
-ERROR test failed: ruby — Command failed: export PATH="$HOME/.rbenv/shims:$HOME/.asdf/shims:$PATH" && cd e2e/ruby && BUNDLE_PATH=vendor/bundle ruby -S bundle exec ruby -S rspec (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRI…
-ERROR Command failed: export PATH="$HOME/.rbenv/shims:$HOME/.asdf/shims:$PATH" && cd e2e/ruby && BUNDLE_PATH=vendor/bundle ruby -S bundle exec ruby -S rspec (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIVATE_NETWORK, RUST_M…
-[ruby:e2e] ERROR task failed
+[wasm]
+[wasm]
+[wasm] ::error file=/home/runner/work/xberg/xberg/e2e/wasm/tests/contract.test.ts,title=tests/contract.test.ts > contract > pdf_hierarchy_config%3A Extracts PDF heading hierarchy with bounding boxes,line=339,column=2::E…
+[wasm] [ELIFECYCLE] Test failed. See above for more details.
+ERROR test failed: wasm — Command failed: cd e2e/wasm && pnpm --config.minimumReleaseAge=0 test (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIVATE_NETWORK, RUST_MIN_STACK)
+ERROR Command failed: cd e2e/wasm && pnpm --config.minimumReleaseAge=0 test (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIVATE_NETWORK, RUST_MIN_STACK)
+[wasm:e2e] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 
@@ -65,22 +64,22 @@ ERROR Command failed: export PATH="$HOME/.rbenv/shims:$HOME/.asdf/shims:$PATH" &
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48045574296 — dark (conclusion: `cancelled`), 2026-12-08 11:01 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48120118072 — dark (conclusion: `failure`), 2026-12-08 17:35 UTC
 - Dark since: 2026-12-08 11:01 UTC (first run of the current streak)
-- Job / step: `Toolchain baseline` → `Run actions/checkout@v7`
-- Likely cause: The run was canceled by @Goldziher.
+- Job / step: `validate / Validate (poly)` → `Format check`
+- Likely cause: ##[start-action display=Run set -euo pipefail;id=__polylint_polylint.__run_4]
 
 <details><summary>End of the job log</summary>
 
 ```
-hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-hint: 'development'. The just-created branch can be renamed via this command:
-hint:
-hint: 	git branch -m <name>
-hint:
-hint: Disable this message with "git config set advice.defaultBranchName false"
-Initialized empty Git repository in /home/runner/work/xberg/xberg/.git/
-##[error]The operation was canceled.
+  pass --verbose to list every skipped file, or --format json for the full set
+1 file will change.
+  4,886 files checked
+  1,747 files skipped: 1,746 hash-stamped generated file (pass --fix-generated to format)
+                       1 markup_fmt would rewrite template-literal content in a <script> block (https://github.com/g-plane/markup_fmt/issues/280)
+  81 files and 50 directories excluded by config
+  218 files of unrecognized type not checked
+##[error]Process completed with exit code 1.
 ```
 
 </details>
