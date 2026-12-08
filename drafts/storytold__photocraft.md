@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 83601 · **Generated:** 2026-12-08T06:46:47.360Z
+- **Stars:** 83655 · **Generated:** 2026-12-08T12:45:02.939Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
+CI: 2 workflows dark on main ("FreeBSD", "Perf (nightly)")
 <!-- END TITLE -->
 
 ## Body
@@ -59,28 +59,6 @@ Caused by:
    Compiling photocraft-engine-vector v0.24.3 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
    Compiling photocraft-engine v0.24.3 (/Users/runner/work/photocraft/photocraft/crates/engine)
 ##[error]The operation was canceled.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/47977786553 — dark (conclusion: `failure`), 2026-12-08 03:18 UTC
-- Dark since: 2026-12-07 11:31 UTC (first run of the current streak)
-- Job / step: `gate / test 3/4 (artcraft-k8s-main)` → `Gate`
-- Likely cause: skip  panic_hunt
-
-<details><summary>End of the job log</summary>
-
-```
-  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
-    test(=gpu::explicit_flags_override_environment) |
-    test(=gpu::convert_and_run_honor_gpu_flag_and_preserve_stdout_protocol) |
-    test(=gpu::batch_recovers_renderer_after_failed_item_and_preserves_gpu_policy) |
-    test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
-  ))) & (not (binary_id(=photocraft-ui-egui)) | (binary_id(=photocraft-ui-egui) & (test(/^artboard_options_bar_tests::/) | test(/^artboards_overlap_dialog_tests::/) | test(/^artboards_to_files_types_tests::/) | test(/^a…
-  skip  panic_hunt
-##[error]Process completed with exit code 1.
 ```
 
 </details>

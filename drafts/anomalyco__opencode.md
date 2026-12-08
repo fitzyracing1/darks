@@ -4,36 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 231696 · **Generated:** 2026-12-08T06:46:47.360Z
+- **Stars:** 231767 · **Generated:** 2026-12-08T12:45:02.939Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "check-test" workflow failing on dev since 2026-12-07
+CI: "nightly-beta" workflow failing on dev since 2026-12-08
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **check-test** workflow (`.github/workflows/check-test.yml`) on `dev` has been failing since 2026-12-07. Here is what I saw, in case it's useful:
+Hi! The **nightly-beta** workflow (`.github/workflows/nightly-beta.yml`) on `dev` has been failing since 2026-12-08. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/48002504027 — dark (conclusion: `failure`), 2026-12-08 06:28 UTC
-- Dark since: 2026-12-07 17:08 UTC (first run of the current streak)
-- Job / step: `unit (windows)` → `Run unit tests`
-- Likely cause: @opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/48028899231 — dark (conclusion: `failure`), 2026-12-08 09:23 UTC
+- Dark since: 2026-12-08 09:23 UTC (first run of the current streak)
+- Job / step: `dispatch` → `Dispatch beta test runs`
+- Likely cause: could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
 
 <details><summary>End of the job log</summary>
 
 ```
-[06:30:47.922] INFO (#50155): watcher subscribe {
-  path: "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\oc-s0-x7513i\\tmp\\opencode-core-test-1MAex2\\config\\AGENTS.md",
-  type: "file",
-  ignores: 0,
-}
-[06:30:47.923] INFO (#50155): watcher subscribe {
-  path: "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\oc-s0-x7513i\\.claude\\CLAUDE.md",
-##[error]@opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+Metadata: read
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Complete job name: dispatch
+could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
+##[error]Process completed with exit code 1.
 ```
 
 </details>
