@@ -4,43 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/LNPANDY/NX2Apple/issues/new
-- **Stars:** 9546 · **Generated:** 2026-12-09T06:53:56.685Z
+- **Stars:** 9559 · **Generated:** 2026-12-09T12:47:44.899Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("tests", "Sync upstream")
+CI: "Sync upstream" workflow failing on main since 2026-12-08
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### tests (`.github/workflows/tests.yml`)
-
-- Latest run on `main`: https://github.com/LNPANDY/NX2Apple/actions/runs/48135231850 — dark (conclusion: `failure`), 2026-12-08 18:51 UTC
-- Dark since: 2026-12-08 18:51 UTC (first run of the current streak)
-- Job / step: `Mac launcher (frontend, swift test)` → `Tests`
-- Likely cause: shard-1 failed with exit code 1
-
-<details><summary>End of the job log</summary>
-
-```
-	 Executed 7 tests, with 0 failures (0 unexpected) in 0.055 (0.056) seconds
-Test Suite 'NX2AppleTests.xctest' failed at 2026-12-08 19:15:08.476.
-	 Executed 300 tests, with 19 tests skipped and 1 failure (0 unexpected) in 397.673 (397.755) seconds
-Test Suite 'Selected tests' failed at 2026-12-08 19:15:08.476.
-	 Executed 300 tests, with 19 tests skipped and 1 failure (0 unexpected) in 397.673 (397.758) seconds
-Note: Some test targets reported failures:
-  - NX2AppleTests (XCTest)
-##[error]shard-1 failed with exit code 1
-```
-
-</details>
-
-### Sync upstream (`.github/workflows/sync-upstream.yml`)
+Hi! The **Sync upstream** workflow (`.github/workflows/sync-upstream.yml`) on `main` has been failing since 2026-12-08. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/LNPANDY/NX2Apple/actions/runs/48166425323 — dark (conclusion: `failure`), 2026-12-08 21:32 UTC
 - Dark since: 2026-12-08 21:32 UTC (first run of the current streak)

@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8061 · **Generated:** 2026-12-09T06:53:56.685Z
+- **Stars:** 8061 · **Generated:** 2026-12-09T12:47:44.899Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -42,9 +43,9 @@ Waiting 12 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/48078430807 — dark (conclusion: `failure`), 2026-12-08 14:11 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/48297394085 — dark (conclusion: `cancelled`), 2026-12-09 12:01 UTC
 - Dark since: 2026-12-08 14:11 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
+- Likely cause: run cancelled
 
 ### Record E2E replay steps (`.github/workflows/recordReplayCache.yml`)
 

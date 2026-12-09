@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25966 · **Generated:** 2026-12-09T06:53:56.685Z
+- **Stars:** 25969 · **Generated:** 2026-12-09T12:47:44.899Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("DAST (ZAP) — Staging", "Sync AI Model Catalog", "Release Self-Hosted")
+CI: 4 workflows dark on main ("DAST (ZAP) — Staging", "Sync AI Model Catalog", "Release Self-Hosted", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -80,6 +80,28 @@ Prepare all required actions
 ##[start-action display=Run TAG_RE='[0-9%5D+\.[0-9%5D+\.[0-9%5D+\.[a-f0-9%5D{40}\.(beta|pick)';id=history.pick]
 the response contains terminal escape sequences; pass --allow-escape-sequences to output it anyway
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Continuous Delivery — Cloud (`.github/workflows/continuous-delivery-cloud.yml`)
+
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/48257239022 — dark (conclusion: `failure`), 2026-12-09 08:02 UTC
+- Dark since: 2026-12-09 08:02 UTC (first run of the current streak)
+- Job / step: `e2e-matrix / e2e (ee, shared, db, code sandbox)` → `Run E2E tests`
+- Likely cause: 2) [@activepieces/ee] › scenarios/flows/connection-step.spec.ts:9:7 › Connection step › a piece step sends the API key of its connection @feature:connections › Call the webhook flow through a new connection (pages/builder.page.ts:148)
+
+<details><summary>End of the job log</summary>
+
+```
+✓ Installed @activepieces/piece-store@0.7.0 from its archive
+✓ Installed @activepieces/piece-subflows@0.9.0 from its archive
+✓ Installed @activepieces/piece-mcp@0.1.0 from its archive
+✓ Global setup completed successfully
+Running 173 tests using 4 workers
+················································································
+····×·················×·············×···F
+##[error]  1) [@activepieces/ee] › scenarios/ee/admin/platform-connections.spec.ts:11:7 › Platform connections › create a global connection and use it in a flow of a project @feature:pconn @surface › Pick the global con…
 ```
 
 </details>
