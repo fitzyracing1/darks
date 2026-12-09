@@ -1,8 +1,8 @@
 <!-- dark-draft: anomalyco/opencode -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: anomalyco/opencode
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-09); nothing to file
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
 - **Stars:** 231865 · **Generated:** 2026-12-09T00:54:53.033Z
 - Nothing in this file has been sent anywhere.

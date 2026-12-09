@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Ray-lea/Argus/issues/new
-- **Stars:** 9572 · **Generated:** 2026-12-09T00:54:53.033Z
+- **Stars:** 9953 · **Generated:** 2026-12-09T06:53:56.685Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -26,21 +26,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Nightly (`.github/workflows/nightly.yml`)
 
-- Latest run on `main`: https://github.com/Ray-lea/Argus/actions/runs/47999936848 — dark (conclusion: `failure`), 2026-12-08 06:09 UTC
+- Latest run on `main`: https://github.com/Ray-lea/Argus/actions/runs/48223850726 — dark (conclusion: `failure`), 2026-12-09 03:50 UTC
 - Dark since: 2026-11-27 01:50 UTC (first run of the current streak)
 - Job / step: `External links` → `Check external links`
-- Likely cause: * [ERROR] <error:> (at 37:48) | Cannot resolve root-relative link '/docs/guide/settings/updates.md#加速代理与签名校验': To resolve root-relative links in local files, provide a root dir
+- Likely cause: * [404] <https://argustask.com/en/docs/> (at 192:48) | Error (cached)
 
 <details><summary>End of the job log</summary>
 
 ```
-* [ERROR] <error:> (at 49:20) | Cannot resolve root-relative link '/docs/development/release.md#提交信息': To resolve root-relative links in local files, provide a root dir
-* [ERROR] <error:> (at 53:35) | Cannot resolve root-relative link '/docs/development/i18n.md': To resolve root-relative links in local files, provide a root dir
-* [ERROR] <error:> (at 63:19) | Cannot resolve root-relative link '/LICENSE': To resolve root-relative links in local files, provide a root dir
-### Errors in .github/SECURITY.md
-* [ERROR] <error:> (at 36:49) | Cannot resolve root-relative link '/docs/architecture/privileged-service.md': To resolve root-relative links in local files, provide a root dir
-* [ERROR] <error:> (at 37:48) | Cannot resolve root-relative link '/docs/guide/settings/updates.md#加速代理与签名校验': To resolve root-relative links in local files, provide a root dir
-##[notice]Summary report available at: https://github.com/Ray-lea/Argus/actions/runs/47999936848#summary-147252341311
+### Errors in readme/README.ko.md
+* [404] <https://argustask.com/en/docs/> (at 192:22) | Error (cached)
+### Errors in readme/README.pt-BR.md
+* [404] <https://argustask.com/en/docs/> (at 192:52) | Error (cached)
+### Errors in readme/README.ru.md
+* [404] <https://argustask.com/en/docs/> (at 192:48) | Error (cached)
+##[notice]Summary report available at: https://github.com/Ray-lea/Argus/actions/runs/48223850726#summary-148030530218
 ##[error]Process completed with exit code 2.
 ```
 

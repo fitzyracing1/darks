@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/vercel-labs/ui/issues/new
-- **Stars:** 8798 · **Generated:** 2026-12-09T00:54:53.033Z
+- **Stars:** 8810 · **Generated:** 2026-12-09T06:53:56.685Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -24,7 +24,7 @@ CI: "Nightly" workflow failing on main since 2026-12-08
 <!-- BEGIN BODY -->
 Hi! The **Nightly** workflow (`.github/workflows/nightly.yml`) on `main` has been failing since 2026-12-08. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/vercel-labs/ui/actions/runs/47975469477 — dark (conclusion: `failure`), 2026-12-08 03:01 UTC
+- Latest run on `main`: https://github.com/vercel-labs/ui/actions/runs/48217678657 — dark (conclusion: `failure`), 2026-12-09 03:01 UTC
 - Dark since: 2026-12-08 03:01 UTC (first run of the current streak)
 - Job / step: `WebKit and Firefox / Docs tests` → `Run docs tests`
 - Likely cause: 4) docs/examples.spec.ts:53:3 › every menu example works in react ──────────────────────────────── (tests/docs/examples.spec.ts:57)

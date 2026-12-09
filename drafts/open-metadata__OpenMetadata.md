@@ -4,14 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 15989 · **Generated:** 2026-12-09T00:54:53.033Z
+- **Stars:** 15993 · **Generated:** 2026-12-09T06:53:56.685Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- security-scan (`.github/workflows/security-scan.yml`): [issue #38522](https://github.com/open-metadata/OpenMetadata/issues/38522) "security-scan fails on ubuntu-latest (Ubuntu 26.04): E: Package 'wkhtmltopdf' has no installation candidate"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -26,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48196146761 — dark (conclusion: `failure`), 2026-12-09 00:27 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48243086216 — dark (conclusion: `failure`), 2026-12-09 06:21 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -34,12 +28,12 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  99% (29796/30096)
-Updating files: 100% (30096/30096)
-Updating files: 100% (30096/30096), done.
+Updating files:  99% (29834/30135)
+Updating files: 100% (30135/30135)
+Updating files: 100% (30135/30135), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-295c81dc40c70778e3a439d7c9b8eba67a1876f6
+ddbb3b08da492c005049c3910364974b448b6319
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
 ```
@@ -48,20 +42,20 @@ Version 3.9 was not found in the local cache
 
 ### UI Browser Tests (`.github/workflows/ui-browser-tests.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48192357738 — dark (conclusion: `failure`), 2026-12-09 00:02 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48240578318 — dark (conclusion: `failure`), 2026-12-09 06:02 UTC
 - Dark since: 2026-12-09 00:02 UTC (first run of the current streak)
-- Job / step: `browser tests + coverage (shard 4)` → `Fail if tests failed`
-- Likely cause: Tests  1 failed | 564 passed | 37 skipped (602)
+- Job / step: `browser tests + coverage (shard 3)` → `Fail if tests failed`
+- Likely cause: Tests  7 failed | 645 passed | 31 skipped (683)
 
 <details><summary>End of the job log</summary>
 
 ```
  % Coverage report from istanbul
 =============================== Coverage summary ===============================
-Statements   : 50.32% ( 44916/89245 )
-Branches     : 32.65% ( 17956/54988 )
-Functions    : 41.45% ( 10714/25846 )
-Lines        : 50.74% ( 44115/86933 )
+Statements   : 53.16% ( 46729/87890 )
+Branches     : 35.91% ( 19777/55070 )
+Functions    : 42.85% ( 10982/25623 )
+Lines        : 53.53% ( 45853/85650 )
 ================================================================================
 ##[error]Process completed with exit code 1.
 ```

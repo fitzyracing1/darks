@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16921 · **Generated:** 2026-12-09T00:54:53.033Z
+- **Stars:** 16923 · **Generated:** 2026-12-09T06:53:56.685Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 🛡️ E2E Tests: Webapp Auth (full) (`.github/workflows/e2e-webapp-auth-full.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47983195435 — dark (conclusion: `failure`), 2026-12-08 04:00 UTC
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/48225180001 — dark (conclusion: `failure`), 2026-12-09 04:00 UTC
 - Dark since: 2026-11-28 04:00 UTC (first run of the current streak)
 - Job / step: `🛡️ E2E Auth Tests (full)` → `🛡️ Run Webapp Full Auth E2E Tests`
-- Likely cause: Tests  4 failed | 289 passed (293)
+- Likely cause: {"traceId":"5e9a9a70194c12dcd120232d91b81cb3","parentId":"4f5a005c29a90ab7","message":"RunEngineTriggerTaskService.call()","spanId":"278ac43ca2b2a33d","kind":0,"timestamp":1796789126506000,"duration":6454.939,"attribute…
 
 <details><summary>End of the job log</summary>
 
 ```
-{"traceId":"14a1b06499352ce029a54f483d1dfd1b","message":"api_auth.tenant_usage","spanId":"db2f21a4fdb528a6","kind":0,"timestamp":1796702596762000,"duration":6.532,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"d9a683aa0f1854af419b6f2ee91f6f4f","message":"api_auth.tenant_usage","spanId":"8de2b122815c825a","kind":0,"timestamp":1796702596762000,"duration":12.043,"attributes":{"forceRecording":true,"tenant_usage.organ…
-{"traceId":"885359afde6beca68fb0cfb37769704d","message":"api_auth.tenant_usage","spanId":"5aada169056576b1","kind":0,"timestamp":1796702596762000,"duration":6.783,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"c1e90a18ac2698767baecc2ceb1fe079","message":"api_auth.tenant_usage","spanId":"ea73849956bd9732","kind":0,"timestamp":1796702596762000,"duration":6.192,"attributes":{"forceRecording":true,"tenant_usage.organi…
-{"traceId":"229619b6baa8d36ba54eda7a7de8a2c4","message":"api_auth.tenant_usage","spanId":"d419d5f62df29c7b","kind":0,"timestamp":1796702596762000,"duration":5.39,"attributes":{"forceRecording":true,"tenant_usage.organiz…
-{"traceId":"19e928da8b4b0060b88b4e54c6a99fea","message":"api_auth.tenant_usage","spanId":"d6525a76a2c445c8","kind":0,"timestamp":1796702596762000,"duration":5.43,"attributes":{"forceRecording":true,"tenant_usage.organiz…
-{"traceId":"8954b578f35ffc41405a1a749d6d965c","message":"api_auth.tenant_usage","spanId":"6f819ed75ac2cdef","kind":0,"timestamp":1796702596762000,"duration":7.414,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"7901ce61bb9c2fa7952642afaa2ba709","message":"api_auth.tenant_usage","spanId":"58a5d107114e9ef3","kind":0,"timestamp":1796789127937000,"duration":8.215,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"1f5e574124f46465d7efffd8357d7d8c","message":"api_auth.tenant_usage","spanId":"b6a6d313095dc82b","kind":0,"timestamp":1796789127937000,"duration":6.823,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"0cac54c1caa78a81e0657e4cfe370fa9","message":"api_auth.tenant_usage","spanId":"eab4961086a3bcb2","kind":0,"timestamp":1796789127937000,"duration":6.953,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"15f3c553bf632af02332b713c29f42bd","message":"api_auth.tenant_usage","spanId":"6ed34ee1d2a3b684","kind":0,"timestamp":1796789127937000,"duration":6.993,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"4df83bea6b1c97666c7290954dfa3c95","message":"api_auth.tenant_usage","spanId":"2d3e639995ddd2f4","kind":0,"timestamp":1796789127937000,"duration":6.762,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"19b8cf09d2771fd95c53412f1118913e","message":"api_auth.tenant_usage","spanId":"ba1dd937275d67a1","kind":0,"timestamp":1796789127937000,"duration":6.802,"attributes":{"forceRecording":true,"tenant_usage.organi…
+{"traceId":"d45a7746e7d3b85a97868b4877c6960f","message":"api_auth.tenant_usage","spanId":"698934491eeb7ccc","kind":0,"timestamp":1796789127937000,"duration":6.813,"attributes":{"forceRecording":true,"tenant_usage.organi…
 ##[error]Process completed with exit code 1.
 ```
 
@@ -42,7 +42,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 🗺️ Observability Map (`.github/workflows/observability-map.yml`)
 
-- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/47978150428 — dark (conclusion: `failure`), 2026-12-08 03:21 UTC
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/48220846869 — dark (conclusion: `failure`), 2026-12-09 03:26 UTC
 - Dark since: 2026-12-02 03:27 UTC (first run of the current streak)
 - Job / step: `🧬 Mutation corpus` → `🧬 Run the corpus`
 - Likely cause: AssertionError: expected 27.72826086956522 to be less than or equal to 27.63768116042029 (internal-packages/observability-map/src/mutationCorpus.test.ts:351)
@@ -55,8 +55,8 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
  Test Files  1 failed (1)
       Tests  2 failed | 54 passed | 2 expected fail (58)
-   Start at  03:22:08
-   Duration  132.86s (transform 107ms, setup 0ms, import 247ms, tests 132.53s, environment 0ms)
+   Start at  03:26:48
+   Duration  116.98s (transform 117ms, setup 0ms, import 249ms, tests 116.65s, environment 0ms)
 ##[error]AssertionError: expected 27.72826086956522 to be less than or equal to 27.63768116042029
 ```
 
