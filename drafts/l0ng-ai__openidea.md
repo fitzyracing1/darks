@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 13748 · **Generated:** 2026-12-09T12:47:44.899Z
+- **Stars:** 13774 · **Generated:** 2026-12-09T18:39:51.195Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "Nightly", "Language smoke")
+CI: 3 workflows dark on main ("CI", "Language smoke", "Plugin index")
 <!-- END TITLE -->
 
 ## Body
@@ -21,36 +21,20 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48302174642 — dark (conclusion: `cancelled`), 2026-12-09 12:29 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48370852079 — dark (conclusion: `cancelled`), 2026-12-09 18:11 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
-### Nightly (`.github/workflows/nightly.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48127726205 — dark (conclusion: `cancelled`), 2026-12-08 18:14 UTC
-- Dark since: 2026-12-08 18:14 UTC (first run of the current streak)
-- Job / step: `release / binaries / Build (macOS x64)` → `Compile for signing`
-- Likely cause: The run was canceled by @l0ng-ai.
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling ide-host v0.1.59-nightly.20261208 (/Users/runner/work/openidea/openidea/crates/ide-host)
-   Compiling ide-fonts v0.1.59-nightly.20261208 (/Users/runner/work/openidea/openidea/crates/ide-fonts)
-   Compiling ide-profiler v0.1.59-nightly.20261208 (/Users/runner/work/openidea/openidea/crates/ide-profiler)
-   Compiling tauri-plugin-single-instance v2.5.4
-   Compiling ide-cli v0.1.59-nightly.20261208 (/Users/runner/work/openidea/openidea/crates/ide-cli)
-   Compiling ide-drag-out v0.1.59-nightly.20261208 (/Users/runner/work/openidea/openidea/crates/ide-drag-out)
-   Compiling ide-clipboard v0.1.59-nightly.20261208 (/Users/runner/work/openidea/openidea/crates/ide-clipboard)
-##[error]The operation was canceled.
-```
-
-</details>
-
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48299935435 — dark (conclusion: `cancelled`), 2026-12-09 12:16 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48356322084 — dark (conclusion: `cancelled`), 2026-12-09 17:01 UTC
 - Dark since: 2026-12-09 05:58 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### Plugin index (`.github/workflows/plugins-index.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48361235450 — dark (conclusion: `cancelled`), 2026-12-09 17:24 UTC
+- Dark since: 2026-12-09 17:24 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!

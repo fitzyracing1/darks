@@ -1,26 +1,26 @@
 <!-- dark-draft: erkamyaman/rust-anything -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: erkamyaman/rust-anything
 
-- **Status:** resolved — lit again (2026-12-07); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 14833 · **Generated:** 2026-12-07T12:45:08.988Z
+- **Stars:** 15612 · **Generated:** 2026-12-09T18:39:51.195Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow getting cancelled on main since 2026-12-06
+CI: "CI" workflow getting cancelled on main since 2026-12-09
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-06. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-09. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/47808163633 — dark (conclusion: `cancelled`), 2026-12-07 11:14 UTC
-- Dark since: 2026-12-06 11:32 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/48358379447 — dark (conclusion: `cancelled`), 2026-12-09 17:10 UTC
+- Dark since: 2026-12-09 14:36 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rust-anything!

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/uuidjs/uuid/issues/new
-- **Stars:** 15351 · **Generated:** 2026-12-09T12:47:44.899Z
+- **Stars:** 15351 · **Generated:** 2026-12-09T18:39:51.195Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
