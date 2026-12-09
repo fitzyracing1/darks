@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49813 · **Generated:** 2026-12-08T18:40:28.576Z
+- **Stars:** 49822 · **Generated:** 2026-12-09T00:54:53.033Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
@@ -22,9 +22,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48124929254 — dark (conclusion: `cancelled`), 2026-12-08 18:00 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48181850737 — dark (conclusion: `failure`), 2026-12-08 22:57 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `publish` → `Publish the bundle`
+- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 211 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+
+<details><summary>End of the job log</summary>
+
+```
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 2.8 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 1.9 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 5.7 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 4.4 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.5 s
+map: 11008 tests, 323 incomplete, 29775 functions -> /tmp/tmp.w8rEfKzoUA/coverage
+test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 211 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### Nightly Soak (`.github/workflows/nightly-soak.yml`)
 
@@ -72,21 +88,21 @@ rm: cannot remove '/c/Users/runneradmin/cbm-mw.ynMsGf/rt/cbm-daemon-c888acc3ae36
 
 ### CodeQL SAST (`.github/workflows/codeql.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48124929130 — dark (conclusion: `cancelled`), 2026-12-08 18:00 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48181850840 — dark (conclusion: `cancelled`), 2026-12-08 22:57 UTC
 - Dark since: 2026-12-08 17:48 UTC (first run of the current streak)
-- Job / step: `analyze (python, none, codeql-py)` → `Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1`
-- Likely cause: Canceling since a higher priority waiting request for codeql-python-refs/heads/main exists
+- Job / step: `analyze (c-cpp, manual, codeql-cpp)` → `Perform CodeQL Analysis`
+- Likely cause: Canceling since a higher priority waiting request for codeql-c-cpp-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-hint: 'development'. The just-created branch can be renamed via this command:
-hint:
-hint: 	git branch -m <name>
-hint:
-hint: Disable this message with "git config set advice.defaultBranchName false"
-Initialized empty Git repository in /home/runner/work/codebase-memory-mcp/codebase-memory-mcp/.git/
+Starting evaluation of codeql/cpp-queries/Diagnostics/FailedExtractorInvocations.ql.
+[2/61 eval 4ms] Evaluation done; writing results to codeql/cpp-queries/Diagnostics/ExtractionWarnings.bqrs.
+[3/61 eval 398ms] Evaluation done; writing results to codeql/cpp-queries/Diagnostics/FailedExtractorInvocations.bqrs.
+Starting evaluation of codeql/cpp-queries/Likely Bugs/Arithmetic/BadAdditionOverflowCheck.ql.
+Starting evaluation of codeql/cpp-queries/Likely Bugs/Arithmetic/IntMultToLong.ql.
+[4/61 eval 12.4s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/Arithmetic/BadAdditionOverflowCheck.bqrs.
+Starting evaluation of codeql/cpp-queries/Likely Bugs/Arithmetic/SignedOverflowCheck.ql.
 ##[error]The operation was canceled.
 ```
 

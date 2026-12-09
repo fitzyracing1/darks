@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 83699 · **Generated:** 2026-12-08T18:40:28.576Z
+- **Stars:** 83719 · **Generated:** 2026-12-09T00:54:53.033Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -66,7 +66,7 @@ Caused by:
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48128511311 — dark (conclusion: `cancelled`), 2026-12-08 18:17 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48194982032 — dark (conclusion: `cancelled`), 2026-12-09 00:19 UTC
 - Dark since: 2026-12-08 17:56 UTC (first run of the current streak)
 - Job / step: `turn / main CI turn` → `Wait for the turn`
 - Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
@@ -75,13 +75,35 @@ Caused by:
 
 ```
 ✅ Checksum verification passed. checksum=9db01a8e795ffa77e0220de75c37f3fde83ec8e411e1fad8932977a13d49e8d0
-[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/f35d5197-3d5f-4626-ab0e-53e9a3a5a03f -f /home/runner/work/_temp/d90f332d-cd5e-4421-8c93-ca4fe1c8b196
+[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/30052876-9a99-4bee-b2a1-8b5619ea0ffa -f /home/runner/work/_temp/8114e378-2212-4678-91d2-87545ac45643
 Initialized
 [harden-runner] main-step
 View security insights and recommended policy at:
-https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/48128511311
+https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/48194982032
 ##[start-action display=Wait for the turn;id=turn.turn]
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48187294920 — dark (conclusion: `failure`), 2026-12-08 23:30 UTC
+- Dark since: 2026-12-08 23:30 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 2 tests failed (exit 100)
+
+<details><summary>End of the job log</summary>
+
+```
+00:42:28.923 INFO  ------------- Upload SCA dependency files
+00:42:30.438 INFO  Successfully sent architecture data
+00:42:32.350 INFO  Sensor cache published successfully
+00:42:35.002 INFO  Analysis total time: 3:46.789 min
+00:42:35.005 INFO  SonarScanner Engine completed successfully
+00:42:35.156 INFO  EXECUTION SUCCESS
+00:42:35.157 INFO  Total time: 3:52.279s
+##[error]Coverage shard 2 tests failed (exit 100)
 ```
 
 </details>

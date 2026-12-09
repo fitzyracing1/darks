@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/zortos293/Lichii/issues/new
-- **Stars:** 10747 · **Generated:** 2026-12-08T18:40:28.576Z
+- **Stars:** 10758 · **Generated:** 2026-12-09T00:54:53.033Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "release-binaries" workflow failing on nx2 since 2026-12-08
+CI: 2 workflows dark on nx2 ("release-binaries", "build-check")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **release-binaries** workflow (`.github/workflows/release-binaries.yml`) on `nx2` has been failing since 2026-12-08. Here is what I saw, in case it's useful:
+Hi! A few workflows on `nx2` have been dark recently. Details below, in case they're useful:
+
+### release-binaries (`.github/workflows/release-binaries.yml`)
 
 - Latest run on `nx2`: https://github.com/zortos293/Lichii/actions/runs/47978651629 — dark (conclusion: `failure`), 2026-12-08 03:25 UTC
 - Dark since: 2026-12-08 03:25 UTC (first run of the current streak)
@@ -34,6 +36,28 @@ cc1plus: some warnings being treated as errors
 [1101/2277] Building CXX object src/video_core/CMakeFiles/video_core.dir/host1x/nvdec.cpp.o
 ninja: build stopped: subcommand failed.
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### build-check (`.github/workflows/build-check.yml`)
+
+- Latest run on `nx2`: https://github.com/zortos293/Lichii/actions/runs/48183889808 — dark (conclusion: `failure`), 2026-12-08 23:09 UTC
+- Dark since: 2026-12-08 22:15 UTC (first run of the current streak)
+- Job / step: `Windows clang-cl production build and tests` → `Run tests`
+- Likely cause: 5 - tests (Failed)
+
+<details><summary>End of the job log</summary>
+
+```
+Total Test time (real) = 119.68 sec
+The following tests did not run:
+	 11 - log_file_lock_live (Skipped)
+	 12 - log_file_lock_third (Skipped)
+	 13 - log_file_lock_full (Skipped)
+The following tests FAILED:
+	  5 - tests (Failed)
+##[error]Process completed with exit code 8.
 ```
 
 </details>

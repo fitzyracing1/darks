@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157162 · **Generated:** 2026-12-08T18:40:28.576Z
+- **Stars:** 157169 · **Generated:** 2026-12-09T00:54:53.033Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans")
+CI: 4 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### GP Download Translations (`.github/workflows/gp-download.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/47940026918 — dark (conclusion: `failure`), 2026-12-07 23:00 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/48182378536 — dark (conclusion: `failure`), 2026-12-08 23:00 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
 - Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
 - Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
@@ -64,6 +64,28 @@ playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Deploy Storybook to GitHub Pages (`.github/workflows/deploy-storybook.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/48180140784 — dark (conclusion: `failure`), 2026-12-08 22:47 UTC
+- Dark since: 2026-12-08 22:47 UTC (first run of the current streak)
+- Job / step: `Deploy Storybook` → `Deploy to GitHub Pages`
+- Likely cause: Error: Failed to create deployment (status: 400) with build version 153b63a948ef2a44ce0c65fc36eaa77772533974. Request ID 1C71:99574:E0B7FD:27F3B64:6B1889BE Responded with: Missing environment. Ensure your workflow's deployment job has an en
+
+<details><summary>End of the job log</summary>
+
+```
+Found 1 artifact(s)
+Creating Pages deployment with payload:
+{
+	"artifact_id": 16227105428,
+	"pages_build_version": "153b63a948ef2a44ce0c65fc36eaa77772533974",
+	"oidc_token": "***"
+}
+##[error]Creating Pages deployment failed
 ```
 
 </details>

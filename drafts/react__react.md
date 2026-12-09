@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 252531 · **Generated:** 2026-12-08T18:40:28.576Z
+- **Stars:** 252536 · **Generated:** 2026-12-09T00:54:53.033Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,9 +42,9 @@ info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this 
 
 ### (DevTools) Regression Tests (`.github/workflows/devtools_regression_tests.yml`)
 
-- Latest run on `main`: https://github.com/react/react/actions/runs/47950132507 — dark (conclusion: `failure`), 2026-12-08 00:03 UTC
+- Latest run on `main`: https://github.com/react/react/actions/runs/48192401890 — dark (conclusion: `failure`), 2026-12-09 00:02 UTC
 - Dark since: 2026-12-08 00:03 UTC (first run of the current streak)
-- Job / step: `Run DevTools e2e tests for versions (16.0)` → `Run ./scripts/ci/download_devtools_regression_build.js 16.0`
+- Job / step: `Run DevTools tests for versions (17.0)` → `Run ./scripts/ci/download_devtools_regression_build.js 17.0 --replaceBuild`
 - Likely cause: Error: Cannot find module 'child-process-promise'
 
 <details><summary>End of the job log</summary>
