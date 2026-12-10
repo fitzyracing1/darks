@@ -4,24 +4,23 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169726 · **Generated:** 2026-12-09T18:39:51.195Z
+- **Stars:** 169731 · **Generated:** 2026-12-10T01:02:44.760Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** workflow failed to start (config/permissions on their side)
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Self-hosted runner (nightly-past-ci-caller)" workflow failing to start on main since 2026-12-09
+CI: "PR CI" workflow failing on main since 2026-12-09
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Self-hosted runner (nightly-past-ci-caller)** workflow (`.github/workflows/self-nightly-past-ci-caller.yml`) on `main` has been failing to start since 2026-12-09. Here is what I saw, in case it's useful:
+Hi! The **PR CI** workflow (`.github/workflows/pr-ci-caller.yml`) on `main` has been failing since 2026-12-09. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48322925314 — dark (conclusion: `startup_failure`), 2026-12-09 14:21 UTC
-- Dark since: 2026-12-09 14:21 UTC (first run of the current streak)
-- Likely cause: run startup_failure
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48430775772 — dark (conclusion: `failure`), 2026-12-09 23:28 UTC
+- Dark since: 2026-12-09 23:28 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
 
 If this is already known or expected, feel free to close. Thanks for maintaining transformers!
 

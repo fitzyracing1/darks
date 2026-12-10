@@ -4,24 +4,48 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 213573 · **Generated:** 2026-12-09T18:39:51.195Z
+- **Stars:** 213593 · **Generated:** 2026-12-10T01:02:44.760Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Security: Sync from Public" workflow not completing (runs skipped) on master since 2026-10-13
+CI: 2 workflows dark on master ("Security: Sync from Public", "CI: Master (Build, Test, Lint)")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Security: Sync from Public** workflow (`.github/workflows/sec-sync-public-to-private.yml`) on `master` has been not completing (runs skipped) since 2026-10-13. Here is what I saw, in case it's useful:
+Hi! A few workflows on `master` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48371333808 — dark (conclusion: `skipped`), 2026-12-09 18:14 UTC
+### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
+
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48440762251 — dark (conclusion: `skipped`), 2026-12-10 00:33 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
+
+### CI: Master (Build, Test, Lint) (`.github/workflows/ci-master.yml`)
+
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48390384727 — dark (conclusion: `failure`), 2026-12-09 19:49 UTC
+- Dark since: 2026-12-09 19:49 UTC (first run of the current streak)
+- Job / step: `Unit tests / Nodes Unit Tests` → `Test Nodes`
+- Likely cause: command (/home/runner/_work/n8n/n8n/packages/nodes-base) /usr/local/bin/pnpm run test exited (134)
+
+<details><summary>End of the job log</summary>
+
+```
+ ✓ nodes/Salesforce/__test__/Salesforce.node.test.ts (171 tests) 135ms
+ ✓ nodes/Microsoft/Teams/test/trigger/utiles-trigger.test.ts (206 tests) 79ms
+ ✓ nodes/Oracle/Sql/test/operations.test.ts (117 tests) 64ms
+ ✓ nodes/Microsoft/Teams/test/trigger/MicrosoftTeamTrigger.test.ts (117 tests) 116ms
+ ✓ nodes/Git/test/Git.node.test.ts (167 tests) 188ms
+ ✓ nodes/Postgres/test/v2/operations.test.ts (125 tests) 33ms
+ ✓ nodes/HttpRequest/test/node/HttpRequestV3.test.ts (99 tests) 99ms
+##[error]command (/home/runner/_work/n8n/n8n/packages/nodes-base) /usr/local/bin/pnpm run test exited (134)
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining n8n!
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49858 · **Generated:** 2026-12-09T18:39:51.195Z
+- **Stars:** 49862 · **Generated:** 2026-12-10T01:02:44.760Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48357767261 — dark (conclusion: `failure`), 2026-12-09 17:07 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48428580566 — dark (conclusion: `failure`), 2026-12-09 23:14 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
 - Job / step: `publish` → `Publish the bundle`
 - Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 211 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
@@ -29,12 +29,12 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 2.0 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 1.3 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 5.4 s
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 2.1 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 1.5 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 5.5 s
 grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 3.8 s
 grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.1 s
-map: 11008 tests, 319 incomplete, 29774 functions -> /tmp/tmp.RRu1TxhwTS/coverage
+map: 11010 tests, 319 incomplete, 29779 functions -> /tmp/tmp.VkPX2JrS0t/coverage
 test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 211 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 ##[error]Process completed with exit code 1.
 ```

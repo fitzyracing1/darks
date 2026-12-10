@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rddmwmddr/android-ad-cleaner/issues/new
-- **Stars:** 9523 · **Generated:** 2026-12-09T18:39:51.195Z
+- **Stars:** 9527 · **Generated:** 2026-12-10T01:02:44.760Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "triage-audit" workflow failing on main since 2026-12-02
 <!-- BEGIN BODY -->
 Hi! The **triage-audit** workflow (`.github/workflows/triage-audit.yml`) on `main` has been failing since 2026-12-02. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/rddmwmddr/android-ad-cleaner/actions/runs/48173098592 — dark (conclusion: `failure`), 2026-12-08 22:08 UTC
+- Latest run on `main`: https://github.com/rddmwmddr/android-ad-cleaner/actions/runs/48417354138 — dark (conclusion: `failure`), 2026-12-09 22:11 UTC
 - Dark since: 2026-12-02 22:12 UTC (first run of the current streak)
 - Job / step: `triage-audit` → `审计标签集`
-- Likely cause: #1582  doc.triage.one-category-label  (无标签)
+- Likely cause: #1602  doc.triage.one-category-label  (无标签)
 
 <details><summary>End of the job log</summary>
 
 ```
- * [new ref]         730f8df696a988883c778733508f94b7673451c1 -> origin/main
-Switched to a new branch 'main'
-branch 'main' set up to track 'origin/main'.
 730f8df696a988883c778733508f94b7673451c1
 Successfully set up CPython (3.13.18)
-1 条违规，涉及 1 张票。
+4 条违规，涉及 4 张票。
 #1582  doc.triage.one-category-label  (无标签)
+#1595  doc.triage.one-category-label  新机型
+#1601  doc.triage.one-category-label  新机型
+#1602  doc.triage.one-category-label  (无标签)
 ##[error]Process completed with exit code 1.
 ```
 
