@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25986 · **Generated:** 2026-12-10T06:53:06.895Z
+- **Stars:** 25992 · **Generated:** 2026-12-10T12:49:41.247Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("DAST (ZAP) — Staging", "Release Self-Hosted", "Continuous Delivery — Cloud")
+CI: 2 workflows dark on main ("DAST (ZAP) — Staging", "Continuous Delivery — Cloud")
 <!-- END TITLE -->
 
 ## Body
@@ -36,28 +36,6 @@ Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
 56579c6ae68c99d2c3d47a27f5df8e4c41cdf72c
 ##[error]Sign-in to staging failed (no token returned).
-```
-
-</details>
-
-### Release Self-Hosted (`.github/workflows/release-self-hosted.yml`)
-
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47999988178 — dark (conclusion: `failure`), 2026-12-08 06:10 UTC
-- Dark since: 2026-12-08 06:10 UTC (first run of the current streak)
-- Job / step: `cut` → `Read the Cloud deploy history`
-- Likely cause: the response contains terminal escape sequences; pass --allow-escape-sequences to output it anyway
-
-<details><summary>End of the job log</summary>
-
-```
- * [new ref]         6ca2e085901c7193666a799147d7460aeea4b968 -> origin/main
-Switched to a new branch 'main'
-branch 'main' set up to track 'origin/main'.
-6ca2e085901c7193666a799147d7460aeea4b968
-Prepare all required actions
-##[start-action display=Run TAG_RE='[0-9%5D+\.[0-9%5D+\.[0-9%5D+\.[a-f0-9%5D{40}\.(beta|pick)';id=history.pick]
-the response contains terminal escape sequences; pass --allow-escape-sequences to output it anyway
-##[error]Process completed with exit code 1.
 ```
 
 </details>

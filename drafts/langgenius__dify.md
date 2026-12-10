@@ -4,35 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 162759 · **Generated:** 2026-12-10T06:53:06.895Z
+- **Stars:** 162773 · **Generated:** 2026-12-10T12:49:41.247Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "DB Compatibility Matrix" workflow failing on main since 2026-12-10
+CI: "Post-Merge Checks" workflow failing on main since 2026-12-10
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibility-matrix.yml`) on `main` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
+Hi! The **Post-Merge Checks** workflow (`.github/workflows/post-merge.yml`) on `main` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/48455079380 — dark (conclusion: `failure`), 2026-12-10 02:16 UTC
-- Dark since: 2026-12-10 02:16 UTC (first run of the current streak)
-- Job / step: `MySQL 8.4 Integration` → `Run MySQL Container Integration Tests`
-- Likely cause: ===== 1 failed, 2075 passed, 31 skipped, 343 warnings in 464.47s (0:07:44) =====
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/48520004934 — dark (conclusion: `failure`), 2026-12-10 09:57 UTC
+- Dark since: 2026-12-10 09:50 UTC (first run of the current streak)
+- Job / step: `External Runtime E2E / Web Full-Stack E2E` → `Run prepared and external runtime E2E tests`
+- Likely cause: 477 steps (437 passed, 27 skipped, 13 failed)
 
 <details><summary>End of the job log</summary>
 
 ```
-- generated xml file: /home/runner/work/dify/dify/test-results/mysql-8.4-integration.xml -
-=========================== short test summary info ============================
-FAILED api/tests/e2e_tests/containers/repositories/knowledge/test_dataset_creation.py::test_template_locks_cover_and_workflow_files_in_reclamation_order[True] - sqlalchemy.exc.OperationalError: (pymysql.err.OperationalE…
-[SQL: DELETE FROM upload_files WHERE upload_files.id = %(id_1)s]
-[parameters: {'id_1': '23695ea6-6698-4bcd-96ef-6b272ad900e2'}]
-(Background on this error at: https://sqlalche.me/e/20/e3q8)
-===== 1 failed, 2075 passed, 31 skipped, 343 warnings in 464.47s (0:07:44) =====
+ Container docker-ssrf_proxy-1  Removing
+ Container docker-ssrf_proxy-1  Removed
+ Container docker-sandbox-1  Removed
+ Network docker_default  Removing
+ Network docker_ssrf_proxy_network  Removing
+ Network docker_ssrf_proxy_network  Removed
+ Network docker_default  Removed
 ##[error]Process completed with exit code 1.
 ```
 

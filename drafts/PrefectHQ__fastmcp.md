@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28927 · **Generated:** 2026-12-10T06:53:06.895Z
+- **Stars:** 28930 · **Generated:** 2026-12-10T12:49:41.247Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("TypeScript release", "Downstream smoke")
+CI: 3 workflows dark on main ("TypeScript release", "Downstream smoke", "PBT campaign")
 <!-- END TITLE -->
 
 ## Body
@@ -58,6 +59,28 @@ Results (638.45s):
          2 skipped
          1 deselected
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### PBT campaign (`.github/workflows/pbt-campaign.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48495660381 — dark (conclusion: `cancelled`), 2026-12-10 07:26 UTC
+- Dark since: 2026-12-10 07:26 UTC (first run of the current streak)
+- Job / step: `campaign` → `Hunt`
+- Likely cause: The job has exceeded the maximum execution time of 20m0s
+
+<details><summary>End of the job log</summary>
+
+```
+ + watchfiles==1.2.0
+ + wcwidth==0.8.2
+ + websockets==16.1.1
+##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4499]
+Cache not found for input keys: pbt-db-48495660381-1, pbt-db-
+bringing up nodes...
+bringing up nodes...
+##[error]The operation was canceled.
 ```
 
 </details>

@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/google-gemini/gemini-cli/issues/new
-- **Stars:** 109846 · **Generated:** 2026-12-10T06:53:06.895Z
+- **Stars:** 109859 · **Generated:** 2026-12-10T12:49:41.247Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
@@ -17,7 +16,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("📋 Gemini Scheduled Issue Triage", "Evals: Nightly", "Performance Tests: Nightly")
+CI: 2 workflows dark on main ("📋 Gemini Scheduled Issue Triage", "Performance Tests: Nightly")
 <!-- END TITLE -->
 
 ## Body
@@ -27,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 📋 Gemini Scheduled Issue Triage (`.github/workflows/gemini-scheduled-issue-triage.yml`)
 
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/48485890193 — dark (conclusion: `failure`), 2026-12-10 06:15 UTC
+- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/48543317320 — dark (conclusion: `failure`), 2026-12-10 12:13 UTC
 - Dark since: 2026-11-11 14:07 UTC (first run of the current streak)
 - Job / step: `triage-issues` → `Run Standard Triage Analysis`
 - Likely cause: google-github-actions/auth failed with: failed to generate Google Cloud federated token for //iam.googleapis.com/projects/710019748844/locations/global/workloadIdentityPools/github-29fc077a/providers/gh-29fc077a: {"error":"invalid_target","
@@ -35,24 +34,17 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-##[end-action id=gemini_standard_issue_analysis.sanitize_workflow_name;outcome=success;conclusion=success;duration_ms=18]
+##[end-action id=gemini_standard_issue_analysis.sanitize_workflow_name;outcome=success;conclusion=success;duration_ms=19]
 ##[start-action display=Configure Gemini CLI;id=gemini_standard_issue_analysis.__run]
-##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=15]
+##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=14]
 ##[start-action display=Install Custom Commands;id=gemini_standard_issue_analysis.__run_2]
-##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=16]
+##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=18]
 ##[start-action display=Authenticate to Google Cloud;id=gemini_standard_issue_analysis.auth]
-Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-eeeef9ede02aaa5d.json"
+Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-d709151b86887ed8.json"
 ##[error]google-github-actions/auth failed with: failed to generate Google Cloud federated token for //iam.googleapis.com/projects/710019748844/locations/global/workloadIdentityPools/github-29fc077a/providers/gh-29fc077…
 ```
 
 </details>
-
-### Evals: Nightly (`.github/workflows/evals-nightly.yml`)
-
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/48446730202 — dark (conclusion: `failure`), 2026-12-10 01:14 UTC
-- Dark since: 2026-12-10 01:14 UTC (first run of the current streak)
-- Job / step: `Evals (USUALLY_PASSING) nightly run (gemini-3.1-pro-preview-customtools, 3)`
-- Likely cause: The job was not started because recent account payments have failed or your spending limit needs to be increased. Please check the 'Billing & plans' section in your settings
 
 ### Performance Tests: Nightly (`.github/workflows/perf-nightly.yml`)
 

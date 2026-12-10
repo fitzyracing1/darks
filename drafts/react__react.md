@@ -4,43 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 252499 · **Generated:** 2026-12-10T06:53:06.895Z
+- **Stars:** 252505 · **Generated:** 2026-12-10T12:49:41.247Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("(Runtime) ESLint Plugin E2E", "(DevTools) Regression Tests")
+CI: "(DevTools) Regression Tests" workflow failing on main since 2026-12-08
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### (Runtime) ESLint Plugin E2E (`.github/workflows/runtime_eslint_plugin_e2e.yml`)
-
-- Latest run on `main`: https://github.com/react/react/actions/runs/47927834658 — dark (conclusion: `failure`), 2026-12-07 21:52 UTC
-- Dark since: 2026-12-07 21:52 UTC (first run of the current streak)
-- Job / step: `ESLint v7` → `Run yarn --cwd compiler install --frozen-lockfile`
-- Likely cause: error /home/runner/work/react/react/compiler/node_modules/snap: Command failed.
-
-<details><summary>End of the job log</summary>
-
-```
-Exit code: 126
-Command: ./scripts/link-react-compiler-runtime.sh && perl -p -i -e 's/react\.element/react.transitional.element/' ../../node_modules/fbt/lib/FbtReactUtil.js && perl -p -i -e 's/didWarnAboutUsingAct = false;/didWarnAbout…
-Arguments:
-Directory: /home/runner/work/react/react/compiler/node_modules/snap
-Output:
-./scripts/link-react-compiler-runtime.sh: /tmp/yarn--1796680460811-0.47496202301146406/yarn: /bin/sh: bad interpreter: Text file busy
-info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this command.
-##[error]Process completed with exit code 126.
-```
-
-</details>
-
-### (DevTools) Regression Tests (`.github/workflows/devtools_regression_tests.yml`)
+Hi! The **(DevTools) Regression Tests** workflow (`.github/workflows/devtools_regression_tests.yml`) on `main` has been failing since 2026-12-08. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/react/react/actions/runs/48436267795 — dark (conclusion: `failure`), 2026-12-10 00:03 UTC
 - Dark since: 2026-12-08 00:03 UTC (first run of the current streak)

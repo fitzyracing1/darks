@@ -4,46 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/larpcity/larp/issues/new
-- **Stars:** 14639 · **Generated:** 2026-12-10T06:53:06.895Z
+- **Stars:** 15117 · **Generated:** 2026-12-10T12:49:41.247Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Radicle P2P Mirror")
+CI: "Radicle P2P Mirror" workflow failing on main since 2026-12-10
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Radicle P2P Mirror** workflow (`.github/workflows/radicle-mirror.yml`) on `main` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
 
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/larpcity/larp/actions/runs/48489237349 — dark (conclusion: `cancelled`), 2026-12-10 06:40 UTC
-- Dark since: 2026-12-09 18:14 UTC (first run of the current streak)
-- Job / step: `Windows Build & Tests` → `Verify PR`
-- Likely cause: Canceling since a higher priority waiting request for ci-CI-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-   Doc-tests larp_tracy
-running 0 tests
-test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-   Compiling larp-core v0.1.0 (D:\a\larp\larp\crates\larp-core)
-   Compiling larp-shader v0.1.0 (D:\a\larp\larp\crates\larp-shader)
-   Compiling larp-pipeline v0.1.0 (D:\a\larp\larp\crates\larp-pipeline)
-   Compiling larp-gpu v0.1.0 (D:\a\larp\larp\crates\larp-gpu)
-##[error]The operation was canceled.
-```
-
-</details>
-
-### Radicle P2P Mirror (`.github/workflows/radicle-mirror.yml`)
-
-- Latest run on `main`: https://github.com/larpcity/larp/actions/runs/48484948357 — dark (conclusion: `failure`), 2026-12-10 06:08 UTC
+- Latest run on `main`: https://github.com/larpcity/larp/actions/runs/48543930340 — dark (conclusion: `failure`), 2026-12-10 12:16 UTC
 - Dark since: 2026-12-10 00:40 UTC (first run of the current streak)
 - Job / step: `mirror` → `Mirror branches and tags to Radicle`
 - Likely cause: rad sync reached no seeds after 4 attempts

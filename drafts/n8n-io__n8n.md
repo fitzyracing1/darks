@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 213619 · **Generated:** 2026-12-10T06:53:06.895Z
+- **Stars:** 213657 · **Generated:** 2026-12-10T12:49:41.247Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on master ("Security: Sync from Public", "Test: Benchmark Nightly", "Security: Sync Bundle Branches")
+CI: 2 workflows dark on master ("Security: Sync from Public", "CI: Master (Build, Test, Lint)")
 <!-- END TITLE -->
 
 ## Body
@@ -21,37 +22,15 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48486884289 — dark (conclusion: `skipped`), 2026-12-10 06:22 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48544528907 — dark (conclusion: `skipped`), 2026-12-10 12:20 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 
-### Test: Benchmark Nightly (`.github/workflows/test-benchmark-nightly.yml`)
+### CI: Master (Build, Test, Lint) (`.github/workflows/ci-master.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48466095488 — dark (conclusion: `failure`), 2026-12-10 03:40 UTC
-- Dark since: 2026-12-10 01:38 UTC (first run of the current streak)
-- Job / step: `build` → `Run the benchmark`
-- Likely cause: Error: Benchmarks failed for setups: engine-v2, postgres, postgres-native-evaluation, scaling-multi-main, scaling-multi-main-ledger, scaling-single-main, sqlite, sqlite-ledger
-
-<details><summary>End of the job log</summary>
-
-```
-Error: Benchmarks failed for setups: engine-v2, postgres, postgres-native-evaluation, scaling-multi-main, scaling-multi-main-ledger, scaling-single-main, sqlite, sqlite-ledger
-    at runBenchmarksOnVm (file:///home/runner/work/n8n/n8n/packages/quality/efficiency/scale/benchmark/scripts/run-in-cloud.mjs:104:9)
-    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
-    at async runInCloud (file:///home/runner/work/n8n/n8n/packages/quality/efficiency/scale/benchmark/scripts/run-in-cloud.mjs:51:2)
-    at async main (file:///home/runner/work/n8n/n8n/packages/quality/efficiency/scale/benchmark/scripts/run.mjs:32:3)
-[ELIFECYCLE] Command failed with exit code 1.
-[ELIFECYCLE] Command failed with exit code 1.
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Security: Sync Bundle Branches (`.github/workflows/sec-sync-bundle-branches.yml`)
-
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48462734223 — dark (conclusion: `skipped`), 2026-12-10 03:13 UTC
-- Dark since: 2026-12-10 03:13 UTC (first run of the current streak)
-- Likely cause: run skipped
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48545674157 — dark (conclusion: `cancelled`), 2026-12-10 12:26 UTC
+- Dark since: 2026-12-10 12:17 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining n8n!
 

@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9681 · **Generated:** 2026-12-10T06:53:06.895Z
+- **Stars:** 9684 · **Generated:** 2026-12-10T12:49:41.247Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("CI Rust", "CI E2E", "CI Focused PR", +3 more)
+CI: 7 workflows dark on main ("CI Rust", "CI E2E", "CI Focused PR", +4 more)
 <!-- END TITLE -->
 
 ## Body
@@ -22,21 +21,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48486205582 — dark (conclusion: `cancelled`), 2026-12-10 06:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48543474595 — dark (conclusion: `cancelled`), 2026-12-10 12:14 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Chunking scaling guard` → `Chunking pipeline tests (release)`
+- Job / step: `Rust tract-only (no-ORT)` → `Run no-ORT tract tests`
 - Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling strum_macros v0.28.0
-   Compiling rustls-native-certs v0.8.5
-   Compiling fluent-uri v0.4.1
-   Compiling mime_guess v2.0.5
+   Compiling rustls-platform-verifier v0.7.1
    Compiling tokio-rustls v0.26.6
-   Compiling miniz_oxide v0.8.9
-   Compiling fdeflate v0.3.7
+   Compiling digest v0.10.7
+   Compiling hyper-rustls v0.27.10
+   Compiling cipher v0.5.2
+   Compiling num-rational v0.4.2
+   Compiling reqwest v0.13.5
 ##[error]The operation was canceled.
 ```
 
@@ -44,21 +43,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48486205655 — dark (conclusion: `cancelled`), 2026-12-10 06:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48543474678 — dark (conclusion: `cancelled`), 2026-12-10 12:14 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Install system dependencies`
+- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build FFI library`
 - Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-[ 75%] Building C object src/CMakeFiles/leptonica.dir/rbtree.c.o
-[ 75%] Building C object src/CMakeFiles/leptonica.dir/readbarcode.c.o
-[ 76%] Building C object src/CMakeFiles/leptonica.dir/readfile.c.o
-[ 77%] Building C object src/CMakeFiles/leptonica.dir/recogbasic.c.o
-[ 77%] Building C object src/CMakeFiles/leptonica.dir/recogdid.c.o
-[ 78%] Building C object src/CMakeFiles/leptonica.dir/recogident.c.o
-[ 78%] Building C object src/CMakeFiles/leptonica.dir/recogtrain.c.o
+   = note: the `dead_code` lint ignores `-D warnings`
+   Compiling futures-macro v0.3.34
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=futures_macro CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures…
+' CARGO_PKG_HOMEPAGE='https://rust-lang.github.io/futures-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=futures-macro CARGO_PKG_README='' CARGO_PKG_REPOSITORY='https://github.com/rus…
+   Compiling tokio-macros v2.7.2
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=tokio_macros CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-ma…
+' CARGO_PKG_HOMEPAGE='https://tokio.rs' CARGO_PKG_LICENSE=MIT CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=tokio-macros CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/tokio-rs/tokio' CARGO_PKG_RUST_VERS…
 ##[error]The operation was canceled.
 ```
 
@@ -66,29 +65,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48486205663 — dark (conclusion: `cancelled`), 2026-12-10 06:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48543474665 — dark (conclusion: `cancelled`), 2026-12-10 12:14 UTC
 - Dark since: 2026-12-08 22:30 UTC (first run of the current streak)
-- Job / step: `Focused nli` → `Run exact regression tests`
+- Job / step: `Shipped license graphs`
 - Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling darling_macro v0.24.1
-   Compiling urlencoding v2.1.3
-   Compiling lzma-rust2 v0.15.8
-   Compiling hmac-sha256 v1.1.15
-   Compiling darling v0.24.1
-   Compiling rand_core v0.9.5
-   Compiling derive_builder_core v0.20.2
-##[error]The operation was canceled.
-```
-
-</details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48486205614 — dark (conclusion: `cancelled`), 2026-12-10 06:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48543474529 — dark (conclusion: `cancelled`), 2026-12-10 12:14 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
 - Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
@@ -96,13 +80,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling resvg v0.51.0
-   Compiling jsonschema v0.65.0
-   Compiling heifer v1.3.0
-   Compiling model2vec-rs v0.6.0
-   Compiling liter-llm v3.0.0
-   Compiling aes-gcm v0.11.1
-   Compiling symphonia v0.6.1
+   Compiling crossbeam-epoch v0.9.21
+   Compiling tracing v0.1.44
+   Compiling zeroize v1.9.2
+   Compiling futures-sink v0.3.34
+   Compiling regex-automata v0.4.19
+   Compiling cpufeatures v0.3.1
+   Compiling getrandom v0.3.4
 ##[error]The operation was canceled.
 ```
 
@@ -110,47 +94,24 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48486206142 — dark (conclusion: `cancelled`), 2026-12-10 06:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48543475580 — dark (conclusion: `cancelled`), 2026-12-10 12:14 UTC
 - Dark since: 2026-12-09 17:08 UTC (first run of the current streak)
-- Job / step: `Hand-declared FFI surfaces match the emitted header` → `Verify FFI declaration checker and compare surfaces`
-- Likely cause: run cancelled in job "Hand-declared FFI surfaces match the emitted header"
-
-<details><summary>End of the job log</summary>
-
-```
-  xberg_extracted_image_height_has
-  xberg_extracted_image_kind_confidence_has
-  xberg_extracted_image_page_number_has
-  xberg_extracted_image_width_has
-Either the symbol does not exist (a real defect) or this script's header
-pattern missed it (a defect in this script). Both must be resolved, not skipped.
-[ffi:verify:declarations] ERROR task failed
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Job / step: `Toolchain baseline`
+- Likely cause: Canceling since a higher priority waiting request for ci-lint-refs/heads/main exists
 
 ### CI Mobile (`.github/workflows/ci-mobile.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48486205682 — dark (conclusion: `cancelled`), 2026-12-10 06:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48543474594 — dark (conclusion: `cancelled`), 2026-12-10 12:14 UTC
 - Dark since: 2026-12-09 17:08 UTC (first run of the current streak)
-- Job / step: `iOS cargo check (aarch64-apple-ios-sim)`
+- Job / step: `Android cargo check (arm64-v8a)`
 - Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
 
-<details><summary>End of the job log</summary>
+### CI Docs (`.github/workflows/ci-docs.yaml`)
 
-```
-    Checking outlook-pst v1.2.0
-    Checking tower-http v0.7.1
-   Compiling swift-bridge-build v0.1.59
-   Compiling swift-bridge-macro v0.1.59
-   Compiling xberg-swift v1.6.0 (/Users/runner/work/xberg/xberg/packages/swift/rust)
-    Checking swift-bridge v0.1.59
-   Compiling xberg v1.6.0 (/Users/runner/work/xberg/xberg/crates/xberg)
-    Finished `dev` profile [unoptimized] target(s) in 4m 59s
-```
-
-</details>
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/48543475002 — dark (conclusion: `cancelled`), 2026-12-10 12:14 UTC
+- Dark since: 2026-12-10 12:12 UTC (first run of the current streak)
+- Job / step: `docs / Build`
+- Likely cause: Canceling since a higher priority waiting request for ci-docs-refs/heads/main exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining xberg!
 
