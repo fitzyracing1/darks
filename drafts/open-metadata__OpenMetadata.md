@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16003 · **Generated:** 2026-12-10T12:49:41.247Z
+- **Stars:** 16008 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("monitor-slack-link", "Merge Queue Dequeue Report")
+CI: 2 workflows dark on main ("monitor-slack-link", "Postgresql PR Playwright E2E Tests")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48544114456 — dark (conclusion: `failure`), 2026-12-10 12:17 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48613646392 — dark (conclusion: `failure`), 2026-12-10 18:13 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -29,36 +28,36 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  99% (29902/30204)
-Updating files: 100% (30204/30204)
-Updating files: 100% (30204/30204), done.
+Updating files:  99% (29937/30239)
+Updating files: 100% (30239/30239)
+Updating files: 100% (30239/30239), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-bdf30864f59c0e720b759b0924576c258d8047d4
+9683d5c1abebd27547042ee2ebdee0ebbf677f97
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
 ```
 
 </details>
 
-### Merge Queue Dequeue Report (`.github/workflows/merge-queue-dequeue-report.yml`)
+### Postgresql PR Playwright E2E Tests (`.github/workflows/playwright-postgresql-e2e.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48547838083 — dark (conclusion: `cancelled`), 2026-12-10 12:39 UTC
-- Dark since: 2026-12-10 12:39 UTC (first run of the current streak)
-- Job / step: `evict-main-conflicts` → `Remove queue entries that conflict with main`
-- Likely cause: Canceling since a higher priority waiting request for merge-queue-evict-main-conflicts exists
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48604939707 — dark (conclusion: `failure`), 2026-12-10 17:30 UTC
+- Dark since: 2026-12-10 17:18 UTC (first run of the current streak)
+- Job / step: `playwright / playwright-ci (import-export-01, import-export-01.json, 2, import-export, false)` → `Run Playwright tests`
+- Likely cause: 1 failed
 
 <details><summary>End of the job log</summary>
 
 ```
-Metadata: read
-PullRequests: write
-Secret source: Actions
-Cache mode: write
-Prepare workflow directory
-Prepare all required actions
-Complete job name: evict-main-conflicts
-##[error]The operation was canceled.
+    playwright/output/test-results/Features-DataQuality-TestC-e5c50-export-import-validate-flow-ImportExport-retry1/trace.zip
+    Usage:
+        npx playwright show-trace playwright/output/test-results/Features-DataQuality-TestC-e5c50-export-import-validate-flow-ImportExport-retry1/trace.zip
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+  1 failed
+    [ImportExport] › playwright/e2e/Features/DataQuality/TestCaseImportExportE2eFlow.spec.ts:64:5 › Test Case Import/Export/Edit - End-to-End Flow with Admin › Admin: Complete export-import-validate flow @Observability:…
+  80 passed (11.2m)
+##[error]1 failed
 ```
 
 </details>

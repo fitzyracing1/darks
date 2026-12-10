@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150610 · **Generated:** 2026-12-10T12:49:41.247Z
+- **Stars:** 150613 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -18,22 +19,22 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/48308441773 — dark (conclusion: `failure`), 2026-12-09 13:05 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/48552470000 — dark (conclusion: `failure`), 2026-12-10 13:05 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/google-vertexai` → `🚀 Run Integration Tests`
-- Likely cause: = 1 failed, 121 passed, 154 skipped, 4 xfailed, 4 xpassed, 13 warnings, 1 retried in 696.27s (0:11:36) =
+- Job / step: `🐍 Python 3.14: libs/partners/google-genai` → `🚀 Run Integration Tests`
+- Likely cause: The job has exceeded the maximum execution time of 30m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-30.03s call     tests/integration_tests/test_chat_models.py::test_chat_vertexai_timeout_streaming
-23.77s call     tests/integration_tests/test_standard.py::TestGemini_15_AIStandard::test_image_inputs
-=========================== short test summary info ============================
-FAILED tests/integration_tests/test_chat_models.py::test_chat_vertexai_gemini_function_calling_with_multiple_parts - AssertionError: assert 1 == 3
- +  where 1 = len([{'args': {'question': 'primary color of sparrow, hawk, crow'}, 'id': 'efc97c76-e060-4b47-bdef-54eb8a92fbad', 'name': 'search', 'type': 'tool_call'}])
-= 1 failed, 121 passed, 154 skipped, 4 xfailed, 4 xpassed, 13 warnings, 1 retried in 696.27s (0:11:36) =
-make: *** [Makefile:18: integration_tests] Error 1
-##[error]Process completed with exit code 2.
+plugins: xdist-3.8.0, timeout-2.4.0, benchmark-5.2.3, langsmith-0.14.17, anyio-4.14.2, syrupy-5.4.0, mock-3.16.0, socket-0.8.1, codspeed-4.3.0, asyncio-1.4.0, retry-1.7.0, recording-0.13.4
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+created: 4/4 workers
+4 workers [258 items]
+ss..........................................x..X.........sss............ [ 27%]
+.............s.........R..R..s.Rx........F...F...R..RF..RRFFRRFFRRFFRRFF [ 51%]
+RRFFRRFFRRFFRRFFRRFFRRF.FRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRF [ 65%]
+##[error]The operation was canceled.
 ```
 
 </details>

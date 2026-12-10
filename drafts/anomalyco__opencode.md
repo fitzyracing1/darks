@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 232203 · **Generated:** 2026-12-10T12:49:41.247Z
+- **Stars:** 232279 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,22 +42,22 @@ could not create workflow dispatch event: HTTP 422: No ref found for: beta (http
 
 ### check-test (`.github/workflows/check-test.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/48543780137 — dark (conclusion: `failure`), 2026-12-10 12:15 UTC
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/48615708926 — dark (conclusion: `failure`), 2026-12-10 18:23 UTC
 - Dark since: 2026-12-10 12:08 UTC (first run of the current streak)
 - Job / step: `unit (windows)` → `Run unit tests`
-- Likely cause: @opencode/cli#test: command (C:\runner\_work\opencode\opencode\packages\cli) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+- Likely cause: @opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 
 <details><summary>End of the job log</summary>
 
 ```
-  Continue  opencode -s ses_history_interactions
-                                   ▄
-  █▀▀█ █▀▀█ █▀▀█ █▀▀▄ █▀▀▀ █▀▀█ █▀▀█ █▀▀█
-  █  █ █  █ █▀▀▀ █  █ █    █  █ █  █ █▀▀▀
-  ▀▀▀▀ █▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀
-  Session   History interactions
-  Continue  opencode -s ses_history_interactions
-##[error]@opencode/cli#test: command (C:\runner\_work\opencode\opencode\packages\cli) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+[18:28:05.059] INFO (#140269): watcher subscribe {
+  path: "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\oc-s0-LzUGQ0\\.claude\\CLAUDE.md",
+  type: "file",
+  ignores: 0,
+}
+[18:28:05.059] INFO (#140269): watcher subscribe {
+  path: "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\oc-s0-LzUGQ0\\tmp\\opencode-core-test-BzmJlE\\AGENTS.md",
+##[error]@opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 10175 · **Generated:** 2026-12-10T12:49:41.247Z
+- **Stars:** 10211 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
@@ -27,43 +27,43 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### www (`.github/workflows/www.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48548141869 — dark (conclusion: `cancelled`), 2026-12-10 12:41 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48617966323 — dark (conclusion: `cancelled`), 2026-12-10 18:35 UTC
 - Dark since: 2026-12-08 22:17 UTC (first run of the current streak)
-- Job / step: `build`
+- Job / step: `build` → `Test the page`
 - Likely cause: Canceling since a higher priority waiting request for www-dev exists
 
 <details><summary>End of the job log</summary>
 
 ```
-Getting action download info
-Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
-Download action repository 'aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd' (SHA:e1253824e5c10ff9df46874f81ed3ec929e19cfd)
-Download action repository 'Swatinem/rust-cache@v2' (SHA:d1527c8f67ef9af357290475d4af4b0fab8f12e0)
-Download action repository 'taiki-e/install-action@v2' (SHA:ddbdb3c12fbe943b2930a6348dda5ca57d70454f)
-Download action repository 'actions/cache@v4' (SHA:0057852bfaa89a56745cba8c7296529d2fc39830)
-Download action repository 'oven-sh/setup-bun@v2' (SHA:0c5077e51419868618aeaa5fe8019c62421857d6)
-Complete job name: build
+   Compiling zerofrom v0.1.8
+   Compiling thiserror-impl v2.0.21
+   Compiling yoke v0.8.4
+   Compiling displaydoc v0.2.7
+   Compiling zerovec v0.11.9
+   Compiling quick-xml v0.41.0
+   Compiling zerocopy-derive v0.8.63
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### check (`.github/workflows/check.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48548141840 — dark (conclusion: `cancelled`), 2026-12-10 12:41 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48617966444 — dark (conclusion: `cancelled`), 2026-12-10 18:35 UTC
 - Dark since: 2026-12-10 06:10 UTC (first run of the current streak)
-- Job / step: `check` → `Run actions/checkout@v5`
+- Job / step: `check` → `Run cargo check -p rune -p rune-headless -p rune-kit`
 - Likely cause: Canceling since a higher priority waiting request for check-refs/heads/dev exists
 
 <details><summary>End of the job log</summary>
 
 ```
-hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-hint: 'development'. The just-created branch can be renamed via this command:
-hint:
-hint: 	git branch -m <name>
-hint:
-hint: Disable this message with "git config set advice.defaultBranchName false"
-Initialized empty Git repository in /home/runner/work/rune/rune/.git/
+    |          ^^^^^^^^^^^^
+    |
+help: replace the use of the deprecated method
+    |
+254 -     slot.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |prev| (!has_portal_text_scale(prev)).then_some(next))
+254 +     slot.try_update(Ordering::Relaxed, Ordering::Relaxed, |prev| (!has_portal_text_scale(prev)).then_some(next))
+    |
 ##[error]The operation was canceled.
 ```
 
@@ -71,28 +71,28 @@ Initialized empty Git repository in /home/runner/work/rune/rune/.git/
 
 ### ios (`.github/workflows/ios.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48548141900 — dark (conclusion: `cancelled`), 2026-12-10 12:41 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48617673909 — dark (conclusion: `cancelled`), 2026-12-10 18:33 UTC
 - Dark since: 2026-12-10 06:39 UTC (first run of the current streak)
 - Job / step: `ios`
 - Likely cause: Canceling since a higher priority waiting request for ios-refs/heads/dev exists
 
 ### clippy (`.github/workflows/clippy.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48548142267 — dark (conclusion: `cancelled`), 2026-12-10 12:41 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48617967221 — dark (conclusion: `cancelled`), 2026-12-10 18:35 UTC
 - Dark since: 2026-12-10 12:37 UTC (first run of the current streak)
-- Job / step: `clippy` → `Run actions/checkout@v5`
+- Job / step: `clippy` → `Run cargo clippy --workspace --all-targets`
 - Likely cause: Canceling since a higher priority waiting request for clippy-refs/heads/dev exists
 
 <details><summary>End of the job log</summary>
 
 ```
-hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-hint: 'development'. The just-created branch can be renamed via this command:
-hint:
-hint: 	git branch -m <name>
-hint:
-hint: Disable this message with "git config set advice.defaultBranchName false"
-Initialized empty Git repository in /home/runner/work/rune/rune/.git/
+    |          ^^^^^^^^^^^^
+    |
+help: replace the use of the deprecated method
+    |
+254 -     slot.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |prev| (!has_portal_text_scale(prev)).then_some(next))
+254 +     slot.try_update(Ordering::Relaxed, Ordering::Relaxed, |prev| (!has_portal_text_scale(prev)).then_some(next))
+    |
 ##[error]The operation was canceled.
 ```
 

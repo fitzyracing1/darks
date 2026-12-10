@@ -4,13 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
-- **Stars:** 23193 · **Generated:** 2026-12-10T12:49:41.247Z
+- **Stars:** 23243 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- Android (`.github/workflows/android.yml`): [issue #2743](https://github.com/anefzaoui/misterdownloadmanager/issues/2743) "💡 Ideas: Android", [issue #2736](https://github.com/anefzaoui/misterdownloadmanager/issues/2736) "🐞 Bugs: Android"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("User-Agent list", "Website")
+CI: 4 workflows dark on main ("User-Agent list", "CI", "CodeQL", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -40,27 +47,23 @@ D:\a\_temp\43b4c9ac-b12a-4a03-9065-17f8d94bd1d5.sh: line 13: unzip: command not 
 
 </details>
 
-### Website (`.github/workflows/pages.yml`)
+### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/48533783180 — dark (conclusion: `failure`), 2026-12-10 11:16 UTC
-- Dark since: 2026-12-10 11:16 UTC (first run of the current streak)
-- Job / step: `build` → `Build the site`
-- Likely cause: error: the latest release couldn't be read from GitHub (see above), so the site isn't built: with Cargo.toml's version (0.6.0-pre.1) its download links could point at files not published yet.
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/48611051873 — dark (conclusion: `cancelled`), 2026-12-10 18:00 UTC
+- Dark since: 2026-12-10 17:59 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
-<details><summary>End of the job log</summary>
+### CodeQL (`.github/workflows/codeql.yml`)
 
-```
-  Downloading markdown-3.11.4-py3-none-any.whl (119 kB)
-Installing collected packages: markdown
-Successfully installed markdown-3.11.4
-[notice] A new release of pip is available: 26.3 -> 26.3.1
-[notice] To update, run: pip install --upgrade pip
-github repos/anefzaoui/misterdownloadmanager/releases/latest: HTTP Error 403: Forbidden
-error: the latest release couldn't be read from GitHub (see above), so the site isn't built: with Cargo.toml's version (0.6.0-pre.1) its download links could point at files not published yet.
-##[error]Process completed with exit code 1.
-```
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/48611052207 — dark (conclusion: `cancelled`), 2026-12-10 18:00 UTC
+- Dark since: 2026-12-10 18:00 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
-</details>
+### Docs (`.github/workflows/docs.yml`)
+
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/48611052185 — dark (conclusion: `cancelled`), 2026-12-10 18:00 UTC
+- Dark since: 2026-12-10 18:00 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining misterdownloadmanager!
 

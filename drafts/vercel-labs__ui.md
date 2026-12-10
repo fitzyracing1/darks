@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/vercel-labs/ui/issues/new
-- **Stars:** 8870 · **Generated:** 2026-12-10T12:49:41.247Z
+- **Stars:** 8888 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Nightly", "Release")
+CI: "Nightly" workflow failing on main since 2026-12-08
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Nightly (`.github/workflows/nightly.yml`)
+Hi! The **Nightly** workflow (`.github/workflows/nightly.yml`) on `main` has been failing since 2026-12-08. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/vercel-labs/ui/actions/runs/48461158356 — dark (conclusion: `failure`), 2026-12-10 03:01 UTC
 - Dark since: 2026-12-08 03:01 UTC (first run of the current streak)
@@ -35,28 +33,6 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 [WebServer]
 Running 1073 tests using 2 workers
 ·····················×···×·
-##[error]  1) docs/alert-dialog.spec.ts:162:3 › an async action keeps the dialog open until it settles in vue
-```
-
-</details>
-
-### Release (`.github/workflows/release.yml`)
-
-- Latest run on `main`: https://github.com/vercel-labs/ui/actions/runs/48523343304 — dark (conclusion: `failure`), 2026-12-10 10:16 UTC
-- Dark since: 2026-12-10 10:16 UTC (first run of the current streak)
-- Job / step: `Full suite / Docs tests` → `Run docs tests`
-- Likely cause: 4) docs/core.spec.ts:151:1 › links from Core go to the framework read last ─────────────────────── (tests/docs/core.spec.ts)
-
-<details><summary>End of the job log</summary>
-
-```
-[WebServer]     ./apps/docs/components/component-example.tsx
-[WebServer]     ./apps/docs/components/mdx.tsx
-[WebServer]     ./apps/docs/app/for/[framework]/docs/page.tsx
-[WebServer]
-[WebServer]
-Running 1073 tests using 2 workers
-······················×··×·
 ##[error]  1) docs/alert-dialog.spec.ts:162:3 › an async action keeps the dialog open until it settles in vue
 ```
 

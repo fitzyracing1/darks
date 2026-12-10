@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Lee-xeo/Claude-Cage/issues/new
-- **Stars:** 11227 · **Generated:** 2026-12-10T12:49:41.247Z
+- **Stars:** 11288 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

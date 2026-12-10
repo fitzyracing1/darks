@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8060 · **Generated:** 2026-12-10T12:49:41.247Z
+- **Stars:** 8060 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on next ("Rebuild Global Cache ("dev" branch)", "Push", "Record E2E replay steps")
+CI: 2 workflows dark on next ("Rebuild Global Cache ("dev" branch)", "Record E2E replay steps")
 <!-- END TITLE -->
 
 ## Body
@@ -39,12 +39,6 @@ Waiting 12 seconds before trying again
 ```
 
 </details>
-
-### Push (`.github/workflows/push.yml`)
-
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/48504934355 — dark (conclusion: `failure`), 2026-12-10 08:28 UTC
-- Dark since: 2026-12-08 14:11 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
 
 ### Record E2E replay steps (`.github/workflows/recordReplayCache.yml`)
 
