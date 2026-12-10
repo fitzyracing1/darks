@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 83880 · **Generated:** 2026-12-10T01:02:44.760Z
+- **Stars:** 83916 · **Generated:** 2026-12-10T06:53:06.895Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
+CI: 2 workflows dark on main ("FreeBSD", "Perf (nightly)")
 <!-- END TITLE -->
 
 ## Body
@@ -22,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48213188179 — dark (conclusion: `failure`), 2026-12-09 02:27 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48457523476 — dark (conclusion: `failure`), 2026-12-10 02:34 UTC
 - Dark since: 2026-12-05 02:26 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: The action has timed out.
@@ -35,7 +34,7 @@ assertion `left == right` failed: one corner leaves the menus alone
  right: {"": true, "edit.assignProfile": true, "edit.autoAlignLayers": false, "edit.autoBlendLayers": false, "edit.checkSpelling": true, "edit.clear": true, "edit.colorSettings": true, "edit.contentAwareFill": false, "e…
 failures:
     menus::perspective_crop_menu_states_tests::a_complete_quad_gates_file_and_window_actions_until_cleared
-test result: FAILED. 7791 passed; 1 failed; 5 ignored; 0 measured; 0 filtered out; finished in 846.79s
+test result: FAILED. 8096 passed; 1 failed; 5 ignored; 0 measured; 0 filtered out; finished in 994.67s
 error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 ##[error]Process completed with exit code 101.
 ```
@@ -44,7 +43,7 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48222042589 — dark (conclusion: `cancelled`), 2026-12-09 03:35 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48465559344 — dark (conclusion: `cancelled`), 2026-12-10 03:35 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -52,35 +51,13 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 <details><summary>End of the job log</summary>
 
 ```
+   Compiling photocraft-engine-vector v0.24.5 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
+   Compiling photocraft-engine v0.24.5 (/Users/runner/work/photocraft/photocraft/crates/engine)
+   Compiling kittest v0.5.0
    Compiling memory-stats v1.2.0
    Compiling open v5.4.5
    Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)
-   Compiling photocraft-engine-paint v0.24.4 (/Users/runner/work/photocraft/photocraft/crates/engine-paint)
-   Compiling photocraft-engine-vector v0.24.4 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
-   Compiling photocraft-engine v0.24.4 (/Users/runner/work/photocraft/photocraft/crates/engine)
-   Compiling photocraft-testkit v0.24.4 (/Users/runner/work/photocraft/photocraft/crates/testkit)
-##[error]The operation was canceled.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48441947172 — dark (conclusion: `cancelled`), 2026-12-10 00:41 UTC
-- Dark since: 2026-12-09 17:36 UTC (first run of the current streak)
-- Job / step: `turn / main CI turn` → `Wait for the turn`
-- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
-
-<details><summary>End of the job log</summary>
-
-```
-✅ Checksum verification passed. checksum=9db01a8e795ffa77e0220de75c37f3fde83ec8e411e1fad8932977a13d49e8d0
-[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/c10a3c3b-cc56-4454-af11-f63762354621 -f /home/runner/work/_temp/dd808948-a59e-4355-8ccf-7568c2156630
-Initialized
-[harden-runner] main-step
-View security insights and recommended policy at:
-https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/48441947172
-##[start-action display=Wait for the turn;id=turn.turn]
+   Compiling photocraft-testkit v0.24.5 (/Users/runner/work/photocraft/photocraft/crates/testkit)
 ##[error]The operation was canceled.
 ```
 

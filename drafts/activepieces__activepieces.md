@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 25978 · **Generated:** 2026-12-10T01:02:44.760Z
+- **Stars:** 25986 · **Generated:** 2026-12-10T06:53:06.895Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("DAST (ZAP) — Staging", "Sync AI Model Catalog", "Release Self-Hosted", +1 more)
+CI: 3 workflows dark on main ("DAST (ZAP) — Staging", "Release Self-Hosted", "Continuous Delivery — Cloud")
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### DAST (ZAP) — Staging (`.github/workflows/dast.yml`)
 
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/48218707961 — dark (conclusion: `failure`), 2026-12-09 03:09 UTC
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/48462155160 — dark (conclusion: `failure`), 2026-12-10 03:09 UTC
 - Dark since: 2026-12-01 03:11 UTC (first run of the current streak)
 - Job / step: `zap-dast` → `Acquire staging JWT`
 - Likely cause: Sign-in to staging failed (no token returned).
@@ -28,36 +28,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  98% (37595/38362)
-Updating files:  99% (37979/38362)
-Updating files: 100% (38362/38362)
-Updating files: 100% (38362/38362), done.
+Updating files:  98% (37867/38639)
+Updating files:  99% (38253/38639)
+Updating files: 100% (38639/38639)
+Updating files: 100% (38639/38639), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-e73d1f28f214caa569ae9057060dd5d65818f886
+56579c6ae68c99d2c3d47a27f5df8e4c41cdf72c
 ##[error]Sign-in to staging failed (no token returned).
-```
-
-</details>
-
-### Sync AI Model Catalog (`.github/workflows/sync-model-catalog.yml`)
-
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/47763541447 — dark (conclusion: `failure`), 2026-12-07 06:24 UTC
-- Dark since: 2026-12-07 06:24 UTC (first run of the current streak)
-- Job / step: `sync` → `Regenerate catalog`
-- Likely cause: refusing to write: provider(s) lost models upstream — nvidia 43 -> 31
-
-<details><summary>End of the job log</summary>
-
-```
-+ webpack@5.104.1
-+ webpack-cli@5.1.4
-+ jsonwebtoken@9.0.1
-3122 packages installed [152.03s]
-> activepieces@0.95.0 sync-model-catalog
-> npx tsx tools/scripts/sync-model-catalog.ts
-refusing to write: provider(s) lost models upstream — nvidia 43 -> 31
-##[error]Process completed with exit code 1.
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
-- **Stars:** 169418 · **Generated:** 2026-12-10T01:02:44.760Z
+- **Stars:** 170498 · **Generated:** 2026-12-10T06:53:06.895Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "Sweep idle branch caches" workflow failing on main since 2026-12-09
 <!-- BEGIN BODY -->
 Hi! The **Sweep idle branch caches** workflow (`.github/workflows/ci-branch-cache-sweep.yml`) on `main` has been failing since 2026-12-09. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/48443521033 — dark (conclusion: `failure`), 2026-12-10 00:52 UTC
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/48489713869 — dark (conclusion: `failure`), 2026-12-10 06:43 UTC
 - Dark since: 2026-12-09 21:27 UTC (first run of the current streak)
 - Job / step: `sweep` → `Run actions/github-script@v8`
-- Likely cause: Actions cache usage 9.49 GB exceeds the 7 GB budget
+- Likely cause: Actions cache usage 8.39 GB exceeds the 7 GB budget
 
 <details><summary>End of the job log</summary>
 
 ```
-Deleting closed PR #61644 pnpm-lockfile-verified-Linux-arm64-3d2a84313d45cf534a860ab15a4e357bfb6777a9b7e1eb4aee4294950f7d8ebc (788 B)
-Deleting closed PR #61644 pnpm-lockfile-verified-Windows-arm64-83f58d938f4f9b9db6b950ea4c2ad8d45a913ff100dfae89c4ae67c0ea611ebb (804 B)
-Deleting closed PR #61644 pnpm-lockfile-verified-Linux-x64-9deea65fc8c5f4ae31ce16cca4c12f5abb5c33f2ec1de327aeecd09d5fcbc3f0 (789 B)
-Deleting closed PR #61644 pnpm-lockfile-verified-Linux-arm64-9deea65fc8c5f4ae31ce16cca4c12f5abb5c33f2ec1de327aeecd09d5fcbc3f0 (788 B)
-Deleting closed PR #61644 pnpm-lockfile-verified-macOS-x64-9deea65fc8c5f4ae31ce16cca4c12f5abb5c33f2ec1de327aeecd09d5fcbc3f0 (801 B)
-Removed 30 closed PR caches (0.08 GB)
-Cache usage after sweep: 9.49 GB
-##[error]Actions cache usage 9.49 GB exceeds the 7 GB budget
+Removed 7 superseded main caches (1.03 GB)
+Deleting closed PR #62559 pnpm-lockfile-verified-Linux-x64-f7d84469e4560d9664d1714f89d6bd37bf8123850bea40a37352c1386f67f900 (800 B)
+Deleting closed PR #61550 pnpm-lockfile-verified-Windows-x64-83f58d938f4f9b9db6b950ea4c2ad8d45a913ff100dfae89c4ae67c0ea611ebb (864 B)
+Deleting closed PR #61550 pnpm-lockfile-verified-Linux-x64-3d2a84313d45cf534a860ab15a4e357bfb6777a9b7e1eb4aee4294950f7d8ebc (793 B)
+Deleting closed PR #61550 pnpm-lockfile-verified-Linux-arm64-3d2a84313d45cf534a860ab15a4e357bfb6777a9b7e1eb4aee4294950f7d8ebc (791 B)
+Removed 4 closed PR caches (0.00 GB)
+Cache usage after sweep: 8.39 GB
+##[error]Actions cache usage 8.39 GB exceeds the 7 GB budget
 ```
 
 </details>

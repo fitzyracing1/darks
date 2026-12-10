@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/iamkun/dayjs/issues/new
-- **Stars:** 48626 · **Generated:** 2026-12-10T01:02:44.760Z
+- **Stars:** 48626 · **Generated:** 2026-12-10T06:53:06.895Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Lint & Unit Test" workflow failing on dev since 2026-12-09
 <!-- BEGIN BODY -->
 Hi! The **Lint & Unit Test** workflow (`.github/workflows/check.yml`) on `dev` has been failing since 2026-12-09. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/iamkun/dayjs/actions/runs/48291218128 — dark (conclusion: `failure`), 2026-12-09 11:25 UTC
+- Latest run on `dev`: https://github.com/iamkun/dayjs/actions/runs/48482532854 — dark (conclusion: `failure`), 2026-12-10 05:49 UTC
 - Dark since: 2026-12-09 05:36 UTC (first run of the current streak)
 - Job / step: `check / lint-and-test` → `Run tests`
 - Likely cause: Tests:       1 failed, 53 passed, 54 total
@@ -31,7 +31,7 @@ Hi! The **Lint & Unit Test** workflow (`.github/workflows/check.yml`) on `dev` h
 Test Suites: 1 failed, 1 total
 Tests:       1 failed, 53 passed, 54 total
 Snapshots:   0 total
-Time:        0.883s
+Time:        0.929s
 Ran all test suites matching /test\/plugin\/timezone.test/i.
 ##[error]Process completed with exit code 1.
 ```

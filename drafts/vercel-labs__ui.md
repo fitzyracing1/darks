@@ -4,14 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/vercel-labs/ui/issues/new
-- **Stars:** 8843 · **Generated:** 2026-12-10T01:02:44.760Z
+- **Stars:** 8858 · **Generated:** 2026-12-10T06:53:06.895Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- Weekly (`.github/workflows/weekly.yml`): [issue #1982](https://github.com/vercel-labs/ui/issues/1982) "Weekly suite is red"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -24,22 +18,22 @@ CI: "Nightly" workflow failing on main since 2026-12-08
 <!-- BEGIN BODY -->
 Hi! The **Nightly** workflow (`.github/workflows/nightly.yml`) on `main` has been failing since 2026-12-08. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/vercel-labs/ui/actions/runs/48217678657 — dark (conclusion: `failure`), 2026-12-09 03:01 UTC
+- Latest run on `main`: https://github.com/vercel-labs/ui/actions/runs/48461158356 — dark (conclusion: `failure`), 2026-12-10 03:01 UTC
 - Dark since: 2026-12-08 03:01 UTC (first run of the current streak)
 - Job / step: `WebKit and Firefox / Docs tests` → `Run docs tests`
-- Likely cause: 4) docs/examples.spec.ts:53:3 › every menu example works in react ──────────────────────────────── (tests/docs/examples.spec.ts:57)
+- Likely cause: 4) docs/core/mobile.spec.ts:47:1 › bind viewport: the console follows the keyboard as it opens and closes (tests/docs/core/mobile.spec.ts:65)
 
 <details><summary>End of the job log</summary>
 
 ```
+[WebServer]     ./apps/docs/components/component-example.tsx
+[WebServer]     ./apps/docs/components/mdx.tsx
+[WebServer]     ./apps/docs/app/for/[framework]/docs/page.tsx
+[WebServer]
 [WebServer]
 Running 1073 tests using 2 workers
-················································································
-················································································
-················································································
-················································································
-································××
-##[error]  1) docs/core/mobile.spec.ts:47:1 › bind viewport: the console follows the keyboard as it opens and closes
+·····················×···×·
+##[error]  1) docs/alert-dialog.spec.ts:162:3 › an async action keeps the dialog open until it settles in vue
 ```
 
 </details>

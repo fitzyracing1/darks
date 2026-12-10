@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49862 · **Generated:** 2026-12-10T01:02:44.760Z
+- **Stars:** 49871 · **Generated:** 2026-12-10T06:53:06.895Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("test-impact-artifact", "Nightly Soak", "Release")
+CI: 2 workflows dark on main ("test-impact-artifact", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48428580566 — dark (conclusion: `failure`), 2026-12-09 23:14 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48437772854 — dark (conclusion: `failure`), 2026-12-10 00:13 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
 - Job / step: `publish` → `Publish the bundle`
 - Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 211 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
@@ -29,36 +28,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 2.1 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 1.5 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 5.5 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 3.8 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.1 s
-map: 11010 tests, 319 incomplete, 29779 functions -> /tmp/tmp.VkPX2JrS0t/coverage
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 5.1 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.8 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 8.5 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 6.9 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.5 s
+map: 11012 tests, 325 incomplete, 29785 functions -> /tmp/tmp.z30DOfuihQ/coverage
 test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 211 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Nightly Soak (`.github/workflows/nightly-soak.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/47596333118 — dark (conclusion: `cancelled`), 2026-12-06 02:04 UTC
-- Dark since: 2026-12-06 02:04 UTC (first run of the current streak)
-- Job / step: `soak / soak-quick (macos-15, darwin, arm64, cc, c++)` → `Soak legs (quick,query-leak, 240 min each)`
-- Likely cause: The job has exceeded the maximum execution time of 6h0m0s
-
-<details><summary>End of the job log</summary>
-
-```
-Generating test project (~200 files)...
-OK: 377 files in test project
---- Phase 1: start server ---
-OK: server running (pid=50118)
---- Phase 2: initial index ---
-OK: baseline RSS=8716288 FDs=21
---- Phase 3: workload loop (240m) ---
-##[error]The operation was canceled.
 ```
 
 </details>

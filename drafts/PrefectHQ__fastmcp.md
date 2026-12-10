@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28925 · **Generated:** 2026-12-10T01:02:44.760Z
+- **Stars:** 28927 · **Generated:** 2026-12-10T06:53:06.895Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "TypeScript release" workflow failing on main since 2026-12-09
+CI: 2 workflows dark on main ("TypeScript release", "Downstream smoke")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **TypeScript release** workflow (`.github/workflows/ts-release.yml`) on `main` has been failing since 2026-12-09. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### TypeScript release (`.github/workflows/ts-release.yml`)
 
 - Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48378772752 — dark (conclusion: `failure`), 2026-12-09 18:50 UTC
 - Dark since: 2026-12-09 18:50 UTC (first run of the current streak)
@@ -34,6 +36,28 @@ Hi! The **TypeScript release** workflow (`.github/workflows/ts-release.yml`) on 
     at async file:///home/runner/work/fastmcp/fastmcp/node_modules/@changesets/cli/bin.js:9:1
 🦋 Exited with code 1
 ##[error]The process '/opt/hostedtoolcache/node/22.23.5/x64/bin/npx' failed with exit code 1
+```
+
+</details>
+
+### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48457982740 — dark (conclusion: `failure`), 2026-12-10 02:37 UTC
+- Dark since: 2026-12-10 02:37 UTC (first run of the current streak)
+- Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
+- Likely cause: 2 failed
+
+<details><summary>End of the job log</summary>
+
+```
+│  tests/test…  │  TestMCPToo…  │  861          │  895         │  TimeoutErr…  │
+└───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
+Results (638.45s):
+         2 failed
+       261 passed
+         2 skipped
+         1 deselected
+##[error]Process completed with exit code 1.
 ```
 
 </details>

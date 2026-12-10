@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8060 · **Generated:** 2026-12-10T01:02:44.760Z
+- **Stars:** 8060 · **Generated:** 2026-12-10T06:53:06.895Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `next` have been dark recently. Details below, in case th
 
 ### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/48225421350 — dark (conclusion: `failure`), 2026-12-09 04:02 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/48468937176 — dark (conclusion: `failure`), 2026-12-10 04:02 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -32,7 +32,7 @@ hint:
 hint: Disable this message with "git config set advice.defaultBranchName false"
 Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.git/
 The process '/usr/bin/git' failed with exit code 1
-Waiting 10 seconds before trying again
+Waiting 16 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
 Waiting 12 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
@@ -48,9 +48,9 @@ Waiting 12 seconds before trying again
 
 ### Record E2E replay steps (`.github/workflows/recordReplayCache.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/48209660567 — dark (conclusion: `failure`), 2026-12-09 02:01 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/48453210978 — dark (conclusion: `failure`), 2026-12-10 02:01 UTC
 - Dark since: 2026-12-09 02:01 UTC (first run of the current streak)
-- Job / step: `Record - Standalone (SQLite, WCP)` → `AI E2E - run tests`
+- Job / step: `Record - Standalone (Postgres, WCP)` → `AI E2E - run tests`
 - Likely cause: ASSERTION_FAILED: expect.toBeVisible failed
 
 <details><summary>End of the job log</summary>
