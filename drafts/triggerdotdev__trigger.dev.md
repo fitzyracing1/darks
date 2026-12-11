@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16942 · **Generated:** 2026-12-11T06:53:18.257Z
+- **Stars:** 16943 · **Generated:** 2026-12-11T12:47:31.333Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map")
+CI: 3 workflows dark on main ("🛡️ E2E Tests: Webapp Auth (full)", "🗺️ Observability Map", "🚀 Publish Trigger.dev Docker")
 <!-- END TITLE -->
 
 ## Body
@@ -58,6 +58,28 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
    Start at  03:27:02
    Duration  128.01s (transform 136ms, setup 0ms, import 282ms, tests 127.64s, environment 0ms)
 ##[error]AssertionError: expected 27.75855855855856 to be less than or equal to 27.66846846946847
+```
+
+</details>
+
+### 🚀 Publish Trigger.dev Docker (`.github/workflows/publish.yml`)
+
+- Latest run on `main`: https://github.com/triggerdotdev/trigger.dev/actions/runs/48780950614 — dark (conclusion: `failure`), 2026-12-11 12:17 UTC
+- Dark since: 2026-12-11 12:17 UTC (first run of the current streak)
+- Job / step: `units / webapp / 🧪 Unit Tests: Webapp (1, 6)` → `🧪 Run Webapp Unit Tests`
+- Likely cause: webapp#test: command (/home/runner/work/trigger.dev/trigger.dev/apps/webapp) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run test --run --reporter=default --reporter=blob --shard=1/6 --passWithNoTests exited (1)
+
+<details><summary>End of the job log</summary>
+
+```
+{"timestamp":"2026-12-11T12:18:37.898Z","name":"RunEngineWorker","message":"All workers and subscribers shut down.","level":"log"}
+stdout | test/engine/streamBatchItems.test.ts > StreamBatchItemsService > should return sealed=true when batch is COMPLETED before Phase 2 retry arrives (TRI-9944)
+{"type":"setup","order":11,"resource":"redisContainer: started","timestamp":"2026-12-11T12:18:37.899Z","testName":"should return sealed=true when batch is COMPLETED before Phase 2 retry arrives (TRI-9944)","containerNam…
+stdout | test/engine/streamBatchItems.test.ts > StreamBatchItemsService > should return sealed=true when batch is COMPLETED before Phase 2 retry arrives (TRI-9944)
+Redis options {
+  host: 'localhost',
+  port: 32797,
+##[error]webapp#test: command (/home/runner/work/trigger.dev/trigger.dev/apps/webapp) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run test --run --reporter=default --reporter=blob --shard=1/6 --passWithNoTests ex…
 ```
 
 </details>

@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 14054 · **Generated:** 2026-12-11T06:53:18.257Z
+- **Stars:** 14111 · **Generated:** 2026-12-11T12:47:31.333Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CI", "Nightly", "Language smoke", +1 more)
+CI: 3 workflows dark on main ("CI", "Nightly", "Language smoke")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48728663090 — dark (conclusion: `cancelled`), 2026-12-11 06:29 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48783709267 — dark (conclusion: `cancelled`), 2026-12-11 12:35 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
@@ -49,14 +49,8 @@ D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenID
 
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48723653475 — dark (conclusion: `cancelled`), 2026-12-11 05:50 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48773894883 — dark (conclusion: `cancelled`), 2026-12-11 11:31 UTC
 - Dark since: 2026-12-11 03:10 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Plugin index (`.github/workflows/plugins-index.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48713562767 — dark (conclusion: `cancelled`), 2026-12-11 04:29 UTC
-- Dark since: 2026-12-11 03:30 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!

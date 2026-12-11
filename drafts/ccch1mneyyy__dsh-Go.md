@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 45137 · **Generated:** 2026-12-11T06:53:18.257Z
+- **Stars:** 45772 · **Generated:** 2026-12-11T12:47:31.333Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
@@ -19,21 +19,21 @@ CI: "iOS compile" workflow getting cancelled on main since 2026-12-11
 <!-- BEGIN BODY -->
 Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-12-11. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/48726226467 — dark (conclusion: `cancelled`), 2026-12-11 06:10 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/48778969840 — dark (conclusion: `cancelled`), 2026-12-11 12:04 UTC
 - Dark since: 2026-12-11 04:33 UTC (first run of the current streak)
-- Job / step: `engine` → `Boot the simulator`
+- Job / step: `engine` → `Launch the real app`
 - Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-	Waiting on Data Migration
-		Reason:Running plugin com.apple.locationd.migrator (CoreLocationMigrator.migrator)
-		Migration Elapsed:01:41 seconds
-[2026-12-11 06:21:36 +0000] Status=2, isTerminal=NO, Elapsed=01:49.
-	Waiting on Data Migration
-		Reason:Running plugin com.apple.locationd.migrator (CoreLocationMigrator.migrator)
-		Migration Elapsed:01:42 seconds
+  webrtc_interface 1.5.1 (1.6.0 available)
+  windows_file_picker 2.0.1 (2.2.0 available)
+  xml 7.0.1 (7.2.0 available)
+Got dependencies!
+58 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Building io.github.ccch1mneyyy.dshgo for simulator (ios)...
 ##[error]The operation was canceled.
 ```
 

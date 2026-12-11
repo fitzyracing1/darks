@@ -1,25 +1,25 @@
 <!-- dark-draft: 4lwayz/portwatch-vi -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: 4lwayz/portwatch-vi
 
-- **Status:** resolved — lit again (2026-12-10); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/4lwayz/portwatch-vi/issues/new
-- **Stars:** 9080 · **Generated:** 2026-12-10T12:49:41.247Z
+- **Stars:** 9144 · **Generated:** 2026-12-11T12:47:31.333Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Lab scoring" workflow failing on main since 2026-12-10
+CI: "Lab scoring" workflow failing on main since 2026-12-11
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Lab scoring** workflow (`.github/workflows/lab.yml`) on `main` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
+Hi! The **Lab scoring** workflow (`.github/workflows/lab.yml`) on `main` has been failing since 2026-12-11. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/4lwayz/portwatch-vi/actions/runs/48544884437 — dark (conclusion: `failure`), 2026-12-10 12:22 UTC
-- Dark since: 2026-12-10 10:48 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/4lwayz/portwatch-vi/actions/runs/48775223477 — dark (conclusion: `failure`), 2026-12-11 11:40 UTC
+- Dark since: 2026-12-11 11:40 UTC (first run of the current streak)
 - Job / step: `levels` → `Send levels and points back to the Lab`
 - Likely cause: Error: /admin/apply: HTTP 429
 
