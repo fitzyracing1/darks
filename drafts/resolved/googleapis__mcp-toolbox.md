@@ -1,8 +1,8 @@
 <!-- dark-draft: googleapis/mcp-toolbox -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: googleapis/mcp-toolbox
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-11); nothing to file
 - **Would be filed at:** https://github.com/googleapis/mcp-toolbox/issues/new
 - **Stars:** 17196 · **Generated:** 2026-12-11T01:00:55.349Z
 - Nothing in this file has been sent anywhere.

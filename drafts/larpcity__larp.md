@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/larpcity/larp/issues/new
-- **Stars:** 15612 · **Generated:** 2026-12-11T01:00:55.349Z
+- **Stars:** 15741 · **Generated:** 2026-12-11T06:53:18.257Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Radicle P2P Mirror" workflow failing on main since 2026-12-10
 <!-- BEGIN BODY -->
 Hi! The **Radicle P2P Mirror** workflow (`.github/workflows/radicle-mirror.yml`) on `main` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/larpcity/larp/actions/runs/48658573867 — dark (conclusion: `failure`), 2026-12-10 22:05 UTC
+- Latest run on `main`: https://github.com/larpcity/larp/actions/runs/48722357161 — dark (conclusion: `failure`), 2026-12-11 05:39 UTC
 - Dark since: 2026-12-10 00:40 UTC (first run of the current streak)
 - Job / step: `mirror` → `Mirror branches and tags to Radicle`
 - Likely cause: rad sync reached no seeds after 4 attempts

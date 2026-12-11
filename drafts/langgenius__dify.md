@@ -4,35 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 162796 · **Generated:** 2026-12-11T01:00:55.349Z
+- **Stars:** 162821 · **Generated:** 2026-12-11T06:53:18.257Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Post-Merge Checks" workflow failing on main since 2026-12-10
+CI: "DB Compatibility Matrix" workflow failing on main since 2026-12-11
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Post-Merge Checks** workflow (`.github/workflows/post-merge.yml`) on `main` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
+Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibility-matrix.yml`) on `main` has been failing since 2026-12-11. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/48678692670 — dark (conclusion: `failure`), 2026-12-11 00:07 UTC
-- Dark since: 2026-12-10 09:50 UTC (first run of the current streak)
-- Job / step: `External Runtime E2E / Web Full-Stack E2E` → `Run prepared and external runtime E2E tests`
-- Likely cause: 477 steps (437 passed, 27 skipped, 13 failed)
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/48696718907 — dark (conclusion: `failure`), 2026-12-11 02:15 UTC
+- Dark since: 2026-12-11 02:15 UTC (first run of the current streak)
+- Job / step: `MySQL 8.4 Integration` → `Run MySQL Container Integration Tests`
+- Likely cause: ===== 1 failed, 2075 passed, 31 skipped, 343 warnings in 409.49s (0:06:49) =====
 
 <details><summary>End of the job log</summary>
 
 ```
- Container docker-ssrf_proxy-1  Removing
- Container docker-ssrf_proxy-1  Removed
- Container docker-sandbox-1  Removed
- Network docker_default  Removing
- Network docker_ssrf_proxy_network  Removing
- Network docker_default  Removed
- Network docker_ssrf_proxy_network  Removed
+- generated xml file: /home/runner/work/dify/dify/test-results/mysql-8.4-integration.xml -
+=========================== short test summary info ============================
+FAILED api/tests/e2e_tests/containers/repositories/knowledge/test_dataset_creation.py::test_template_locks_cover_and_workflow_files_in_reclamation_order[True] - sqlalchemy.exc.OperationalError: (pymysql.err.OperationalE…
+[SQL: DELETE FROM upload_files WHERE upload_files.id = %(id_1)s]
+[parameters: {'id_1': '5452a234-b159-4a0d-8b7f-8577e1110512'}]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+===== 1 failed, 2075 passed, 31 skipped, 343 warnings in 409.49s (0:06:49) =====
 ##[error]Process completed with exit code 1.
 ```
 
