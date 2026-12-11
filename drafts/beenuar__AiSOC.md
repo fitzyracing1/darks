@@ -4,23 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 10048 · **Generated:** 2026-12-11T12:47:31.333Z
+- **Stars:** 10070 · **Generated:** 2026-12-11T18:40:52.476Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Deploy Docs to GitHub Pages", "Publish Images")
+CI: "Deploy Docs to GitHub Pages" workflow failing on main since 2026-12-10
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Deploy Docs to GitHub Pages** workflow (`.github/workflows/deploy-docs.yml`) on `main` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
 
-### Deploy Docs to GitHub Pages (`.github/workflows/deploy-docs.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/48720615003 — dark (conclusion: `failure`), 2026-12-11 05:25 UTC
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/48807484620 — dark (conclusion: `failure`), 2026-12-11 14:54 UTC
 - Dark since: 2026-12-10 01:35 UTC (first run of the current streak)
 - Job / step: `Build Docusaurus` → `Build docs`
 - Likely cause: ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @aisoc/docs@0.0.1 build: 'docusaurus build'
@@ -36,28 +34,6 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @aisoc/docs@0.0.1 build: `docusaurus build`
 Exit status 1
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Publish Images (`.github/workflows/publish-images.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/48720614982 — dark (conclusion: `failure`), 2026-12-11 05:25 UTC
-- Dark since: 2026-12-11 05:25 UTC (first run of the current streak)
-- Job / step: `connectors (amd64)` → `Run docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302`
-- Likely cause: API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 0497:133637:10B168:1B274F:6B1B93FB and timestamp 2026-12-11 06:11:07 UTC. For more on scraping GitHub and how it may affect
-
-<details><summary>End of the job log</summary>
-
-```
-  "name": "builder-e7102833-e235-49a5-a163-470eec1d03d5",
-  "driver": "docker-container",
-  "lastActivity": "2026-12-11T06:11:01.000Z"
-}
-builder-e7102833-e235-49a5-a163-470eec1d03d50: v0.35.2
-Logging into ghcr.io...
-Login Succeeded!
-##[error]API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 0497:133637:10B168:1B274F:6B1B93FB and timestamp 2026-12-11 06:11:07 UTC. For more on scrapin…
 ```
 
 </details>

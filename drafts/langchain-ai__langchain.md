@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150648 · **Generated:** 2026-12-11T12:47:31.333Z
+- **Stars:** 150657 · **Generated:** 2026-12-11T18:40:52.476Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,7 +19,7 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/48552470000 — dark (conclusion: `failure`), 2026-12-10 13:05 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/48788555850 — dark (conclusion: `failure`), 2026-12-11 13:05 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
 - Job / step: `🐍 Python 3.14: libs/partners/google-genai` → `🚀 Run Integration Tests`
 - Likely cause: The job has exceeded the maximum execution time of 30m0s
@@ -31,9 +31,9 @@ plugins: xdist-3.8.0, timeout-2.4.0, benchmark-5.2.3, langsmith-0.14.17, anyio-4
 asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
 created: 4/4 workers
 4 workers [258 items]
-ss..........................................x..X.........sss............ [ 27%]
-.............s.........R..R..s.Rx........F...F...R..RF..RRFFRRFFRRFFRRFF [ 51%]
-RRFFRRFFRRFFRRFFRRFFRRF.FRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRFFRRF [ 65%]
+ss...............................................x.X....sss............. [ 27%]
+...........s........R.RR.R.F.F.R.R.x..s............R.....FFRRRFRFFFRRRFR [ 51%]
+FFFRRRFRFFFRRRFRFFFRRRFRFFFRRRF.RFFFRRRFRFFFRRRFRFFFRRRFRFFFRRRFRFFFRRRF [ 65%]
 ##[error]The operation was canceled.
 ```
 

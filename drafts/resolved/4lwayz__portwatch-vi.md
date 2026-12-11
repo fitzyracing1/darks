@@ -1,8 +1,8 @@
 <!-- dark-draft: 4lwayz/portwatch-vi -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: 4lwayz/portwatch-vi
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-11); nothing to file
 - **Would be filed at:** https://github.com/4lwayz/portwatch-vi/issues/new
 - **Stars:** 9144 · **Generated:** 2026-12-11T12:47:31.333Z
 - Nothing in this file has been sent anywhere.

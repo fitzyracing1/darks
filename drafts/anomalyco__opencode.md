@@ -4,60 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 232428 · **Generated:** 2026-12-11T12:47:31.333Z
+- **Stars:** 232489 · **Generated:** 2026-12-11T18:40:52.476Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("check-test", "nightly-beta")
+CI: "check-test" workflow failing on dev since 2026-12-10
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
+Hi! The **check-test** workflow (`.github/workflows/check-test.yml`) on `dev` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
 
-### check-test (`.github/workflows/check-test.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/48780470717 — dark (conclusion: `failure`), 2026-12-11 12:14 UTC
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/48846172596 — dark (conclusion: `failure`), 2026-12-11 18:20 UTC
 - Dark since: 2026-12-10 12:08 UTC (first run of the current streak)
 - Job / step: `unit (windows)` → `Run unit tests`
-- Likely cause: @opencode/ai#test: command (C:\runner\_work\opencode\opencode\packages\ai) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+- Likely cause: @opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 
 <details><summary>End of the job log</summary>
 
 ```
-(pass) a page, frame or service worker of the profile cannot set or clear the app's badge [487.49ms]
-src\browser\electron-crash.test.ts:
-(pass) a page whose process ends is logged once with Electron's reason and exit code and its origin only, and the agent hears the reason [5160.12ms]
-src\browser\electron-dialogs.test.ts:
-(pass) the pinned Electron hands the pane every dialog of a sandboxed page, which never hangs or shows a native box [3705.38ms]
-src\browser\electron-history.test.ts:
-(pass) a history store that cannot open never weakens a sign-out or an import, and a damaged one is cleared by deleting it [2034.39ms]
-##[error]@opencode/ai#test: command (C:\runner\_work\opencode\opencode\packages\ai) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
-```
-
-</details>
-
-### nightly-beta (`.github/workflows/nightly-beta.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/48754111823 — dark (conclusion: `failure`), 2026-12-11 09:26 UTC
-- Dark since: 2026-12-11 09:26 UTC (first run of the current streak)
-- Job / step: `dispatch` → `Dispatch beta test runs`
-- Likely cause: could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
-
-<details><summary>End of the job log</summary>
-
-```
-Metadata: read
-Secret source: Actions
-Cache mode: write
-Prepare workflow directory
-Prepare all required actions
-Complete job name: dispatch
-could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
-##[error]Process completed with exit code 1.
+  type: "file",
+  ignores: 0,
+}
+[18:24:22.996] INFO (#170468): watcher subscribe {
+  path: "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\oc-s1-83CW4v\\tmp\\AGENTS.md",
+  type: "file",
+  ignores: 0,
+##[error]@opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 ```
 
 </details>

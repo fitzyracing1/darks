@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157232 · **Generated:** 2026-12-11T12:47:31.333Z
+- **Stars:** 157244 · **Generated:** 2026-12-11T18:40:52.476Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -45,7 +45,7 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/48681442744 — dark (conclusion: `failure`), 2026-12-11 00:25 UTC
 - Dark since: 2026-12-08 00:21 UTC (first run of the current streak)
 - Job / step: `Run Backend Unit Tests / build / Unit Tests - Python 3.11 - Group 3` → `Run unit tests`
-- Likely cause: test_knowledge_component_embeds_without_lock_and_rechecks_before_write[duplicate] (src/backend/tests/unit/base/knowledge_bases/test_storage_review_regressions.py:132)
+- Likely cause: test_knowledge_component_embeds_without_lock_and_rechecks_before_write[duplicate]
 
 <details><summary>End of the job log</summary>
 

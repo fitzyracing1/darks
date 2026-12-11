@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 81897 · **Generated:** 2026-12-11T12:47:31.333Z
+- **Stars:** 81911 · **Generated:** 2026-12-11T18:40:52.476Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -25,7 +25,7 @@ CI: "PR Governance" workflow getting cancelled on main since 2026-11-25
 <!-- BEGIN BODY -->
 Hi! The **PR Governance** workflow (`.github/workflows/pr-health.yml`) on `main` has been getting cancelled since 2026-11-25. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/48568901911 — dark (conclusion: `cancelled`), 2026-12-10 14:31 UTC
+- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/48803409329 — dark (conclusion: `cancelled`), 2026-12-11 14:32 UTC
 - Dark since: 2026-11-25 14:27 UTC (first run of the current streak)
 - Job / step: `label` → `Label open pull requests`
 - Likely cause: The job has exceeded the maximum execution time of 10m0s
@@ -35,11 +35,11 @@ Hi! The **PR Governance** workflow (`.github/workflows/pr-health.yml`) on `main`
 ```
 https://github.com/headroomlabs-ai/headroom/pull/5095
 https://github.com/headroomlabs-ai/headroom/pull/5095
-https://github.com/headroomlabs-ai/headroom/pull/5095
-https://github.com/headroomlabs-ai/headroom/pull/5095
-https://github.com/headroomlabs-ai/headroom/pull/5090
-https://github.com/headroomlabs-ai/headroom/pull/5090
-https://github.com/headroomlabs-ai/headroom/pull/5090
+https://github.com/headroomlabs-ai/headroom/pull/5089
+https://github.com/headroomlabs-ai/headroom/pull/5089
+https://github.com/headroomlabs-ai/headroom/pull/5089
+https://github.com/headroomlabs-ai/headroom/pull/5089
+https://github.com/headroomlabs-ai/headroom/pull/5084
 ##[error]The operation was canceled.
 ```
 

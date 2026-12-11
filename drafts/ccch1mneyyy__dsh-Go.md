@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 45772 · **Generated:** 2026-12-11T12:47:31.333Z
+- **Stars:** 46597 · **Generated:** 2026-12-11T18:40:52.476Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
@@ -19,9 +19,9 @@ CI: "iOS compile" workflow getting cancelled on main since 2026-12-11
 <!-- BEGIN BODY -->
 Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-12-11. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/48778969840 — dark (conclusion: `cancelled`), 2026-12-11 12:04 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/48840125110 — dark (conclusion: `cancelled`), 2026-12-11 17:47 UTC
 - Dark since: 2026-12-11 04:33 UTC (first run of the current streak)
-- Job / step: `engine` → `Launch the real app`
+- Job / step: `engine` → `Run the engine inside the app`
 - Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
@@ -31,7 +31,7 @@ Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main`
   windows_file_picker 2.0.1 (2.2.0 available)
   xml 7.0.1 (7.2.0 available)
 Got dependencies!
-58 packages have newer versions incompatible with dependency constraints.
+59 packages have newer versions incompatible with dependency constraints.
 Try `flutter pub outdated` for more information.
 Building io.github.ccch1mneyyy.dshgo for simulator (ios)...
 ##[error]The operation was canceled.

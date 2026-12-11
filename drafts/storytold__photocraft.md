@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84101 · **Generated:** 2026-12-11T12:47:31.333Z
+- **Stars:** 84147 · **Generated:** 2026-12-11T18:40:52.476Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "SonarCloud")
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -63,24 +64,24 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 </details>
 
-### SonarCloud (`.github/workflows/sonarcloud.yml`)
+### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48719669839 — dark (conclusion: `failure`), 2026-12-11 05:18 UTC
-- Dark since: 2026-12-11 05:18 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 3 tests failed (exit 100)
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48836371316 — dark (conclusion: `cancelled`), 2026-12-11 17:27 UTC
+- Dark since: 2026-12-11 17:23 UTC (first run of the current streak)
+- Job / step: `turn / main CI turn` → `Wait for the turn`
+- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
 
 <details><summary>End of the job log</summary>
 
 ```
-06:43:05.626 INFO  Successfully sent architecture data
-06:43:05.627 INFO  ------------- Upload SCA dependency files
-06:43:07.367 INFO  Sensor cache published successfully
-06:43:12.182 INFO  Analysis total time: 3:58.993 min
-06:43:12.184 INFO  SonarScanner Engine completed successfully
-06:43:12.382 INFO  EXECUTION SUCCESS
-06:43:12.383 INFO  Total time: 4:03.632s
-##[error]Coverage shard 3 tests failed (exit 100)
+✅ Checksum verification passed. checksum=9db01a8e795ffa77e0220de75c37f3fde83ec8e411e1fad8932977a13d49e8d0
+[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/a9d061c8-35b4-4def-853b-77fa6810444b -f /home/runner/work/_temp/829763e7-8537-41bc-ab18-d0faf0743591
+Initialized
+[harden-runner] main-step
+View security insights and recommended policy at:
+https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/48836371316
+##[start-action display=Wait for the turn;id=turn.turn]
+##[error]The operation was canceled.
 ```
 
 </details>

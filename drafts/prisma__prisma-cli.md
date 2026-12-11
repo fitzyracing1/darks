@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/prisma/prisma-cli/issues/new
-- **Stars:** 26 · **Generated:** 2026-12-11T12:47:31.333Z
+- **Stars:** 26 · **Generated:** 2026-12-11T18:40:52.476Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "Publish to npm" workflow failing on main since 2026-11-27
 <!-- BEGIN BODY -->
 Hi! The **Publish to npm** workflow (`.github/workflows/publish.yml`) on `main` has been failing since 2026-11-27. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/48085446709 — dark (conclusion: `failure`), 2026-12-08 14:46 UTC
+- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/48792372296 — dark (conclusion: `failure`), 2026-12-11 13:28 UTC
 - Dark since: 2026-11-27 08:09 UTC (first run of the current streak)
-- Job / step: `Publish the dev build` → `Check the dev version`
-- Likely cause: command (/home/runner/work/prisma-cli/prisma-cli/packages/cli) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run conformance exited (1)
+- Job / step: `Publish the dev build` → `Stamp the dev version`
+- Likely cause: This error happened while installing a direct dependency of /home/runner/work/prisma-cli/prisma-cli/packages/cli
 
 <details><summary>End of the job log</summary>
 
 ```
-  ✔ bumps the minor for `minor`, zeroing the patch — the pre-1.0 breaking bump (0.71026ms)
-  ✔ bumps the patch for `patch` — the pre-1.0 compatible bump (0.127723ms)
-  ✔ accepts an explicit version that moves forward (0.101413ms)
-  ✔ refuses an explicit version that goes backward or nowhere — npm versions are immutable (0.383398ms)
-  ✔ refuses anything that is not patch, minor, or an exact X.Y.Z (0.141854ms)
-  ✔ refuses a current version that is not an exact X.Y.Z — the engine's line has no pre-releases (0.096265ms)
-✔ computeNextEngineVersion (2.426709ms)
-##[error]The check could not run: Error: boom
+[ERR_PNPM_NO_MATCHING_VERSION] No matching version found for @prisma/composer-prisma-cloud@0.43.0-dev.1 while fetching it from https://registry.npmjs.org/
+This error happened while installing a direct dependency of /home/runner/work/prisma-cli/prisma-cli/packages/cli
+The latest release of @prisma/composer-prisma-cloud is "0.43.0".
+Other releases are:
+  * dev: 0.42.0-dev.4
+  * next: 0.43.0
+If you need the full list of all 304 published versions run "pnpm view @prisma/composer-prisma-cloud versions".
+##[error]Process completed with exit code 1.
 ```
 
 </details>
