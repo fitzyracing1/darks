@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49888 · **Generated:** 2026-12-10T18:47:19.002Z
+- **Stars:** 49894 · **Generated:** 2026-12-11T01:00:55.349Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -21,9 +20,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48605375767 — dark (conclusion: `cancelled`), 2026-12-10 17:32 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48667061017 — dark (conclusion: `failure`), 2026-12-10 22:54 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `publish` → `Publish the bundle`
+- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 210 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+
+<details><summary>End of the job log</summary>
+
+```
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 5.0 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 4.0 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 11.1 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 8.0 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.8 s
+map: 11031 tests, 325 incomplete, 29842 functions -> /tmp/tmp.j7OgOSUR7F/coverage
+test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 210 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### Release (`.github/workflows/release.yml`)
 

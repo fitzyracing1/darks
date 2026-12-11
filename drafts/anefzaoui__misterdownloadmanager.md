@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
-- **Stars:** 23243 · **Generated:** 2026-12-10T18:47:19.002Z
+- **Stars:** 23275 · **Generated:** 2026-12-11T01:00:55.349Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
@@ -17,15 +16,13 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("User-Agent list", "CI", "CodeQL", +1 more)
+CI: "User-Agent list" workflow failing on main since 2026-12-10
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### User-Agent list (`.github/workflows/user-agents.yml`)
+Hi! The **User-Agent list** workflow (`.github/workflows/user-agents.yml`) on `main` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/48488583787 — dark (conclusion: `failure`), 2026-12-10 06:35 UTC
 - Dark since: 2026-12-10 06:35 UTC (first run of the current streak)
@@ -46,24 +43,6 @@ D:\a\_temp\43b4c9ac-b12a-4a03-9065-17f8d94bd1d5.sh: line 13: unzip: command not 
 ```
 
 </details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/48611051873 — dark (conclusion: `cancelled`), 2026-12-10 18:00 UTC
-- Dark since: 2026-12-10 17:59 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### CodeQL (`.github/workflows/codeql.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/48611052207 — dark (conclusion: `cancelled`), 2026-12-10 18:00 UTC
-- Dark since: 2026-12-10 18:00 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Docs (`.github/workflows/docs.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/48611052185 — dark (conclusion: `cancelled`), 2026-12-10 18:00 UTC
-- Dark since: 2026-12-10 18:00 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining misterdownloadmanager!
 

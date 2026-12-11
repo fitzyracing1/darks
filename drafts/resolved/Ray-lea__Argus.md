@@ -1,8 +1,8 @@
 <!-- dark-draft: Ray-lea/Argus -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: Ray-lea/Argus
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-11); nothing to file
 - **Would be filed at:** https://github.com/Ray-lea/Argus/issues/new
 - **Stars:** 12695 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.

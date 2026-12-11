@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 162785 · **Generated:** 2026-12-10T18:47:19.002Z
+- **Stars:** 162796 · **Generated:** 2026-12-11T01:00:55.349Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Post-Merge Checks" workflow failing on main since 2026-12-10
 <!-- BEGIN BODY -->
 Hi! The **Post-Merge Checks** workflow (`.github/workflows/post-merge.yml`) on `main` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/48520004934 — dark (conclusion: `failure`), 2026-12-10 09:57 UTC
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/48678692670 — dark (conclusion: `failure`), 2026-12-11 00:07 UTC
 - Dark since: 2026-12-10 09:50 UTC (first run of the current streak)
 - Job / step: `External Runtime E2E / Web Full-Stack E2E` → `Run prepared and external runtime E2E tests`
 - Likely cause: 477 steps (437 passed, 27 skipped, 13 failed)
@@ -31,8 +31,8 @@ Hi! The **Post-Merge Checks** workflow (`.github/workflows/post-merge.yml`) on `
  Container docker-sandbox-1  Removed
  Network docker_default  Removing
  Network docker_ssrf_proxy_network  Removing
- Network docker_ssrf_proxy_network  Removed
  Network docker_default  Removed
+ Network docker_ssrf_proxy_network  Removed
 ##[error]Process completed with exit code 1.
 ```
 

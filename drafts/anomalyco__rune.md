@@ -4,15 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 10211 · **Generated:** 2026-12-10T18:47:19.002Z
+- **Stars:** 10244 · **Generated:** 2026-12-11T01:00:55.349Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
-
-## Skipped: upstream already tracking
-
-- android (`.github/workflows/android.yml`): [issue #110](https://github.com/anomalyco/rune/issues/110) "iOS and Android: an app built on Rune can pass an independent WCAG 2.1 A and AA audit"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -27,73 +21,58 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### www (`.github/workflows/www.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48617966323 — dark (conclusion: `cancelled`), 2026-12-10 18:35 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48684332502 — dark (conclusion: `cancelled`), 2026-12-11 00:45 UTC
 - Dark since: 2026-12-08 22:17 UTC (first run of the current streak)
-- Job / step: `build` → `Test the page`
+- Job / step: `build`
 - Likely cause: Canceling since a higher priority waiting request for www-dev exists
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling zerofrom v0.1.8
-   Compiling thiserror-impl v2.0.21
-   Compiling yoke v0.8.4
-   Compiling displaydoc v0.2.7
-   Compiling zerovec v0.11.9
-   Compiling quick-xml v0.41.0
-   Compiling zerocopy-derive v0.8.63
-##[error]The operation was canceled.
-```
-
-</details>
 
 ### check (`.github/workflows/check.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48617966444 — dark (conclusion: `cancelled`), 2026-12-10 18:35 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48684346384 — dark (conclusion: `failure`), 2026-12-11 00:45 UTC
 - Dark since: 2026-12-10 06:10 UTC (first run of the current streak)
-- Job / step: `check` → `Run cargo check -p rune -p rune-headless -p rune-kit`
-- Likely cause: Canceling since a higher priority waiting request for check-refs/heads/dev exists
+- Job / step: `check` → `Check hot feature`
+- Likely cause: error: could not compile 'rune' (lib test) due to 10 previous errors; 8 warnings emitted
 
 <details><summary>End of the job log</summary>
 
 ```
-    |          ^^^^^^^^^^^^
+    |             ^ help: if this is intentional, prefix it with an underscore: `_s`
     |
-help: replace the use of the deprecated method
-    |
-254 -     slot.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |prev| (!has_portal_text_scale(prev)).then_some(next))
-254 +     slot.try_update(Ordering::Relaxed, Ordering::Relaxed, |prev| (!has_portal_text_scale(prev)).then_some(next))
-    |
-##[error]The operation was canceled.
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+Some errors have detailed explanations: E0560, E0616.
+For more information about an error, try `rustc --explain E0560`.
+warning: `rune` (lib test) generated 8 warnings (4 duplicates)
+error: could not compile `rune` (lib test) due to 10 previous errors; 8 warnings emitted
+##[error]Process completed with exit code 101.
 ```
 
 </details>
 
 ### ios (`.github/workflows/ios.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48617673909 — dark (conclusion: `cancelled`), 2026-12-10 18:33 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48684332333 — dark (conclusion: `cancelled`), 2026-12-11 00:45 UTC
 - Dark since: 2026-12-10 06:39 UTC (first run of the current streak)
 - Job / step: `ios`
 - Likely cause: Canceling since a higher priority waiting request for ios-refs/heads/dev exists
 
 ### clippy (`.github/workflows/clippy.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48617967221 — dark (conclusion: `cancelled`), 2026-12-10 18:35 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48684346197 — dark (conclusion: `failure`), 2026-12-11 00:45 UTC
 - Dark since: 2026-12-10 12:37 UTC (first run of the current streak)
 - Job / step: `clippy` → `Run cargo clippy --workspace --all-targets`
-- Likely cause: Canceling since a higher priority waiting request for clippy-refs/heads/dev exists
+- Likely cause: error: could not compile 'rune' (lib test) due to 10 previous errors; 8 warnings emitted
 
 <details><summary>End of the job log</summary>
 
 ```
-    |          ^^^^^^^^^^^^
+    |             ^ help: if this is intentional, prefix it with an underscore: `_s`
     |
-help: replace the use of the deprecated method
-    |
-254 -     slot.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |prev| (!has_portal_text_scale(prev)).then_some(next))
-254 +     slot.try_update(Ordering::Relaxed, Ordering::Relaxed, |prev| (!has_portal_text_scale(prev)).then_some(next))
-    |
-##[error]The operation was canceled.
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+Some errors have detailed explanations: E0560, E0616.
+For more information about an error, try `rustc --explain E0560`.
+warning: `rune` (lib test) generated 8 warnings (5 duplicates)
+error: could not compile `rune` (lib test) due to 10 previous errors; 8 warnings emitted
+##[error]Process completed with exit code 101.
 ```
 
 </details>

@@ -4,24 +4,24 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 15882 · **Generated:** 2026-12-10T18:47:19.002Z
+- **Stars:** 15935 · **Generated:** 2026-12-11T01:00:55.349Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "contributor cards" workflow not completing (runs skipped) on main since 2026-12-10
+CI: "CI" workflow getting cancelled on main since 2026-12-10
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **contributor cards** workflow (`.github/workflows/contributor-cards.yml`) on `main` has been not completing (runs skipped) since 2026-12-10. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-10. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/48618197413 — dark (conclusion: `skipped`), 2026-12-10 18:36 UTC
-- Dark since: 2026-12-10 08:33 UTC (first run of the current streak)
-- Likely cause: run skipped
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/48677550977 — dark (conclusion: `cancelled`), 2026-12-10 23:59 UTC
+- Dark since: 2026-12-10 22:36 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rust-anything!
 

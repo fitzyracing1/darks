@@ -1,8 +1,8 @@
 <!-- dark-draft: ccch1mneyyy/dsh-Go -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: ccch1mneyyy/dsh-Go
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-11); nothing to file
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
 - **Stars:** 43872 · **Generated:** 2026-12-10T18:47:19.002Z
 - Nothing in this file has been sent anywhere.

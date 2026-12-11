@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 13976 · **Generated:** 2026-12-10T18:47:19.002Z
+- **Stars:** 13991 · **Generated:** 2026-12-11T01:00:55.349Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,27 +21,27 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48612613000 — dark (conclusion: `cancelled`), 2026-12-10 18:08 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48669454447 — dark (conclusion: `cancelled`), 2026-12-10 23:08 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Nightly (`.github/workflows/nightly.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48371452610 — dark (conclusion: `failure`), 2026-12-09 18:14 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48613946755 — dark (conclusion: `failure`), 2026-12-10 18:15 UTC
 - Dark since: 2026-12-09 18:14 UTC (first run of the current streak)
-- Job / step: `release / binaries / Build (Linux arm64)` → `Bundle and sign`
+- Job / step: `release / binaries / Build (Windows arm64)` → `Bundle and sign`
 - Likely cause: No artifacts were found.
 
 <details><summary>End of the job log</summary>
 
 ```
-/home/runner/work/openidea/openidea/target/aarch64-unknown-linux-gnu/release/bundle/deb/open-idea-mobile_0.1.60-nightly.20261209_arm64.deb.sig
-/home/runner/work/openidea/openidea/target/aarch64-unknown-linux-gnu/release/bundle/rpm/open-idea-mobile-0.1.60-nightly.20261209-1.aarch64.rpm
-/home/runner/work/openidea/openidea/target/aarch64-unknown-linux-gnu/release/bundle/rpm/open-idea-mobile-0.1.60-nightly.20261209-1.aarch64.rpm.sig
-/home/runner/work/openidea/openidea/target/aarch64-unknown-linux-gnu/release/bundle/appimage/open-idea-mobile_0.1.60-nightly.20261209_aarch64.AppImage
-/home/runner/work/openidea/openidea/target/aarch64-unknown-linux-gnu/release/bundle/appimage/open-idea-mobile_0.1.60-nightly.20261209_aarch64.AppImage.sig
-/home/runner/work/openidea/openidea/target/aarch64-unknown-linux-gnu/release/bundle/appimage/open-idea-mobile_0.1.60-nightly.20261209_aarch64.AppImage.tar.gz
-/home/runner/work/openidea/openidea/target/aarch64-unknown-linux-gnu/release/bundle/appimage/open-idea-mobile_0.1.60-nightly.20261209_aarch64.AppImage.tar.gz.sig
+D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\msi\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64_en-US.msi.sig
+D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\msi\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64_en-US.msi.zip
+D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\msi\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64_en-US.msi.zip.sig
+D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64-setup.exe
+D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64-setup.exe.sig
+D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64-setup.nsis.zip
+D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64-setup.nsis.zip.sig
 ##[error]No artifacts were found.
 ```
 
