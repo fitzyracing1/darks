@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157248 · **Generated:** 2026-12-12T00:59:08.209Z
+- **Stars:** 157231 · **Generated:** 2026-12-12T06:49:45.236Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans")
+CI: 2 workflows dark on main ("GP Download Translations", "Nightly Build")
 <!-- END TITLE -->
 
 ## Body
@@ -42,44 +42,22 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/48681442744 — dark (conclusion: `failure`), 2026-12-11 00:25 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/48905598391 — dark (conclusion: `failure`), 2026-12-12 00:25 UTC
 - Dark since: 2026-12-08 00:21 UTC (first run of the current streak)
-- Job / step: `Run Backend Unit Tests / build / Unit Tests - Python 3.11 - Group 3` → `Run unit tests`
-- Likely cause: test_knowledge_component_embeds_without_lock_and_rechecks_before_write[duplicate]
+- Job / step: `Run Backend Unit Tests / build / Unit Tests - Python 3.11 - Group 4` → `Run unit tests`
+- Likely cause: test_standalone_lfx_bundles_extra_requires_patched_legacy_metadata (src/backend/tests/unit/test_security_dependency_floors.py:388)
 
 <details><summary>End of the job log</summary>
 
 ```
-[gw0] [ 44%] PASSED src/backend/tests/unit/components/files_and_knowledge/test_file_component.py::TestFileComponentAsyncLoaderChain::test_s3_text_encoding_override_preserves_accents_and_metadata
-src/backend/tests/unit/components/files_and_knowledge/test_file_component_image_processing.py::TestDoclingSubprocessErrors::test_docling_conversion_failure
-[gw0] [ 45%] PASSED src/backend/tests/unit/components/files_and_knowledge/test_file_component_image_processing.py::TestDoclingSubprocessErrors::test_docling_conversion_failure
-src/backend/tests/unit/components/files_and_knowledge/test_file_component_image_processing.py::TestImageFileTypes::test_image_extensions_are_docling_compatible[tiff]
-[gw0] [ 45%] PASSED src/backend/tests/unit/components/files_and_knowledge/test_file_component_image_processing.py::TestImageFileTypes::test_image_extensions_are_docling_compatible[tiff]
-src/backend/tests/unit/components/files_and_knowledge/test_file_component_image_processing.py::TestProcessFilesEdgeCases::test_process_files_docling_only_extension_without_advanced_mode
-[gw0] [ 45%] PASSED src/backend/tests/unit/components/files_and_knowledge/test_file_component_image_processing.py::TestProcessFilesEdgeCases::test_process_files_docling_only_extension_without_advanced_mode
-##[error]test_knowledge_component_embeds_without_lock_and_rechecks_before_write[duplicate]
-```
-
-</details>
-
-### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/48455490756 — dark (conclusion: `failure`), 2026-12-10 02:19 UTC
-- Dark since: 2026-12-10 02:19 UTC (first run of the current streak)
-- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
-- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
-
-<details><summary>End of the job log</summary>
-
-```
-    )
-    ^
-  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/IzfGGAmDylrn58IY/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
-##[error]Process completed with exit code 1.
+[gw1] [ 93%] PASSED src/backend/tests/unit/test_redis_job_queue_service.py::test_task_service_launch_does_not_trigger_polling_watchdog
+src/backend/tests/unit/test_security_cors.py::TestCORSConfiguration::test_default_cors_settings_secure_future
+[gw1] [ 93%] SKIPPED src/backend/tests/unit/test_security_cors.py::TestCORSConfiguration::test_default_cors_settings_secure_future
+src/backend/tests/unit/test_security_cors.py::TestCORSConfiguration::test_cors_origins_contain_wildcard[origins6-False]
+[gw1] [ 93%] PASSED src/backend/tests/unit/test_security_cors.py::TestCORSConfiguration::test_cors_origins_contain_wildcard[origins6-False]
+src/backend/tests/unit/test_security_cors.py::TestRefreshTokenSecurity::test_refresh_cookie_defaults_support_same_site_http
+[gw1] [ 93%] PASSED src/backend/tests/unit/test_security_cors.py::TestRefreshTokenSecurity::test_refresh_cookie_defaults_support_same_site_http
+##[error]test_standalone_lfx_bundles_extra_requires_patched_legacy_metadata
 ```
 
 </details>

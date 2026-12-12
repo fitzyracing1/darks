@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 252538 · **Generated:** 2026-12-12T00:59:08.209Z
+- **Stars:** 252541 · **Generated:** 2026-12-12T06:49:45.236Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("(DevTools) Regression Tests", "(Runtime) Build and Test", "(Runtime) Release From CI")
+CI: 2 workflows dark on main ("(DevTools) Regression Tests", "(Runtime) Release From CI")
 <!-- END TITLE -->
 
 ## Body
@@ -39,12 +39,6 @@ Could not download build as its conclusion was: failure
 ```
 
 </details>
-
-### (Runtime) Build and Test (`.github/workflows/runtime_build_and_test.yml`)
-
-- Latest run on `main`: https://github.com/react/react/actions/runs/48784510380 — dark (conclusion: `failure`), 2026-12-11 12:40 UTC
-- Dark since: 2026-12-11 12:40 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
 
 ### (Runtime) Release From CI (`.github/workflows/runtime_release_from_ci.yml`)
 

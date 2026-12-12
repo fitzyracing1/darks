@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 14157 · **Generated:** 2026-12-12T00:59:08.209Z
+- **Stars:** 14182 · **Generated:** 2026-12-12T06:49:45.236Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "Nightly", "Language smoke")
+CI: 2 workflows dark on main ("CI", "Language smoke")
 <!-- END TITLE -->
 
 ## Body
@@ -21,35 +21,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48907238910 — dark (conclusion: `cancelled`), 2026-12-12 00:38 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48939161011 — dark (conclusion: `cancelled`), 2026-12-12 05:59 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
-### Nightly (`.github/workflows/nightly.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48613946755 — dark (conclusion: `failure`), 2026-12-10 18:15 UTC
-- Dark since: 2026-12-09 18:14 UTC (first run of the current streak)
-- Job / step: `release / binaries / Build (Windows arm64)` → `Bundle and sign`
-- Likely cause: No artifacts were found.
-
-<details><summary>End of the job log</summary>
-
-```
-D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\msi\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64_en-US.msi.sig
-D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\msi\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64_en-US.msi.zip
-D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\msi\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64_en-US.msi.zip.sig
-D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64-setup.exe
-D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64-setup.exe.sig
-D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64-setup.nsis.zip
-D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenIDEA Mobile_0.1.60-nightly.20261210_arm64-setup.nsis.zip.sig
-##[error]No artifacts were found.
-```
-
-</details>
-
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48906999983 — dark (conclusion: `cancelled`), 2026-12-12 00:36 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48939161058 — dark (conclusion: `cancelled`), 2026-12-12 05:59 UTC
 - Dark since: 2026-12-11 03:10 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

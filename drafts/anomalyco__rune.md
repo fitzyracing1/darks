@@ -4,15 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 10361 · **Generated:** 2026-12-12T00:59:08.209Z
+- **Stars:** 10384 · **Generated:** 2026-12-12T06:49:45.236Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`): [issue #4030](https://github.com/anomalyco/rune/issues/4030) "CI: expand linux-windows-tests.yml beyond --lib and diagnose post-#3814 Linux runner loss"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on dev ("www", "check", "clippy", +3 more)
+CI: 2 workflows dark on dev ("check", "macOS tests")
 <!-- END TITLE -->
 
 ## Body
@@ -20,103 +25,46 @@ CI: 6 workflows dark on dev ("www", "check", "clippy", +3 more)
 <!-- BEGIN BODY -->
 Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
 
-### www (`.github/workflows/www.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909090783 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
-- Dark since: 2026-12-11 15:49 UTC (first run of the current streak)
-- Job / step: `build` → `Set up job`
-- Likely cause: Canceling since a higher priority waiting request for www-dev exists
-
-<details><summary>End of the job log</summary>
-
-```
-Secret source: Actions
-Cache mode: write
-Prepare workflow directory
-Prepare all required actions
-Getting action download info
-Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
-Download action repository 'aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd' (SHA:e1253824e5c10ff9df46874f81ed3ec929e19cfd)
-##[error]A task was canceled.
-```
-
-</details>
-
 ### check (`.github/workflows/check.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909083704 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48938637205 — dark (conclusion: `cancelled`), 2026-12-12 05:53 UTC
 - Dark since: 2026-12-11 15:49 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### clippy (`.github/workflows/clippy.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909083684 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
-- Dark since: 2026-12-11 17:37 UTC (first run of the current streak)
-- Job / step: `clippy` → `Set up job`
-- Likely cause: Canceling since a higher priority waiting request for clippy-refs/heads/dev exists
+- Job / step: `check` → `Test rune-psychoscript feature matrix (no-compiler, compiler-only, stripped .psbc)`
+- Likely cause: The job has exceeded the maximum execution time of 30m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-Metadata: read
-Secret source: Actions
-Cache mode: write
-Prepare workflow directory
-Prepare all required actions
-Getting action download info
-Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+    |
+ 28 | pub(in crate::runtime) enum Action {
+    |                             ------ variant in this enum
+...
+186 |     HostBlur(Option<crate::FocusExit>),
+    |     ^^^^^^^^
+warning: `rune` (lib) generated 3 warnings (run `cargo fix --lib -p rune` to apply 1 suggestion)
 ##[error]The operation was canceled.
 ```
 
 </details>
 
-### ios (`.github/workflows/ios.yml`)
+### macOS tests (`.github/workflows/macos-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909090739 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
-- Dark since: 2026-12-11 17:37 UTC (first run of the current streak)
-- Job / step: `ios`
-- Likely cause: Canceling since a higher priority waiting request for ios-refs/heads/dev exists
-
-### android (`.github/workflows/android.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909083728 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
-- Dark since: 2026-12-12 00:53 UTC (first run of the current streak)
-- Job / step: `apk` → `Set up job`
-- Likely cause: Canceling since a higher priority waiting request for android-refs/heads/dev exists
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909790684 — dark (conclusion: `failure`), 2026-12-12 01:00 UTC
+- Dark since: 2026-12-12 01:00 UTC (first run of the current streak)
+- Job / step: `test` → `Run cargo test -p rune -p rune-core -p rune-paint -p rune-present -p rune-preview -p rune-render -p rune-edit -p rune-gpu -p rune-image -p rune-media -p rune-spell -p rune-text -p rune-transfer -p rune-headless -p rune-mermaid -p rune-kit-core -p rune-kit --features rune/test-gpu-counters,rune-gpu/test-gpu-counters,rune-kit/markdown,rune-kit/mermaid --no-fail-fast`
+- Likely cause: error: 16 targets failed:
 
 <details><summary>End of the job log</summary>
 
 ```
-Contents: read
-Metadata: read
-Secret source: Actions
-Cache mode: write
-Prepare workflow directory
-Prepare all required actions
-Getting action download info
-##[error]A task was canceled.
-```
-
-</details>
-
-### file size (`.github/workflows/file-size.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909083812 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
-- Dark since: 2026-12-12 00:53 UTC (first run of the current streak)
-- Job / step: `size` → `Set up job`
-- Likely cause: Canceling since a higher priority waiting request for file-size-refs/heads/dev exists
-
-<details><summary>End of the job log</summary>
-
-```
-Contents: read
-Metadata: read
-Secret source: Actions
-Cache mode: write
-Prepare workflow directory
-Prepare all required actions
-Getting action download info
-##[error]The operation was canceled.
+    `-p rune-kit --test rest_memory`
+    `-p rune-kit --test runtime_markdown_renderers`
+    `-p rune-kit-core --lib`
+    `-p rune-media --lib`
+    `-p rune-render --lib`
+    `-p rune-text --lib`
+    `-p rune --doc`
+##[error]Process completed with exit code 101.
 ```
 
 </details>

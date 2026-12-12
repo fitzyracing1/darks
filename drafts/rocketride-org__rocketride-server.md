@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19886 · **Generated:** 2026-12-12T00:59:08.209Z
+- **Stars:** 19886 · **Generated:** 2026-12-12T06:49:45.236Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "check-externals" workflow failing on develop since 2026-12-10
 <!-- BEGIN BODY -->
 Hi! The **check-externals** workflow (`.github/workflows/check-externals.yml`) on `develop` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
 
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/48703933390 — dark (conclusion: `failure`), 2026-12-11 03:11 UTC
+- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/48923506167 — dark (conclusion: `failure`), 2026-12-12 03:10 UTC
 - Dark since: 2026-12-10 03:10 UTC (first run of the current streak)
 - Job / step: `check-externals (nightly)` → `Run check-externals`
 - Likely cause: libc++abi: terminating due to uncaught exception of type pybind11::attribute_error: module 'matplotlib.ft2font' has no attribute '__path__'

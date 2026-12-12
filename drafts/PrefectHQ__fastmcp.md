@@ -4,8 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28945 · **Generated:** 2026-12-12T00:59:08.209Z
+- **Stars:** 28947 · **Generated:** 2026-12-12T06:49:45.236Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- Upgrade checks (`.github/workflows/run-upgrade-checks.yml`): [issue #7266](https://github.com/PrefectHQ/fastmcp/issues/7266) "Upgrade checks failing on main branch"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -18,21 +24,21 @@ CI: "Downstream smoke" workflow failing on main since 2026-12-11
 <!-- BEGIN BODY -->
 Hi! The **Downstream smoke** workflow (`.github/workflows/run-downstream-smoke.yml`) on `main` has been failing since 2026-12-11. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48900868029 — dark (conclusion: `failure`), 2026-12-11 23:48 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48920186774 — dark (conclusion: `failure`), 2026-12-12 02:36 UTC
 - Dark since: 2026-12-11 02:37 UTC (first run of the current streak)
 - Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
-- Likely cause: ModuleNotFoundError: No module named 'opentelemetry.sdk._logs._internal'
+- Likely cause: 2 failed
 
 <details><summary>End of the job log</summary>
 
 ```
-    from ..config import REGIONS, LogfireCredentials, get_base_url_from_token
-  File "/home/runner/work/fastmcp/fastmcp/pydantic-ai/.venv/lib/python3.13/site-packages/_pytest/assertion/rewrite.py", line 188, in exec_module
-    exec(co, module.__dict__)
-    ~~~~^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/fastmcp/fastmcp/pydantic-ai/.venv/lib/python3.13/site-packages/logfire/_internal/config.py", line 37, in <module>
-    from opentelemetry.sdk._logs._internal import SynchronousMultiLogRecordProcessor
-ModuleNotFoundError: No module named 'opentelemetry.sdk._logs._internal'
+│  tests/test…  │  TestMCPToo…  │  869          │  903         │  TimeoutErr…  │
+└───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
+Results (627.30s):
+         2 failed
+       266 passed
+         2 skipped
+         1 deselected
 ##[error]Process completed with exit code 1.
 ```
 

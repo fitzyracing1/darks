@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
-- **Stars:** 175796 · **Generated:** 2026-12-12T00:59:08.209Z
+- **Stars:** 176316 · **Generated:** 2026-12-12T06:49:45.236Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Main blocking work guards", "Sweep idle branch caches")
+CI: 2 workflows dark on main ("CI runner demand", "Computer-use e2e")
 <!-- END TITLE -->
 
 ## Body
@@ -19,30 +18,46 @@ CI: 2 workflows dark on main ("Main blocking work guards", "Sweep idle branch ca
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-### Main blocking work guards (`.github/workflows/main-blocking-work.yml`)
+### CI runner demand (`.github/workflows/ci-runner-demand.yml`)
 
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/48908735817 — dark (conclusion: `cancelled`), 2026-12-12 00:50 UTC
-- Dark since: 2026-12-12 00:50 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Sweep idle branch caches (`.github/workflows/ci-branch-cache-sweep.yml`)
-
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/48908749379 — dark (conclusion: `failure`), 2026-12-12 00:51 UTC
-- Dark since: 2026-12-12 00:51 UTC (first run of the current streak)
-- Job / step: `sweep` → `Run actions/github-script@v8`
-- Likely cause: Actions cache usage 10.11 GB exceeds the 7 GB budget
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/48931445222 — dark (conclusion: `failure`), 2026-12-12 04:34 UTC
+- Dark since: 2026-12-12 04:34 UTC (first run of the current streak)
+- Job / step: `report` → `Measure the previous complete 24 hours`
+- Likely cause: Error: Actions API: 403
 
 <details><summary>End of the job log</summary>
 
 ```
-Deleting closed PR #64630 pnpm-lockfile-verified-Linux-x64-bc3facb1e83d45a898bd1ff0f1b6ec89efe497d85e9a4f391298e2d96c526371 (866 B)
-Deleting closed PR #62459 pnpm-lockfile-verified-Linux-x64-5ead814d05ae5c7ba8361f47e8fb25c697de036463b1a2d2010bcf99371c7e41 (858 B)
-Deleting closed PR #62459 pnpm-lockfile-verified-Linux-arm64-5ead814d05ae5c7ba8361f47e8fb25c697de036463b1a2d2010bcf99371c7e41 (851 B)
-Deleting closed PR #64273 native-modules-macOS-macos15-ARM64-electron-nodev24.24.0-pnpm12.18.0-4950668d01ee953dd267d3079ae5464cebd334adac08c6ececa3e134b80805b2-8835e0ed93f15ab53dbe98362aec1eb7538acbde9cb6cfb525e897ac3a6…
-Deleting closed PR #64271 native-modules-macOS-macos15-ARM64-electron-nodev24.24.0-pnpm12.18.0-4950668d01ee953dd267d3079ae5464cebd334adac08c6ececa3e134b80805b2-8835e0ed93f15ab53dbe98362aec1eb7538acbde9cb6cfb525e897ac3a6…
-Removed 123 closed PR caches (0.01 GB)
-Cache usage after sweep: 10.11 GB
-##[error]Actions cache usage 10.11 GB exceeds the 7 GB budget
+Error: Actions API: 403
+    at api (file:///home/runner/work/orca/orca/config/scripts/ci/runner-capacity/ci-runner-demand.mjs:23:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async collectRuns (file:///home/runner/work/orca/orca/config/scripts/ci/runner-capacity/ci-runner-demand.mjs:33:17)
+    at async collectRunnerDemand (file:///home/runner/work/orca/orca/config/scripts/ci/runner-capacity/ci-runner-demand.mjs:61:19)
+    at async file:///home/runner/work/orca/orca/config/scripts/ci/runner-capacity/ci-runner-demand.mjs:113:20
+Node.js v24.23.0
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Computer-use e2e (`.github/workflows/computer-e2e.yml`)
+
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/48940366285 — dark (conclusion: `failure`), 2026-12-12 06:13 UTC
+- Dark since: 2026-12-12 06:13 UTC (first run of the current streak)
+- Job / step: `windows` → `Run pnpm test:e2e:computer --reporter=verbose tests/e2e/desktop/computer-use/computer-windows.e2e.ts tests/e2e/desktop/computer-use/computer-windows-background.e2e.ts`
+- Likely cause: Tests  1 failed | 13 passed (14)
+
+<details><summary>End of the job log</summary>
+
+```
+       |                                                    ^
+   Start at  06:15:20
+    171|       const state = parseJsonOutput<{ result: ComputerSnapshotResult }…
+    172|         (await runOrcaCli(['computer', 'get-app-state', '--app', app, …
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+   Duration  184.22s (tests 100%)
+[ELIFECYCLE] Command failed with exit code 1.
+##[error]Process completed with exit code 1.
 ```
 
 </details>
