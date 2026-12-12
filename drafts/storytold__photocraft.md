@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84147 · **Generated:** 2026-12-11T18:40:52.476Z
+- **Stars:** 84170 · **Generated:** 2026-12-12T00:59:08.209Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
@@ -66,7 +66,7 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48836371316 — dark (conclusion: `cancelled`), 2026-12-11 17:27 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48904232045 — dark (conclusion: `cancelled`), 2026-12-12 00:14 UTC
 - Dark since: 2026-12-11 17:23 UTC (first run of the current streak)
 - Job / step: `turn / main CI turn` → `Wait for the turn`
 - Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
@@ -75,11 +75,11 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 ```
 ✅ Checksum verification passed. checksum=9db01a8e795ffa77e0220de75c37f3fde83ec8e411e1fad8932977a13d49e8d0
-[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/a9d061c8-35b4-4def-853b-77fa6810444b -f /home/runner/work/_temp/829763e7-8537-41bc-ab18-d0faf0743591
+[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/345d2050-fa06-4c92-bb02-18cd03dab0d1 -f /home/runner/work/_temp/454109a5-9af0-472e-b474-8bdca317d038
 Initialized
 [harden-runner] main-step
 View security insights and recommended policy at:
-https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/48836371316
+https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/48904232045
 ##[start-action display=Wait for the turn;id=turn.turn]
 ##[error]The operation was canceled.
 ```

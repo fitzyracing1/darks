@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/freeCodeCamp/freeCodeCamp/issues/new
-- **Stars:** 460185 · **Generated:** 2026-12-11T18:40:52.476Z
+- **Stars:** 460189 · **Generated:** 2026-12-12T00:59:08.209Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "i18n - Build Validation" workflow failing on main since 2026-12-11
 <!-- BEGIN BODY -->
 Hi! The **i18n - Build Validation** workflow (`.github/workflows/i18n-validate-builds.yml`) on `main` has been failing since 2026-12-11. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/freeCodeCamp/freeCodeCamp/actions/runs/48830995027 — dark (conclusion: `failure`), 2026-12-11 16:58 UTC
+- Latest run on `main`: https://github.com/freeCodeCamp/freeCodeCamp/actions/runs/48867172505 — dark (conclusion: `failure`), 2026-12-11 20:17 UTC
 - Dark since: 2026-12-11 13:24 UTC (first run of the current streak)
 - Job / step: `Validate i18n Builds` → `Validate Challenge Files`
 - Likely cause: [ELIFECYCLE] Command failed with exit code 1.

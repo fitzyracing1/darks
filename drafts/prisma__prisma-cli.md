@@ -4,21 +4,23 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/prisma/prisma-cli/issues/new
-- **Stars:** 26 · **Generated:** 2026-12-11T18:40:52.476Z
+- **Stars:** 26 · **Generated:** 2026-12-12T00:59:08.209Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Publish to npm" workflow failing on main since 2026-11-27
+CI: 2 workflows dark on main ("Publish to npm", "End-to-end (real API)")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Publish to npm** workflow (`.github/workflows/publish.yml`) on `main` has been failing since 2026-11-27. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/48792372296 — dark (conclusion: `failure`), 2026-12-11 13:28 UTC
+### Publish to npm (`.github/workflows/publish.yml`)
+
+- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/48855687994 — dark (conclusion: `failure`), 2026-12-11 19:12 UTC
 - Dark since: 2026-11-27 08:09 UTC (first run of the current streak)
 - Job / step: `Publish the dev build` → `Stamp the dev version`
 - Likely cause: This error happened while installing a direct dependency of /home/runner/work/prisma-cli/prisma-cli/packages/cli
@@ -34,6 +36,28 @@ Other releases are:
   * next: 0.43.0
 If you need the full list of all 304 published versions run "pnpm view @prisma/composer-prisma-cloud versions".
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### End-to-end (real API) (`.github/workflows/test-e2e.yml`)
+
+- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/48855688104 — dark (conclusion: `failure`), 2026-12-11 19:12 UTC
+- Dark since: 2026-12-11 19:12 UTC (first run of the current streak)
+- Job / step: `e2e` → `Run the real-API end-to-end suite`
+- Likely cause: AssertionError: expected 'stopping' to be 'running' // Object.is equality (packages/cli/e2e/service-version.e2e.ts:73)
+
+<details><summary>End of the job log</summary>
+
+```
+     74|   });
+     75| });
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+ Test Files  2 failed | 12 passed (14)
+      Tests  1 failed | 68 passed | 11 skipped (80)
+   Start at  19:13:14
+   Duration  145.73s (transform 293ms, setup 0ms, import 817ms, tests 143.15s, environment 2ms)
+##[error]Error: POST /v1/databases: HTTP 500 {"error":{"code":"internal-server-error","message":"Internal Server Error","hint":"Retry after a short delay. If the problem persists, contact support."}}
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 213863 · **Generated:** 2026-12-11T18:40:52.476Z
+- **Stars:** 213878 · **Generated:** 2026-12-12T00:59:08.209Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -19,7 +19,7 @@ CI: "Security: Sync from Public" workflow not completing (runs skipped) on maste
 <!-- BEGIN BODY -->
 Hi! The **Security: Sync from Public** workflow (`.github/workflows/sec-sync-public-to-private.yml`) on `master` has been not completing (runs skipped) since 2026-10-13. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48845264929 — dark (conclusion: `skipped`), 2026-12-11 18:15 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/48906606965 — dark (conclusion: `skipped`), 2026-12-12 00:33 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 

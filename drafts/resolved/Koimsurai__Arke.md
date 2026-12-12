@@ -1,8 +1,8 @@
 <!-- dark-draft: Koimsurai/Arke -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: Koimsurai/Arke
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-12); nothing to file
 - **Would be filed at:** https://github.com/Koimsurai/Arke/issues/new
 - **Stars:** 9742 · **Generated:** 2026-12-11T18:40:52.476Z
 - Nothing in this file has been sent anywhere.

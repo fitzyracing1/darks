@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 10349 · **Generated:** 2026-12-11T18:40:52.476Z
+- **Stars:** 10361 · **Generated:** 2026-12-12T00:59:08.209Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on dev ("www", "check", "clippy", +1 more)
+CI: 6 workflows dark on dev ("www", "check", "clippy", +3 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,65 +22,49 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### www (`.github/workflows/www.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48846184611 — dark (conclusion: `cancelled`), 2026-12-11 18:20 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909090783 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
 - Dark since: 2026-12-11 15:49 UTC (first run of the current streak)
-- Job / step: `build` → `Test the page`
+- Job / step: `build` → `Set up job`
 - Likely cause: Canceling since a higher priority waiting request for www-dev exists
 
 <details><summary>End of the job log</summary>
 
 ```
-test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
-     Running unittests src/main.rs (target/debug/deps/rune_www-9748db5a0cf81394)
-running 0 tests
-test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-   Doc-tests rune_www
-running 0 tests
-test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-##[error]The operation was canceled.
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+Download action repository 'aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd' (SHA:e1253824e5c10ff9df46874f81ed3ec929e19cfd)
+##[error]A task was canceled.
 ```
 
 </details>
 
 ### check (`.github/workflows/check.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48846184690 — dark (conclusion: `cancelled`), 2026-12-11 18:20 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909083704 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
 - Dark since: 2026-12-11 15:49 UTC (first run of the current streak)
-- Job / step: `check` → `Check hot feature`
-- Likely cause: Canceling since a higher priority waiting request for check-refs/heads/dev exists
-
-<details><summary>End of the job log</summary>
-
-```
-    Checking wgpu-core v30.0.1
-    Checking rune-edit v0.0.1 (/home/runner/work/rune/rune/crates/rune-edit)
-    Checking rune-transfer v0.0.1 (/home/runner/work/rune/rune/crates/rune-transfer)
-    Checking wgpu v30.0.1
-    Checking rune-staging v0.0.1 (/home/runner/work/rune/rune/crates/rune-staging)
-    Checking rune-gpu v0.0.1 (/home/runner/work/rune/rune/crates/rune-gpu)
-    Checking rune-media v0.0.1 (/home/runner/work/rune/rune/crates/rune-media)
-##[error]The operation was canceled.
-```
-
-</details>
+- Likely cause: run cancelled
 
 ### clippy (`.github/workflows/clippy.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48846184658 — dark (conclusion: `cancelled`), 2026-12-11 18:20 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909083684 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
 - Dark since: 2026-12-11 17:37 UTC (first run of the current streak)
-- Job / step: `clippy` → `Clippy rune-psychoscript feature matrix`
+- Job / step: `clippy` → `Set up job`
 - Likely cause: Canceling since a higher priority waiting request for clippy-refs/heads/dev exists
 
 <details><summary>End of the job log</summary>
 
 ```
-    Checking rune-edit v0.0.1 (/home/runner/work/rune/rune/crates/rune-edit)
-    Checking rune-transfer v0.0.1 (/home/runner/work/rune/rune/crates/rune-transfer)
-    Checking wgpu v30.0.1
-    Checking rune-staging v0.0.1 (/home/runner/work/rune/rune/crates/rune-staging)
-    Checking rune-gpu v0.0.1 (/home/runner/work/rune/rune/crates/rune-gpu)
-    Checking rune-render v0.0.1 (/home/runner/work/rune/rune/crates/rune-render)
-    Checking rune v0.0.1 (/home/runner/work/rune/rune/crates/rune)
+Metadata: read
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@v5' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
 ##[error]The operation was canceled.
 ```
 
@@ -87,10 +72,54 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 
 ### ios (`.github/workflows/ios.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48846184675 — dark (conclusion: `cancelled`), 2026-12-11 18:20 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909090739 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
 - Dark since: 2026-12-11 17:37 UTC (first run of the current streak)
 - Job / step: `ios`
 - Likely cause: Canceling since a higher priority waiting request for ios-refs/heads/dev exists
+
+### android (`.github/workflows/android.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909083728 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
+- Dark since: 2026-12-12 00:53 UTC (first run of the current streak)
+- Job / step: `apk` → `Set up job`
+- Likely cause: Canceling since a higher priority waiting request for android-refs/heads/dev exists
+
+<details><summary>End of the job log</summary>
+
+```
+Contents: read
+Metadata: read
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+##[error]A task was canceled.
+```
+
+</details>
+
+### file size (`.github/workflows/file-size.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/48909083812 — dark (conclusion: `cancelled`), 2026-12-12 00:53 UTC
+- Dark since: 2026-12-12 00:53 UTC (first run of the current streak)
+- Job / step: `size` → `Set up job`
+- Likely cause: Canceling since a higher priority waiting request for file-size-refs/heads/dev exists
+
+<details><summary>End of the job log</summary>
+
+```
+Contents: read
+Metadata: read
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining rune!
 

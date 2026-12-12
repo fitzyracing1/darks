@@ -4,61 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28944 · **Generated:** 2026-12-11T18:40:52.476Z
+- **Stars:** 28945 · **Generated:** 2026-12-12T00:59:08.209Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Downstream smoke", "PBT campaign")
+CI: "Downstream smoke" workflow failing on main since 2026-12-11
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Downstream smoke** workflow (`.github/workflows/run-downstream-smoke.yml`) on `main` has been failing since 2026-12-11. Here is what I saw, in case it's useful:
 
-### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
-
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48699629108 — dark (conclusion: `failure`), 2026-12-11 02:37 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48900868029 — dark (conclusion: `failure`), 2026-12-11 23:48 UTC
 - Dark since: 2026-12-11 02:37 UTC (first run of the current streak)
 - Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
-- Likely cause: 2 failed
+- Likely cause: ModuleNotFoundError: No module named 'opentelemetry.sdk._logs._internal'
 
 <details><summary>End of the job log</summary>
 
 ```
-│  tests/test…  │  TestMCPToo…  │  861          │  895         │  TimeoutErr…  │
-└───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
-Results (634.41s):
-         2 failed
-       261 passed
-         2 skipped
-         1 deselected
+    from ..config import REGIONS, LogfireCredentials, get_base_url_from_token
+  File "/home/runner/work/fastmcp/fastmcp/pydantic-ai/.venv/lib/python3.13/site-packages/_pytest/assertion/rewrite.py", line 188, in exec_module
+    exec(co, module.__dict__)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/fastmcp/fastmcp/pydantic-ai/.venv/lib/python3.13/site-packages/logfire/_internal/config.py", line 37, in <module>
+    from opentelemetry.sdk._logs._internal import SynchronousMultiLogRecordProcessor
+ModuleNotFoundError: No module named 'opentelemetry.sdk._logs._internal'
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### PBT campaign (`.github/workflows/pbt-campaign.yml`)
-
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48736154048 — dark (conclusion: `cancelled`), 2026-12-11 07:25 UTC
-- Dark since: 2026-12-11 07:25 UTC (first run of the current streak)
-- Job / step: `campaign` → `Hunt`
-- Likely cause: The job has exceeded the maximum execution time of 20m0s
-
-<details><summary>End of the job log</summary>
-
-```
- + watchfiles==1.2.0
- + wcwidth==0.8.2
- + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4266]
-Cache not found for input keys: pbt-db-48736154048-1, pbt-db-
-bringing up nodes...
-bringing up nodes...
-##[error]The operation was canceled.
 ```
 
 </details>

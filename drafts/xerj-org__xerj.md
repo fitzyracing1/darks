@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xerj-org/xerj/issues/new
-- **Stars:** 26990 · **Generated:** 2026-12-11T18:40:52.476Z
+- **Stars:** 27016 · **Generated:** 2026-12-12T00:59:08.209Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -28,25 +28,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/48809868642 — dark (conclusion: `failure`), 2026-12-11 15:07 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/48875501744 — dark (conclusion: `failure`), 2026-12-11 21:05 UTC
 - Dark since: 2026-11-07 06:22 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### Fresh-agent field report (`.github/workflows/field-report-e2e.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/48809868640 — dark (conclusion: `failure`), 2026-12-11 15:07 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/48873522515 — dark (conclusion: `failure`), 2026-12-11 20:53 UTC
 - Dark since: 2026-11-17 17:53 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### Deploy site (Cloudflare Pages) (`.github/workflows/deploy-pages.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/48770329702 — dark (conclusion: `failure`), 2026-12-11 11:08 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/48875347231 — dark (conclusion: `failure`), 2026-12-11 21:04 UTC
 - Dark since: 2026-11-18 17:14 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### SEO (`.github/workflows/seo.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/48770329742 — dark (conclusion: `failure`), 2026-12-11 11:08 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/48875347242 — dark (conclusion: `failure`), 2026-12-11 21:04 UTC
 - Dark since: 2026-11-18 17:14 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 

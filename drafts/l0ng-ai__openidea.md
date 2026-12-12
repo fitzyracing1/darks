@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 14145 · **Generated:** 2026-12-11T18:40:52.476Z
+- **Stars:** 14157 · **Generated:** 2026-12-12T00:59:08.209Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48818626076 — dark (conclusion: `cancelled`), 2026-12-11 15:53 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48907238910 — dark (conclusion: `cancelled`), 2026-12-12 00:38 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
@@ -49,25 +49,9 @@ D:\a\openidea\openidea\target\aarch64-pc-windows-msvc\release\bundle\nsis\OpenID
 
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48819506436 — dark (conclusion: `failure`), 2026-12-11 15:57 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48906999983 — dark (conclusion: `cancelled`), 2026-12-12 00:36 UTC
 - Dark since: 2026-12-11 03:10 UTC (first run of the current streak)
-- Job / step: `Language smoke (jvm)` → `Code intelligence and project smoke`
-- Likely cause: test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 7.90s
-
-<details><summary>End of the job log</summary>
-
-```
-running 1 test
-test kotlin has been running for over 60 seconds
-test kotlin ... ok
-test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 66.76s
-running 1 test
-test gradle_sync ... ok
-test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 7.90s
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

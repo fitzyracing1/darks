@@ -1,26 +1,26 @@
 <!-- dark-draft: yt-dlp/yt-dlp -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: yt-dlp/yt-dlp
 
-- **Status:** resolved — lit again (2026-12-08); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/yt-dlp/yt-dlp/issues/new
-- **Stars:** 213639 · **Generated:** 2026-12-07T18:41:48.851Z
+- **Stars:** 214746 · **Generated:** 2026-12-12T00:59:08.209Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Release (nightly)" workflow not completing (runs skipped) on master since 2026-12-05
+CI: "Release (nightly)" workflow not completing (runs skipped) on master since 2026-12-11
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Release (nightly)** workflow (`.github/workflows/release-nightly.yml`) on `master` has been not completing (runs skipped) since 2026-12-05. Here is what I saw, in case it's useful:
+Hi! The **Release (nightly)** workflow (`.github/workflows/release-nightly.yml`) on `master` has been not completing (runs skipped) since 2026-12-11. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/yt-dlp/yt-dlp/actions/runs/47716223681 — dark (conclusion: `skipped`), 2026-12-06 23:26 UTC
-- Dark since: 2026-12-05 23:26 UTC (first run of the current streak)
+- Latest run on `master`: https://github.com/yt-dlp/yt-dlp/actions/runs/48898152914 — dark (conclusion: `skipped`), 2026-12-11 23:28 UTC
+- Dark since: 2026-12-11 23:28 UTC (first run of the current streak)
 - Likely cause: run skipped
 
 If this is already known or expected, feel free to close. Thanks for maintaining yt-dlp!
