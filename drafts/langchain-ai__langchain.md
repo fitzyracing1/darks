@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150696 · **Generated:** 2026-12-12T12:43:06.829Z
+- **Stars:** 150705 · **Generated:** 2026-12-12T18:39:36.010Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,21 +19,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/48788555850 — dark (conclusion: `failure`), 2026-12-11 13:05 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/48977580879 — dark (conclusion: `failure`), 2026-12-12 13:04 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.14: libs/partners/google-genai` → `🚀 Run Integration Tests`
+- Job / step: `🐍 Python 3.11: libs/partners/google-genai` → `🚀 Run Integration Tests`
 - Likely cause: The job has exceeded the maximum execution time of 30m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-plugins: xdist-3.8.0, timeout-2.4.0, benchmark-5.2.3, langsmith-0.14.17, anyio-4.14.2, syrupy-5.4.0, mock-3.16.0, socket-0.8.1, codspeed-4.3.0, asyncio-1.4.0, retry-1.7.0, recording-0.13.4
 asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
 created: 4/4 workers
 4 workers [258 items]
-ss...............................................x.X....sss............. [ 27%]
-...........s........R.RR.R.F.F.R.R.x..s............R.....FFRRRFRFFFRRRFR [ 51%]
-FFFRRRFRFFFRRRFRFFFRRRFRFFFRRRF.RFFFRRRFRFFFRRRFRFFFRRRFRFFFRRRFRFFFRRRF [ 65%]
+ss.RRRRFFFFRRRRFFFRFRRRFFFRRFRFFRRFFFRRRFFRRFRFFRRFR.FFRFRRFFRFRRFFRFRRF [ 15%]
+FRRFRFRFRFRFRFR.RFRFRFxxRFRFRFRFRFRFRFRFRFFRRFFRRFFRRFRFRFsssF.RRFFFRRFF [ 30%]
+R.FRFRFRFR.RFFRRFFRFRFRRFRFRFRFRFRFRFFRFRFRFRFRRFRFRFRFRFRFRFFRRRFRF.FRR [ 45%]
+FRFFRRFRFFFRRFRRFFRRFRFFRRFRFFRRFRFs.RFRFRFRFRFRFFF.RRRFRFFsFRRRFRFFFRRR [ 60%]
 ##[error]The operation was canceled.
 ```
 

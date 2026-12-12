@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tonhowtf/omniget/issues/new
-- **Stars:** 14933 · **Generated:** 2026-12-12T12:43:06.829Z
+- **Stars:** 14939 · **Generated:** 2026-12-12T18:39:36.010Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49940 · **Generated:** 2026-12-12T12:43:06.829Z
+- **Stars:** 49949 · **Generated:** 2026-12-12T18:39:36.010Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48890451921 — dark (conclusion: `failure`), 2026-12-11 22:35 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48999595661 — dark (conclusion: `failure`), 2026-12-12 16:46 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
 - Job / step: `publish` → `Publish the bundle`
 - Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
@@ -29,12 +29,12 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 2.0 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 1.3 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 5.5 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 3.8 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.0 s
-map: 11069 tests, 320 incomplete, 30047 functions -> /tmp/tmp.KS4GgDLWuj/coverage
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 4.4 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 3.1 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 9.3 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 7.0 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.5 s
+map: 11078 tests, 324 incomplete, 30057 functions -> /tmp/tmp.XePWRS1Dgw/coverage
 test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 ##[error]Process completed with exit code 1.
 ```

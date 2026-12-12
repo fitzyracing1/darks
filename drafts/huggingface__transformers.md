@@ -4,21 +4,44 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169746 · **Generated:** 2026-12-12T12:43:06.829Z
+- **Stars:** 169749 · **Generated:** 2026-12-12T18:39:36.010Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("Check Tiny Models", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +3 more)
+CI: 10 workflows dark on main ("Build docker images (scheduled)", "Check Tiny Models", "Self-hosted runner (nightly-past-ci-caller)", +7 more)
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48908062536 — dark (conclusion: `failure`), 2026-12-12 00:45 UTC
+- Dark since: 2026-12-12 00:45 UTC (first run of the current streak)
+- Job / step: `Doc builder` → `Build and push`
+- Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
+
+<details><summary>End of the job log</summary>
+
+```
+  24 | >>> RUN doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean
+  25 |     RUN rm -rf doc-build-dev
+  26 |
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
+builder-e548ee2c-a5a1-4224-b48c-4d5a629dd9b5/builder-e548ee2c-a5a1-4224-b48c-4d5a629dd9b50/s3bijj7qo109xf0p2gan2r3mn
+Build summary supported!
+##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
+```
+
+</details>
 
 ### Check Tiny Models (`.github/workflows/check_tiny_models.yml`)
 
@@ -44,7 +67,7 @@ datasets.exceptions.DatasetNotFoundError: Dataset 'Salesforce/wikitext' doesn't 
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919072432 — dark (conclusion: `startup_failure`), 2026-12-12 02:25 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48984700259 — dark (conclusion: `startup_failure`), 2026-12-12 14:19 UTC
 - Dark since: 2026-12-12 02:25 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
@@ -60,6 +83,72 @@ datasets.exceptions.DatasetNotFoundError: Dataset 'Salesforce/wikitext' doesn't 
 - Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919267508 — dark (conclusion: `failure`), 2026-12-12 02:27 UTC
 - Dark since: 2026-12-12 02:27 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
+
+### Nvidia CI - Flash Attn (`.github/workflows/self-scheduled-flash-attn-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919422408 — dark (conclusion: `failure`), 2026-12-12 02:28 UTC
+- Dark since: 2026-12-12 02:28 UTC (first run of the current streak)
+- Job / step: `Model CI / run_models_gpu (aws-g5-4xlarge-cache, 0) / run_models_gpu (models/audio_spectrogram_transformer)` → `Run all tests on GPU`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+drwxr-xr-x.  3 root root     97 Dec 12 02:50 reports
+drwxr-xr-x.  3 root root     84 Dec 12 00:47 scripts
+-rw-r--r--.  1 root root  12787 Dec 12 00:47 setup.py
+drwxr-xr-x.  1 root root     67 Dec 12 00:47 src
+-rw-r--r--.  1 root root 208785 Dec 12 02:51 test_outputs.txt
+drwxr-xr-x.  1 root root    111 Dec 12 02:50 tests
+drwxr-xr-x.  1 root root     56 Dec 12 02:50 utils
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/ba16aa10-f5d6-11f1-81ea-ed08504e6086.sh], exit code 1
+```
+
+</details>
+
+### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919460492 — dark (conclusion: `cancelled`), 2026-12-12 02:29 UTC
+- Dark since: 2026-12-12 02:29 UTC (first run of the current streak)
+- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-4xlarge-cache)` → `Run all pipeline tests on GPU`
+- Likely cause: run cancelled in job "Torch pipeline CI / PyTorch pipelines (aws-g5-4xlarge-cache)"
+
+<details><summary>End of the job log</summary>
+
+```
+ERROR tests/pipelines/test_pipelines_decision.py::DecisionPipelineTest::test_templates_that_escape_control_tokens_keep_their_ids - huggingface_hub.errors.RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-6b…
+Repository Not Found for url: https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions.
+For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+User Access Token "HF transformers CI" is expired
+= 247 failed, 32 passed, 12 skipped, 1 warning, 13 errors in 96.53s (0:01:36) ==
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/fce078b0-f5d3-11f1-ab46-e9d420410f43.sh], exit code 1
+```
+
+</details>
+
+### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919696950 — dark (conclusion: `failure`), 2026-12-12 02:31 UTC
+- Dark since: 2026-12-12 02:31 UTC (first run of the current streak)
+- Job / step: `Pipeline CI / PyTorch pipelines (multi-gpu) / Tests (multi-gpu, 0)` → `Run the tests (multi-gpu)`
+- Likely cause: [02:38:44] done in 99 s
+
+<details><summary>End of the job log</summary>
+
+```
+overlay              587G   24G  563G   5% /
+10.61.112.146:/vol1  984G  808G  126G  87% /mnt/cache
+tmpfs                 16G     0   16G   0% /dev/shm
+Hub cache on the local disk (563 GB free)
+[02:37:05] multi-gpu: 1 folders, 1 worker(s)
+[02:38:44] worker 0: pipelines took 99 s, exit code 1, 0 left
+[02:38:44] done in 99 s
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 

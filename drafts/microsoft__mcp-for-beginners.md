@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/microsoft/mcp-for-beginners/issues/new
-- **Stars:** 17853 · **Generated:** 2026-12-12T12:43:06.829Z
+- **Stars:** 17854 · **Generated:** 2026-12-12T18:39:36.010Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 

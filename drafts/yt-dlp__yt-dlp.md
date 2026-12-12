@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/yt-dlp/yt-dlp/issues/new
-- **Stars:** 214857 · **Generated:** 2026-12-12T12:43:06.829Z
+- **Stars:** 214940 · **Generated:** 2026-12-12T18:39:36.010Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
