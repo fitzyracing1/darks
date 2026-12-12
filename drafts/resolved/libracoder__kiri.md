@@ -1,8 +1,8 @@
 <!-- dark-draft: libracoder/kiri -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: libracoder/kiri
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-12); nothing to file
 - **Would be filed at:** https://github.com/libracoder/kiri/issues/new
 - **Stars:** 17529 · **Generated:** 2026-12-12T06:49:45.236Z
 - Nothing in this file has been sent anywhere.

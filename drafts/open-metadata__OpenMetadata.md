@@ -4,13 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16023 · **Generated:** 2026-12-12T06:49:45.236Z
+- **Stars:** 16023 · **Generated:** 2026-12-12T12:43:06.829Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- UI Bundle Budget Nightly (`.github/workflows/ui-bundle-budget-nightly.yml`): [issue #40476](https://github.com/open-metadata/OpenMetadata/issues/40476) "UI bundle budget: service logos inlined into JS and the query builder reached from global search"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("monitor-slack-link", "ci-nightly", "Storybook nightly build", +1 more)
+CI: 3 workflows dark on main ("monitor-slack-link", "ci-nightly", "Storybook nightly build")
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48940887189 — dark (conclusion: `failure`), 2026-12-12 06:19 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48973027312 — dark (conclusion: `failure`), 2026-12-12 12:15 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -28,12 +34,12 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  99% (29814/30115)
-Updating files: 100% (30115/30115)
-Updating files: 100% (30115/30115), done.
+Updating files:  99% (29774/30074)
+Updating files: 100% (30074/30074)
+Updating files: 100% (30074/30074), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-a85fd242af94ef23ccde7115752f7bac65f16882
+5e497f017f1c3770ebb23d00bd9f1584b27d5cc2
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
 ```
@@ -80,28 +86,6 @@ ERROR: failed to build: failed to solve: process "/bin/sh -c YARN_HTTP_TIMEOUT=1
 builder-bf4e019c-8964-4088-b9e2-4331ebeac767/builder-bf4e019c-8964-4088-b9e2-4331ebeac7670/i7z8fgefpfc16nedshwk6hneb
 Build summary disabled
 ##[error]buildx failed with: failed to build: failed to solve: process "/bin/sh -c YARN_HTTP_TIMEOUT=120000 yarn install --immutable" did not complete successfully: exit code: 132
-```
-
-</details>
-
-### UI Bundle Budget Nightly (`.github/workflows/ui-bundle-budget-nightly.yml`)
-
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/48919448162 — dark (conclusion: `failure`), 2026-12-12 02:29 UTC
-- Dark since: 2026-12-12 02:29 UTC (first run of the current streak)
-- Job / step: `Bundle budget` → `Check bundle budgets`
-- Likely cause: Error: Bundle budget exceeded: src/components/discovery/personal-space/PersonaFullscreenPortal/PersonaFullscreenPortal.tsx statically loads the query builder (@react-awesome-query-builder), which only src/pages/Configur…
-
-<details><summary>End of the job log</summary>
-
-```
-    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
-    at node:internal/modules/esm/loader:383:11
-    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
-    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
-    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
-    at node:internal/main/run_main_module:33:47
-Node.js v26.15.0
-##[error]Process completed with exit code 1.
 ```
 
 </details>

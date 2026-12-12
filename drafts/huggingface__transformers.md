@@ -4,43 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169735 · **Generated:** 2026-12-12T06:49:45.236Z
+- **Stars:** 169746 · **Generated:** 2026-12-12T12:43:06.829Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** self-hosted runner problem — maintainers usually know
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
+- **Note for Joshua:** self-hosted runner problem — maintainers usually know
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 7 workflows dark on main ("Slow tests on important models (on Push - A10)", "Check Tiny Models", "Self-hosted runner (nightly-past-ci-caller)", +4 more)
+CI: 6 workflows dark on main ("Check Tiny Models", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +3 more)
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Slow tests on important models (on Push - A10) (`.github/workflows/push-important-models.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48816253050 — dark (conclusion: `failure`), 2026-12-11 15:40 UTC
-- Dark since: 2026-12-11 15:40 UTC (first run of the current streak)
-- Job / step: `Model CI / run_models_gpu (aws-g5-4xlarge-cache, 1) / run_models_gpu (models/mistral3)` → `Run all tests on GPU`
-- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
-
-<details><summary>End of the job log</summary>
-
-```
-drwxr-xr-x.  3 root root     76 Dec 11 15:46 reports
-drwxr-xr-x.  3 root root     84 Dec 11 00:47 scripts
--rw-r--r--.  1 root root  12787 Dec 11 00:47 setup.py
-drwxr-xr-x.  1 root root     67 Dec 11 00:47 src
--rw-r--r--.  1 root root 188939 Dec 11 16:00 test_outputs.txt
-drwxr-xr-x.  1 root root   4096 Dec 11 15:46 tests
-drwxr-xr-x.  1 root root    116 Dec 11 15:46 utils
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/f8c08310-f579-11f1-ad2f-9f2993da973c.sh], exit code 1
-```
-
-</details>
 
 ### Check Tiny Models (`.github/workflows/check_tiny_models.yml`)
 

@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84192 · **Generated:** 2026-12-12T06:49:45.236Z
+- **Stars:** 84224 · **Generated:** 2026-12-12T12:43:06.829Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "Release", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -64,28 +63,6 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 </details>
 
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48942212511 — dark (conclusion: `cancelled`), 2026-12-12 06:33 UTC
-- Dark since: 2026-12-11 17:23 UTC (first run of the current streak)
-- Job / step: `turn / main CI turn` → `Wait for the turn`
-- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
-
-<details><summary>End of the job log</summary>
-
-```
-✅ Checksum verification passed. checksum=9db01a8e795ffa77e0220de75c37f3fde83ec8e411e1fad8932977a13d49e8d0
-[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/6225f0de-d2d8-4430-9740-a5c245faa599 -f /home/runner/work/_temp/2f4691db-b50f-4c4f-9ebf-8936bf086a8b
-Initialized
-[harden-runner] main-step
-View security insights and recommended policy at:
-https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/48942212511
-##[start-action display=Wait for the turn;id=turn.turn]
-##[error]The operation was canceled.
-```
-
-</details>
-
 ### Release (`.github/workflows/release.yml`)
 
 - Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48920379039 — dark (conclusion: `failure`), 2026-12-12 02:38 UTC
@@ -104,6 +81,28 @@ https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/48942212511
                            Depends: libstdc++6:riscv64 (>= 11) but it is not going to be installed
 E: Unable to correct problems, you have held broken packages.
 ##[error]Process completed with exit code 100.
+```
+
+</details>
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48966920616 — dark (conclusion: `failure`), 2026-12-12 11:08 UTC
+- Dark since: 2026-12-12 11:08 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 3 tests failed (exit 100)
+
+<details><summary>End of the job log</summary>
+
+```
+12:32:06.686 INFO  ------------- Upload SCA dependency files
+12:32:08.152 INFO  Successfully sent architecture data
+12:32:09.831 INFO  Sensor cache published successfully
+12:32:14.027 INFO  Analysis total time: 5:05.259 min
+12:32:14.029 INFO  SonarScanner Engine completed successfully
+12:32:14.213 INFO  EXECUTION SUCCESS
+12:32:14.214 INFO  Total time: 5:10.906s
+##[error]Coverage shard 3 tests failed (exit 100)
 ```
 
 </details>

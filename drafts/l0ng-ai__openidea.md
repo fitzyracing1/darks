@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 14182 · **Generated:** 2026-12-12T06:49:45.236Z
+- **Stars:** 14210 · **Generated:** 2026-12-12T12:43:06.829Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,15 +21,31 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48939161011 — dark (conclusion: `cancelled`), 2026-12-12 05:59 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48959239957 — dark (conclusion: `cancelled`), 2026-12-12 09:43 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48939161058 — dark (conclusion: `cancelled`), 2026-12-12 05:59 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/48962423663 — dark (conclusion: `failure`), 2026-12-12 10:18 UTC
 - Dark since: 2026-12-11 03:10 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Language smoke (jvm)` → `Code intelligence and project smoke`
+- Likely cause: test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 6.27s
+
+<details><summary>End of the job log</summary>
+
+```
+test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 8 filtered out; finished in 7.25s
+running 1 test
+test kotlin ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 47.28s
+running 1 test
+test gradle_sync ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 6.27s
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 
