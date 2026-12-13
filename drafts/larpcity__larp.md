@@ -1,12 +1,30 @@
 <!-- dark-draft: larpcity/larp -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: ready -->
 # Upstream issue draft: larpcity/larp
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/larpcity/larp/issues/new
-- **Stars:** 16545 · **Generated:** 2026-12-13T06:48:57.839Z
+- **Stars:** 16594 · **Generated:** 2026-12-13T12:43:40.955Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
-## Skipped: upstream already tracking
+## Suggested title
 
-- Radicle P2P Mirror (`.github/workflows/radicle-mirror.yml`): [issue #6170](https://github.com/larpcity/larp/issues/6170) "radicle-mirror: back-to-back runs die in seconds — runner shares the delegate Node ID, previous run's session is still open"
+<!-- BEGIN TITLE -->
+CI: "CI" workflow getting cancelled on main since 2026-12-13
+<!-- END TITLE -->
+
+## Body
+
+<!-- BEGIN BODY -->
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-13. Here is what I saw, in case it's useful:
+
+- Latest run on `main`: https://github.com/larpcity/larp/actions/runs/49108300092 — dark (conclusion: `cancelled`), 2026-12-13 12:15 UTC
+- Dark since: 2026-12-13 12:15 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+If this is already known or expected, feel free to close. Thanks for maintaining larp!
+
+---
+<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
+<!-- END BODY -->

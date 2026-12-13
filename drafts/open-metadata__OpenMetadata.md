@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16024 · **Generated:** 2026-12-13T06:48:57.839Z
+- **Stars:** 16024 · **Generated:** 2026-12-13T12:43:40.955Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -16,7 +16,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("monitor-slack-link", "ci-nightly", "Storybook nightly build", +3 more)
+CI: 5 workflows dark on main ("monitor-slack-link", "ci-nightly", "Storybook nightly build", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -26,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/49076000090 — dark (conclusion: `failure`), 2026-12-13 06:18 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/49108333451 — dark (conclusion: `failure`), 2026-12-13 12:15 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -130,28 +130,6 @@ Node.js v26.15.0
   9 did not run
   174 passed (13.7m)
 ##[error]1 failed
-```
-
-</details>
-
-### UI Browser Tests (`.github/workflows/ui-browser-tests.yml`)
-
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/49074607765 — dark (conclusion: `failure`), 2026-12-13 06:02 UTC
-- Dark since: 2026-12-13 06:02 UTC (first run of the current streak)
-- Job / step: `browser tests + coverage (shard 5)` → `Fail if tests failed`
-- Likely cause: Tests  1 failed | 694 passed | 44 skipped (739)
-
-<details><summary>End of the job log</summary>
-
-```
- % Coverage report from istanbul
-=============================== Coverage summary ===============================
-Statements   : 53.99% ( 48753/90296 )
-Branches     : 34.94% ( 19853/56810 )
-Functions    : 44.77% ( 11777/26304 )
-Lines        : 54.37% ( 47848/88000 )
-================================================================================
-##[error]Process completed with exit code 1.
 ```
 
 </details>

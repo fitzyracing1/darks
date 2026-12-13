@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49959 · **Generated:** 2026-12-13T06:48:57.839Z
+- **Stars:** 49965 · **Generated:** 2026-12-13T12:43:40.955Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("test-impact-artifact", "Release", "Cache warm")
+CI: 4 workflows dark on main ("test-impact-artifact", "Release", "Cache warm", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -64,6 +65,28 @@ test-impact publish: status 1: the graph of HEAD could not be built: frozen stat
 ==> Upgrading ccache dependency: cmake (4.4.3 -> 4.5.1)
 ==> ./bootstrap --prefix=/usr/local/Cellar/cmake/4.5.1 --no-system-libs --parall
 ##[error]The action 'Install ccache (macOS)' has timed out after 10 minutes.
+```
+
+</details>
+
+### Nightly Soak (`.github/workflows/nightly-soak.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49054516999 — dark (conclusion: `cancelled`), 2026-12-13 02:05 UTC
+- Dark since: 2026-12-13 02:05 UTC (first run of the current streak)
+- Job / step: `soak / soak-quick-windows-arm64` → `Soak legs (quick,query-leak, 240 min each)`
+- Likely cause: The job has exceeded the maximum execution time of 6h0m0s
+
+<details><summary>End of the job log</summary>
+
+```
+--- Phase 1: start server ---
+OK: server running (pid=78478)
+--- Phase 2: initial index ---
+OK: baseline RSS=15728640 FDs=-1
+--- Phase 3: workload loop (240m) ---
+Terminate batch job (Y/N)?
+^C
+##[error]The operation was canceled.
 ```
 
 </details>

@@ -4,40 +4,32 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 14260 · **Generated:** 2026-12-13T06:48:57.839Z
+- **Stars:** 14295 · **Generated:** 2026-12-13T12:43:40.955Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow getting cancelled on main since 2026-12-01
+CI: 2 workflows dark on main ("CI", "Language smoke")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-01. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49061528504 — dark (conclusion: `cancelled`), 2026-12-13 03:26 UTC
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49105982781 — dark (conclusion: `cancelled`), 2026-12-13 11:50 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
-- Job / step: `E2E (1/4)` → `Run pnpm e2e --shard=1/4`
-- Likely cause: The job has exceeded the maximum execution time of 45m0s
+- Likely cause: run cancelled
 
-<details><summary>End of the job log</summary>
+### Language smoke (`.github/workflows/language-smoke.yml`)
 
-```
-    test-results/backgroundImage-the-backgr-c1977-text-and-tool-window-labels-webkit/trace.zip
-    Usage:
-        pnpm exec playwright show-trace test-results/backgroundImage-the-backgr-c1977-text-and-tool-window-labels-webkit/trace.zip
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-  1 flaky
-    [webkit] › e2e/backgroundImage.spec.ts:37:1 › the background image stays behind editor text and tool window labels
-  393 passed (44.0m)
-##[error]The operation was canceled.
-```
-
-</details>
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49105306040 — dark (conclusion: `cancelled`), 2026-12-13 11:43 UTC
+- Dark since: 2026-12-13 11:43 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

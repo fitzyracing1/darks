@@ -4,36 +4,37 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 50136 · **Generated:** 2026-12-13T06:48:57.839Z
+- **Stars:** 50767 · **Generated:** 2026-12-13T12:43:40.955Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "iOS compile" workflow failing on main since 2026-12-12
+CI: "iOS compile" workflow getting cancelled on main since 2026-12-12
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been failing since 2026-12-12. Here is what I saw, in case it's useful:
+Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-12-12. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49069126070 — dark (conclusion: `failure`), 2026-12-13 04:56 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49097651608 — dark (conclusion: `cancelled`), 2026-12-13 10:20 UTC
 - Dark since: 2026-12-12 16:19 UTC (first run of the current streak)
-- Job / step: `engine` → `Run a round on the simulator`
-- Likely cause: searchd EXC_CRASH SIGABRT  Abort trap: 6 | libsystem_kernel.dylib __pthread_kill+8 | libsystem_pthread.dylib pthread_kill+264 | libsystem_c.dylib abort+116 | libsystem_c.dylib abort_report_np+80 | SpotlightIndex __si_indexingWatchdogInit_bl
+- Job / step: `engine` → `Archive as for TestFlight, and look inside`
+- Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-    "[ready] http://127.0.0.1:50132",
-    "[stdout] dsh web: http://127.0.0.1:50132/?token=[redacted]
-    "{\"kind\":\"exit\",\"stream\":\"\",\"line\":\"\",\"baseUrl\":\"\",\"token\":\"\",\"errorCode\":\"\",\"message\":\"\",\"exitCode\":0}",
-    "[smoke exited] 0"
-  ]
-}
-##[notice]{"status":"ROUND_PASSED","stage":"restart","readyMs":20407,"restart":"not-run","approvals":4,"phoneEndpoint":true,"phoneTools":13,"browserTools":11,"systemTools":8,"modelRequests":["write","edit","read","grep"…
-##[error]mux closed
+Finished uploading artifact content to blob storage!
+SHA256 digest of uploaded artifact zip is 4140e8fe27bf6c37e1abe302b95dbd1dea8b1ee628ef857c3f149705ef9484c5
+Finalizing artifact upload
+Artifact ios-native-tools.zip successfully finalized. Artifact ID 16671790483
+Artifact ios-native-tools has been successfully uploaded! Final size is 7423 bytes. Artifact ID is 16671790483
+Artifact download URL: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49097651608/artifacts/16671790483
+Shared CoreDevice/XCTest native owner restored for these inputs; nothing to build.
+##[error]The operation was canceled.
 ```
 
 </details>

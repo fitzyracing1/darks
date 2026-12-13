@@ -4,11 +4,10 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169769 · **Generated:** 2026-12-13T06:48:57.839Z
+- **Stars:** 169778 · **Generated:** 2026-12-13T12:43:40.955Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -48,44 +47,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919460492 — dark (conclusion: `cancelled`), 2026-12-12 02:29 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/49056694688 — dark (conclusion: `failure`), 2026-12-13 02:30 UTC
 - Dark since: 2026-12-12 02:29 UTC (first run of the current streak)
 - Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-4xlarge-cache)` → `Run all pipeline tests on GPU`
-- Likely cause: run cancelled in job "Torch pipeline CI / PyTorch pipelines (aws-g5-4xlarge-cache)"
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
-ERROR tests/pipelines/test_pipelines_decision.py::DecisionPipelineTest::test_templates_that_escape_control_tokens_keep_their_ids - huggingface_hub.errors.RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-6b…
-Repository Not Found for url: https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false.
-Please make sure you specified the correct `repo_id` and `repo_type`.
-If you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions.
-For more details, see https://huggingface.co/docs/huggingface_hub/authentication
-User Access Token "HF transformers CI" is expired
-= 247 failed, 32 passed, 12 skipped, 1 warning, 13 errors in 96.53s (0:01:36) ==
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/fce078b0-f5d3-11f1-ab46-e9d420410f43.sh], exit code 1
-```
-
-</details>
-
-### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919696950 — dark (conclusion: `failure`), 2026-12-12 02:31 UTC
-- Dark since: 2026-12-12 02:31 UTC (first run of the current streak)
-- Job / step: `Pipeline CI / PyTorch pipelines (multi-gpu) / Tests (multi-gpu, 0)` → `Run the tests (multi-gpu)`
-- Likely cause: [02:38:44] done in 99 s
-
-<details><summary>End of the job log</summary>
-
-```
-overlay              587G   24G  563G   5% /
-10.61.112.146:/vol1  984G  808G  126G  87% /mnt/cache
-tmpfs                 16G     0   16G   0% /dev/shm
-Hub cache on the local disk (563 GB free)
-[02:37:05] multi-gpu: 1 folders, 1 worker(s)
-[02:38:44] worker 0: pipelines took 99 s, exit code 1, 0 left
-[02:38:44] done in 99 s
-##[error]Process completed with exit code 1.
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+FAILED tests/pipelines/test_pipelines_video_classification.py::VideoClassificationPipelineTests::test_small_model_pt - torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_large_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - RuntimeError: CUDA error: CUBLAS_STATUS_INTERNAL_ERROR when calling `cublasGe…
+===== 95 failed, 197 passed, 12 skipped, 32 warnings in 865.68s (0:14:25) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/559c21b0-f69d-11f1-bd72-39c893a72fe2.sh], exit code 1
 ```
 
 </details>
@@ -130,6 +107,28 @@ INTERNALERROR>   File "/__w/transformers/transformers/transformers/src/transform
 INTERNALERROR>     raise ValueError(f"'{key}' is already used by a Transformers model.")
 INTERNALERROR> ValueError: '<class 'sglang.srt.configs.deepseek_ocr.DeepseekVLV2Config'>' is already used by a Transformers model.
 ##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/e8d80360-f6aa-11f1-8f1a-9dd004614152.sh], exit code 3
+```
+
+</details>
+
+### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/49047701258 — dark (conclusion: `failure`), 2026-12-13 00:49 UTC
+- Dark since: 2026-12-13 00:49 UTC (first run of the current streak)
+- Job / step: `Doc builder` → `Build and push`
+- Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
+
+<details><summary>End of the job log</summary>
+
+```
+  24 | >>> RUN doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean
+  25 |     RUN rm -rf doc-build-dev
+  26 |
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
+builder-3e9929e5-48c2-437e-913c-ddfa40f510f8/builder-3e9929e5-48c2-437e-913c-ddfa40f510f80/fmv44702akejagbopujr9bt5u
+Build summary supported!
+##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
 ```
 
 </details>

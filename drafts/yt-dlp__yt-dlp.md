@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/yt-dlp/yt-dlp/issues/new
-- **Stars:** 215057 · **Generated:** 2026-12-13T06:48:57.839Z
+- **Stars:** 215133 · **Generated:** 2026-12-13T12:43:40.955Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on master ("Release (nightly)", "Quick Test", "Core Tests")
+CI: 2 workflows dark on master ("Release (nightly)", "Core Tests")
 <!-- END TITLE -->
 
 ## Body
@@ -23,12 +23,6 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 - Latest run on `master`: https://github.com/yt-dlp/yt-dlp/actions/runs/49040144501 — dark (conclusion: `skipped`), 2026-12-12 23:26 UTC
 - Dark since: 2026-12-11 23:28 UTC (first run of the current streak)
-- Likely cause: run skipped
-
-### Quick Test (`.github/workflows/quick-test.yml`)
-
-- Latest run on `master`: https://github.com/yt-dlp/yt-dlp/actions/runs/49043095268 — dark (conclusion: `skipped`), 2026-12-12 23:58 UTC
-- Dark since: 2026-12-12 23:58 UTC (first run of the current streak)
 - Likely cause: run skipped
 
 ### Core Tests (`.github/workflows/core.yml`)
