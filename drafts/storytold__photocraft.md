@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84338 · **Generated:** 2026-12-13T12:43:40.955Z
+- **Stars:** 84369 · **Generated:** 2026-12-13T18:41:08.830Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "SonarCloud", +1 more)
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "SonarCloud")
 <!-- END TITLE -->
 
 ## Body
@@ -65,44 +65,22 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49015713773 — dark (conclusion: `failure`), 2026-12-12 19:22 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49134715413 — dark (conclusion: `failure`), 2026-12-13 16:32 UTC
 - Dark since: 2026-12-12 11:08 UTC (first run of the current streak)
 - Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 2 tests failed (exit 100)
+- Likely cause: Coverage shard 3 tests failed (exit 100)
 
 <details><summary>End of the job log</summary>
 
 ```
-20:44:48.846 INFO  ------------- Upload SCA dependency files
-20:44:50.277 INFO  Successfully sent architecture data
-20:44:51.618 INFO  Sensor cache published successfully
-20:44:54.541 INFO  Analysis total time: 4:54.174 min
-20:44:54.545 INFO  SonarScanner Engine completed successfully
-20:44:54.654 INFO  EXECUTION SUCCESS
-20:44:54.655 INFO  Total time: 5:00.353s
-##[error]Coverage shard 2 tests failed (exit 100)
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49061180609 — dark (conclusion: `failure`), 2026-12-13 03:22 UTC
-- Dark since: 2026-12-13 03:22 UTC (first run of the current streak)
-- Job / step: `gate / test 4/4 (artcraft-k8s-main)` → `Gate`
-- Likely cause: skip  panic_hunt
-
-<details><summary>End of the job log</summary>
-
-```
-  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
-    test(=gpu::explicit_flags_override_environment) |
-    test(=gpu::convert_and_run_honor_gpu_flag_and_preserve_stdout_protocol) |
-    test(=gpu::batch_recovers_renderer_after_failed_item_and_preserves_gpu_policy) |
-    test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
-  ))) & (not (binary_id(=photocraft-ui-egui)) | (binary_id(=photocraft-ui-egui) & (test(/^alpha_channel_swatch_pair_tests::/) | test(/^alt_click_tests::/) | test(/^artboards_export_options_dialog_tests::/) | test(/^artb…
-  skip  panic_hunt
-##[error]Process completed with exit code 1.
+17:57:30.545 INFO  ------------- Upload SCA dependency files
+17:57:32.906 INFO  Successfully sent architecture data
+17:57:36.024 INFO  Sensor cache published successfully
+17:57:38.348 INFO  Analysis total time: 5:01.574 min
+17:57:38.350 INFO  SonarScanner Engine completed successfully
+17:57:38.547 INFO  EXECUTION SUCCESS
+17:57:38.548 INFO  Total time: 5:08.424s
+##[error]Coverage shard 3 tests failed (exit 100)
 ```
 
 </details>

@@ -4,12 +4,12 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16024 · **Generated:** 2026-12-13T12:43:40.955Z
+- **Stars:** 16024 · **Generated:** 2026-12-13T18:41:08.830Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
 
-- security-scan (`.github/workflows/security-scan.yml`): [issue #38522](https://github.com/open-metadata/OpenMetadata/issues/38522) "security-scan fails on ubuntu-latest (Ubuntu 26.04): E: Package 'wkhtmltopdf' has no installation candidate"
+- security-scan (`.github/workflows/security-scan.yml`): [issue #38522](https://github.com/open-metadata/OpenMetadata/issues/38522) "security-scan fails on ubuntu-latest (Ubuntu 26.04): E: Package 'wkhtmltopdf' has no installation candidate", [issue #40486](https://github.com/open-metadata/OpenMetadata/issues/40486) "security-scan has not run Snyk since 2026-11-05: wkhtmltopdf is gone from ubuntu-latest (Ubuntu 26.04)"
 
 These workflows are left out of the body below.
 
@@ -26,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/49108333451 — dark (conclusion: `failure`), 2026-12-13 12:15 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/49145406495 — dark (conclusion: `failure`), 2026-12-13 18:13 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.

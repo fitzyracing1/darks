@@ -4,14 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 10483 · **Generated:** 2026-12-13T12:43:40.955Z
+- **Stars:** 10531 · **Generated:** 2026-12-13T18:41:08.830Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
+
+## Skipped: upstream already tracking
+
+- Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`): [issue #4030](https://github.com/anomalyco/rune/issues/4030) "CI: expand linux-windows-tests.yml beyond --lib and diagnose post-#3814 Linux runner loss"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on dev ("check", "www", "clippy")
+CI: 3 workflows dark on dev ("check", "www", "macOS tests")
 <!-- END TITLE -->
 
 ## Body
@@ -21,21 +27,21 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### check (`.github/workflows/check.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49109667148 — dark (conclusion: `cancelled`), 2026-12-13 12:29 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49146366853 — dark (conclusion: `cancelled`), 2026-12-13 18:22 UTC
 - Dark since: 2026-12-11 15:49 UTC (first run of the current streak)
-- Job / step: `check` → `Check lean rune-kit-core (studio off) and no-default-features facade`
+- Job / step: `windows-check` → `Run cargo check -p rune -p rune-headless -p rune-kit -p rune-notify -p rune-speech`
 - Likely cause: Canceling since a higher priority waiting request for check-refs/heads/dev exists
 
 <details><summary>End of the job log</summary>
 
 ```
-172 | |         }
-    | |_________- any code following this `match` expression is unreachable, as all arms diverge
-...
-176 |       Ok(())
-    |       ^^^^^^ unreachable expression
-    |
-    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+Received 427819008 of 440394416 (97.1%), 127.9 MBs/sec
+Received 440394416 of 440394416 (100.0%), 126.7 MBs/sec
+Cache Size: ~420 MB (440394416 B)
+[command]"C:\Program Files\Git\usr\bin\tar.exe" -xf D:/a/_temp/f313eec9-e57d-4844-ac09-4a9e704aed31/cache.tzst -P -C D:/a/rune/rune --force-local --use-compress-program "zstd -d"
+Cache restored successfully
+Restored from cache key "v0-rust-windows-check-Windows_NT-x64-775137bf-66defdd0" full match: true.
+    Updating crates.io index
 ##[error]The operation was canceled.
 ```
 
@@ -43,7 +49,7 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### www (`.github/workflows/www.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49109667234 — dark (conclusion: `cancelled`), 2026-12-13 12:29 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49146366868 — dark (conclusion: `cancelled`), 2026-12-13 18:22 UTC
 - Dark since: 2026-12-12 07:59 UTC (first run of the current streak)
 - Job / step: `build` → `Test the page`
 - Likely cause: Canceling since a higher priority waiting request for www-dev exists
@@ -51,36 +57,36 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling object v0.39.1
-   Compiling presser v0.3.1
-   Compiling gpu-allocator v0.28.0
-   Compiling parking_lot v0.12.5
-   Compiling icu_locale_fallback v2.3.0
-   Compiling icu_properties v2.3.0
-   Compiling wgpu-naga-bridge v30.0.1
+   Compiling icu_properties_data v2.3.0
+   Compiling unicode-width v0.2.2
+   Compiling codespan-reporting v0.13.1
+   Compiling bit-set v0.10.0
+   Compiling rune-core v0.0.1 (/home/runner/work/rune/rune/crates/rune-core)
+   Compiling read-fonts v0.41.0
+   Compiling half v2.7.1
 ##[error]The operation was canceled.
 ```
 
 </details>
 
-### clippy (`.github/workflows/clippy.yml`)
+### macOS tests (`.github/workflows/macos-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49109667213 — dark (conclusion: `cancelled`), 2026-12-13 12:29 UTC
-- Dark since: 2026-12-13 00:42 UTC (first run of the current streak)
-- Job / step: `clippy` → `Run cargo clippy --workspace --all-targets`
-- Likely cause: Canceling since a higher priority waiting request for clippy-refs/heads/dev exists
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49111464661 — dark (conclusion: `failure`), 2026-12-13 12:48 UTC
+- Dark since: 2026-12-13 12:48 UTC (first run of the current streak)
+- Job / step: `test` → `Run cargo test -p rune -p rune-core -p rune-paint -p rune-present -p rune-preview -p rune-render -p rune-edit -p rune-gpu -p rune-image -p rune-media -p rune-speech -p rune-spell -p rune-text -p rune-transfer -p rune-headless -p rune-mermaid -p rune-kit-core -p rune-kit --features rune/speech,rune/test-gpu-counters,rune-gpu/test-gpu-counters,rune-kit/markdown,rune-kit/mermaid --no-fail-fast`
+- Likely cause: error: could not compile 'rune' (lib test) due to 1 previous error; 16 warnings emitted
 
 <details><summary>End of the job log</summary>
 
 ```
     |
-299 |         let Some(mut guard) = frame::DrawGuard::enter(self) else { return };
-    |                  ----^^^^^
-    |                  |
-    |                  help: remove this `mut`
-    |
-    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
-##[error]The operation was canceled.
+314 |         let mut guard = SyncResizeGuard::enter(&mut shared_host).expect("enter with materials");
+    |             ----^^^^^
+    |             |
+    |             help: remove this `mut`
+warning: `rune` (lib test) generated 16 warnings (6 duplicates)
+error: could not compile `rune` (lib test) due to 1 previous error; 16 warnings emitted
+##[error]Process completed with exit code 101.
 ```
 
 </details>

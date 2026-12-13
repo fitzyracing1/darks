@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8058 · **Generated:** 2026-12-13T12:43:40.955Z
+- **Stars:** 8058 · **Generated:** 2026-12-13T18:41:08.830Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

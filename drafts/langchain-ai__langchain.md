@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150729 · **Generated:** 2026-12-13T12:43:40.955Z
+- **Stars:** 150741 · **Generated:** 2026-12-13T18:41:08.830Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -19,22 +18,22 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/48977580879 — dark (conclusion: `failure`), 2026-12-12 13:04 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/49113020781 — dark (conclusion: `failure`), 2026-12-13 13:04 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/google-genai` → `🚀 Run Integration Tests`
-- Likely cause: The job has exceeded the maximum execution time of 30m0s
+- Job / step: `🐍 Python 3.11: libs/partners/google-vertexai` → `🚀 Run Integration Tests`
+- Likely cause: Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smi…
 
 <details><summary>End of the job log</summary>
 
 ```
-asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
-created: 4/4 workers
-4 workers [258 items]
-ss.RRRRFFFFRRRRFFFRFRRRFFFRRFRFFRRFFFRRRFFRRFRFFRRFR.FFRFRRFFRFRRFFRFRRF [ 15%]
-FRRFRFRFRFRFRFR.RFRFRFxxRFRFRFRFRFRFRFRFRFFRRFFRRFFRRFRFRFsssF.RRFFFRRFF [ 30%]
-R.FRFRFRFR.RFFRRFFRFRFRRFRFRFRFRFRFRFFRFRFRFRFRRFRFRFRFRFRFRFFRRRFRF.FRR [ 45%]
-FRFFRRFRFFFRRFRRFFRRFRFFRRFRFFRRFRFs.RFRFRFRFRFRFFF.RRRFRFFsFRRRFRFFFRRR [ 60%]
-##[error]The operation was canceled.
+25.89s call     tests/integration_tests/test_standard.py::TestGemini_15_AIStandard::test_image_inputs
+=========================== short test summary info ============================
+FAILED tests/integration_tests/test_chat_models.py::test_chat_vertexai_gemini_function_calling_with_multiple_parts - assert False
+ +  where False = any(<generator object test_chat_vertexai_gemini_function_calling_with_multiple_parts.<locals>.<genexpr> at 0x780e41141380>)
+= 1 failed, 121 passed, 154 skipped, 4 xfailed, 4 xpassed, 11 warnings, 1 retried in 646.18s (0:10:46) =
+Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smi…
+make: *** [Makefile:18: integration_tests] Error 1
+##[error]Process completed with exit code 2.
 ```
 
 </details>

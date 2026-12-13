@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openclaw/openclaw/issues/new
-- **Stars:** 396100 · **Generated:** 2026-12-13T12:43:40.955Z
+- **Stars:** 396100 · **Generated:** 2026-12-13T18:41:08.830Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,7 +19,7 @@ CI: "CI" workflow getting cancelled on main since 2026-12-13
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-13. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/49110102155 — dark (conclusion: `cancelled`), 2026-12-13 12:34 UTC
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/49146850969 — dark (conclusion: `cancelled`), 2026-12-13 18:26 UTC
 - Dark since: 2026-12-13 12:33 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
