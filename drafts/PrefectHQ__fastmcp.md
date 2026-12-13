@@ -4,20 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28958 · **Generated:** 2026-12-12T18:39:36.010Z
+- **Stars:** 28964 · **Generated:** 2026-12-13T01:05:14.097Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Upgrade checks (`.github/workflows/run-upgrade-checks.yml`): [issue #7266](https://github.com/PrefectHQ/fastmcp/issues/7266) "Upgrade checks failing on main branch"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Downstream smoke", "PBT campaign")
+CI: 2 workflows dark on main ("Upgrade checks", "PBT campaign")
 <!-- END TITLE -->
 
 ## Body
@@ -25,23 +19,23 @@ CI: 2 workflows dark on main ("Downstream smoke", "PBT campaign")
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
+### Upgrade checks (`.github/workflows/run-upgrade-checks.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48920186774 — dark (conclusion: `failure`), 2026-12-12 02:36 UTC
-- Dark since: 2026-12-11 02:37 UTC (first run of the current streak)
-- Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
-- Likely cause: 2 failed
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48916762659 — dark (conclusion: `failure`), 2026-12-12 02:03 UTC
+- Dark since: 2026-12-12 02:03 UTC (first run of the current streak)
+- Job / step: `Tests: Python 3.14 on ubuntu-latest` → `Run unit tests`
+- Likely cause: = 4 failed, 12713 passed, 6 skipped, 3 xfailed, 143 warnings in 139.68s (0:02:19) =
 
 <details><summary>End of the job log</summary>
 
 ```
-│  tests/test…  │  TestMCPToo…  │  869          │  903         │  TimeoutErr…  │
-└───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
-Results (627.30s):
-         2 failed
-       266 passed
-         2 skipped
-         1 deselected
+    {
+  +     'fastmcp.provider.type': 'LocalProvider',
+  +     'fastmcp.component.key': 'tool:echo@',
+  +     'mcp.method.name': 'tools/call',
+        'sampling.policy': 'filtered',
+    }
+= 4 failed, 12713 passed, 6 skipped, 3 xfailed, 143 warnings in 139.68s (0:02:19) =
 ##[error]Process completed with exit code 1.
 ```
 

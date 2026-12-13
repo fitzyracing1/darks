@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49949 · **Generated:** 2026-12-12T18:39:36.010Z
+- **Stars:** 49953 · **Generated:** 2026-12-13T01:05:14.097Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("test-impact-artifact", "Cache warm")
+CI: 3 workflows dark on main ("test-impact-artifact", "Release", "Cache warm")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48999595661 — dark (conclusion: `failure`), 2026-12-12 16:46 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49004518472 — dark (conclusion: `failure`), 2026-12-12 17:33 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
 - Job / step: `publish` → `Publish the bundle`
 - Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
@@ -29,17 +29,23 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 4.4 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 3.1 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 9.3 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 7.0 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.5 s
-map: 11078 tests, 324 incomplete, 30057 functions -> /tmp/tmp.XePWRS1Dgw/coverage
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 3.1 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.0 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 6.1 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 5.0 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.6 s
+map: 11078 tests, 325 incomplete, 30057 functions -> /tmp/tmp.NSEiQDU6Tm/coverage
 test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 ##[error]Process completed with exit code 1.
 ```
 
 </details>
+
+### Release (`.github/workflows/release.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48639580923 — dark (conclusion: `failure`), 2026-12-10 20:24 UTC
+- Dark since: 2026-12-10 20:24 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
 
 ### Cache warm (`.github/workflows/cache-warm.yml`)
 

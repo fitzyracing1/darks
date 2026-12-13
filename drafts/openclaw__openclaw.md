@@ -4,24 +4,49 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openclaw/openclaw/issues/new
-- **Stars:** 396057 · **Generated:** 2026-12-12T18:39:36.010Z
+- **Stars:** 396076 · **Generated:** 2026-12-13T01:05:14.097Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Docs" workflow not completing (runs skipped) on main since 2026-12-12
+CI: 2 workflows dark on main ("CI", "ClawSweeper Dispatch")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Docs** workflow (`.github/workflows/docs.yml`) on `main` has been not completing (runs skipped) since 2026-12-12. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/49010995196 — dark (conclusion: `skipped`), 2026-12-12 18:36 UTC
-- Dark since: 2026-12-12 18:36 UTC (first run of the current streak)
-- Likely cause: run skipped
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/49047891016 — dark (conclusion: `cancelled`), 2026-12-13 00:51 UTC
+- Dark since: 2026-12-13 00:47 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### ClawSweeper Dispatch (`.github/workflows/clawsweeper-dispatch.yml`)
+
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/49048146072 — dark (conclusion: `cancelled`), 2026-12-13 00:54 UTC
+- Dark since: 2026-12-13 00:54 UTC (first run of the current streak)
+- Job / step: `dispatch` → `Debounce main push dispatch`
+- Likely cause: Canceling since a higher priority waiting request for clawsweeper-dispatch-openclaw/openclaw-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510' (SHA:64ab729a6294000f5aa4a4bc0b73d1f32bc45510)
+Download action repository 'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+Complete job name: dispatch
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining openclaw!
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84258 · **Generated:** 2026-12-12T18:39:36.010Z
+- **Stars:** 84284 · **Generated:** 2026-12-13T01:05:14.097Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -87,22 +87,22 @@ E: Unable to correct problems, you have held broken packages.
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/48999634001 — dark (conclusion: `failure`), 2026-12-12 16:46 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49015713773 — dark (conclusion: `failure`), 2026-12-12 19:22 UTC
 - Dark since: 2026-12-12 11:08 UTC (first run of the current streak)
 - Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 1 tests failed (exit 100)
+- Likely cause: Coverage shard 2 tests failed (exit 100)
 
 <details><summary>End of the job log</summary>
 
 ```
-18:02:34.965 INFO  ------------- Upload SCA dependency files
-18:02:36.599 INFO  Successfully sent architecture data
-18:02:38.531 INFO  Sensor cache published successfully
-18:02:39.992 INFO  Analysis total time: 5:03.452 min
-18:02:39.995 INFO  SonarScanner Engine completed successfully
-18:02:40.103 INFO  EXECUTION SUCCESS
-18:02:40.104 INFO  Total time: 5:09.793s
-##[error]Coverage shard 1 tests failed (exit 100)
+20:44:48.846 INFO  ------------- Upload SCA dependency files
+20:44:50.277 INFO  Successfully sent architecture data
+20:44:51.618 INFO  Sensor cache published successfully
+20:44:54.541 INFO  Analysis total time: 4:54.174 min
+20:44:54.545 INFO  SonarScanner Engine completed successfully
+20:44:54.654 INFO  EXECUTION SUCCESS
+20:44:54.655 INFO  Total time: 5:00.353s
+##[error]Coverage shard 2 tests failed (exit 100)
 ```
 
 </details>

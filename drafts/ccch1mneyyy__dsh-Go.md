@@ -4,59 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 49189 · **Generated:** 2026-12-12T18:39:36.010Z
+- **Stars:** 49467 · **Generated:** 2026-12-13T01:05:14.097Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("iOS compile", "CI")
+CI: "iOS compile" workflow failing on main since 2026-12-12
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been failing since 2026-12-12. Here is what I saw, in case it's useful:
 
-### iOS compile (`.github/workflows/ios-compile.yml`)
-
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49006539618 — dark (conclusion: `failure`), 2026-12-12 17:53 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49023424743 — dark (conclusion: `failure`), 2026-12-12 20:38 UTC
 - Dark since: 2026-12-12 16:19 UTC (first run of the current streak)
-- Job / step: `engine` → `Prepare the engine`
-- Likely cause: rm: /Users/runner/work/dsh-Go/engine-work/run.eND7ds: Directory not empty
+- Job / step: `engine` → `Run real guest tools through the simulator approval chain`
+- Likely cause: searchd EXC_CRASH SIGABRT  Abort trap: 6 | libsystem_kernel.dylib __pthread_kill+8 | libsystem_pthread.dylib pthread_kill+264 | libsystem_c.dylib abort+116 | libsystem_c.dylib abort_report_np+80 | SpotlightIndex __si_indexingWatchdogInit_bl
 
 <details><summary>End of the job log</summary>
 
 ```
-         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/pathlib/__init__.py", line 970, in open
-    return io.open(self, mode, buffering, encoding, errors, newline)
-           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-OSError: [Errno 22] Invalid argument: '/Users/runner/work/dsh-Go/engine-work/run.eND7ds/inputs/dsh-npm-ci.stdout'
-rm: /Users/runner/work/dsh-Go/engine-work/run.eND7ds/inputs: Directory not empty
-rm: /Users/runner/work/dsh-Go/engine-work/run.eND7ds: Directory not empty
-##[error]    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49006539678 — dark (conclusion: `failure`), 2026-12-12 17:53 UTC
-- Dark since: 2026-12-12 17:53 UTC (first run of the current streak)
-- Job / step: `Android JVM` → `Run gradle --stacktrace :app:testArm64DebugUnitTest -x :app:compileFlutterBuildArm64Debug`
-- Likely cause: BUILD FAILED in 3m 33s
-
-<details><summary>End of the job log</summary>
-
-```
-	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
-	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
-	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
-	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:68)
-	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
-	... 61 more
-BUILD FAILED in 3m 33s
+      "pendingBytes": 0,
+      "pendingOversized": false,
+      "pendingTextWithheld": false
+    }
+  },
+  "error": "assertion-failed"
+}
 ##[error]Process completed with exit code 1.
 ```
 

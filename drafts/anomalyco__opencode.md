@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 232625 · **Generated:** 2026-12-12T18:39:36.010Z
+- **Stars:** 232667 · **Generated:** 2026-12-13T01:05:14.097Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("nightly-beta", "check-cli-rs")
+CI: "nightly-beta" workflow failing on dev since 2026-12-12
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
-
-### nightly-beta (`.github/workflows/nightly-beta.yml`)
+Hi! The **nightly-beta** workflow (`.github/workflows/nightly-beta.yml`) on `dev` has been failing since 2026-12-12. Here is what I saw, in case it's useful:
 
 - Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/48957484101 — dark (conclusion: `failure`), 2026-12-12 09:24 UTC
 - Dark since: 2026-12-12 09:24 UTC (first run of the current streak)
@@ -36,28 +34,6 @@ Prepare all required actions
 Complete job name: dispatch
 could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### check-cli-rs (`.github/workflows/check-cli-rs.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/49009514121 — dark (conclusion: `failure`), 2026-12-12 18:22 UTC
-- Dark since: 2026-12-12 18:22 UTC (first run of the current streak)
-- Job / step: `check` → `Run bun run cargo test --locked --workspace --no-fail-fast`
-- Likely cause: error: 1 target failed:
-
-<details><summary>End of the job log</summary>
-
-```
-all doctests ran in 0.06s; merged doctests compilation took 0.06s
-   Doc-tests opencode_util
-running 0 tests
-test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-error: 1 target failed:
-    `-p opencode-tui --test all`
-error: script "cargo" exited with code 101
-##[error]Process completed with exit code 101.
 ```
 
 </details>
