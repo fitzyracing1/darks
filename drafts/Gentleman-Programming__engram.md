@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Gentleman-Programming/engram/issues/new
-- **Stars:** 8545 · **Generated:** 2026-12-13T01:05:14.097Z
+- **Stars:** 8549 · **Generated:** 2026-12-13T06:48:57.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,20 +42,20 @@ Path changes are a release-lag signal, not proof of a fix.
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/Gentleman-Programming/engram/actions/runs/49041913193 — dark (conclusion: `failure`), 2026-12-12 23:45 UTC
+- Latest run on `main`: https://github.com/Gentleman-Programming/engram/actions/runs/49071810534 — dark (conclusion: `failure`), 2026-12-13 05:28 UTC
 - Dark since: 2026-12-12 19:19 UTC (first run of the current streak)
 - Job / step: `Windows Full Suite (Observational)` → `Run full default-tags module suite`
-- Likely cause: {"Time":"2026-12-13T00:04:11.3213224Z","Action":"fail","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Elapsed":532.109}
+- Likely cause: {"Time":"2026-12-13T05:42:55.9325804Z","Action":"fail","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Elapsed":394.862}
 
 <details><summary>End of the job log</summary>
 
 ```
-{"Time":"2026-12-13T00:04:11.3052376Z","Action":"output","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Test":"TestHooksJSONPluginRootIsQuoted","Output":"    hooks_quoting_test.go:87: checked 6 hook comm…
-{"Time":"2026-12-13T00:04:11.3052376Z","Action":"output","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Test":"TestHooksJSONPluginRootIsQuoted","Output":"--- PASS: TestHooksJSONPluginRootIsQuoted (0.00s)…
-{"Time":"2026-12-13T00:04:11.3052376Z","Action":"pass","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Test":"TestHooksJSONPluginRootIsQuoted","Elapsed":0}
-{"Time":"2026-12-13T00:04:11.3052376Z","Action":"output","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Output":"FAIL\n"}
-{"Time":"2026-12-13T00:04:11.3213224Z","Action":"output","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Output":"FAIL\tgithub.com/Gentleman-Programming/engram/v3/plugin\t532.109s\n"}
-{"Time":"2026-12-13T00:04:11.3213224Z","Action":"fail","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Elapsed":532.109}
+{"Time":"2026-12-13T05:42:55.9211065Z","Action":"output","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Test":"TestHooksJSONPluginRootIsQuoted","Output":"    hooks_quoting_test.go:87: checked 6 hook comm…
+{"Time":"2026-12-13T05:42:55.9214459Z","Action":"output","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Test":"TestHooksJSONPluginRootIsQuoted","Output":"--- PASS: TestHooksJSONPluginRootIsQuoted (0.00s)…
+{"Time":"2026-12-13T05:42:55.9214459Z","Action":"pass","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Test":"TestHooksJSONPluginRootIsQuoted","Elapsed":0}
+{"Time":"2026-12-13T05:42:55.9214459Z","Action":"output","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Output":"FAIL\n"}
+{"Time":"2026-12-13T05:42:55.9325804Z","Action":"output","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Output":"FAIL\tgithub.com/Gentleman-Programming/engram/v3/plugin\t394.862s\n"}
+{"Time":"2026-12-13T05:42:55.9325804Z","Action":"fail","Package":"github.com/Gentleman-Programming/engram/v3/plugin","Elapsed":394.862}
 go: downloading golang.org/x/net v0.57.0
 ##[error]Process completed with exit code 1.
 ```

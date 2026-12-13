@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xerj-org/xerj/issues/new
-- **Stars:** 26964 · **Generated:** 2026-12-13T01:05:14.097Z
+- **Stars:** 26999 · **Generated:** 2026-12-13T06:48:57.839Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,14 +21,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/48925663114 — dark (conclusion: `cancelled`), 2026-12-12 03:32 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/49062220712 — dark (conclusion: `cancelled`), 2026-12-13 03:34 UTC
 - Dark since: 2026-11-06 03:27 UTC (first run of the current streak)
 - Job / step: `Build x86_64-apple-darwin`
 - Likely cause: The configuration 'macos-14-arm64-us-default' is not supported
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/49043378136 — dark (conclusion: `failure`), 2026-12-13 00:01 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/49063582233 — dark (conclusion: `failure`), 2026-12-13 03:50 UTC
 - Dark since: 2026-11-07 06:22 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
@@ -40,13 +40,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Deploy site (Cloudflare Pages) (`.github/workflows/deploy-pages.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/49043378044 — dark (conclusion: `failure`), 2026-12-13 00:01 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/49063582220 — dark (conclusion: `failure`), 2026-12-13 03:50 UTC
 - Dark since: 2026-11-18 17:14 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### SEO (`.github/workflows/seo.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/49043378110 — dark (conclusion: `failure`), 2026-12-13 00:01 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/49063582201 — dark (conclusion: `failure`), 2026-12-13 03:50 UTC
 - Dark since: 2026-11-18 17:14 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 

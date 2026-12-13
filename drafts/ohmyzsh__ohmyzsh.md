@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ohmyzsh/ohmyzsh/issues/new
-- **Stars:** 191166 · **Generated:** 2026-12-13T01:05:14.097Z
+- **Stars:** 191165 · **Generated:** 2026-12-13T06:48:57.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

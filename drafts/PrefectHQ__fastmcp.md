@@ -4,42 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28964 · **Generated:** 2026-12-13T01:05:14.097Z
+- **Stars:** 28964 · **Generated:** 2026-12-13T06:48:57.839Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Upgrade checks", "PBT campaign")
+CI: 2 workflows dark on main ("PBT campaign", "Downstream smoke")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Upgrade checks (`.github/workflows/run-upgrade-checks.yml`)
-
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/48916762659 — dark (conclusion: `failure`), 2026-12-12 02:03 UTC
-- Dark since: 2026-12-12 02:03 UTC (first run of the current streak)
-- Job / step: `Tests: Python 3.14 on ubuntu-latest` → `Run unit tests`
-- Likely cause: = 4 failed, 12713 passed, 6 skipped, 3 xfailed, 143 warnings in 139.68s (0:02:19) =
-
-<details><summary>End of the job log</summary>
-
-```
-    {
-  +     'fastmcp.provider.type': 'LocalProvider',
-  +     'fastmcp.component.key': 'tool:echo@',
-  +     'mcp.method.name': 'tools/call',
-        'sampling.policy': 'filtered',
-    }
-= 4 failed, 12713 passed, 6 skipped, 3 xfailed, 143 warnings in 139.68s (0:02:19) =
-##[error]Process completed with exit code 1.
-```
-
-</details>
 
 ### PBT campaign (`.github/workflows/pbt-campaign.yml`)
 
@@ -59,6 +37,28 @@ Cache not found for input keys: pbt-db-48946617403-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49057321743 — dark (conclusion: `failure`), 2026-12-13 02:37 UTC
+- Dark since: 2026-12-13 02:37 UTC (first run of the current streak)
+- Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
+- Likely cause: 2 failed
+
+<details><summary>End of the job log</summary>
+
+```
+│  tests/test…  │  TestMCPToo…  │  869          │  903         │  TimeoutErr…  │
+└───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
+Results (631.63s):
+         2 failed
+       266 passed
+         2 skipped
+         1 deselected
+##[error]Process completed with exit code 1.
 ```
 
 </details>

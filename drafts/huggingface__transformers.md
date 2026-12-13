@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169762 · **Generated:** 2026-12-13T01:05:14.097Z
+- **Stars:** 169769 · **Generated:** 2026-12-13T06:48:57.839Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -13,7 +13,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 10 workflows dark on main ("Build docker images (scheduled)", "Check Tiny Models", "Self-hosted runner (nightly-past-ci-caller)", +7 more)
+CI: 9 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", "Doctests", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,90 +21,30 @@ CI: 10 workflows dark on main ("Build docker images (scheduled)", "Check Tiny Mo
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48908062536 — dark (conclusion: `failure`), 2026-12-12 00:45 UTC
-- Dark since: 2026-12-12 00:45 UTC (first run of the current streak)
-- Job / step: `Doc builder` → `Build and push`
-- Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
-
-<details><summary>End of the job log</summary>
-
-```
-  24 | >>> RUN doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean
-  25 |     RUN rm -rf doc-build-dev
-  26 |
---------------------
-ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
-builder-e548ee2c-a5a1-4224-b48c-4d5a629dd9b5/builder-e548ee2c-a5a1-4224-b48c-4d5a629dd9b50/s3bijj7qo109xf0p2gan2r3mn
-Build summary supported!
-##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
-```
-
-</details>
-
-### Check Tiny Models (`.github/workflows/check_tiny_models.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48917731858 — dark (conclusion: `failure`), 2026-12-12 02:12 UTC
-- Dark since: 2026-12-12 02:12 UTC (first run of the current streak)
-- Job / step: `Check tiny models` → `Create all tiny models (locally)`
-- Likely cause: datasets.exceptions.DatasetNotFoundError: Dataset 'Salesforce/wikitext' doesn't exist on the Hub or cannot be accessed.
-
-<details><summary>End of the job log</summary>
-
-```
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/multiprocessing/pool.py", line 375, in starmap
-    return self._map_async(func, iterable, starmapstar, chunksize).get()
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/multiprocessing/pool.py", line 774, in get
-    raise self._value
-datasets.exceptions.DatasetNotFoundError: Dataset 'Salesforce/wikitext' doesn't exist on the Hub or cannot be accessed.
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48984700259 — dark (conclusion: `startup_failure`), 2026-12-12 14:19 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/49056356756 — dark (conclusion: `startup_failure`), 2026-12-13 02:26 UTC
 - Dark since: 2026-12-12 02:25 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
 ### Self-hosted runner (Intel Gaudi3 scheduled CI caller) (`.github/workflows/self-scheduled-intel-gaudi3-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919119741 — dark (conclusion: `failure`), 2026-12-12 02:25 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/49056372302 — dark (conclusion: `failure`), 2026-12-13 02:26 UTC
 - Dark since: 2026-12-12 02:25 UTC (first run of the current streak)
-- Job / step: `Pipeline CI / Pipelines (1gaudi)`
-- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-1gaudi' not found
+- Job / step: `DeepSpeed CI / Intel Gaudi deepspeed tests (2gaudi)`
+- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-2gaudi' not found
 
 ### Doctests (`.github/workflows/doctests.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919267508 — dark (conclusion: `failure`), 2026-12-12 02:27 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/49056517867 — dark (conclusion: `failure`), 2026-12-13 02:28 UTC
 - Dark since: 2026-12-12 02:27 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### Nvidia CI - Flash Attn (`.github/workflows/self-scheduled-flash-attn-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48919422408 — dark (conclusion: `failure`), 2026-12-12 02:28 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/49056659905 — dark (conclusion: `failure`), 2026-12-13 02:30 UTC
 - Dark since: 2026-12-12 02:28 UTC (first run of the current streak)
-- Job / step: `Model CI / run_models_gpu (aws-g5-4xlarge-cache, 0) / run_models_gpu (models/audio_spectrogram_transformer)` → `Run all tests on GPU`
-- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
-
-<details><summary>End of the job log</summary>
-
-```
-drwxr-xr-x.  3 root root     97 Dec 12 02:50 reports
-drwxr-xr-x.  3 root root     84 Dec 12 00:47 scripts
--rw-r--r--.  1 root root  12787 Dec 12 00:47 setup.py
-drwxr-xr-x.  1 root root     67 Dec 12 00:47 src
--rw-r--r--.  1 root root 208785 Dec 12 02:51 test_outputs.txt
-drwxr-xr-x.  1 root root    111 Dec 12 02:50 tests
-drwxr-xr-x.  1 root root     56 Dec 12 02:50 utils
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/ba16aa10-f5d6-11f1-81ea-ed08504e6086.sh], exit code 1
-```
-
-</details>
+- Likely cause: no cause found in annotations
 
 ### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
 
@@ -152,31 +92,31 @@ Hub cache on the local disk (563 GB free)
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48923695088 — dark (conclusion: `failure`), 2026-12-12 03:12 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/49060307269 — dark (conclusion: `failure`), 2026-12-13 03:12 UTC
 - Dark since: 2026-12-12 03:12 UTC (first run of the current streak)
-- Job / step: `Test vLLM examples and weight mapping` → `Example: chat`
+- Job / step: `Test vLLM tokenizers, chat templates and configs` → `Test: vLLM config from Hub configs`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
-    raise _format(RepositoryNotFoundError, message, response, repo_type=repo_type, repo_id=repo_id) from e
-huggingface_hub.errors.RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-6b1cbcf1-0e43fc273cb9b8d574c7cccb;b1660a65-8eb8-41c8-ad3e-66735a270084)
-Repository Not Found for url: https://huggingface.co/api/models/meta-llama/Llama-3.2-1B-Instruct/tree/main?recursive=true&expand=false.
-Please make sure you specified the correct `repo_id` and `repo_type`.
-If you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions.
-For more details, see https://huggingface.co/docs/huggingface_hub/authentication
-User Access Token "HF transformers CI" is expired
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/9e0fd770-f5da-11f1-9984-93679b468694.sh], exit code 1
+    warnings.warn(
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_config.py::test_mamba_ssm_cache_dtype_rejected_by_flashinfer_prefill[fp8] - Failed: DID NOT RAISE ValueError
+FAILED tests/test_config.py::test_mamba_ssm_cache_dtype_rejected_by_flashinfer_prefill[int8] - Failed: DID NOT RAISE ValueError
+FAILED tests/test_config.py::test_mamba_ssm_cache_dtype_requires_automatic_ssu_algorithm - Failed: DID NOT RAISE ValueError
+= 3 failed, 625 passed, 11 skipped, 144 deselected, 4 warnings in 488.20s (0:08:08) =
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/e0d10790-f6a8-11f1-9f8b-17e723d148a1.sh], exit code 1
 ```
 
 </details>
 
 ### SGLang Integration Tests (`.github/workflows/sglang-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/48923976315 — dark (conclusion: `failure`), 2026-12-12 03:14 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/49060569656 — dark (conclusion: `failure`), 2026-12-13 03:15 UTC
 - Dark since: 2026-12-12 03:14 UTC (first run of the current streak)
-- Job / step: `SGLang integration (audio)` → `Run canonical SGLang integration tests`
+- Job / step: `SGLang integration (loader-compat)` → `Run canonical SGLang integration tests`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
@@ -189,7 +129,29 @@ INTERNALERROR>     PROCESSOR_MAPPING.register(config_class, processor_class, exi
 INTERNALERROR>   File "/__w/transformers/transformers/transformers/src/transformers/models/auto/auto_factory.py", line 743, in register
 INTERNALERROR>     raise ValueError(f"'{key}' is already used by a Transformers model.")
 INTERNALERROR> ValueError: '<class 'sglang.srt.configs.deepseek_ocr.DeepseekVLV2Config'>' is already used by a Transformers model.
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/523c5820-f5dd-11f1-bfb0-45e82049d9a0.sh], exit code 3
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/e8d80360-f6aa-11f1-8f1a-9dd004614152.sh], exit code 3
+```
+
+</details>
+
+### vLLM Integration Tests (GPU) (`.github/workflows/vllm-ci-gpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/49060078278 — dark (conclusion: `failure`), 2026-12-13 03:09 UTC
+- Dark since: 2026-12-13 03:09 UTC (first run of the current streak)
+- Job / step: `Test vLLM transformers backend (shard 2 / 4)` → `Test: test_transformers (shard 2 / 4)`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+E           ValueError: expected exactly one KV expansion method call
+vllm/model_executor/models/transformers/fusers/mla.py:113: ValueError
+------------------------------ Captured log call -------------------------------
+WARNING  transformers.modeling_utils:logging.py:340 You tried to access the `AttentionInterface` with a `config._attn_implementation` set to `None`. This is expected if you use an Attention Module as a standalone Module…
+=========================== short test summary info ============================
+FAILED tests/models/transformers/fusers/test_mla.py::test_update_forward_rewrites_real_attention[64] - ValueError: expected exactly one KV expansion method call
+======================== 1 failed, 45 passed in 16.40s =========================
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/011ce8d0-f6a3-11f1-80c9-6fdabb82dd37.sh], exit code 1
 ```
 
 </details>

@@ -1,8 +1,8 @@
 <!-- dark-draft: RoutineMiku/apkstart -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: RoutineMiku/apkstart
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-13); nothing to file
 - **Would be filed at:** https://github.com/RoutineMiku/apkstart/issues/new
 - **Stars:** 12185 · **Generated:** 2026-12-13T01:05:14.097Z
 - Nothing in this file has been sent anywhere.

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 162924 · **Generated:** 2026-12-13T01:05:14.097Z
+- **Stars:** 162939 · **Generated:** 2026-12-13T06:48:57.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,10 +18,10 @@ CI: "DB Compatibility Matrix" workflow failing on main since 2026-12-12
 <!-- BEGIN BODY -->
 Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibility-matrix.yml`) on `main` has been failing since 2026-12-12. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/48917948862 — dark (conclusion: `failure`), 2026-12-12 02:14 UTC
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/49055414219 — dark (conclusion: `failure`), 2026-12-13 02:15 UTC
 - Dark since: 2026-12-12 02:14 UTC (first run of the current streak)
 - Job / step: `MySQL 8.0 Integration` → `Run MySQL Container Integration Tests`
-- Likely cause: ===== 1 failed, 2080 passed, 31 skipped, 343 warnings in 517.68s (0:08:37) =====
+- Likely cause: ===== 1 failed, 2080 passed, 31 skipped, 343 warnings in 531.28s (0:08:51) =====
 
 <details><summary>End of the job log</summary>
 
@@ -30,9 +30,9 @@ Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibilit
 =========================== short test summary info ============================
 FAILED api/tests/e2e_tests/containers/repositories/knowledge/test_dataset_creation.py::test_template_locks_cover_and_workflow_files_in_reclamation_order[True] - sqlalchemy.exc.OperationalError: (pymysql.err.OperationalE…
 [SQL: DELETE FROM upload_files WHERE upload_files.id = %(id_1)s]
-[parameters: {'id_1': 'dd2fd295-d9f5-4ea1-aa5f-69aa35ab7c0d'}]
+[parameters: {'id_1': '265ad8fb-bc98-43b2-8184-50305e50df24'}]
 (Background on this error at: https://sqlalche.me/e/20/e3q8)
-===== 1 failed, 2080 passed, 31 skipped, 343 warnings in 517.68s (0:08:37) =====
+===== 1 failed, 2080 passed, 31 skipped, 343 warnings in 531.28s (0:08:51) =====
 ##[error]Process completed with exit code 1.
 ```
 

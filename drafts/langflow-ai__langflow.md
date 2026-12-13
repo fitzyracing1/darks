@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157245 · **Generated:** 2026-12-13T01:05:14.097Z
+- **Stars:** 157245 · **Generated:** 2026-12-13T06:48:57.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,25 +42,9 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/48905598391 — dark (conclusion: `failure`), 2026-12-12 00:25 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49045754265 — dark (conclusion: `failure`), 2026-12-13 00:27 UTC
 - Dark since: 2026-12-08 00:21 UTC (first run of the current streak)
-- Job / step: `Run Backend Unit Tests / build / Unit Tests - Python 3.11 - Group 4` → `Run unit tests`
-- Likely cause: test_standalone_lfx_bundles_extra_requires_patched_legacy_metadata (src/backend/tests/unit/test_security_dependency_floors.py:388)
-
-<details><summary>End of the job log</summary>
-
-```
-[gw1] [ 93%] PASSED src/backend/tests/unit/test_redis_job_queue_service.py::test_task_service_launch_does_not_trigger_polling_watchdog
-src/backend/tests/unit/test_security_cors.py::TestCORSConfiguration::test_default_cors_settings_secure_future
-[gw1] [ 93%] SKIPPED src/backend/tests/unit/test_security_cors.py::TestCORSConfiguration::test_default_cors_settings_secure_future
-src/backend/tests/unit/test_security_cors.py::TestCORSConfiguration::test_cors_origins_contain_wildcard[origins6-False]
-[gw1] [ 93%] PASSED src/backend/tests/unit/test_security_cors.py::TestCORSConfiguration::test_cors_origins_contain_wildcard[origins6-False]
-src/backend/tests/unit/test_security_cors.py::TestRefreshTokenSecurity::test_refresh_cookie_defaults_support_same_site_http
-[gw1] [ 93%] PASSED src/backend/tests/unit/test_security_cors.py::TestRefreshTokenSecurity::test_refresh_cookie_defaults_support_same_site_http
-##[error]test_standalone_lfx_bundles_extra_requires_patched_legacy_metadata
-```
-
-</details>
+- Likely cause: no cause found in annotations
 
 If this is already known or expected, feel free to close. Thanks for maintaining langflow!
 

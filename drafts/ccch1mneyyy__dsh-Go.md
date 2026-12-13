@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 49467 · **Generated:** 2026-12-13T01:05:14.097Z
+- **Stars:** 50136 · **Generated:** 2026-12-13T06:48:57.839Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "iOS compile" workflow failing on main since 2026-12-12
 <!-- BEGIN BODY -->
 Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been failing since 2026-12-12. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49023424743 — dark (conclusion: `failure`), 2026-12-12 20:38 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49069126070 — dark (conclusion: `failure`), 2026-12-13 04:56 UTC
 - Dark since: 2026-12-12 16:19 UTC (first run of the current streak)
-- Job / step: `engine` → `Run real guest tools through the simulator approval chain`
+- Job / step: `engine` → `Run a round on the simulator`
 - Likely cause: searchd EXC_CRASH SIGABRT  Abort trap: 6 | libsystem_kernel.dylib __pthread_kill+8 | libsystem_pthread.dylib pthread_kill+264 | libsystem_c.dylib abort+116 | libsystem_c.dylib abort_report_np+80 | SpotlightIndex __si_indexingWatchdogInit_bl
 
 <details><summary>End of the job log</summary>
 
 ```
-      "pendingBytes": 0,
-      "pendingOversized": false,
-      "pendingTextWithheld": false
-    }
-  },
-  "error": "assertion-failed"
+    "[ready] http://127.0.0.1:50132",
+    "[stdout] dsh web: http://127.0.0.1:50132/?token=[redacted]
+    "{\"kind\":\"exit\",\"stream\":\"\",\"line\":\"\",\"baseUrl\":\"\",\"token\":\"\",\"errorCode\":\"\",\"message\":\"\",\"exitCode\":0}",
+    "[smoke exited] 0"
+  ]
 }
-##[error]Process completed with exit code 1.
+##[notice]{"status":"ROUND_PASSED","stage":"restart","readyMs":20407,"restart":"not-run","approvals":4,"phoneEndpoint":true,"phoneTools":13,"browserTools":11,"systemTools":8,"modelRequests":["write","edit","read","grep"…
+##[error]mux closed
 ```
 
 </details>
