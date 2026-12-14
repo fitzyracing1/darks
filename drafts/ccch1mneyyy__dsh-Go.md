@@ -4,21 +4,23 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 51856 · **Generated:** 2026-12-14T01:04:23.517Z
+- **Stars:** 52431 · **Generated:** 2026-12-14T07:03:35.058Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "iOS compile" workflow failing on main since 2026-12-12
+CI: 2 workflows dark on main ("iOS compile", "CI")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been failing since 2026-12-12. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49181951783 — dark (conclusion: `failure`), 2026-12-13 23:58 UTC
+### iOS compile (`.github/workflows/ios-compile.yml`)
+
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49210537598 — dark (conclusion: `failure`), 2026-12-14 04:11 UTC
 - Dark since: 2026-12-12 16:19 UTC (first run of the current streak)
 - Job / step: `engine` → `Check background pause budget and lifecycle grants`
 - Likely cause: FAILED (failures=1)
@@ -31,8 +33,30 @@ Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main`
                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError: {'dsh/phone/settings_observing'} is not false : ['dsh/phone/settings_observing']
 ----------------------------------------------------------------------
-Ran 6 tests in 1.099s
+Ran 6 tests in 0.471s
 FAILED (failures=1)
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49210537495 — dark (conclusion: `failure`), 2026-12-14 04:11 UTC
+- Dark since: 2026-12-14 04:11 UTC (first run of the current streak)
+- Job / step: `Runtime, bridge and memory replay` → `Unit tests`
+- Likely cause: expected: 'log-only title',
+
+<details><summary>End of the job log</summary>
+
+```
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: 'log-only title',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
 ##[error]Process completed with exit code 1.
 ```
 

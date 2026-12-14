@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49986 · **Generated:** 2026-12-14T01:04:23.517Z
+- **Stars:** 49999 · **Generated:** 2026-12-14T07:03:35.058Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("test-impact-artifact", "Release", "Cache warm", +2 more)
+CI: 3 workflows dark on main ("test-impact-artifact", "Cache warm", "Nightly Soak")
 <!-- END TITLE -->
 
 ## Body
@@ -22,19 +21,29 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49183266470 — dark (conclusion: `cancelled`), 2026-12-14 00:10 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49201550135 — dark (conclusion: `failure`), 2026-12-14 02:54 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `publish` → `Publish the bundle`
+- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 
-### Release (`.github/workflows/release.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/48639580923 — dark (conclusion: `failure`), 2026-12-10 20:24 UTC
-- Dark since: 2026-12-10 20:24 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
+```
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 3.6 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.5 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 7.6 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 5.8 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.0 s
+map: 11141 tests, 325 incomplete, 30180 functions -> /tmp/tmp.YoNg5DlZrF/coverage
+test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### Cache warm (`.github/workflows/cache-warm.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49056533906 — dark (conclusion: `failure`), 2026-12-13 02:28 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49198789933 — dark (conclusion: `failure`), 2026-12-14 02:29 UTC
 - Dark since: 2026-12-12 02:27 UTC (first run of the current streak)
 - Job / step: `warm-unix (macos-15-intel, cc, c++)` → `ccache stats`
 - Likely cause: The action 'Install ccache (macOS)' has timed out after 10 minutes.
@@ -46,7 +55,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 ==> Applying b89858b83d68d7e29e0c5b0bb803f8a68271710c.patch
 ==> ./configure --disable-silent-rules --disable-examples-build --with-openssl -
 ==> make install
-🍺  /usr/local/Cellar/libssh2/1.11.1_7: 201 files, 1.3MB, built in 24 seconds
+🍺  /usr/local/Cellar/libssh2/1.11.1_7: 201 files, 1.3MB, built in 31 seconds
 ==> Upgrading ccache dependency: cmake (4.4.3 -> 4.5.1)
 ==> ./bootstrap --prefix=/usr/local/Cellar/cmake/4.5.1 --no-system-libs --parall
 ##[error]The action 'Install ccache (macOS)' has timed out after 10 minutes.
@@ -71,28 +80,6 @@ OK: baseline RSS=15728640 FDs=-1
 --- Phase 3: workload loop (240m) ---
 Terminate batch job (Y/N)?
 ^C
-##[error]The operation was canceled.
-```
-
-</details>
-
-### CodeQL SAST (`.github/workflows/codeql.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49183276691 — dark (conclusion: `cancelled`), 2026-12-14 00:10 UTC
-- Dark since: 2026-12-13 23:33 UTC (first run of the current streak)
-- Job / step: `analyze (c-cpp, manual, codeql-cpp)` → `Perform CodeQL Analysis`
-- Likely cause: Canceling since a higher priority waiting request for codeql-c-cpp-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-[38/61 eval 5m10s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/OO/UnsafeUseOfThis.bqrs.
-[39/61 eval 5m18s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/Memory Management/UsingExpiredStackAddress.bqrs.
-[40/61 eval 5m20s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/RedundantNullCheckSimple.bqrs.
-[41/61 eval 7m34s] Evaluation done; writing results to codeql/cpp-queries/Security/CWE/CWE-611/XXE.bqrs.
-[42/61 eval 10m28s] Evaluation done; writing results to codeql/cpp-queries/Security/CWE/CWE-079/CgiXss.bqrs.
-[43/61 eval 12m41s] Evaluation done; writing results to codeql/cpp-queries/Critical/NewFreeMismatch.bqrs.
-[44/61 eval 10m53s] Evaluation done; writing results to codeql/cpp-queries/Security/CWE/CWE-131/NoSpaceForZeroTerminator.bqrs.
 ##[error]The operation was canceled.
 ```
 

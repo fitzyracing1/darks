@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/zylon-ai/private-gpt/issues/new
-- **Stars:** 57682 · **Generated:** 2026-12-14T01:04:23.517Z
+- **Stars:** 57683 · **Generated:** 2026-12-14T07:03:35.058Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### update-claude-specs (`.github/workflows/update-claude-specs.yml`)
 
-- Latest run on `main`: https://github.com/zylon-ai/private-gpt/actions/runs/47740813159 — dark (conclusion: `failure`), 2026-12-07 03:12 UTC
+- Latest run on `main`: https://github.com/zylon-ai/private-gpt/actions/runs/49203974527 — dark (conclusion: `failure`), 2026-12-14 03:14 UTC
 - Dark since: 2026-09-14 03:19 UTC (first run of the current streak)
 - Job / step: `update` → `Update Claude specs and lock file`
 - Likely cause: RuntimeError: openapi_spec_url not found in https://raw.githubusercontent.com/anthropics/anthropic-sdk-typescript/main/.stats.yml
