@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50008 · **Generated:** 2026-12-14T12:47:07.984Z
+- **Stars:** 50015 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("test-impact-artifact", "Cache warm", "Nightly Soak")
+CI: 5 workflows dark on main ("test-impact-artifact", "Cache warm", "Nightly Soak", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,25 +22,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49201550135 — dark (conclusion: `failure`), 2026-12-14 02:54 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49357765454 — dark (conclusion: `cancelled`), 2026-12-14 18:14 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
-- Job / step: `publish` → `Publish the bundle`
-- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
-
-<details><summary>End of the job log</summary>
-
-```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 3.6 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.5 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 7.6 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 5.8 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.0 s
-map: 11141 tests, 325 incomplete, 30180 functions -> /tmp/tmp.YoNg5DlZrF/coverage
-test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: run cancelled
 
 ### Cache warm (`.github/workflows/cache-warm.yml`)
 
@@ -84,6 +69,20 @@ Terminate batch job (Y/N)?
 ```
 
 </details>
+
+### CodeQL SAST (`.github/workflows/codeql.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49357765435 — dark (conclusion: `cancelled`), 2026-12-14 18:14 UTC
+- Dark since: 2026-12-14 18:04 UTC (first run of the current streak)
+- Job / step: `analyze (python, none, codeql-py)`
+- Likely cause: Canceling since a higher priority waiting request for codeql-python-refs/heads/main exists
+
+### OpenSSF Scorecard (`.github/workflows/scorecard.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49357765381 — dark (conclusion: `cancelled`), 2026-12-14 18:14 UTC
+- Dark since: 2026-12-14 18:04 UTC (first run of the current streak)
+- Job / step: `scorecard`
+- Likely cause: Canceling since a higher priority waiting request for scorecard-refs/heads/main exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining codebase-memory-mcp!
 

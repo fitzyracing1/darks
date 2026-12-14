@@ -4,20 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28984 · **Generated:** 2026-12-14T12:47:07.984Z
+- **Stars:** 28983 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Upgrade checks (`.github/workflows/run-upgrade-checks.yml`): [issue #7303](https://github.com/PrefectHQ/fastmcp/issues/7303) "Upgrade checks failing on main branch"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("PBT campaign", "Downstream smoke")
+CI: 2 workflows dark on main ("TypeScript release", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -25,45 +18,45 @@ CI: 2 workflows dark on main ("PBT campaign", "Downstream smoke")
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-### PBT campaign (`.github/workflows/pbt-campaign.yml`)
+### TypeScript release (`.github/workflows/ts-release.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49236515948 — dark (conclusion: `cancelled`), 2026-12-14 07:35 UTC
-- Dark since: 2026-12-12 07:22 UTC (first run of the current streak)
-- Job / step: `campaign` → `Hunt`
-- Likely cause: The job has exceeded the maximum execution time of 20m0s
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49358320881 — dark (conclusion: `failure`), 2026-12-14 18:17 UTC
+- Dark since: 2026-12-14 13:37 UTC (first run of the current streak)
+- Job / step: `TS release` → `Create Release PR or publish to npm`
+- Likely cause: GitHub Actions is not permitted to create or approve pull requests. - https://docs.github.com/rest/pulls/pulls#create-a-pull-request
 
 <details><summary>End of the job log</summary>
 
 ```
- + watchfiles==1.2.0
- + wcwidth==0.8.2
- + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=3742]
-Cache not found for input keys: pbt-db-49236515948-1, pbt-db-
-bringing up nodes...
-bringing up nodes...
-##[error]The operation was canceled.
+5 vulnerabilities (1 low, 3 moderate, 1 high)
+To address issues that do not require attention, run:
+  npm audit fix
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+Run `npm audit` for details.
+Creating pull request
+##[error]GitHub Actions is not permitted to create or approve pull requests. - https://docs.github.com/rest/pulls/pulls#create-a-pull-request
 ```
 
 </details>
 
-### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
+### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49199712289 — dark (conclusion: `failure`), 2026-12-14 02:37 UTC
-- Dark since: 2026-12-14 02:37 UTC (first run of the current streak)
-- Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
-- Likely cause: 2 failed
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49358320988 — dark (conclusion: `failure`), 2026-12-14 18:17 UTC
+- Dark since: 2026-12-14 18:17 UTC (first run of the current streak)
+- Job / step: `Python / Tests: Python 3.14 on ubuntu-latest` → `Run unit tests`
+- Likely cause: = 1 failed, 12791 passed, 6 skipped, 3 xfailed, 145 warnings in 123.53s (0:02:03) =
 
 <details><summary>End of the job log</summary>
 
 ```
-│  tests/test…  │  TestMCPToo…  │  869          │  903         │  TimeoutErr…  │
-└───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
-Results (631.91s):
-         2 failed
-       266 passed
-         2 skipped
-         1 deselected
+0.58s call     tests/server/test_stdio_stateless.py::test_call_without_initialize[False]
+0.58s call     tests/server/test_stdio_stateless.py::test_call_without_initialize[True]
+0.55s call     tests/client/transports/test_config_timeout.py::test_entry_timeout_limits_requests[stdio-False-2]
+0.54s call     tests/client/transports/test_config_timeout.py::test_entry_timeout_limits_requests[sse-False-2]
+=========================== short test summary info ============================
+FAILED tests/client/test_sse.py::TestTimeout::test_timeout - anyio.BrokenResourceError
+= 1 failed, 12791 passed, 6 skipped, 3 xfailed, 145 warnings in 123.53s (0:02:03) =
 ##[error]Process completed with exit code 1.
 ```
 

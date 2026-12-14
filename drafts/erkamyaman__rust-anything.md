@@ -4,44 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 16650 · **Generated:** 2026-12-14T12:47:07.984Z
+- **Stars:** 16719 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("contributor cards", "CI")
+CI: "CI" workflow failing on main since 2026-12-13
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-13. Here is what I saw, in case it's useful:
 
-### contributor cards (`.github/workflows/contributor-cards.yml`)
-
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/49280695276 — dark (conclusion: `skipped`), 2026-12-14 11:57 UTC
-- Dark since: 2026-12-12 21:01 UTC (first run of the current streak)
-- Likely cause: run skipped
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/49157647137 — dark (conclusion: `failure`), 2026-12-13 20:08 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/49346115035 — dark (conclusion: `failure`), 2026-12-14 17:19 UTC
 - Dark since: 2026-12-13 09:19 UTC (first run of the current streak)
 - Job / step: `check` → `Run cargo test`
-- Likely cause: error: test failed, to rerun pass '--test loop'
+- Likely cause: error: test failed, to rerun pass '--test selftest'
 
 <details><summary>End of the job log</summary>
 
 ```
-  left: ["Limits", "walk", "apply", "configure"]
- right: ["walk", "apply", "configure", "Limits"]
+  left: "gate: literals, runtime, held-out"
+ right: "gate: literals, runtime"
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 failures:
-    python_modules_bridge_record_and_diff
-test result: FAILED. 87 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 141.71s
-error: test failed, to rerun pass `--test loop`
+    selftest_catches_what_it_claims_and_names_what_it_does_not
+test result: FAILED. 5 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 164.84s
+error: test failed, to rerun pass `--test selftest`
 ##[error]Process completed with exit code 101.
 ```
 

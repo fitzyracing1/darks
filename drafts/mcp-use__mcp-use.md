@@ -4,14 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mcp-use/mcp-use/issues/new
-- **Stars:** 11074 · **Generated:** 2026-12-14T12:47:07.984Z
+- **Stars:** 11074 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- Documentation (`.github/workflows/docs.yml`): [issue #3278](https://github.com/mcp-use/mcp-use/issues/3278) "fix(ci): API documentation fails with TypeDoc and minimatch 11"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -24,7 +18,7 @@ CI: "Sync inspector subfolder to mcp-use/inspector" workflow failing on main sin
 <!-- BEGIN BODY -->
 Hi! The **Sync inspector subfolder to mcp-use/inspector** workflow (`.github/workflows/sync-inspector.yml`) on `main` has been failing since 2026-12-02. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/mcp-use/mcp-use/actions/runs/48877398344 — dark (conclusion: `failure`), 2026-12-11 21:16 UTC
+- Latest run on `main`: https://github.com/mcp-use/mcp-use/actions/runs/49356253750 — dark (conclusion: `failure`), 2026-12-14 18:07 UTC
 - Dark since: 2026-12-02 15:49 UTC (first run of the current streak)
 - Job / step: `sync-inspector` → `Commit and push to mirror repo`
 - Likely cause: fatal: Authentication failed for 'https://github.com/mcp-use/inspector.git/'
@@ -32,7 +26,7 @@ Hi! The **Sync inspector subfolder to mcp-use/inspector** workflow (`.github/wor
 <details><summary>End of the job log</summary>
 
 ```
- create mode 100644 src/server/events-inbox.ts
+ create mode 100644 src/server/proxy/resource-challenges.ts
  create mode 100644 tests/e2e/events.test.ts
  create mode 100644 tests/e2e/fixtures/events-server.ts
  create mode 100644 tests/unit/eventsProtocol.test.ts

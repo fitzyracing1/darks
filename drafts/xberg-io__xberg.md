@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9701 · **Generated:** 2026-12-14T12:47:07.984Z
+- **Stars:** 9701 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
@@ -27,32 +27,32 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49267941171 — dark (conclusion: `cancelled`), 2026-12-14 10:43 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49343648576 — dark (conclusion: `cancelled`), 2026-12-14 17:07 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust tract-only (no-ORT)`
+- Job / step: `Rust pdfium gating (no library)` → `Run actions/checkout@v7`
 - Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
-
-### CI Integrations (`.github/workflows/ci-integrations.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49230913201 — dark (conclusion: `failure`), 2026-12-14 06:55 UTC
-- Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
-- Likely cause: [integrations:ci:test:python-all] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/test_pipeline.py::test_to_documents_single_string_returns_flat_list - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_ato_documents_matches_sync - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_to_documents_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_input_list - AttributeError: 'NoneType' object has no attribute 'copy'
-26 failed, 7 passed in 1.12s
-[integrations:ci:test:python-all] ERROR task failed
-##[error]Process completed with exit code 1.
+ * [new ref]         781a770b786e35e8e2b7a42e06f748c52b389bb0 -> origin/main
+  origin/main
+781a770b786e35e8e2b7a42e06f748c52b389bb0
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+Submodule 'test_documents' (https://github.com/xberg-io/test_documents.git) registered for path 'test_documents'
+Cloning into '/home/runner/work/xberg/xberg/test_documents'...
+##[error]The operation was canceled.
 ```
 
 </details>
+
+### CI Integrations (`.github/workflows/ci-integrations.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49343648379 — dark (conclusion: `cancelled`), 2026-12-14 17:07 UTC
+- Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
+- Job / step: `Build local integration bindings`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 ### CI NLI Advisories (`.github/workflows/ci-nli-advisories.yaml`)
 

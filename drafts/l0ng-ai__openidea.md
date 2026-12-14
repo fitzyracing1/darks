@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 14672 · **Generated:** 2026-12-14T12:47:07.984Z
+- **Stars:** 14707 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CI", "Nightly", "Refresh docs plugin catalog", +1 more)
+CI: 3 workflows dark on main ("CI", "Refresh docs plugin catalog", "Language smoke")
 <!-- END TITLE -->
 
 ## Body
@@ -21,16 +22,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49287363915 — dark (conclusion: `cancelled`), 2026-12-14 12:34 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49347685545 — dark (conclusion: `cancelled`), 2026-12-14 17:26 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
-
-### Nightly (`.github/workflows/nightly.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49145555711 — dark (conclusion: `failure`), 2026-12-13 18:14 UTC
-- Dark since: 2026-12-13 18:14 UTC (first run of the current streak)
-- Job / step: `release / binaries / Build (Linux arm64)`
-- Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
 
 ### Refresh docs plugin catalog (`.github/workflows/docs-plugin-catalog.yml`)
 
@@ -56,9 +50,10 @@ pull request create failed: GraphQL: GitHub Actions is not permitted to create o
 
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49287364157 — dark (conclusion: `cancelled`), 2026-12-14 12:34 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49344130786 — dark (conclusion: `cancelled`), 2026-12-14 17:09 UTC
 - Dark since: 2026-12-14 05:36 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Changes`
+- Likely cause: Canceling since a higher priority waiting request for language-smoke-refs/heads/main exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

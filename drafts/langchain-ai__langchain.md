@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150784 · **Generated:** 2026-12-14T12:47:07.984Z
+- **Stars:** 150797 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/49113020781 — dark (conclusion: `failure`), 2026-12-13 13:04 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/49292956869 — dark (conclusion: `failure`), 2026-12-14 13:05 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/google-vertexai` → `🚀 Run Integration Tests`
-- Likely cause: Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smi…
+- Job / step: `🐍 Python 3.11: libs/partners/xai` → `🚀 Run Integration Tests`
+- Likely cause: ======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 2 warnings in 26.57s =======
 
 <details><summary>End of the job log</summary>
 
 ```
-25.89s call     tests/integration_tests/test_standard.py::TestGemini_15_AIStandard::test_image_inputs
-=========================== short test summary info ============================
-FAILED tests/integration_tests/test_chat_models.py::test_chat_vertexai_gemini_function_calling_with_multiple_parts - assert False
- +  where False = any(<generator object test_chat_vertexai_gemini_function_calling_with_multiple_parts.<locals>.<genexpr> at 0x780e41141380>)
-= 1 failed, 121 passed, 154 skipped, 4 xfailed, 4 xpassed, 11 warnings, 1 retried in 646.18s (0:10:46) =
-Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smi…
-make: *** [Makefile:18: integration_tests] Error 1
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_message_with_name - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error':…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argumen…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model1] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error'…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error'…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'erro…
+======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 2 warnings in 26.57s =======
+make: *** [Makefile:22: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```
 

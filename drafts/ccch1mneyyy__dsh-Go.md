@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 53025 · **Generated:** 2026-12-14T12:47:07.984Z
+- **Stars:** 53934 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "iOS compile" workflow failing on main since 2026-12-12
 <!-- BEGIN BODY -->
 Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been failing since 2026-12-12. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49278676794 — dark (conclusion: `failure`), 2026-12-14 11:45 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49286055609 — dark (conclusion: `failure`), 2026-12-14 12:27 UTC
 - Dark since: 2026-12-12 16:19 UTC (first run of the current streak)
-- Job / step: `engine` → `Check background pause budget and lifecycle grants`
+- Job / step: `phone-protocol` → `Check the shared phone native owner without Apple services`
 - Likely cause: FAILED (failures=1)
 
 <details><summary>End of the job log</summary>
 
 ```
-    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                     sorted(dart_channels - ios_channels - exceptions))
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "/home/runner/work/dsh-Go/dsh-Go/tooling/ios/test-channel-contract.py", line 34, in test_every_new_shared_channel_has_ios_or_an_explicit_platform_exception
+    self.assertFalse(dart_channels - ios_channels - exceptions,
 AssertionError: {'dsh/phone/settings_observing'} is not false : ['dsh/phone/settings_observing']
 ----------------------------------------------------------------------
-Ran 6 tests in 1.242s
+Ran 6 tests in 0.114s
 FAILED (failures=1)
 ##[error]Process completed with exit code 1.
 ```
