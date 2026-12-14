@@ -4,22 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 28975 · **Generated:** 2026-12-13T18:41:08.830Z
+- **Stars:** 28979 · **Generated:** 2026-12-14T01:04:23.517Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("PBT campaign", "Downstream smoke")
+CI: "PBT campaign" workflow getting cancelled on main since 2026-12-12
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### PBT campaign (`.github/workflows/pbt-campaign.yml`)
+Hi! The **PBT campaign** workflow (`.github/workflows/pbt-campaign.yml`) on `main` has been getting cancelled since 2026-12-12. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49081509791 — dark (conclusion: `cancelled`), 2026-12-13 07:23 UTC
 - Dark since: 2026-12-12 07:22 UTC (first run of the current streak)
@@ -37,28 +35,6 @@ Cache not found for input keys: pbt-db-49081509791-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.
-```
-
-</details>
-
-### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
-
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49057321743 — dark (conclusion: `failure`), 2026-12-13 02:37 UTC
-- Dark since: 2026-12-13 02:37 UTC (first run of the current streak)
-- Job / step: `pydantic-ai test suite` → `Run pydantic-ai's MCP tests`
-- Likely cause: 2 failed
-
-<details><summary>End of the job log</summary>
-
-```
-│  tests/test…  │  TestMCPToo…  │  869          │  903         │  TimeoutErr…  │
-└───────────────┴───────────────┴───────────────┴──────────────┴───────────────┘
-Results (631.63s):
-         2 failed
-       266 passed
-         2 skipped
-         1 deselected
-##[error]Process completed with exit code 1.
 ```
 
 </details>

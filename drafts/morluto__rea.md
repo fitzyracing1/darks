@@ -4,23 +4,37 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 498241 · **Generated:** 2026-12-13T18:41:08.830Z
+- **Stars:** 498434 · **Generated:** 2026-12-14T01:04:23.517Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CodeQL production" workflow getting cancelled on main since 2026-12-13
+CI: 3 workflows dark on main ("CodeQL production", "CI", "Release")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CodeQL production** workflow (`.github/workflows/codeql.yml`) on `main` has been getting cancelled since 2026-12-13. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49147405630 — dark (conclusion: `cancelled`), 2026-12-13 18:32 UTC
+### CodeQL production (`.github/workflows/codeql.yml`)
+
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49187507533 — dark (conclusion: `cancelled`), 2026-12-14 00:48 UTC
 - Dark since: 2026-12-13 18:26 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49187507587 — dark (conclusion: `cancelled`), 2026-12-14 00:48 UTC
+- Dark since: 2026-12-14 00:36 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### Release (`.github/workflows/release.yml`)
+
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49187507709 — dark (conclusion: `cancelled`), 2026-12-14 00:48 UTC
+- Dark since: 2026-12-14 00:48 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rea!

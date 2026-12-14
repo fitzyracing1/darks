@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9698 · **Generated:** 2026-12-13T18:41:08.830Z
+- **Stars:** 9698 · **Generated:** 2026-12-14T01:04:23.517Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -27,13 +27,29 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49137821800 — dark (conclusion: `cancelled`), 2026-12-13 17:02 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49137829927 — dark (conclusion: `cancelled`), 2026-12-13 17:02 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Rust (ubuntu-24.04-arm)`
+- Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
+
+<details><summary>End of the job log</summary>
+
+```
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name itertools --edition=2018 /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/itertools-0.13.0/…
+   Compiling rgb v0.8.53
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name rgb --edition=2021 /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rgb-0.8.53/src/lib.rs -…
+       Fresh jsonschema-regex v0.65.0
+   Compiling typst-timing v0.15.1
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name typst_timing --edition=2024 /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/typst-timing-0…
+   Compiling safetensors v0.5.3
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name safetensors --edition=2021 /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/safetensors-0.5…
+```
+
+</details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49111143041 — dark (conclusion: `failure`), 2026-12-13 12:44 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49162182962 — dark (conclusion: `failure`), 2026-12-13 20:50 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
 - Likely cause: [integrations:ci:test:python-all] ERROR task failed
@@ -46,7 +62,7 @@ FAILED tests/test_pipeline.py::test_ato_documents_matches_sync - AttributeError:
 FAILED tests/test_pipeline.py::test_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_to_documents_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_input_list - AttributeError: 'NoneType' object has no attribute 'copy'
-26 failed, 7 passed in 1.17s
+26 failed, 7 passed in 1.12s
 [integrations:ci:test:python-all] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```

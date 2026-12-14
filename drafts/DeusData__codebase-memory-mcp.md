@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 49974 · **Generated:** 2026-12-13T18:41:08.830Z
+- **Stars:** 49986 · **Generated:** 2026-12-14T01:04:23.517Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("test-impact-artifact", "Release", "Cache warm", +1 more)
+CI: 5 workflows dark on main ("test-impact-artifact", "Release", "Cache warm", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,25 +22,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49062388520 — dark (conclusion: `failure`), 2026-12-13 03:36 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49183266470 — dark (conclusion: `cancelled`), 2026-12-14 00:10 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
-- Job / step: `publish` → `Publish the bundle`
-- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
-
-<details><summary>End of the job log</summary>
-
-```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 4.4 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 3.0 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 9.4 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 7.2 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.4 s
-map: 11078 tests, 324 incomplete, 30057 functions -> /tmp/tmp.08hWG1NNGk/coverage
-test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: run cancelled
 
 ### Release (`.github/workflows/release.yml`)
 
@@ -86,6 +71,28 @@ OK: baseline RSS=15728640 FDs=-1
 --- Phase 3: workload loop (240m) ---
 Terminate batch job (Y/N)?
 ^C
+##[error]The operation was canceled.
+```
+
+</details>
+
+### CodeQL SAST (`.github/workflows/codeql.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49183276691 — dark (conclusion: `cancelled`), 2026-12-14 00:10 UTC
+- Dark since: 2026-12-13 23:33 UTC (first run of the current streak)
+- Job / step: `analyze (c-cpp, manual, codeql-cpp)` → `Perform CodeQL Analysis`
+- Likely cause: Canceling since a higher priority waiting request for codeql-c-cpp-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+[38/61 eval 5m10s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/OO/UnsafeUseOfThis.bqrs.
+[39/61 eval 5m18s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/Memory Management/UsingExpiredStackAddress.bqrs.
+[40/61 eval 5m20s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/RedundantNullCheckSimple.bqrs.
+[41/61 eval 7m34s] Evaluation done; writing results to codeql/cpp-queries/Security/CWE/CWE-611/XXE.bqrs.
+[42/61 eval 10m28s] Evaluation done; writing results to codeql/cpp-queries/Security/CWE/CWE-079/CgiXss.bqrs.
+[43/61 eval 12m41s] Evaluation done; writing results to codeql/cpp-queries/Critical/NewFreeMismatch.bqrs.
+[44/61 eval 10m53s] Evaluation done; writing results to codeql/cpp-queries/Security/CWE/CWE-131/NoSpaceForZeroTerminator.bqrs.
 ##[error]The operation was canceled.
 ```
 

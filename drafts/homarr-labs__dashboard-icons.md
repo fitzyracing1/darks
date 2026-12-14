@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/homarr-labs/dashboard-icons/issues/new
-- **Stars:** 9248 · **Generated:** 2026-12-13T18:41:08.830Z
+- **Stars:** 9249 · **Generated:** 2026-12-14T01:04:23.517Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Main CI" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **Main CI** workflow (`.github/workflows/docker.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/homarr-labs/dashboard-icons/actions/runs/47668845443 — dark (conclusion: `failure`), 2026-12-06 15:45 UTC
+- Latest run on `main`: https://github.com/homarr-labs/dashboard-icons/actions/runs/49168659741 — dark (conclusion: `failure`), 2026-12-13 21:51 UTC
 - Dark since: 2026-12-01 19:45 UTC (first run of the current streak)
 - Job / step: `build-and-push` → `Back up PocketBase before updating its image or schema`
 - Likely cause: Deployment incomplete. Check backend startup/schema verification before retrying the frontend rollout.
@@ -26,7 +26,7 @@ Hi! The **Main CI** workflow (`.github/workflows/docker.yml`) on `main` has been
 <details><summary>End of the job log</summary>
 
 ```
-{"applicationId":"PdUPAcRs8hiqTSqIiqv6E","image":"ghcr.io/homarr-labs/dashboard-icons@sha256:12ff2a61e3eeb226face63ad2330fb0d64dc5cfd10b2a3ea534827708a3d9e9f","status":"done","replicas":3,"update":"completed","tasks":[{…
+{"applicationId":"PdUPAcRs8hiqTSqIiqv6E","image":"ghcr.io/homarr-labs/dashboard-icons@sha256:64a981caeef9dc529eb3053569983f15ce73aa40714bd0c4e4409fd7b2692e72","status":"done","replicas":3,"update":"completed","tasks":[{…
 {"proposalsRelation":true,"uniqueName":false,"galleryTarget":true,"dashboardWorkspace":true,"submissionIndexes":["CREATE INDEX idx_dashboard_submissions_updated ON submissions (updated DESC, id DESC)","CREATE INDEX idx_…
 node:internal/modules/run_main:107
     triggerUncaughtException(

@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84369 · **Generated:** 2026-12-13T18:41:08.830Z
+- **Stars:** 84386 · **Generated:** 2026-12-14T01:04:23.517Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "SonarCloud")
+CI: 2 workflows dark on main ("FreeBSD", "Perf (nightly)")
 <!-- END TITLE -->
 
 ## Body
@@ -59,28 +59,6 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
    Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe#c81dc560)
    Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
 ##[error]The operation was canceled.
-```
-
-</details>
-
-### SonarCloud (`.github/workflows/sonarcloud.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49134715413 — dark (conclusion: `failure`), 2026-12-13 16:32 UTC
-- Dark since: 2026-12-12 11:08 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 3 tests failed (exit 100)
-
-<details><summary>End of the job log</summary>
-
-```
-17:57:30.545 INFO  ------------- Upload SCA dependency files
-17:57:32.906 INFO  Successfully sent architecture data
-17:57:36.024 INFO  Sensor cache published successfully
-17:57:38.348 INFO  Analysis total time: 5:01.574 min
-17:57:38.350 INFO  SonarScanner Engine completed successfully
-17:57:38.547 INFO  EXECUTION SUCCESS
-17:57:38.548 INFO  Total time: 5:08.424s
-##[error]Coverage shard 3 tests failed (exit 100)
 ```
 
 </details>

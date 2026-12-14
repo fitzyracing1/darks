@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ohmyzsh/ohmyzsh/issues/new
-- **Stars:** 191170 · **Generated:** 2026-12-13T18:41:08.830Z
+- **Stars:** 191173 · **Generated:** 2026-12-14T01:04:23.517Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,10 +18,10 @@ CI: "Test and Deploy installer" workflow failing on master since 2026-12-02
 <!-- BEGIN BODY -->
 Hi! The **Test and Deploy installer** workflow (`.github/workflows/installer.yml`) on `master` has been failing since 2026-12-02. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/ohmyzsh/ohmyzsh/actions/runs/46934947129 — dark (conclusion: `failure`), 2026-12-02 17:53 UTC
+- Latest run on `master`: https://github.com/ohmyzsh/ohmyzsh/actions/runs/49162498901 — dark (conclusion: `failure`), 2026-12-13 20:53 UTC
 - Dark since: 2026-12-02 17:53 UTC (first run of the current streak)
 - Job / step: `Deploy installer in install.ohmyz.sh` → `Install Vercel CLI`
-- Likely cause: npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T17_54_27_293Z-debug-0.log
+- Likely cause: npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-13T20_54_32_045Z-debug-0.log
 
 <details><summary>End of the job log</summary>
 
@@ -32,7 +32,7 @@ npm error
 npm error aliases: clean-install, ic, install-clean, isntall-clean
 npm error
 npm error Run "npm help ci" for more info
-npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-02T17_54_27_293Z-debug-0.log
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-13T20_54_32_045Z-debug-0.log
 ##[error]Process completed with exit code 1.
 ```
 

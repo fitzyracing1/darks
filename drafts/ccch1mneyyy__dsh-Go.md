@@ -4,37 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 51604 · **Generated:** 2026-12-13T18:41:08.830Z
+- **Stars:** 51856 · **Generated:** 2026-12-14T01:04:23.517Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "iOS compile" workflow getting cancelled on main since 2026-12-12
+CI: "iOS compile" workflow failing on main since 2026-12-12
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-12-12. Here is what I saw, in case it's useful:
+Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been failing since 2026-12-12. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49141806593 — dark (conclusion: `cancelled`), 2026-12-13 17:39 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/49181951783 — dark (conclusion: `failure`), 2026-12-13 23:58 UTC
 - Dark since: 2026-12-12 16:19 UTC (first run of the current streak)
-- Job / step: `engine` → `Call the browser and system tools inside the app`
-- Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
+- Job / step: `engine` → `Check background pause budget and lifecycle grants`
+- Likely cause: FAILED (failures=1)
 
 <details><summary>End of the job log</summary>
 
 ```
-screen {} 200 2026ms ok
-type {"screen":"s13","id":37,"text":"wifi"} 200 24844ms ok
-screen {} 200 3666ms ok
-key {"screen":"s15","key":"home"} 200 9591ms ok
-apps {} 200 73ms ok
-nonsense {} 200 8ms error: 没有这个工具：nonsense
-done in 110904 ms
-##[error]The operation was canceled.
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     sorted(dart_channels - ios_channels - exceptions))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'dsh/phone/settings_observing'} is not false : ['dsh/phone/settings_observing']
+----------------------------------------------------------------------
+Ran 6 tests in 1.099s
+FAILED (failures=1)
+##[error]Process completed with exit code 1.
 ```
 
 </details>
