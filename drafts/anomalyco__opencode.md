@@ -4,36 +4,82 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 232917 · **Generated:** 2026-12-14T07:03:35.058Z
+- **Stars:** 232980 · **Generated:** 2026-12-14T12:47:07.984Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "release" workflow getting cancelled on dev since 2026-12-14
+CI: 3 workflows dark on dev ("release", "nightly-beta", "check-cli-rs")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **release** workflow (`.github/workflows/release.yml`) on `dev` has been getting cancelled since 2026-12-14. Here is what I saw, in case it's useful:
+Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/49187758251 — dark (conclusion: `cancelled`), 2026-12-14 00:51 UTC
+### release (`.github/workflows/release.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/49229961445 — dark (conclusion: `cancelled`), 2026-12-14 06:48 UTC
 - Dark since: 2026-12-14 00:51 UTC (first run of the current streak)
-- Job / step: `sign-macos` → `Download`
+- Job / step: `publish-npm` → `Publish`
 - Likely cause: The run was canceled by @Hona.
 
 <details><summary>End of the job log</summary>
 
 ```
-Found 19 artifact(s)
-Filtering artifacts by pattern 'build-npm'
-Preparing to download the following artifacts:
-- build-npm (ID: 16707497175, Size: 2192133953, Expected Digest: sha256:bc26aedb944fadbc68ca34d4a6187de7d8be57cf62a14842f5ba1d3ea8dadd87)
-Redirecting to blob download url: https://productionresultssa0.blob.core.windows.net/actions-results/4abd14ab-68d7-868f-a213-4c455fe8a122/workflow-job-run-67c53a5d-3556-5f9e-89dc-e2de4a0931b4/artifacts/944d75149a3d10865…
-Starting download of artifact to: /Users/runner/work/_temp/in/build-npm
-(node:1291) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+npm notice
+npm notice npm tokens that bypass 2FA are being restricted for account changes and direct publishing. Learn how to prepare: https://gh.io/npm-gat-bypass2fa-deprecation
+npm notice Publishing to https://registry.npmjs.org/ with tag dev and public access
+npm notice publish Signed provenance statement with source and build information from GitHub Actions
+npm notice publish Provenance statement published to transparency log: https://search.sigstore.dev/?logIndex=4392660549
+npm notice Your package is being processed and may take a few minutes to become available.
++ @opencode/cli-linux-x64@0.0.0-dev-1451
+##[error]The operation was canceled.
+```
+
+</details>
+
+### nightly-beta (`.github/workflows/nightly-beta.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/49254986577 — dark (conclusion: `failure`), 2026-12-14 09:30 UTC
+- Dark since: 2026-12-14 09:30 UTC (first run of the current streak)
+- Job / step: `dispatch` → `Dispatch beta test runs`
+- Likely cause: could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
+
+<details><summary>End of the job log</summary>
+
+```
+Metadata: read
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Complete job name: dispatch
+could not create workflow dispatch event: HTTP 422: No ref found for: beta (https://api.github.com/repos/anomalyco/opencode/actions/workflows/396447938/dispatches)
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### check-cli-rs (`.github/workflows/check-cli-rs.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/49256199211 — dark (conclusion: `cancelled`), 2026-12-14 09:37 UTC
+- Dark since: 2026-12-14 09:31 UTC (first run of the current streak)
+- Job / step: `check` → `Run bun run cargo test --locked --workspace --no-fail-fast`
+- Likely cause: The job has exceeded the maximum execution time of 45m0s
+
+<details><summary>End of the job log</summary>
+
+```
+test worktrees::a_session_moves_to_a_worktree ... ok
+test worktrees::a_new_worktree_is_staged_on_home_and_created_by_the_first_submit ... ok
+test worktrees::going_home_from_home_works_in_the_new_location ... ok
+test worktrees::picking_a_worktree_goes_home_there ... ok
+test worktrees::quick_switch_opens_pinned_sessions_and_deletes_drop_pins ... ok
+test worktrees::switching_home_between_worktrees_loads_the_branch_of_each ... ok
+test plugin_ownership::request_ownership_over_the_pipe ... ok
 ##[error]The operation was canceled.
 ```
 

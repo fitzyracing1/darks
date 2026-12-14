@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8058 · **Generated:** 2026-12-14T07:03:35.058Z
+- **Stars:** 8058 · **Generated:** 2026-12-14T12:47:07.984Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,9 +42,25 @@ Waiting 18 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49197616925 — dark (conclusion: `failure`), 2026-12-14 02:19 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49282637731 — dark (conclusion: `failure`), 2026-12-14 12:08 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
+- Job / step: `Static code analysis` → `Check code formatting`
+- Likely cause: ➤ YN0007: │ better-sqlite3@npm:13.2.0 must be built because it never has been before or the last one failed
+
+<details><summary>End of the job log</summary>
+
+```
+skills/repo-skills/review/domain-objects/SKILL.md (0ms)
+skills/repo-skills/review/performance/SKILL.md (0ms)
+skills/repo-skills/review/security/SKILL.md (0ms)
+skills/repo-skills/review/tests/SKILL.md (0ms)
+skills/repo-skills/review/webiny-standards/SKILL.md (0ms)
+Format issues found in above 7 files. Run without `--check` to fix.
+Finished in 2410ms on 19944 files using 4 threads.
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining webiny-js!
 

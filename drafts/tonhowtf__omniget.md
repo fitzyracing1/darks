@@ -4,43 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tonhowtf/omniget/issues/new
-- **Stars:** 14958 · **Generated:** 2026-12-14T07:03:35.058Z
+- **Stars:** 14960 · **Generated:** 2026-12-14T12:47:07.984Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("dead-code", "Fuzz")
+CI: "Fuzz" workflow failing on main since 2026-12-09
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### dead-code (`.github/workflows/dead-code.yml`)
-
-- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/47788402736 — dark (conclusion: `failure`), 2026-12-07 09:17 UTC
-- Dark since: 2026-11-23 09:17 UTC (first run of the current streak)
-- Job / step: `scan` → `Unused files and dependencies (knip)`
-- Likely cause: src/lib/icons/errors.test.ts
-
-<details><summary>End of the job log</summary>
-
-```
-src/lib/transfer/helpers.test.ts
-src/lib/tube/dash.test.ts
-src/lib/tube/ui.svelte.test.ts
-src/lib/visibility.test.ts
-src/lib/web-bridge/index.test.ts
-src/routes/(windows)/_kitchen-sink/page.test.ts
- ELIFECYCLE  Command failed with exit code 2.
-##[error]Process completed with exit code 2.
-```
-
-</details>
-
-### Fuzz (`.github/workflows/fuzz.yml`)
+Hi! The **Fuzz** workflow (`.github/workflows/fuzz.yml`) on `main` has been failing since 2026-12-09. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/48231293265 — dark (conclusion: `failure`), 2026-12-09 04:48 UTC
 - Dark since: 2026-12-09 04:48 UTC (first run of the current streak)

@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157258 · **Generated:** 2026-12-14T07:03:35.058Z
+- **Stars:** 157277 · **Generated:** 2026-12-14T12:47:07.984Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("GP Download Translations", "Nightly Build")
+CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "Store pytest durations")
 <!-- END TITLE -->
 
 ## Body
@@ -45,6 +45,28 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49185165107 — dark (conclusion: `failure`), 2026-12-14 00:27 UTC
 - Dark since: 2026-12-08 00:21 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
+
+### Store pytest durations (`.github/workflows/store_pytest_durations.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49231175104 — dark (conclusion: `failure`), 2026-12-14 06:57 UTC
+- Dark since: 2026-12-14 06:57 UTC (first run of the current streak)
+- Job / step: `measure (release-1.15.0) / Unit Tests - Python 3.11 - Group 6` → `Run unit tests`
+- Likely cause: Event loop is closed
+
+<details><summary>End of the job log</summary>
+
+```
+[gw0] [ 36%] PASSED src/backend/tests/unit/components/bundles/google/test_google_bq_sql_executor_component.py::TestBigQueryExecutorComponent::test_query_with_parameters
+src/backend/tests/unit/components/bundles/google/test_google_search_api.py::TestGoogleSearchAPICore::test_search_google_error_handling
+[gw0] [ 36%] PASSED src/backend/tests/unit/components/bundles/google/test_google_search_api.py::TestGoogleSearchAPICore::test_search_google_error_handling
+src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_component_versions[1.0.19]
+[gw0] [ 36%] SKIPPED src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_component_versions[1.0.19]
+src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_invalid_urls
+[gw0] [ 36%] PASSED src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_invalid_urls
+##[error]TestAPIRequestSSRFProtection.test_ssrf_protection_allows_public_urls
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining langflow!
 

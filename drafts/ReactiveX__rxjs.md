@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ReactiveX/rxjs/issues/new
-- **Stars:** 31737 · **Generated:** 2026-12-14T07:03:35.058Z
+- **Stars:** 31737 · **Generated:** 2026-12-14T12:47:07.984Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -43,7 +43,7 @@ Could not find 'scripts/release/authorize-stage.test.mjs, scripts/release/instal
 
 ### OSV vulnerability policy (`.github/workflows/osv.yml`)
 
-- Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/47773909169 — dark (conclusion: `failure`), 2026-12-07 07:41 UTC
+- Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/49238580101 — dark (conclusion: `failure`), 2026-12-14 07:49 UTC
 - Dark since: 2026-11-23 07:41 UTC (first run of the current streak)
 - Job / step: `No unreviewed release-reachable vulnerabilities` → `Run full OSV scan with only reviewed docs-tooling exceptions`
 - Likely cause: - GHSA-86w9-cpqp-85rv
