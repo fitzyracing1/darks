@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50029 · **Generated:** 2026-12-15T06:52:27.288Z
+- **Stars:** 50037 · **Generated:** 2026-12-15T12:46:19.302Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("test-impact-artifact", "Cache warm", "Nightly Soak", +2 more)
+CI: 4 workflows dark on main ("test-impact-artifact", "Cache warm", "Nightly Soak", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -22,9 +21,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49472013069 — dark (conclusion: `cancelled`), 2026-12-15 05:33 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49477485425 — dark (conclusion: `failure`), 2026-12-15 06:13 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `publish` → `Publish the bundle`
+- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+
+<details><summary>End of the job log</summary>
+
+```
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 2.0 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 1.3 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 5.4 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 3.8 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.0 s
+map: 11174 tests, 329 incomplete, 30306 functions -> /tmp/tmp.8HqeLOvRJm/coverage
+test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### Cache warm (`.github/workflows/cache-warm.yml`)
 
@@ -65,28 +80,6 @@ OK: baseline RSS=15728640 FDs=-1
 --- Phase 3: workload loop (240m) ---
 Terminate batch job (Y/N)?
 ^C
-##[error]The operation was canceled.
-```
-
-</details>
-
-### CodeQL SAST (`.github/workflows/codeql.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49472055973 — dark (conclusion: `cancelled`), 2026-12-15 05:34 UTC
-- Dark since: 2026-12-14 18:04 UTC (first run of the current streak)
-- Job / step: `analyze (c-cpp, manual, codeql-cpp)` → `Perform CodeQL Analysis`
-- Likely cause: Canceling since a higher priority waiting request for codeql-c-cpp-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-Cleaning up existing TRAP files after import...
-TRAP files cleaned up (4ms).
-Cleaning up scratch directory...
-Scratch directory cleaned up (0ms).
-[command]/opt/hostedtoolcache/CodeQL/2.27.7/x64/codeql/codeql database bundle /home/runner/work/_temp/codeql_databases/cpp --output=/home/runner/work/_temp/codeql_databases/cpp.zip --name=cpp
-Creating bundle metadata for /home/runner/work/_temp/codeql_databases/cpp...
-Creating zip file at /home/runner/work/_temp/codeql_databases/cpp.zip.
 ##[error]The operation was canceled.
 ```
 

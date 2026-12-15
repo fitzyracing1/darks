@@ -4,60 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/prisma/prisma-cli/issues/new
-- **Stars:** 26 · **Generated:** 2026-12-15T06:52:27.288Z
+- **Stars:** 26 · **Generated:** 2026-12-15T12:46:19.302Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Publish to npm", "End-to-end (real API)")
+CI: "Publish to npm" workflow failing on main since 2026-11-27
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Publish to npm** workflow (`.github/workflows/publish.yml`) on `main` has been failing since 2026-11-27. Here is what I saw, in case it's useful:
 
-### Publish to npm (`.github/workflows/publish.yml`)
-
-- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/48855687994 — dark (conclusion: `failure`), 2026-12-11 19:12 UTC
+- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/49520354931 — dark (conclusion: `failure`), 2026-12-15 10:36 UTC
 - Dark since: 2026-11-27 08:09 UTC (first run of the current streak)
-- Job / step: `Publish the dev build` → `Stamp the dev version`
-- Likely cause: This error happened while installing a direct dependency of /home/runner/work/prisma-cli/prisma-cli/packages/cli
+- Job / step: `Publish the dev build` → `Build the dev version`
+- Likely cause: at makeError (file:///home/runner/setup-pnpm/node_modules/.bin/store/v11/links/@/pnpm/11.6.0/be2bc59493046ab8e871eb124fa90d667ef7fc7bb68fb7ba307d11080f832b9d/node_modules/pnpm/dist/pnpm.mjs:36360:21)
 
 <details><summary>End of the job log</summary>
 
 ```
-[ERR_PNPM_NO_MATCHING_VERSION] No matching version found for @prisma/composer-prisma-cloud@0.43.0-dev.1 while fetching it from https://registry.npmjs.org/
-This error happened while installing a direct dependency of /home/runner/work/prisma-cli/prisma-cli/packages/cli
-The latest release of @prisma/composer-prisma-cloud is "0.43.0".
-Other releases are:
-  * dev: 0.42.0-dev.4
-  * next: 0.43.0
-If you need the full list of all 304 published versions run "pnpm view @prisma/composer-prisma-cloud versions".
+    at spawnSubprocessSync (file:///home/runner/setup-pnpm/node_modules/.bin/store/v11/links/@/pnpm/11.6.0/be2bc59493046ab8e871eb124fa90d667ef7fc7bb68fb7ba307d11080f832b9d/node_modules/pnpm/dist/pnpm.mjs:38164:14)
+    at execaCoreSync (file:///home/runner/setup-pnpm/node_modules/.bin/store/v11/links/@/pnpm/11.6.0/be2bc59493046ab8e871eb124fa90d667ef7fc7bb68fb7ba307d11080f832b9d/node_modules/pnpm/dist/pnpm.mjs:38094:23)
+    at callBoundExeca (file:///home/runner/setup-pnpm/node_modules/.bin/store/v11/links/@/pnpm/11.6.0/be2bc59493046ab8e871eb124fa90d667ef7fc7bb68fb7ba307d11080f832b9d/node_modules/pnpm/dist/pnpm.mjs:40622:23)
+    at boundExeca (file:///home/runner/setup-pnpm/node_modules/.bin/store/v11/links/@/pnpm/11.6.0/be2bc59493046ab8e871eb124fa90d667ef7fc7bb68fb7ba307d11080f832b9d/node_modules/pnpm/dist/pnpm.mjs:40599:49)
+    at sync (file:///home/runner/setup-pnpm/node_modules/.bin/store/v11/links/@/pnpm/11.6.0/be2bc59493046ab8e871eb124fa90d667ef7fc7bb68fb7ba307d11080f832b9d/node_modules/pnpm/dist/pnpm.mjs:40758:10)
+    at runPnpmCli (file:///home/runner/setup-pnpm/node_modules/.bin/store/v11/links/@/pnpm/11.6.0/be2bc59493046ab8e871eb124fa90d667ef7fc7bb68fb7ba307d11080f832b9d/node_modules/pnpm/dist/pnpm.mjs:244491:5)
+    at runDepsStatusCheck (file:///home/runner/setup-pnpm/node_modules/.bin/store/v11/links/@/pnpm/11.6.0/be2bc59493046ab8e871eb124fa90d667ef7fc7bb68fb7ba307d11080f832b9d/node_modules/pnpm/dist/pnpm.mjs:246225:7)
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### End-to-end (real API) (`.github/workflows/test-e2e.yml`)
-
-- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/48855688104 — dark (conclusion: `failure`), 2026-12-11 19:12 UTC
-- Dark since: 2026-12-11 19:12 UTC (first run of the current streak)
-- Job / step: `e2e` → `Run the real-API end-to-end suite`
-- Likely cause: AssertionError: expected 'stopping' to be 'running' // Object.is equality (packages/cli/e2e/service-version.e2e.ts:73)
-
-<details><summary>End of the job log</summary>
-
-```
-     74|   });
-     75| });
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
- Test Files  2 failed | 12 passed (14)
-      Tests  1 failed | 68 passed | 11 skipped (80)
-   Start at  19:13:14
-   Duration  145.73s (transform 293ms, setup 0ms, import 817ms, tests 143.15s, environment 2ms)
-##[error]Error: POST /v1/databases: HTTP 500 {"error":{"code":"internal-server-error","message":"Internal Server Error","hint":"Retry after a short delay. If the problem persists, contact support."}}
 ```
 
 </details>

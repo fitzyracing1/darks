@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/google-gemini/gemini-cli/issues/new
-- **Stars:** 109979 · **Generated:** 2026-12-15T06:52:27.288Z
+- **Stars:** 109987 · **Generated:** 2026-12-15T12:46:19.302Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -16,7 +16,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("📋 Gemini Scheduled Issue Triage", "Testing: E2E (Chained)", "Performance Tests: Nightly")
+CI: 2 workflows dark on main ("📋 Gemini Scheduled Issue Triage", "Performance Tests: Nightly")
 <!-- END TITLE -->
 
 ## Body
@@ -26,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 📋 Gemini Scheduled Issue Triage (`.github/workflows/gemini-scheduled-issue-triage.yml`)
 
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/49477605946 — dark (conclusion: `failure`), 2026-12-15 06:14 UTC
+- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/49537116803 — dark (conclusion: `failure`), 2026-12-15 12:12 UTC
 - Dark since: 2026-11-11 14:07 UTC (first run of the current streak)
 - Job / step: `triage-issues` → `Run Standard Triage Analysis`
 - Likely cause: google-github-actions/auth failed with: failed to generate Google Cloud federated token for //iam.googleapis.com/projects/710019748844/locations/global/workloadIdentityPools/github-29fc077a/providers/gh-29fc077a: {"error":"invalid_target","
@@ -34,36 +34,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-##[end-action id=gemini_standard_issue_analysis.sanitize_workflow_name;outcome=success;conclusion=success;duration_ms=89]
+##[end-action id=gemini_standard_issue_analysis.sanitize_workflow_name;outcome=success;conclusion=success;duration_ms=20]
 ##[start-action display=Configure Gemini CLI;id=gemini_standard_issue_analysis.__run]
-##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=12]
+##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=16]
 ##[start-action display=Install Custom Commands;id=gemini_standard_issue_analysis.__run_2]
-##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=14]
+##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=19]
 ##[start-action display=Authenticate to Google Cloud;id=gemini_standard_issue_analysis.auth]
-Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-24581f976521a8f7.json"
+Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-c483b67a5a095096.json"
 ##[error]google-github-actions/auth failed with: failed to generate Google Cloud federated token for //iam.googleapis.com/projects/710019748844/locations/global/workloadIdentityPools/github-29fc077a/providers/gh-29fc077…
-```
-
-</details>
-
-### Testing: E2E (Chained) (`.github/workflows/chained_e2e.yml`)
-
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/49384994246 — dark (conclusion: `failure`), 2026-12-14 20:27 UTC
-- Dark since: 2026-12-14 20:27 UTC (first run of the current streak)
-- Job / step: `Slow E2E - Win` → `Run E2E tests`
-- Likely cause: Tests  7 failed | 87 passed | 53 skipped (147)
-
-<details><summary>End of the job log</summary>
-
-```
- ❯ TestRig.setup ../packages/test-utils/src/test-rig.ts:394:12
- ❯ shell-background.test.ts:26:9
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/21]⎯
- Test Files  6 failed | 32 passed | 10 skipped (48)
-      Tests  7 failed | 87 passed | 53 skipped (147)
-   Start at  20:48:27
-   Duration  302.67s (transform 39.34s, setup 0ms, collect 1885.98s, tests 2823.34s, environment 62ms, prepare 47.35s)
-##[error]Process completed with exit code 1.
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 499811 · **Generated:** 2026-12-15T06:52:27.288Z
+- **Stars:** 500085 · **Generated:** 2026-12-15T12:46:19.302Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

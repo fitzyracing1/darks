@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 16792 · **Generated:** 2026-12-15T06:52:27.288Z
+- **Stars:** 16846 · **Generated:** 2026-12-15T12:46:19.302Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "CI" workflow failing on main since 2026-12-13
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-13. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/49391018821 — dark (conclusion: `failure`), 2026-12-14 20:57 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/49513583164 — dark (conclusion: `failure`), 2026-12-15 09:59 UTC
 - Dark since: 2026-12-13 09:19 UTC (first run of the current streak)
 - Job / step: `check` → `Run cargo test`
 - Likely cause: error: test failed, to rerun pass '--test skill'
@@ -26,12 +26,12 @@ Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing 
 <details><summary>End of the job log</summary>
 
 ```
-Add these integration suites under Where tests go in CONTRIBUTING.md.
-tests/rust_guide.rs
+thread 'every_integration_suite_is_in_an_area_of_the_test_script' (216370) panicked at tests/skill.rs:137:5:
+scripts/test-area.sh: suites in no area ["rust_guide"], names with no suite []
 failures:
     contributing_lists_every_integration_test_suite
     every_integration_suite_is_in_an_area_of_the_test_script
-test result: FAILED. 15 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+test result: FAILED. 15 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
 error: test failed, to rerun pass `--test skill`
 ##[error]Process completed with exit code 101.
 ```

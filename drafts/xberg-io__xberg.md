@@ -4,10 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9702 · **Generated:** 2026-12-15T06:52:27.288Z
+- **Stars:** 9701 · **Generated:** 2026-12-15T12:46:19.302Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
 
@@ -18,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("CI Rust", "CI Integrations", "CI NLI Advisories", +2 more)
+CI: 3 workflows dark on main ("CI Rust", "CI Integrations", "CI NLI Advisories")
 <!-- END TITLE -->
 
 ## Body
@@ -91,20 +90,6 @@ advisories FAILED, bans ok, licenses ok, sources ok
 ```
 
 </details>
-
-### CI Lint (`.github/workflows/ci-lint.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49478583956 — dark (conclusion: `cancelled`), 2026-12-15 06:21 UTC
-- Dark since: 2026-12-15 00:17 UTC (first run of the current streak)
-- Job / step: `Toolchain baseline`
-- Likely cause: Canceling since a higher priority waiting request for ci-lint-refs/heads/main exists
-
-### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49478583363 — dark (conclusion: `cancelled`), 2026-12-15 06:21 UTC
-- Dark since: 2026-12-15 00:17 UTC (first run of the current streak)
-- Job / step: `Shipped license graphs`
-- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining xberg!
 
