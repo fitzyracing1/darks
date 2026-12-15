@@ -1,8 +1,8 @@
 <!-- dark-draft: mcp-use/mcp-use -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: mcp-use/mcp-use
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-15); nothing to file
 - **Would be filed at:** https://github.com/mcp-use/mcp-use/issues/new
 - **Stars:** 11074 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.

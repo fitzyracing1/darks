@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 10633 · **Generated:** 2026-12-14T18:42:08.876Z
+- **Stars:** 10663 · **Generated:** 2026-12-15T00:58:23.627Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on dev ("check", "www", "clippy")
+CI: 4 workflows dark on dev ("check", "www", "clippy", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,21 +21,21 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### check (`.github/workflows/check.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49357427260 — dark (conclusion: `cancelled`), 2026-12-14 18:13 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49431811481 — dark (conclusion: `cancelled`), 2026-12-15 00:44 UTC
 - Dark since: 2026-12-11 15:49 UTC (first run of the current streak)
-- Job / step: `windows-check` → `Check lean rune-kit-core (studio off) and no-default-features facade`
+- Job / step: `motion-check` → `Motion stability and gate tests`
 - Likely cause: Canceling since a higher priority waiting request for check-refs/heads/dev exists
 
 <details><summary>End of the job log</summary>
 
 ```
-347 |     pub(in crate::runtime::paint::retained) fn scrollport_subtree_digest(
-    |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
-warning: `rune` (lib) generated 2 warnings (run `cargo fix --lib -p rune` to apply 1 suggestion)
-    Checking rune-mermaid v0.0.1 (D:\a\rune\rune\crates\rune-mermaid)
-    Checking rune-headless v0.0.1 (D:\a\rune\rune\crates\rune-headless)
+   Compiling zerocopy-derive v0.8.63
+   Compiling gethostname v1.1.0
+   Compiling version_check v0.9.5
+   Compiling getrandom v0.3.4
+   Compiling rune-paint v0.0.1 (/home/runner/work/rune/rune/crates/rune-paint)
+   Compiling smithay-client-toolkit v0.19.2
+   Compiling rune-justify v0.1.0 (/home/runner/work/rune/rune/crates/rune-justify)
 ##[error]The operation was canceled.
 ```
 
@@ -43,7 +43,7 @@ warning: `rune` (lib) generated 2 warnings (run `cargo fix --lib -p rune` to app
 
 ### www (`.github/workflows/www.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49357427186 — dark (conclusion: `cancelled`), 2026-12-14 18:13 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49431811443 — dark (conclusion: `cancelled`), 2026-12-15 00:44 UTC
 - Dark since: 2026-12-14 01:11 UTC (first run of the current streak)
 - Job / step: `build` → `Test the page`
 - Likely cause: Canceling since a higher priority waiting request for www-dev exists
@@ -51,13 +51,13 @@ warning: `rune` (lib) generated 2 warnings (run `cargo fix --lib -p rune` to app
 <details><summary>End of the job log</summary>
 
 ```
-    |
-    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
-   Compiling rune-headless v0.0.1 (/home/runner/work/rune/rune/crates/rune-headless)
-   Compiling rune-mermaid v0.0.1 (/home/runner/work/rune/rune/crates/rune-mermaid)
-   Compiling rune-knobs v0.0.1 (/home/runner/work/rune/rune/crates/rune-knobs)
-   Compiling rune-theme-opencode v0.0.1 (/home/runner/work/rune/rune/themes/opencode)
-   Compiling rune-kit v0.0.1 (/home/runner/work/rune/rune/crates/rune-kit)
+   Compiling dpi v0.1.2
+   Compiling accesskit v0.25.2
+   Compiling rune-taffy v0.0.1 (/home/runner/work/rune/rune/crates/rune-taffy)
+   Compiling rune-highlights v0.0.1 (/home/runner/work/rune/rune/crates/rune-highlights)
+   Compiling rune-spell v0.0.1 (/home/runner/work/rune/rune/crates/rune-spell)
+   Compiling rune-preview v0.0.1 (/home/runner/work/rune/rune/crates/rune-preview)
+   Compiling rune-kit-core v0.0.1 (/home/runner/work/rune/rune/crates/rune-kit-core)
 ##[error]The operation was canceled.
 ```
 
@@ -65,25 +65,32 @@ warning: `rune` (lib) generated 2 warnings (run `cargo fix --lib -p rune` to app
 
 ### clippy (`.github/workflows/clippy.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49357427221 — dark (conclusion: `cancelled`), 2026-12-14 18:13 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49431811556 — dark (conclusion: `cancelled`), 2026-12-15 00:44 UTC
 - Dark since: 2026-12-14 06:14 UTC (first run of the current streak)
-- Job / step: `clippy` → `Clippy rune-psychoscript feature matrix`
+- Job / step: `clippy` → `Run cargo clippy --workspace --all-targets`
 - Likely cause: Canceling since a higher priority waiting request for clippy-refs/heads/dev exists
 
 <details><summary>End of the job log</summary>
 
 ```
-    | ^^^^^^^^^^^^
-    = note: `#[warn(unused_attributes)]` (part of `#[warn(unused)]`) on by default
-warning: unused import: `ScrollConfig`
-  --> crates/rune/src/runtime/paint/retained/virtual_window.rs:14:41
-   |
-14 |     RetainedLayerId, RetainedLayerSpec, ScrollConfig, VirtualWindowCertificate,
-   |                                         ^^^^^^^^^^^^
+   --> crates/rune-text/src/paragraphs/lazy_splice_tests.rs:414:9
+    |
+414 |         many_doc.insert_str(at, "X");
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: consider using `insert` with a character literal: `many_doc.insert(at, 'X')`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.99.0/index.html#single_char_add_str
+warning: `rune-text` (lib test) generated 15 warnings (3 duplicates) (run `cargo clippy --fix --lib -p rune-text --tests -- ` to apply 4 suggestions)
 ##[error]The operation was canceled.
 ```
 
 </details>
+
+### ios (`.github/workflows/ios.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49431811499 — dark (conclusion: `cancelled`), 2026-12-15 00:44 UTC
+- Dark since: 2026-12-15 00:18 UTC (first run of the current streak)
+- Job / step: `ios`
+- Likely cause: Canceling since a higher priority waiting request for ios-refs/heads/dev exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining rune!
 

@@ -1,8 +1,8 @@
 <!-- dark-draft: microsoft/PowerToys -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: microsoft/PowerToys
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** resolved — lit again (2026-12-15); nothing to file
 - **Would be filed at:** https://github.com/microsoft/PowerToys/issues/new
 - **Stars:** 142252 · **Generated:** 2026-12-14T18:42:08.876Z
 - Nothing in this file has been sent anywhere.

@@ -4,15 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 14707 · **Generated:** 2026-12-14T18:42:08.876Z
+- **Stars:** 14729 · **Generated:** 2026-12-15T00:58:23.627Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "Refresh docs plugin catalog", "Language smoke")
+CI: 3 workflows dark on main ("CI", "Refresh docs plugin catalog", "Nightly")
 <!-- END TITLE -->
 
 ## Body
@@ -22,9 +20,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49347685545 — dark (conclusion: `cancelled`), 2026-12-14 17:26 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49348089536 — dark (conclusion: `failure`), 2026-12-14 17:28 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Frontend` → `Run pnpm format:check`
+- Likely cause: Found 10 warnings and 0 errors.
+
+<details><summary>End of the job log</summary>
+
+```
+$ oxfmt --check
+Checking formatting...
+docs/en/languages/index.mdx (545ms)
+docs/zh/languages/index.mdx (136ms)
+Format issues found in above 2 files. Run without `--check` to fix.
+Finished in 6861ms on 5426 files using 4 threads.
+[ELIFECYCLE] Command failed with exit code 1.
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### Refresh docs plugin catalog (`.github/workflows/docs-plugin-catalog.yml`)
 
@@ -48,12 +62,27 @@ pull request create failed: GraphQL: GitHub Actions is not permitted to create o
 
 </details>
 
-### Language smoke (`.github/workflows/language-smoke.yml`)
+### Nightly (`.github/workflows/nightly.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49344130786 — dark (conclusion: `cancelled`), 2026-12-14 17:09 UTC
-- Dark since: 2026-12-14 05:36 UTC (first run of the current streak)
-- Job / step: `Changes`
-- Likely cause: Canceling since a higher priority waiting request for language-smoke-refs/heads/main exists
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49357891790 — dark (conclusion: `failure`), 2026-12-14 18:15 UTC
+- Dark since: 2026-12-14 18:15 UTC (first run of the current streak)
+- Job / step: `release / binaries / Build (macOS arm64)` → `Notarize DMG`
+- Likely cause: ), NSLocalizedDescription=The Internet connection appears to be offline., NSErrorFailingURLStringKey=https://appstoreconnect.apple.com/notary/v2/submissions/87b971dc-6918-4b9c-95d9-7bba44e4ac65?, NSErrorFailingURLKey=ht…
+
+<details><summary>End of the job log</summary>
+
+```
+Successfully uploaded file
+  id: 87b971dc-6918-4b9c-95d9-7bba44e4ac65
+  path: /Users/runner/work/openidea/openidea/target/aarch64-apple-darwin/release/bundle/dmg/OpenIDEA_0.1.61-nightly.20261214_aarch64.dmg
+Waiting for processing to complete.
+Error: HTTPError(statusCode: nil, error: Error Domain=NSURLErrorDomain Code=-1009 "The Internet connection appears to be offline." UserInfo={_kCFStreamErrorCodeKey=50, NSUnderlyingError=0xbcf0e17d0 {Error Domain=kCFErro…
+    "LocalDataTask <4BF116E3-0A92-4EDE-A0A3-37D1A726DB57>.<4>"
+), NSLocalizedDescription=The Internet connection appears to be offline., NSErrorFailingURLStringKey=https://appstoreconnect.apple.com/notary/v2/submissions/87b971dc-6918-4b9c-95d9-7bba44e4ac65?, NSErrorFailingURLKey=ht…
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

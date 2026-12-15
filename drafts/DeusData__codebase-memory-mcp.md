@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50015 · **Generated:** 2026-12-14T18:42:08.876Z
+- **Stars:** 50019 · **Generated:** 2026-12-15T00:58:23.627Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
@@ -22,9 +22,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49357765454 — dark (conclusion: `cancelled`), 2026-12-14 18:14 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49402280339 — dark (conclusion: `failure`), 2026-12-14 21:53 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `publish` → `Publish the bundle`
+- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+
+<details><summary>End of the job log</summary>
+
+```
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 4.4 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.9 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 8.8 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 7.1 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.4 s
+map: 11159 tests, 334 incomplete, 30238 functions -> /tmp/tmp.0HrJiHlcAj/coverage
+test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### Cache warm (`.github/workflows/cache-warm.yml`)
 
@@ -72,17 +88,31 @@ Terminate batch job (Y/N)?
 
 ### CodeQL SAST (`.github/workflows/codeql.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49357765435 — dark (conclusion: `cancelled`), 2026-12-14 18:14 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49402280457 — dark (conclusion: `cancelled`), 2026-12-14 21:53 UTC
 - Dark since: 2026-12-14 18:04 UTC (first run of the current streak)
-- Job / step: `analyze (python, none, codeql-py)`
-- Likely cause: Canceling since a higher priority waiting request for codeql-python-refs/heads/main exists
+- Job / step: `analyze (c-cpp, manual, codeql-cpp)` → `Perform CodeQL Analysis`
+- Likely cause: Canceling since a higher priority waiting request for codeql-c-cpp-refs/heads/main exists
 
-### OpenSSF Scorecard (`.github/workflows/scorecard.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49357765381 — dark (conclusion: `cancelled`), 2026-12-14 18:14 UTC
-- Dark since: 2026-12-14 18:04 UTC (first run of the current streak)
-- Job / step: `scorecard`
-- Likely cause: Canceling since a higher priority waiting request for scorecard-refs/heads/main exists
+```
+[25/61 eval 3.8s] Evaluation done; writing results to codeql/cpp-queries/Telemetry/ExtractorInformation.bqrs.
+Starting evaluation of codeql/cpp-queries/Telemetry/MissingIncludes.ql.
+[26/61 eval 1ms] Evaluation done; writing results to codeql/cpp-queries/Telemetry/MissingIncludes.bqrs.
+Starting evaluation of codeql/cpp-queries/Telemetry/SucceededIncludes.ql.
+[27/61 eval 39ms] Evaluation done; writing results to codeql/cpp-queries/Telemetry/SucceededIncludes.bqrs.
+[28/61 eval 2m17s] Evaluation done; writing results to codeql/cpp-queries/Security/CWE/CWE-704/WcharCharConversion.bqrs.
+[29/61 eval 5m38s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/Format/SnprintfOverflow.bqrs.
+##[error]The operation was canceled.
+```
+
+</details>
+
+### Release (`.github/workflows/release.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49384338310 — dark (conclusion: `failure`), 2026-12-14 20:24 UTC
+- Dark since: 2026-12-14 20:24 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
 
 If this is already known or expected, feel free to close. Thanks for maintaining codebase-memory-mcp!
 

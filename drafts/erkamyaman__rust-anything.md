@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 16719 · **Generated:** 2026-12-14T18:42:08.876Z
+- **Stars:** 16765 · **Generated:** 2026-12-15T00:58:23.627Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "CI" workflow failing on main since 2026-12-13
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-13. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/49346115035 — dark (conclusion: `failure`), 2026-12-14 17:19 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/49391018821 — dark (conclusion: `failure`), 2026-12-14 20:57 UTC
 - Dark since: 2026-12-13 09:19 UTC (first run of the current streak)
 - Job / step: `check` → `Run cargo test`
-- Likely cause: error: test failed, to rerun pass '--test selftest'
+- Likely cause: error: test failed, to rerun pass '--test skill'
 
 <details><summary>End of the job log</summary>
 
 ```
-  left: "gate: literals, runtime, held-out"
- right: "gate: literals, runtime"
-note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Add these integration suites under Where tests go in CONTRIBUTING.md.
+tests/rust_guide.rs
 failures:
-    selftest_catches_what_it_claims_and_names_what_it_does_not
-test result: FAILED. 5 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 164.84s
-error: test failed, to rerun pass `--test selftest`
+    contributing_lists_every_integration_test_suite
+    every_integration_suite_is_in_an_area_of_the_test_script
+test result: FAILED. 15 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+error: test failed, to rerun pass `--test skill`
 ##[error]Process completed with exit code 101.
 ```
 

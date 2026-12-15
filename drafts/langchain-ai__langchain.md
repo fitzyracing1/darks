@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150797 · **Generated:** 2026-12-14T18:42:08.876Z
+- **Stars:** 150803 · **Generated:** 2026-12-15T00:58:23.627Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
+CI: 2 workflows dark on master ("⏰ Integration Tests", "🔧 CI")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
+Hi! A few workflows on `master` have been dark recently. Details below, in case they're useful:
+
+### ⏰ Integration Tests (`.github/workflows/integration_tests.yml`)
 
 - Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/49292956869 — dark (conclusion: `failure`), 2026-12-14 13:05 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
@@ -33,6 +35,28 @@ FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::te
 FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'erro…
 ======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 2 warnings in 26.57s =======
 make: *** [Makefile:22: integration_tests] Error 1
+##[error]Process completed with exit code 2.
+```
+
+</details>
+
+### 🔧 CI (`.github/workflows/check_diffs.yml`)
+
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/49391775446 — dark (conclusion: `failure`), 2026-12-14 21:01 UTC
+- Dark since: 2026-12-14 21:01 UTC (first run of the current streak)
+- Job / step: `test (libs/core, 3.12) / Python 3.12` → `🧪 Run Core Unit Tests`
+- Likely cause: 1 failed, 2793 passed, 13 skipped, 9 xfailed, 1 xpassed, 12 warnings in 18.41s
+
+<details><summary>End of the job log</summary>
+
+```
+0.54s call     tests/unit_tests/runnables/test_runnable.py::test_map_stream
+=========================== short test summary info ============================
+FAILED tests/unit_tests/runnables/test_runnable.py::test_runnable_gen_context_config - AssertionError: assert 1 == 2
+ +  where 1 = len([RunTree(id=00000000-0000-4000-8000-000000000000, name='gen', run_type='chain', dotted_order='20261214T210157614366Z00000000-0000-4000-8000-000000000000')])
+ +    where [RunTree(id=00000000-0000-4000-8000-000000000000, name='gen', run_type='chain', dotted_order='20261214T210157614366Z00000000-0000-4000-8000-000000000000')] = <tests.unit_tests.runnables.test_runnable.FakeTra…
+1 failed, 2793 passed, 13 skipped, 9 xfailed, 1 xpassed, 12 warnings in 18.41s
+make: *** [Makefile:14: test] Error 1
 ##[error]Process completed with exit code 2.
 ```
 
