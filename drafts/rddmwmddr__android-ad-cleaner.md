@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rddmwmddr/android-ad-cleaner/issues/new
-- **Stars:** 9734 · **Generated:** 2026-12-15T12:46:19.302Z
+- **Stars:** 9745 · **Generated:** 2026-12-15T18:42:40.101Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

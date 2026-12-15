@@ -4,9 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9701 · **Generated:** 2026-12-15T12:46:19.302Z
+- **Stars:** 9701 · **Generated:** 2026-12-15T18:42:40.101Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
 
@@ -27,29 +27,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49428032355 — dark (conclusion: `cancelled`), 2026-12-15 00:19 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49554587269 — dark (conclusion: `cancelled`), 2026-12-15 13:45 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (macos-26)` → `Check layout-detection without OCR`
-- Likely cause: The job has exceeded the maximum execution time of 6h0m0s
-
-<details><summary>End of the job log</summary>
-
-```
-    Checking parking_lot v0.12.5
-   Compiling web_atoms v0.3.0
-    Checking digest v0.10.7
-    Checking cipher v0.5.2
-    Checking rustix v1.1.6
-    Checking anyhow v1.0.105
-    Checking sha2 v0.11.3
-##[error]The operation was canceled.
-```
-
-</details>
+- Job / step: `xberg-cli feature leg (all)`
+- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49428032378 — dark (conclusion: `failure`), 2026-12-15 00:19 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49554697491 — dark (conclusion: `failure`), 2026-12-15 13:46 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
 - Likely cause: [integrations:ci:test:python-all] ERROR task failed
@@ -62,7 +47,7 @@ FAILED tests/test_pipeline.py::test_ato_documents_matches_sync - AttributeError:
 FAILED tests/test_pipeline.py::test_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_to_documents_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_input_list - AttributeError: 'NoneType' object has no attribute 'copy'
-26 failed, 7 passed in 1.55s
+26 failed, 7 passed in 1.57s
 [integrations:ci:test:python-all] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```

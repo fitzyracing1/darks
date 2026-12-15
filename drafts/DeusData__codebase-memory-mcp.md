@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50037 · **Generated:** 2026-12-15T12:46:19.302Z
+- **Stars:** 50047 · **Generated:** 2026-12-15T18:42:40.101Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("test-impact-artifact", "Cache warm", "Nightly Soak", +1 more)
+CI: 3 workflows dark on main ("test-impact-artifact", "Cache warm", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49477485425 — dark (conclusion: `failure`), 2026-12-15 06:13 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49601097414 — dark (conclusion: `failure`), 2026-12-15 17:20 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
 - Job / step: `publish` → `Publish the bundle`
 - Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
@@ -34,7 +33,7 @@ grammar_probe_e: 56 tests, 0 incomplete, exit 0, 1.3 s
 grammar_probe_f: 102 tests, 0 incomplete, exit 0, 5.4 s
 grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 3.8 s
 grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.0 s
-map: 11174 tests, 329 incomplete, 30306 functions -> /tmp/tmp.8HqeLOvRJm/coverage
+map: 11175 tests, 329 incomplete, 30307 functions -> /tmp/tmp.Y1xOxWdatc/coverage
 test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 212 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 ##[error]Process completed with exit code 1.
 ```
@@ -59,28 +58,6 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 /Users/runner/work/_temp/9ba396bc-c470-4384-9d09-6537a0faca77.sh: line 1: ccache: command not found
 /Users/runner/work/_temp/9ba396bc-c470-4384-9d09-6537a0faca77.sh: line 1: ccache: command not found
 ##[error]Process completed with exit code 127.
-```
-
-</details>
-
-### Nightly Soak (`.github/workflows/nightly-soak.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49054516999 — dark (conclusion: `cancelled`), 2026-12-13 02:05 UTC
-- Dark since: 2026-12-13 02:05 UTC (first run of the current streak)
-- Job / step: `soak / soak-quick-windows-arm64` → `Soak legs (quick,query-leak, 240 min each)`
-- Likely cause: The job has exceeded the maximum execution time of 6h0m0s
-
-<details><summary>End of the job log</summary>
-
-```
---- Phase 1: start server ---
-OK: server running (pid=78478)
---- Phase 2: initial index ---
-OK: baseline RSS=15728640 FDs=-1
---- Phase 3: workload loop (240m) ---
-Terminate batch job (Y/N)?
-^C
-##[error]The operation was canceled.
 ```
 
 </details>

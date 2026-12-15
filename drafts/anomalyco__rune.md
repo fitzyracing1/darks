@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 10740 · **Generated:** 2026-12-15T12:46:19.302Z
+- **Stars:** 10783 · **Generated:** 2026-12-15T18:42:40.101Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on dev ("check", "www", "clippy", +1 more)
+CI: 3 workflows dark on dev ("check", "www", "site")
 <!-- END TITLE -->
 
 ## Body
@@ -21,21 +21,21 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### check (`.github/workflows/check.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49539934944 — dark (conclusion: `cancelled`), 2026-12-15 12:28 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49610287456 — dark (conclusion: `cancelled`), 2026-12-15 18:04 UTC
 - Dark since: 2026-12-11 15:49 UTC (first run of the current streak)
-- Job / step: `windows-check` → `Check lean rune-kit-core (studio off) and no-default-features facade`
+- Job / step: `check` → `Check and test rune-speech (native + wasm32 + rune/speech feature)`
 - Likely cause: Canceling since a higher priority waiting request for check-refs/heads/dev exists
 
 <details><summary>End of the job log</summary>
 
 ```
     |
- 40 | pub(super) struct Inner {
-    | ^^^^^^^^^^^^^^^^^^^^^^^
-    = note: `#[warn(private_interfaces)]` on by default
-warning: `rune-media` (lib) generated 1 warning
-    Checking rune-render v0.0.1 (D:\a\rune\rune\crates\rune-render)
-    Checking rune v0.0.1 (D:\a\rune\rune\crates\rune)
+ 18 | impl RuntimeCore {
+    | ---------------- method in this implementation
+...
+347 |     pub(in crate::runtime::paint::retained) fn scrollport_subtree_digest(
+    |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+warning: `rune` (lib) generated 19 warnings (run `cargo fix --lib -p rune` to apply 4 suggestions)
 ##[error]The operation was canceled.
 ```
 
@@ -43,7 +43,7 @@ warning: `rune-media` (lib) generated 1 warning
 
 ### www (`.github/workflows/www.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49539934981 — dark (conclusion: `cancelled`), 2026-12-15 12:28 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49610288056 — dark (conclusion: `cancelled`), 2026-12-15 18:04 UTC
 - Dark since: 2026-12-14 01:11 UTC (first run of the current streak)
 - Job / step: `build` → `Test the page`
 - Likely cause: Canceling since a higher priority waiting request for www-dev exists
@@ -51,46 +51,39 @@ warning: `rune-media` (lib) generated 1 warning
 <details><summary>End of the job log</summary>
 
 ```
-warning: unused import: `rich`
- --> crates/rune-kit-core/src/code_editor/source.rs:7:32
-  |
-7 | use rune::{Direction, El, col, rich, text};
-  |                                ^^^^
-  |
-  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+   --> crates/rune/src/runtime/paint/retained/chrome/fade.rs:347:48
+    |
+ 18 | impl RuntimeCore {
+    | ---------------- method in this implementation
+...
+347 |     pub(in crate::runtime::paint::retained) fn scrollport_subtree_digest(
+    |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^
 ##[error]The operation was canceled.
 ```
 
 </details>
 
-### clippy (`.github/workflows/clippy.yml`)
+### site (`.github/workflows/site.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49539934881 — dark (conclusion: `cancelled`), 2026-12-15 12:28 UTC
-- Dark since: 2026-12-14 06:14 UTC (first run of the current streak)
-- Job / step: `clippy` → `Clippy lean rune-kit-core (studio disabled)`
-- Likely cause: Canceling since a higher priority waiting request for clippy-refs/heads/dev exists
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49599391861 — dark (conclusion: `failure`), 2026-12-15 17:12 UTC
+- Dark since: 2026-12-15 17:12 UTC (first run of the current streak)
+- Job / step: `deploy` → `Run bun run deploy:dev`
+- Likely cause: at new ShellPromise (native:75:16) (native:75)
 
 <details><summary>End of the job log</summary>
 
 ```
-...
-347 |     pub(in crate::runtime::paint::retained) fn scrollport_subtree_digest(
-    |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^
-warning: `rune` (lib) generated 11 warnings (run `cargo clippy --fix --lib -p rune -- --no-deps -D warnings` to apply 1 suggestion)
-    Checking rune-headless v0.0.1 (/home/runner/work/rune/rune/crates/rune-headless)
-    Checking rune-theme-opencode v0.0.1 (/home/runner/work/rune/rune/themes/opencode)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 15s
-##[error]The operation was canceled.
+}
+ShellError: Failed with exit code 1
+ exitCode: 1,
+   stdout: "\u001B[36mvite v8.1.3 \u001B[32mbuilding ssr environment for dev...\u001B[36m\u001B[39m\n\u001B[2K\rtransforming...✓ 5 modules transformed.\nrendering chunks...\ncomputing gzip size...\n.cloudflare/output/v0…
+   stderr: "\u001B[31m✗\u001B[39m Build failed in 59ms\n\u001B[31merror during build:\n\u001B[31mBuild failed with 1 error:\n\n[plugin rune-snippets]\nError: snippet \"app-main\": examples/settings/src/main.rs: no line …
+      at new ShellPromise (native:75:16)
+      at BunShell (native:195:35)
+##[error]
 ```
 
 </details>
-
-### ios (`.github/workflows/ios.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/49539934904 — dark (conclusion: `cancelled`), 2026-12-15 12:28 UTC
-- Dark since: 2026-12-15 00:18 UTC (first run of the current streak)
-- Job / step: `ios`
-- Likely cause: Canceling since a higher priority waiting request for ios-refs/heads/dev exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining rune!
 

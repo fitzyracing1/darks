@@ -1,12 +1,44 @@
 <!-- dark-draft: morluto/rea -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: ready -->
 # Upstream issue draft: morluto/rea
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 500085 · **Generated:** 2026-12-15T12:46:19.302Z
+- **Stars:** 500367 · **Generated:** 2026-12-15T18:42:40.101Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
-## Skipped: upstream already tracking
+## Suggested title
 
-- Mutation sweep (`.github/workflows/mutation.yml`): [issue #18955](https://github.com/morluto/rea/issues/18955) "Design Decide the reverse-tools mutation lane: report-only Stryker with a 60-minute PR job, a `node_modules` patch, and 10.6k lines of coverage- and review-round-named tests"
+<!-- BEGIN TITLE -->
+CI: 3 workflows dark on main ("CodeQL production", "CI", "Release")
+<!-- END TITLE -->
+
+## Body
+
+<!-- BEGIN BODY -->
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### CodeQL production (`.github/workflows/codeql.yml`)
+
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49615683462 — dark (conclusion: `cancelled`), 2026-12-15 18:30 UTC
+- Dark since: 2026-12-15 17:55 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49616956608 — dark (conclusion: `cancelled`), 2026-12-15 18:36 UTC
+- Dark since: 2026-12-15 18:22 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### Release (`.github/workflows/release.yml`)
+
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49616957028 — dark (conclusion: `cancelled`), 2026-12-15 18:36 UTC
+- Dark since: 2026-12-15 18:26 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+If this is already known or expected, feel free to close. Thanks for maintaining rea!
+
+---
+<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
+<!-- END BODY -->

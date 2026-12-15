@@ -4,13 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 26114 · **Generated:** 2026-12-15T12:46:19.302Z
+- **Stars:** 26119 · **Generated:** 2026-12-15T18:42:40.101Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- Release Pieces (`.github/workflows/release-pieces.yml`): [issue #16721](https://github.com/activepieces/activepieces/issues/16721) "Release Pieces: wait for the npm tarball before inserting piece metadata"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("DAST (ZAP) — Staging", "Sync AI Model Catalog")
+CI: 3 workflows dark on main ("DAST (ZAP) — Staging", "Sync AI Model Catalog", "Continuous Delivery — Staging")
 <!-- END TITLE -->
 
 ## Body
@@ -61,6 +68,12 @@ refusing to write: provider(s) lost models upstream — nvidia 43 -> 32
 ```
 
 </details>
+
+### Continuous Delivery — Staging (`.github/workflows/continuous-delivery-stg.yml`)
+
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/49615517901 — dark (conclusion: `cancelled`), 2026-12-15 18:29 UTC
+- Dark since: 2026-12-15 18:28 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining activepieces!
 

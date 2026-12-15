@@ -4,39 +4,24 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Lee-xeo/Claude-Cage/issues/new
-- **Stars:** 11736 · **Generated:** 2026-12-15T12:46:19.302Z
+- **Stars:** 11757 · **Generated:** 2026-12-15T18:42:40.101Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Website and public releases" workflow failing on main since 2026-12-14
+CI: "Three-platform checks and test packages" workflow getting cancelled on main since 2026-12-15
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Website and public releases** workflow (`.github/workflows/www.yml`) on `main` has been failing since 2026-12-14. Here is what I saw, in case it's useful:
+Hi! The **Three-platform checks and test packages** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-15. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/Lee-xeo/Claude-Cage/actions/runs/49332023118 — dark (conclusion: `failure`), 2026-12-14 16:14 UTC
-- Dark since: 2026-12-14 16:14 UTC (first run of the current streak)
-- Job / step: `build` → `Run ./.github/actions/build-website`
-- Likely cause: Public download failed: HTTP 403 (/repos/Lee-xeo/Claude-Cage/releases)
-
-<details><summary>End of the job log</summary>
-
-```
-ℹ cancelled 0
-ℹ skipped 0
-ℹ todo 0
-ℹ duration_ms 135.390701
-##[end-action id=__self.__run_4;outcome=success;conclusion=success;duration_ms=170]
-##[start-action display=Resolve the public download version;id=__self.__run_5]
-Public download failed: HTTP 403 (/repos/Lee-xeo/Claude-Cage/releases)
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Latest run on `main`: https://github.com/Lee-xeo/Claude-Cage/actions/runs/49598553762 — dark (conclusion: `cancelled`), 2026-12-15 17:08 UTC
+- Dark since: 2026-12-15 13:27 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining Claude-Cage!
 

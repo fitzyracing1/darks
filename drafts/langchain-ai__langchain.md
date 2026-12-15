@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150821 · **Generated:** 2026-12-15T12:46:19.302Z
+- **Stars:** 150825 · **Generated:** 2026-12-15T18:42:40.101Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### ⏰ Integration Tests (`.github/workflows/integration_tests.yml`)
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/49292956869 — dark (conclusion: `failure`), 2026-12-14 13:05 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/49546737439 — dark (conclusion: `failure`), 2026-12-15 13:05 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/xai` → `🚀 Run Integration Tests`
-- Likely cause: ======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 2 warnings in 26.57s =======
+- Job / step: `🐍 Python 3.11: libs/partners/aws` → `🚀 Run Integration Tests`
+- Likely cause: = 249 failed, 241 passed, 235 skipped, 12 xfailed, 5 xpassed, 4 warnings in 184.03s (0:03:04) =
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_message_with_name - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error':…
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argumen…
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model1] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error'…
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error'…
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'erro…
-======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 2 warnings in 26.57s =======
-make: *** [Makefile:22: integration_tests] Error 1
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_reasoning_with_different_effort_levels - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_both_system_tools - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_string_tool_names - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_chunk_content_structure - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_tool_use_and_result_events - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_empty_chunks_handling - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
+= 249 failed, 241 passed, 235 skipped, 12 xfailed, 5 xpassed, 4 warnings in 184.03s (0:03:04) =
 ##[error]Process completed with exit code 2.
 ```
 

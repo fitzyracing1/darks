@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 16846 · **Generated:** 2026-12-15T12:46:19.302Z
+- **Stars:** 16884 · **Generated:** 2026-12-15T18:42:40.101Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "CI" workflow failing on main since 2026-12-13
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-13. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/49513583164 — dark (conclusion: `failure`), 2026-12-15 09:59 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/49571537135 — dark (conclusion: `failure`), 2026-12-15 15:06 UTC
 - Dark since: 2026-12-13 09:19 UTC (first run of the current streak)
 - Job / step: `check` → `Run cargo test`
-- Likely cause: error: test failed, to rerun pass '--test skill'
+- Likely cause: error: test failed, to rerun pass '--test tools'
 
 <details><summary>End of the job log</summary>
 
 ```
-thread 'every_integration_suite_is_in_an_area_of_the_test_script' (216370) panicked at tests/skill.rs:137:5:
-scripts/test-area.sh: suites in no area ["rust_guide"], names with no suite []
+profile: CLI option `pprof` is not a tool parameter
+profile: CLI option `strip_prefix` is not a tool parameter
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 failures:
-    contributing_lists_every_integration_test_suite
-    every_integration_suite_is_in_an_area_of_the_test_script
-test result: FAILED. 15 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
-error: test failed, to rerun pass `--test skill`
+    every_tool_parameter_has_a_cli_option_and_back
+test result: FAILED. 12 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+error: test failed, to rerun pass `--test tools`
 ##[error]Process completed with exit code 101.
 ```
 
