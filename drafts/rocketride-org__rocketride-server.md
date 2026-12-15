@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19867 · **Generated:** 2026-12-15T00:58:23.627Z
+- **Stars:** 19865 · **Generated:** 2026-12-15T06:52:27.288Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `develop` have been dark recently. Details below, in case
 
 ### check-externals (`.github/workflows/check-externals.yml`)
 
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/49203666394 — dark (conclusion: `failure`), 2026-12-14 03:12 UTC
+- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/49452861902 — dark (conclusion: `failure`), 2026-12-15 03:10 UTC
 - Dark since: 2026-12-10 03:10 UTC (first run of the current streak)
 - Job / step: `check-externals (nightly)` → `Run check-externals`
 - Likely cause: libc++abi: terminating due to uncaught exception of type pybind11::attribute_error: module 'matplotlib.ft2font' has no attribute '__path__'

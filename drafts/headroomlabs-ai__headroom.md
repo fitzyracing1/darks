@@ -4,15 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 82088 · **Generated:** 2026-12-15T00:58:23.627Z
+- **Stars:** 82092 · **Generated:** 2026-12-15T06:52:27.288Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Docker (`.github/workflows/docker.yml`): [issue #5129](https://github.com/headroomlabs-ai/headroom/issues/5129) "BUG Persistent Docker removal and Antigravity MCP unregistration report success after cleanup errors", [issue #5128](https://github.com/headroomlabs-ai/headroom/issues/5128) "BUG Docker launchers omit the host DO_NOT_TRACK setting when starting the proxy"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 

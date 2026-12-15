@@ -4,35 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
-- **Stars:** 182940 · **Generated:** 2026-12-15T00:58:23.627Z
+- **Stars:** 183952 · **Generated:** 2026-12-15T06:52:27.288Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Cloud Verify" workflow failing on main since 2026-12-14
+CI: "Computer-use e2e" workflow failing on main since 2026-12-15
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Cloud Verify** workflow (`.github/workflows/cloud-verify.yml`) on `main` has been failing since 2026-12-14. Here is what I saw, in case it's useful:
+Hi! The **Computer-use e2e** workflow (`.github/workflows/computer-e2e.yml`) on `main` has been failing since 2026-12-15. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/49421149013 — dark (conclusion: `failure`), 2026-12-14 23:37 UTC
-- Dark since: 2026-12-14 23:37 UTC (first run of the current streak)
-- Job / step: `test` → `Run pnpm test`
-- Likely cause: × "pnpm recursive run" failed in /home/runner/work/orca/orca/cloud/apps/
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/49477662245 — dark (conclusion: `failure`), 2026-12-15 06:15 UTC
+- Dark since: 2026-12-15 06:15 UTC (first run of the current streak)
+- Job / step: `windows` → `Run pnpm test:e2e:computer --reporter=verbose tests/e2e/desktop/computer-use/computer-windows.e2e.ts tests/e2e/desktop/computer-use/computer-windows-background.e2e.ts`
+- Likely cause: Tests  1 failed | 13 passed (14)
 
 <details><summary>End of the job log</summary>
 
 ```
-apps/push test:
-apps/push test: Failed
-[ELIFECYCLE] Command failed with signal SIGTERM.
-Error: ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL
-  × "pnpm recursive run" failed in /home/runner/work/orca/orca/cloud/apps/
-  │ relay-edge
-[ELIFECYCLE] Test failed. See above for more details.
+   Duration  183.18s (tests 100%)
+    170|       expect(await countMagentaPixelRatio(bounds)).toBeGreaterThan(0.9)
+       |                                                    ^
+    171|       const state = parseJsonOutput<{ result: ComputerSnapshotResult }…
+    172|         (await runOrcaCli(['computer', 'get-app-state', '--app', app, …
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+[ELIFECYCLE] Command failed with exit code 1.
 ##[error]Process completed with exit code 1.
 ```
 

@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 14729 · **Generated:** 2026-12-15T00:58:23.627Z
+- **Stars:** 14819 · **Generated:** 2026-12-15T06:52:27.288Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "Refresh docs plugin catalog", "Nightly")
+CI: 3 workflows dark on main ("CI", "Nightly", "Language smoke")
 <!-- END TITLE -->
 
 ## Body
@@ -20,47 +21,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49348089536 — dark (conclusion: `failure`), 2026-12-14 17:28 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49479593871 — dark (conclusion: `cancelled`), 2026-12-15 06:28 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
-- Job / step: `Frontend` → `Run pnpm format:check`
-- Likely cause: Found 10 warnings and 0 errors.
-
-<details><summary>End of the job log</summary>
-
-```
-$ oxfmt --check
-Checking formatting...
-docs/en/languages/index.mdx (545ms)
-docs/zh/languages/index.mdx (136ms)
-Format issues found in above 2 files. Run without `--check` to fix.
-Finished in 6861ms on 5426 files using 4 threads.
-[ELIFECYCLE] Command failed with exit code 1.
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Refresh docs plugin catalog (`.github/workflows/docs-plugin-catalog.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49213257372 — dark (conclusion: `failure`), 2026-12-14 04:34 UTC
-- Dark since: 2026-12-14 04:34 UTC (first run of the current streak)
-- Job / step: `publish` → `Open or update the catalog PR`
-- Likely cause: pull request create failed: GraphQL: GitHub Actions is not permitted to create or approve pull requests (createPullRequest)
-
-<details><summary>End of the job log</summary>
-
-```
- 1 file changed, 1 insertion(+), 1 deletion(-)
-remote: Create a pull request for 'automation/docs-plugin-catalog' on GitHub by visiting:
-remote:      https://github.com/l0ng-ai/openidea/pull/new/automation/docs-plugin-catalog
-remote:
-To https://github.com/l0ng-ai/openidea
- * [new branch]          HEAD -> automation/docs-plugin-catalog
-pull request create failed: GraphQL: GitHub Actions is not permitted to create or approve pull requests (createPullRequest)
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: run cancelled
 
 ### Nightly (`.github/workflows/nightly.yml`)
 
@@ -83,6 +46,12 @@ Error: HTTPError(statusCode: nil, error: Error Domain=NSURLErrorDomain Code=-100
 ```
 
 </details>
+
+### Language smoke (`.github/workflows/language-smoke.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/49479593905 — dark (conclusion: `cancelled`), 2026-12-15 06:28 UTC
+- Dark since: 2026-12-15 04:37 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

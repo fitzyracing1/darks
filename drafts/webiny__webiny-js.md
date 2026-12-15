@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8057 · **Generated:** 2026-12-15T00:58:23.627Z
+- **Stars:** 8057 · **Generated:** 2026-12-15T06:52:27.288Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `next` have been dark recently. Details below, in case th
 
 ### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49209476422 — dark (conclusion: `failure`), 2026-12-14 04:02 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49459831964 — dark (conclusion: `failure`), 2026-12-15 04:02 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -32,9 +32,9 @@ hint:
 hint: Disable this message with "git config set advice.defaultBranchName false"
 Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.git/
 The process '/usr/bin/git' failed with exit code 1
-Waiting 20 seconds before trying again
+Waiting 19 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
-Waiting 18 seconds before trying again
+Waiting 20 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
 ```
 
@@ -42,7 +42,7 @@ Waiting 18 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49282637731 — dark (conclusion: `failure`), 2026-12-14 12:08 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49445589724 — dark (conclusion: `failure`), 2026-12-15 02:18 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
 - Job / step: `Static code analysis` → `Check code formatting`
 - Likely cause: ➤ YN0007: │ better-sqlite3@npm:13.2.0 must be built because it never has been before or the last one failed
@@ -56,7 +56,7 @@ skills/repo-skills/review/security/SKILL.md (0ms)
 skills/repo-skills/review/tests/SKILL.md (0ms)
 skills/repo-skills/review/webiny-standards/SKILL.md (0ms)
 Format issues found in above 7 files. Run without `--check` to fix.
-Finished in 2410ms on 19944 files using 4 threads.
+Finished in 1493ms on 19944 files using 4 threads.
 ##[error]Process completed with exit code 1.
 ```
 

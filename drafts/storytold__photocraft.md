@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84533 · **Generated:** 2026-12-15T00:58:23.627Z
+- **Stars:** 84564 · **Generated:** 2026-12-15T06:52:27.288Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,29 +21,29 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49199194772 — dark (conclusion: `failure`), 2026-12-14 02:33 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49447624966 — dark (conclusion: `failure`), 2026-12-15 02:32 UTC
 - Dark since: 2026-12-05 02:26 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
-- Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
+- Likely cause: The action has timed out.
 
 <details><summary>End of the job log</summary>
 
 ```
-test dialogs::file_ui::tests::print_dialog_does_not_inherit_scripted_send_override ... ok
-test dialogs::file_ui::tests::an_empty_fresh_printer_list_drops_the_saved_driver_settings ... ok
-test dialogs::file_ui::print_units_tests::points_and_picas_show_the_measured_values ... ok
-test dialogs::file_ui::tests::print_dialog_opens_with_the_settings_remembered_from_an_earlier_session ... ok
-test dialogs::file_ui::tests::print_dialog_keeps_saved_settings_when_the_cached_printer_list_is_empty ... ok
-test dialogs::file_ui::tests::print_drag_rejects_nonfinite_input_and_bounds_offsets ... ok
-test dialogs::file_ui::tests::print_drag_uses_the_resolved_layout_and_travel_in_paper_points_without_accumulation ... ok
-test dialogs::file_ui::tests::printer_menu_lists_the_spooler_printers_after_the_default ... ok
+  left: {"": true, "edit.assignProfile": true, "edit.autoAlignLayers": false, "edit.autoBlendLayers": false, "edit.checkSpelling": true, "edit.clear": true, "edit.colorSettings": true, "edit.contentAwareFill": false, "e…
+ right: {"": true, "edit.assignProfile": true, "edit.autoAlignLayers": false, "edit.autoBlendLayers": false, "edit.checkSpelling": true, "edit.clear": true, "edit.colorSettings": true, "edit.contentAwareFill": false, "e…
+failures:
+    dialogs::file_ui::custom_paper_tests::custom_paper_ui_edits_reach_preview_and_pdf_and_restore_when_reopened
+    menus::perspective_crop_menu_states_tests::a_complete_quad_gates_file_and_window_actions_until_cleared
+test result: FAILED. 10103 passed; 2 failed; 5 ignored; 0 measured; 0 filtered out; finished in 2003.72s
+error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
+##[error]Process completed with exit code 101.
 ```
 
 </details>
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49206646503 — dark (conclusion: `cancelled`), 2026-12-14 03:37 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49456168302 — dark (conclusion: `cancelled`), 2026-12-15 03:35 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -51,13 +51,13 @@ test dialogs::file_ui::tests::printer_menu_lists_the_spooler_printers_after_the_
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling open v5.4.5
+   Compiling photocraft-gpu v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/gpu)
+   Compiling kittest v0.5.0
    Compiling memory-stats v1.2.0
-   Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
-   Compiling photocraft-engine-paint v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-paint)
-   Compiling photocraft-engine-vector v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
-   Compiling photocraft-engine v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine)
+   Compiling open v5.4.5
    Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=dab3e05b3ee4636814834c5d846e12ebcf133dc6#dab3e05b)
+   Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
+   Compiling wat v1.263.0
 ##[error]The operation was canceled.
 ```
 
