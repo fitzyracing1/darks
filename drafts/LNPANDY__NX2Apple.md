@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/LNPANDY/NX2Apple/issues/new
-- **Stars:** 10324 · **Generated:** 2026-12-16T00:52:06.672Z
+- **Stars:** 10365 · **Generated:** 2026-12-16T06:40:59.346Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

@@ -1,8 +1,8 @@
 <!-- dark-draft: microsoft/FreeHand -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: microsoft/FreeHand
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-16); nothing to file
 - **Would be filed at:** https://github.com/microsoft/FreeHand/issues/new
 - **Stars:** 12283 · **Generated:** 2026-12-16T00:52:06.672Z
 - Nothing in this file has been sent anywhere.

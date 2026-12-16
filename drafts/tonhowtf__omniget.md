@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tonhowtf/omniget/issues/new
-- **Stars:** 14970 · **Generated:** 2026-12-16T00:52:06.672Z
+- **Stars:** 14972 · **Generated:** 2026-12-16T06:40:59.346Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Fuzz" workflow failing on main since 2026-12-09
 <!-- BEGIN BODY -->
 Hi! The **Fuzz** workflow (`.github/workflows/fuzz.yml`) on `main` has been failing since 2026-12-09. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/48231293265 — dark (conclusion: `failure`), 2026-12-09 04:48 UTC
+- Latest run on `main`: https://github.com/tonhowtf/omniget/actions/runs/49720767002 — dark (conclusion: `failure`), 2026-12-16 04:45 UTC
 - Dark since: 2026-12-09 04:48 UTC (first run of the current streak)
 - Job / step: `cargo-fuzz` → `Run every target`
 - Likely cause: Error: failed to build fuzz script: RUSTFLAGS=" -Cpasses=sancov-module -Cllvm-args=-sanitizer-coverage-level=4 -Cllvm-args=-sanitizer-coverage-inline-8bit-counters -Cllvm-args=-sanitizer-coverage-pc-table -Cllvm-args=-s…

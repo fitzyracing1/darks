@@ -1,51 +1,12 @@
 <!-- dark-draft: vercel-labs/ui -->
-<!-- draft-state: ready -->
+<!-- draft-state: duplicate -->
 # Upstream issue draft: vercel-labs/ui
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/vercel-labs/ui/issues/new
-- **Stars:** 9058 · **Generated:** 2026-12-16T00:52:06.672Z
+- **Stars:** 9060 · **Generated:** 2026-12-16T06:40:59.346Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
 
 - Weekly (`.github/workflows/weekly.yml`): [issue #1982](https://github.com/vercel-labs/ui/issues/1982) "Weekly suite is red"
-
-These workflows are left out of the body below.
-
-## Suggested title
-
-<!-- BEGIN TITLE -->
-CI: "Nightly" workflow failing on main since 2026-12-15
-<!-- END TITLE -->
-
-## Body
-
-<!-- BEGIN BODY -->
-Hi! The **Nightly** workflow (`.github/workflows/nightly.yml`) on `main` has been failing since 2026-12-15. Here is what I saw, in case it's useful:
-
-- Latest run on `main`: https://github.com/vercel-labs/ui/actions/runs/49451621324 — dark (conclusion: `failure`), 2026-12-15 03:01 UTC
-- Dark since: 2026-12-15 03:01 UTC (first run of the current streak)
-- Job / step: `WebKit and Firefox / Docs tests` → `Run docs tests`
-- Likely cause: 4) docs/props.spec.ts:1226:5 › every public trigger-menu prop appears in a Solid example ───────── (tests/docs/props.spec.ts:1240)
-
-<details><summary>End of the job log</summary>
-
-```
-[WebServer]     ./apps/docs/components/component-example.tsx
-[WebServer]     ./apps/docs/components/mdx.tsx
-[WebServer]     ./apps/docs/app/for/[framework]/docs/page.tsx
-[WebServer]
-[WebServer]
-Running 1073 tests using 2 workers
-······················×··×·
-##[error]  1) docs/alert-dialog.spec.ts:162:3 › an async action keeps the dialog open until it settles in vue
-```
-
-</details>
-
-If this is already known or expected, feel free to close. Thanks for maintaining ui!
-
----
-<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
-<!-- END BODY -->

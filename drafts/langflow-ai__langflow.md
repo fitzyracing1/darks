@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157295 · **Generated:** 2026-12-16T00:52:06.672Z
+- **Stars:** 157309 · **Generated:** 2026-12-16T06:40:59.346Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("GP Download Translations", "Nightly Build", "Store pytest durations", +2 more)
+CI: 4 workflows dark on main ("GP Download Translations", "Nightly Build", "Store pytest durations", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -42,7 +42,7 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49428986758 — dark (conclusion: `failure`), 2026-12-15 00:26 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49682758320 — dark (conclusion: `failure`), 2026-12-16 00:22 UTC
 - Dark since: 2026-12-08 00:21 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
@@ -64,28 +64,6 @@ src/backend/tests/unit/components/data_source/test_api_request_component.py::Tes
 src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_invalid_urls
 [gw0] [ 36%] PASSED src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_invalid_urls
 ##[error]TestAPIRequestSSRFProtection.test_ssrf_protection_allows_public_urls
-```
-
-</details>
-
-### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49445481090 — dark (conclusion: `failure`), 2026-12-15 02:17 UTC
-- Dark since: 2026-12-15 02:17 UTC (first run of the current streak)
-- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
-- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
-
-<details><summary>End of the job log</summary>
-
-```
-    )
-    ^
-  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/tnrKWqSjAdG0nW1a/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
-##[error]Process completed with exit code 1.
 ```
 
 </details>

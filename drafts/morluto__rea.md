@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 500591 · **Generated:** 2026-12-16T00:52:06.672Z
+- **Stars:** 500886 · **Generated:** 2026-12-16T06:40:59.346Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,19 +21,19 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CodeQL production (`.github/workflows/codeql.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49685411203 — dark (conclusion: `cancelled`), 2026-12-16 00:39 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49732314664 — dark (conclusion: `cancelled`), 2026-12-16 06:09 UTC
 - Dark since: 2026-12-15 17:55 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49685411533 — dark (conclusion: `cancelled`), 2026-12-16 00:39 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49733289272 — dark (conclusion: `cancelled`), 2026-12-16 06:15 UTC
 - Dark since: 2026-12-15 18:26 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Triage labels (`.github/workflows/labeler.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49685753592 — dark (conclusion: `failure`), 2026-12-16 00:41 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/49725943762 — dark (conclusion: `failure`), 2026-12-16 05:22 UTC
 - Dark since: 2026-12-15 22:27 UTC (first run of the current streak)
 - Job / step: `route` → `Apply routing labels`
 - Likely cause: .github/actions/triage-labels/route.rb:47:in 'api': GitHub API request failed (exit 1) (RuntimeError)

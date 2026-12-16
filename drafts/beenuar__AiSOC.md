@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9005 · **Generated:** 2026-12-16T00:52:06.672Z
+- **Stars:** 9017 · **Generated:** 2026-12-16T06:40:59.346Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,13 +21,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Deploy Docs to GitHub Pages (`.github/workflows/deploy-docs.yml`)
 
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/49674348361 — dark (conclusion: `cancelled`), 2026-12-15 23:30 UTC
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/49711287173 — dark (conclusion: `cancelled`), 2026-12-16 03:35 UTC
 - Dark since: 2026-12-15 12:45 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Publish Images (`.github/workflows/publish-images.yml`)
 
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/49681485346 — dark (conclusion: `cancelled`), 2026-12-16 00:14 UTC
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/49710464228 — dark (conclusion: `cancelled`), 2026-12-16 03:29 UTC
 - Dark since: 2026-12-15 23:19 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

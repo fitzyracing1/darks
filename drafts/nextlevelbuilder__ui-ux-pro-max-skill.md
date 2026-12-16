@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/new
-- **Stars:** 164145 · **Generated:** 2026-12-16T00:52:06.672Z
+- **Stars:** 164236 · **Generated:** 2026-12-16T06:40:59.346Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49622943104 — dark (conclusion: `failure`), 2026-12-15 19:05 UTC
+- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49715891853 — dark (conclusion: `failure`), 2026-12-16 04:09 UTC
 - Dark since: 2026-10-03 16:05 UTC (first run of the current streak)
 - Job / step: `Semantic release` → `Run aggregate offline data gate`
-- Likely cause: Invalid threshold manifest:
+- Likely cause: }
 
 <details><summary>End of the job log</summary>
 
 ```
+        "retrieval": 38,
+        "routing": 3,
         "typo": 5
       }
     }
   }
 }
-Invalid threshold manifest:
-- runtimeFingerprint does not match canonical runtime/data
 ##[error]Process completed with exit code 1.
 ```
 
@@ -64,7 +64,7 @@ A catalog candidate failed validation; inspect the uploaded review artifact.
 
 ### Smoke test data (`.github/workflows/smoke-stacks.yml`)
 
-- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49622942859 — dark (conclusion: `failure`), 2026-12-15 19:05 UTC
+- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49715891767 — dark (conclusion: `failure`), 2026-12-16 04:09 UTC
 - Dark since: 2026-12-15 19:05 UTC (first run of the current streak)
 - Job / step: `smoke` → `Run aggregate offline data gate`
 - Likely cause: Invalid threshold manifest:
@@ -86,21 +86,21 @@ Invalid threshold manifest:
 
 ### Tests (`.github/workflows/tests.yml`)
 
-- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49622942582 — dark (conclusion: `failure`), 2026-12-15 19:05 UTC
+- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49715891856 — dark (conclusion: `failure`), 2026-12-16 04:09 UTC
 - Dark since: 2026-12-15 19:05 UTC (first run of the current streak)
 - Job / step: `pytest` → `Run aggregate offline data gate`
-- Likely cause: }
+- Likely cause: Invalid threshold manifest:
 
 <details><summary>End of the job log</summary>
 
 ```
-        "retrieval": 38,
-        "routing": 3,
         "typo": 5
       }
     }
   }
 }
+Invalid threshold manifest:
+- runtimeFingerprint does not match canonical runtime/data
 ##[error]Process completed with exit code 1.
 ```
 

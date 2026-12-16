@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9704 · **Generated:** 2026-12-16T00:52:06.672Z
+- **Stars:** 9704 · **Generated:** 2026-12-16T06:40:59.346Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
 
@@ -17,7 +16,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI Rust", "CI Integrations", "CI NLI Advisories")
+CI: 5 workflows dark on main ("CI Rust", "CI Integrations", "CI NLI Advisories", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -27,14 +26,29 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49634209240 — dark (conclusion: `cancelled`), 2026-12-15 20:00 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49698247085 — dark (conclusion: `failure`), 2026-12-16 02:04 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Crate package verification`
-- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
+- Job / step: `Rust (ubuntu-24.04-arm)` → `Run tests`
+- Likely cause: [rust:test:ci] ERROR task failed
+
+<details><summary>End of the job log</summary>
+
+```
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   65G   80G  45% /
+Cargo environment:
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Finished in 12288.99s
+[rust:test:ci] ERROR task failed
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49634327449 — dark (conclusion: `failure`), 2026-12-15 20:01 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49698247165 — dark (conclusion: `failure`), 2026-12-16 02:04 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
 - Likely cause: [integrations:ci:test:python-all] ERROR task failed
@@ -47,7 +61,7 @@ FAILED tests/test_pipeline.py::test_ato_documents_matches_sync - AttributeError:
 FAILED tests/test_pipeline.py::test_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_to_documents_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_input_list - AttributeError: 'NoneType' object has no attribute 'copy'
-26 failed, 7 passed in 1.21s
+26 failed, 7 passed in 0.96s
 [integrations:ci:test:python-all] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
@@ -71,6 +85,50 @@ FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_
    │           no crate matched advisory criteria
 [nli:audit] ERROR task failed
 advisories FAILED, bans ok, licenses ok, sources ok
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49698247181 — dark (conclusion: `failure`), 2026-12-16 02:04 UTC
+- Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
+- Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
+- Likely cause: CHECKED 3777 documents, 0 noisy, 514 findings, lists in /home/runner/work/_temp/words
+
+<details><summary>End of the job log</summary>
+
+```
+LOST vendored/pdfplumber/pdfs/WARN-Report-for-7-1-2015-to-03-25-2016.pdf _ x1
+LOST vendored/python-docx/having-images.docx A x2
+LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg AK x1
+LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg V x2
+LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg WL x1
+LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg snowflake x1
+CHECKED 3777 documents, 0 noisy, 514 findings, lists in /home/runner/work/_temp/words
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49709600616 — dark (conclusion: `failure`), 2026-12-16 03:23 UTC
+- Dark since: 2026-12-16 03:23 UTC (first run of the current streak)
+- Job / step: `Check shard 1/2` → `Read the documents of shard 1/2 and compare them with the reference`
+- Likely cause: CHECKED 1888 documents, 0 noisy, 251 findings, lists in /home/runner/work/_temp/words
+
+<details><summary>End of the job log</summary>
+
+```
+LOST pdf/regression_pages/arxiv-2403.02894v1-p2.pdf y x1
+LOST vendored/docling/docx/docx_grouped_images.docx ie x1
+LOST vendored/docling/docx/docx_grouped_images.docx x x1
+LOST vendored/pdfplumber/pdf/WARN-Report-for-7-1-2015-to-03-25-2016.pdf _ x1
+LOST vendored/pdfplumber/pdfs/WARN-Report-for-7-1-2015-to-03-25-2016.pdf _ x1
+LOST vendored/python-docx/having-images.docx A x2
+CHECKED 1888 documents, 0 noisy, 251 findings, lists in /home/runner/work/_temp/words
 ##[error]Process completed with exit code 1.
 ```
 

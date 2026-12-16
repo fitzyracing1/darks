@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xerj-org/xerj/issues/new
-- **Stars:** 27363 · **Generated:** 2026-12-16T00:52:06.672Z
+- **Stars:** 27394 · **Generated:** 2026-12-16T06:40:59.346Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/49456032810 — dark (conclusion: `cancelled`), 2026-12-15 03:34 UTC
+- Latest run on `main`: https://github.com/xerj-org/xerj/actions/runs/49709980419 — dark (conclusion: `cancelled`), 2026-12-16 03:26 UTC
 - Dark since: 2026-11-06 03:27 UTC (first run of the current streak)
 - Job / step: `Build x86_64-apple-darwin`
 - Likely cause: The configuration 'macos-14-arm64-us-default' is not supported
