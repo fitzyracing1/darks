@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157292 · **Generated:** 2026-12-15T18:42:40.101Z
+- **Stars:** 157295 · **Generated:** 2026-12-16T00:52:06.672Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("GP Download Translations", "Nightly Build", "Store pytest durations", +1 more)
+CI: 5 workflows dark on main ("GP Download Translations", "Nightly Build", "Store pytest durations", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### GP Download Translations (`.github/workflows/gp-download.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49414818858 — dark (conclusion: `failure`), 2026-12-14 23:00 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49669271240 — dark (conclusion: `failure`), 2026-12-15 23:00 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
 - Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
 - Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
@@ -33,7 +33,7 @@ Downloading 'pt' translations...
 Downloading 'zh-Hans' translations...
   Error downloading 'zh-Hans': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans
 Downloading 'tr' translations...
-  Error downloading 'tr': 403 Client Error: Forbidden for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
+  Error downloading 'tr': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
 FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 ##[error]Process completed with exit code 1.
 ```
@@ -86,6 +86,28 @@ playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Deploy Storybook to GitHub Pages (`.github/workflows/deploy-storybook.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49638610260 — dark (conclusion: `failure`), 2026-12-15 20:22 UTC
+- Dark since: 2026-12-15 20:22 UTC (first run of the current streak)
+- Job / step: `Deploy Storybook` → `Deploy to GitHub Pages`
+- Likely cause: Error: Failed to create deployment (status: 400) with build version b9ba7fa3c00f41809ed0ba8e012e84b2f302e741. Request ID D401:2EC216:592024:1005E06:6B21A224 Responded with: Missing environment. Ensure your workflow's deployment job has an e
+
+<details><summary>End of the job log</summary>
+
+```
+Found 1 artifact(s)
+Creating Pages deployment with payload:
+{
+	"artifact_id": 16925054934,
+	"pages_build_version": "b9ba7fa3c00f41809ed0ba8e012e84b2f302e741",
+	"oidc_token": "***"
+}
+##[error]Creating Pages deployment failed
 ```
 
 </details>

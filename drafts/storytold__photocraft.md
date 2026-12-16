@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84650 · **Generated:** 2026-12-15T18:42:40.101Z
+- **Stars:** 84670 · **Generated:** 2026-12-16T00:52:06.672Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("FreeBSD", "Perf (nightly)")
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -58,6 +59,28 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
    Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=dab3e05b3ee4636814834c5d846e12ebcf133dc6#dab3e05b)
    Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
    Compiling wat v1.263.0
+##[error]The operation was canceled.
+```
+
+</details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49685230776 — dark (conclusion: `cancelled`), 2026-12-16 00:38 UTC
+- Dark since: 2026-12-16 00:31 UTC (first run of the current streak)
+- Job / step: `turn / main CI turn` → `Wait for the turn`
+- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
+
+<details><summary>End of the job log</summary>
+
+```
+✅ Checksum verification passed. checksum=804116410d1a061f68de628c1554aeb5033aa1fb39d8458bc8c14bc4db9d75de
+[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/b127d03d-9ea7-4a16-a61e-a5d896e5c1f7 -f /home/runner/work/_temp/40083897-6560-4b92-85b7-32a9176c0a97
+Initialized
+[harden-runner] main-step
+View security insights and recommended policy at:
+https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/49685230776
+##[start-action display=Wait for the turn;id=turn.turn]
 ##[error]The operation was canceled.
 ```
 

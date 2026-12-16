@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Lee-xeo/Claude-Cage/issues/new
-- **Stars:** 11757 · **Generated:** 2026-12-15T18:42:40.101Z
+- **Stars:** 11764 · **Generated:** 2026-12-16T00:52:06.672Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,7 +19,7 @@ CI: "Three-platform checks and test packages" workflow getting cancelled on main
 <!-- BEGIN BODY -->
 Hi! The **Three-platform checks and test packages** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-15. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/Lee-xeo/Claude-Cage/actions/runs/49598553762 — dark (conclusion: `cancelled`), 2026-12-15 17:08 UTC
+- Latest run on `main`: https://github.com/Lee-xeo/Claude-Cage/actions/runs/49685136626 — dark (conclusion: `cancelled`), 2026-12-16 00:37 UTC
 - Dark since: 2026-12-15 13:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

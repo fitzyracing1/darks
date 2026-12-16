@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mksglu/context-mode/issues/new
-- **Stars:** 41026 · **Generated:** 2026-12-15T18:42:40.101Z
+- **Stars:** 41184 · **Generated:** 2026-12-16T00:52:06.672Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "weekly" workflow failing on main since 2026-11-09
+CI: 2 workflows dark on main ("weekly", "ci")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **weekly** workflow (`.github/workflows/weekly.yml`) on `main` has been failing since 2026-11-09. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### weekly (`.github/workflows/weekly.yml`)
 
 - Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/49210453657 — dark (conclusion: `failure`), 2026-12-14 04:11 UTC
 - Dark since: 2026-11-09 04:09 UTC (first run of the current streak)
@@ -33,6 +35,28 @@ Hi! The **weekly** workflow (`.github/workflows/weekly.yml`) on `main` has been 
   code: 'ERR_MODULE_NOT_FOUND'
 }
 Node.js v24.22.3
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### ci (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/49649570342 — dark (conclusion: `failure`), 2026-12-15 21:17 UTC
+- Dark since: 2026-12-15 21:17 UTC (first run of the current streak)
+- Job / step: `ci (macos-latest, node 26)` → `v2 unit tests (TECH-SPEC 6.2a, DEVIATIONS D-M1-13, same as gate layer v2-unit)`
+- Likely cause: expected: true,
+
+<details><summary>End of the job log</summary>
+
+```
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
 ##[error]Process completed with exit code 1.
 ```
 

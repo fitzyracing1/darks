@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/new
-- **Stars:** 164071 · **Generated:** 2026-12-15T18:42:40.101Z
+- **Stars:** 164145 · **Generated:** 2026-12-16T00:52:06.672Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Release", "Refresh upstream catalogs")
+CI: 4 workflows dark on main ("Release", "Refresh upstream catalogs", "Smoke test data", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,21 +20,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49546836370 — dark (conclusion: `failure`), 2026-12-15 13:05 UTC
+- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49622943104 — dark (conclusion: `failure`), 2026-12-15 19:05 UTC
 - Dark since: 2026-10-03 16:05 UTC (first run of the current streak)
-- Job / step: `Semantic release` → `Run semantic-release`
-- Likely cause: at default (file:///home/runner/.npm/_npx/63271f8df082dd7b/node_modules/@semantic-release/npm/lib/get-error.js:7:10)
+- Job / step: `Semantic release` → `Run aggregate offline data gate`
+- Likely cause: Invalid threshold manifest:
 
 <details><summary>End of the job log</summary>
 
 ```
-        at async Promise.all (index 0)
-        at async next (file:///home/runner/.npm/_npx/63271f8df082dd7b/node_modules/p-reduce/index.js:15:44)
-    at file:///home/runner/.npm/_npx/63271f8df082dd7b/node_modules/semantic-release/lib/plugins/pipeline.js:55:13
-    at async pluginsConfigAccumulator.<computed> [as verifyConditions] (file:///home/runner/.npm/_npx/63271f8df082dd7b/node_modules/semantic-release/lib/plugins/index.js:87:11)
-    at async run (file:///home/runner/.npm/_npx/63271f8df082dd7b/node_modules/semantic-release/index.js:106:3)
-    at async Module.default (file:///home/runner/.npm/_npx/63271f8df082dd7b/node_modules/semantic-release/index.js:278:22)
-    at async default (file:///home/runner/.npm/_npx/63271f8df082dd7b/node_modules/semantic-release/cli.js:55:5)
+        "typo": 5
+      }
+    }
+  }
+}
+Invalid threshold manifest:
+- runtimeFingerprint does not match canonical runtime/data
 ##[error]Process completed with exit code 1.
 ```
 
@@ -57,6 +57,50 @@ Artifact catalog-refresh-review-49205863506.zip successfully finalized. Artifact
 Artifact catalog-refresh-review-49205863506 has been successfully uploaded! Final size is 144149 bytes. Artifact ID is 16713853548
 Artifact download URL: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49205863506/artifacts/16713853548
 A catalog candidate failed validation; inspect the uploaded review artifact.
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Smoke test data (`.github/workflows/smoke-stacks.yml`)
+
+- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49622942859 — dark (conclusion: `failure`), 2026-12-15 19:05 UTC
+- Dark since: 2026-12-15 19:05 UTC (first run of the current streak)
+- Job / step: `smoke` → `Run aggregate offline data gate`
+- Likely cause: Invalid threshold manifest:
+
+<details><summary>End of the job log</summary>
+
+```
+        "typo": 5
+      }
+    }
+  }
+}
+Invalid threshold manifest:
+- runtimeFingerprint does not match canonical runtime/data
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Tests (`.github/workflows/tests.yml`)
+
+- Latest run on `main`: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/actions/runs/49622942582 — dark (conclusion: `failure`), 2026-12-15 19:05 UTC
+- Dark since: 2026-12-15 19:05 UTC (first run of the current streak)
+- Job / step: `pytest` → `Run aggregate offline data gate`
+- Likely cause: }
+
+<details><summary>End of the job log</summary>
+
+```
+        "retrieval": 38,
+        "routing": 3,
+        "typo": 5
+      }
+    }
+  }
+}
 ##[error]Process completed with exit code 1.
 ```
 
