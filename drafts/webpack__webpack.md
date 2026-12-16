@@ -4,43 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66008 · **Generated:** 2026-12-16T12:38:08.964Z
+- **Stars:** 66009 · **Generated:** 2026-12-16T18:33:46.139Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Fuzz (`.github/workflows/fuzz.yml`): [issue #24136](https://github.com/webpack/webpack/issues/24136) "Fuzz: syntax invariants"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Github Actions" workflow getting cancelled on main since 2026-12-16
+CI: "Documentation Links" workflow failing on main since 2026-12-16
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been getting cancelled since 2026-12-16. Here is what I saw, in case it's useful:
+Hi! The **Documentation Links** workflow (`.github/workflows/docs-links.yml`) on `main` has been failing since 2026-12-16. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/49731857333 — dark (conclusion: `cancelled`), 2026-12-16 06:05 UTC
-- Dark since: 2026-12-16 04:53 UTC (first run of the current streak)
-- Job / step: `unit` → `Run yarn cover:unit --ci --cacheDirectory .jest-cache`
-- Likely cause: The job has exceeded the maximum execution time of 30m0s
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/49861455777 — dark (conclusion: `failure`), 2026-12-16 17:37 UTC
+- Dark since: 2026-12-16 17:37 UTC (first run of the current streak)
+- Job / step: `docs-links` → `Check documentation links`
+- Likely cause: README.md:740:4: ERROR HTTP 404: https://opencollective.com/webpack/backer/84/website?requireActive=false
 
 <details><summary>End of the job log</summary>
 
 ```
-PASS test/unitCases/WatchClose.unittest.js (435 MB heap size)
-PASS test/unitCases/xml/behavior.unittest.js (177 MB heap size)
-PASS test/unitCases/URLParserPluginRelease.unittest.js (270 MB heap size)
-PASS test/unitCases/xml/svgo.unittest.js (239 MB heap size)
-PASS test/unitCases/Validation.unittest.js (517 MB heap size)
-PASS test/unitCases/LoaderOptionsValidation.unittest.js (357 MB heap size)
-PASS test/unitCases/CompilationRelease.unittest.js (372 MB heap size)
-##[error]The operation was canceled.
+README.md:756:4: WARN HTTP 429: https://opencollective.com/webpack/backer/100/website?requireActive=false
+  href="https://opencollective.com/webpack/backer/100/website?requireActive=false"
+README.md:778:1: WARN HTTP 403: https://npmjs.com/package/webpack
+  [npm-url]: https://npmjs.com/package/webpack
+Checked 122 documents, 988 links, 660 unique HTTP URLs: 1 broken, 79 unverified.
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+##[error]Process completed with exit code 1.
 ```
 
 </details>

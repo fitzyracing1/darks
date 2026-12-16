@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/czlonkowski/n8n-mcp/issues/new
-- **Stars:** 23410 · **Generated:** 2026-12-16T12:38:08.964Z
+- **Stars:** 23410 · **Generated:** 2026-12-16T18:33:46.139Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

@@ -4,9 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9710 · **Generated:** 2026-12-16T12:38:08.964Z
+- **Stars:** 9711 · **Generated:** 2026-12-16T18:33:46.139Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
@@ -27,14 +27,29 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49736909257 — dark (conclusion: `cancelled`), 2026-12-16 06:40 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49736996087 — dark (conclusion: `cancelled`), 2026-12-16 06:41 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04)`
-- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
+- Job / step: `Rust (ubuntu-24.04-arm)` → `Run tests`
+- Likely cause: The job has exceeded the maximum execution time of 6h0m0s
+
+<details><summary>End of the job log</summary>
+
+```
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name security_validators --edition=2024 crates/xberg/tests/security_validators.rs --error-format=json --json=diag…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name serialization_integration --edition=2024 crates/xberg/tests/serialization_integration.rs --error-format=json…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name sparse_embedding_preset_live --edition=2024 crates/xberg/tests/sparse_embedding_preset_live.rs --error-forma…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name split_and_extract --edition=2024 crates/xberg/tests/split_and_extract.rs --error-format=json --json=diagnost…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name spreadsheet_page_output_pins --edition=2024 crates/xberg/tests/spreadsheet_page_output_pins.rs --error-forma…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name sqlite_geopackage_extraction --edition=2024 crates/xberg/tests/sqlite_geopackage_extraction.rs --error-forma…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name standard_inline_binary_outputs_2358 --edition=2024 crates/xberg/tests/standard_inline_binary_outputs_2358.rs…
+##[error]The operation was canceled.
+```
+
+</details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49736996062 — dark (conclusion: `failure`), 2026-12-16 06:41 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49802346871 — dark (conclusion: `failure`), 2026-12-16 12:59 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
 - Likely cause: [integrations:ci:test:python-all] ERROR task failed
@@ -47,7 +62,7 @@ FAILED tests/test_pipeline.py::test_ato_documents_matches_sync - AttributeError:
 FAILED tests/test_pipeline.py::test_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_to_documents_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_input_list - AttributeError: 'NoneType' object has no attribute 'copy'
-26 failed, 7 passed in 1.13s
+26 failed, 7 passed in 1.25s
 [integrations:ci:test:python-all] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
@@ -78,10 +93,10 @@ advisories FAILED, bans ok, licenses ok, sources ok
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49736996071 — dark (conclusion: `failure`), 2026-12-16 06:41 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49802346901 — dark (conclusion: `failure`), 2026-12-16 12:59 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
 - Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
-- Likely cause: CHECKED 3777 documents, 0 noisy, 514 findings, lists in /home/runner/work/_temp/words
+- Likely cause: CHECKED 3777 documents, 0 noisy, 521 findings, lists in /home/runner/work/_temp/words
 
 <details><summary>End of the job log</summary>
 
@@ -92,7 +107,7 @@ LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg AK x1
 LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg V x2
 LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg WL x1
 LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg snowflake x1
-CHECKED 3777 documents, 0 noisy, 514 findings, lists in /home/runner/work/_temp/words
+CHECKED 3777 documents, 0 noisy, 521 findings, lists in /home/runner/work/_temp/words
 ##[error]Process completed with exit code 1.
 ```
 

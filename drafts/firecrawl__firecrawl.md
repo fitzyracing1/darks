@@ -1,31 +1,12 @@
 <!-- dark-draft: firecrawl/firecrawl -->
-<!-- draft-state: ready -->
+<!-- draft-state: duplicate -->
 # Upstream issue draft: firecrawl/firecrawl
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/firecrawl/firecrawl/issues/new
-- **Stars:** 220929 · **Generated:** 2026-12-16T12:38:08.964Z
+- **Stars:** 221037 · **Generated:** 2026-12-16T18:33:46.139Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
-## Suggested title
+## Skipped: upstream already tracking
 
-<!-- BEGIN TITLE -->
-CI: "Publish JS SDK" workflow getting cancelled on main since 2026-12-15
-<!-- END TITLE -->
-
-## Body
-
-<!-- BEGIN BODY -->
-Hi! The **Publish JS SDK** workflow (`.github/workflows/publish-js-sdk.yml`) on `main` has been getting cancelled since 2026-12-15. Here is what I saw, in case it's useful:
-
-- Latest run on `main`: https://github.com/firecrawl/firecrawl/actions/runs/49601479953 — dark (conclusion: `cancelled`), 2026-12-15 17:22 UTC
-- Dark since: 2026-12-15 13:41 UTC (first run of the current streak)
-- Job / step: `Publish`
-- Likely cause: run cancelled in job "Publish"
-
-If this is already known or expected, feel free to close. Thanks for maintaining firecrawl!
-
----
-<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
-<!-- END BODY -->
+- Audit NPM Packages (`.github/workflows/npm-audit.yml`): [issue #5739](https://github.com/firecrawl/firecrawl/issues/5739) "npm-audit-claude-remediation: an LLM agent with repo write scope receives unfiltered npm-registry text as its prompt"
