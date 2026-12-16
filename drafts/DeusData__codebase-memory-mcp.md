@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50061 · **Generated:** 2026-12-16T06:40:59.346Z
+- **Stars:** 50076 · **Generated:** 2026-12-16T12:38:08.964Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8056 · **Generated:** 2026-12-16T06:40:59.346Z
+- **Stars:** 8056 · **Generated:** 2026-12-16T12:38:08.964Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,25 +42,9 @@ Waiting 15 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49700372511 — dark (conclusion: `failure`), 2026-12-16 02:18 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49780614541 — dark (conclusion: `failure`), 2026-12-16 10:58 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
-- Job / step: `Static code analysis` → `Check code formatting`
-- Likely cause: Error occurred when checking code style in the above files.
-
-<details><summary>End of the job log</summary>
-
-```
- 141 │ }
- 142 │ b27e145"
-     · ───┬───
-     ·    ╰── `,` or `)` expected
- 143 │     }
-     ╰────
-Error occurred when checking code style in the above files.
-##[error]Process completed with exit code 2.
-```
-
-</details>
+- Likely cause: no cause found in annotations
 
 If this is already known or expected, feel free to close. Thanks for maintaining webiny-js!
 

@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9704 · **Generated:** 2026-12-16T06:40:59.346Z
+- **Stars:** 9710 · **Generated:** 2026-12-16T12:38:08.964Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
 
@@ -26,29 +27,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49698247085 — dark (conclusion: `failure`), 2026-12-16 02:04 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49736909257 — dark (conclusion: `cancelled`), 2026-12-16 06:40 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04-arm)` → `Run tests`
-- Likely cause: [rust:test:ci] ERROR task failed
-
-<details><summary>End of the job log</summary>
-
-```
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   65G   80G  45% /
-Cargo environment:
-cargo 1.100.1 (3acc79c0c 2026-11-05)
-rustc 1.100.1 (20ddd0171 2026-11-25)
-Finished in 12288.99s
-[rust:test:ci] ERROR task failed
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Job / step: `Rust (ubuntu-24.04)`
+- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49698247165 — dark (conclusion: `failure`), 2026-12-16 02:04 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49736996062 — dark (conclusion: `failure`), 2026-12-16 06:41 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
 - Likely cause: [integrations:ci:test:python-all] ERROR task failed
@@ -61,7 +47,7 @@ FAILED tests/test_pipeline.py::test_ato_documents_matches_sync - AttributeError:
 FAILED tests/test_pipeline.py::test_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_to_documents_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_input_list - AttributeError: 'NoneType' object has no attribute 'copy'
-26 failed, 7 passed in 0.96s
+26 failed, 7 passed in 1.13s
 [integrations:ci:test:python-all] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
@@ -92,7 +78,7 @@ advisories FAILED, bans ok, licenses ok, sources ok
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49698247181 — dark (conclusion: `failure`), 2026-12-16 02:04 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49736996071 — dark (conclusion: `failure`), 2026-12-16 06:41 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
 - Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
 - Likely cause: CHECKED 3777 documents, 0 noisy, 514 findings, lists in /home/runner/work/_temp/words
