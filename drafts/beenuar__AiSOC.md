@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9045 · **Generated:** 2026-12-17T06:42:03.659Z
+- **Stars:** 9059 · **Generated:** 2026-12-17T12:38:58.365Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 7 workflows dark on main ("Publish Images", "Grading integrity", "Security Audit", +4 more)
+CI: 8 workflows dark on main ("Publish Images", "Grading integrity", "Security Audit", +5 more)
 <!-- END TITLE -->
 
 ## Body
@@ -169,6 +169,28 @@ Adding fingerprints to SARIF file. See https://docs.github.com/en/code-security/
   Default branch: main
 time="2026-12-16T22:32:50Z" level=info msg="Rate limit exceeded. Waiting 18m5.027756311s to retry..."
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### Image availability (`.github/workflows/image-availability.yml`)
+
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/49994617320 — dark (conclusion: `failure`), 2026-12-17 06:44 UTC
+- Dark since: 2026-12-17 06:44 UTC (first run of the current streak)
+- Job / step: `Every image the deployment files name exists` → `Every reference resolves, at the version and the commit the tree is on`
+- Likely cause: not resolved (published by somebody else): apache/kafka:3.9.1, clickhouse/clickhouse-server:23.8, confluentinc/cp-kafka:7.5.0, confluentinc/cp-zookeeper:7.5.0, ghcr.io/berriai/litellm:v1.102.1, grafana/grafana:10.2.0, g…
+
+<details><summary>End of the job log</summary>
+
+```
+  present    ghcr.io/beenuar/aisoc-ingest:v12.0.0       apps/docs/docs/deployment/kubernetes.md (prose)  holds 12.0.0
+  present    ghcr.io/beenuar/aisoc-enrichment:v12.0.0   apps/docs/docs/deployment/kubernetes.md (prose)  holds 12.0.0
+  present    ghcr.io/beenuar/aisoc-web:v12.0.0          apps/docs/docs/deployment/kubernetes.md (prose)  holds 12.0.0
+  present    ghcr.io/beenuar/aisoc-devcontainer:latest  apps/docs/docs/operations/codespaces.md (prose)  holds 24.4.0
+  present    ghcr.io/beenuar/aisoc-ueba:latest          docs/decisions/0011-behavioural-baselines-in-core.md (prose)  holds 24.4.0
+  present    ghcr.io/beenuar/aisoc-web:latest           docs/operations/publishing.md (prose)  holds 24.4.0
+  not resolved (published by somebody else): apache/kafka:3.9.1, clickhouse/clickhouse-server:23.8, confluentinc/cp-kafka:7.5.0, confluentinc/cp-zookeeper:7.5.0, ghcr.io/berriai/litellm:v1.102.1, grafana/grafana:10.2.0,…
+##[error]Process completed with exit code 1.
 ```
 
 </details>

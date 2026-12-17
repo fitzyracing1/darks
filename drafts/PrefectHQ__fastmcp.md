@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29033 · **Generated:** 2026-12-17T06:42:03.659Z
+- **Stars:** 29041 · **Generated:** 2026-12-17T12:38:58.365Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
@@ -16,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "Downstream smoke")
+CI: 3 workflows dark on main ("TypeScript MCP conformance nightly (main)", "Downstream smoke", "PBT campaign")
 <!-- END TITLE -->
 
 ## Body
@@ -64,6 +65,28 @@ error: No solution found when resolving `--with` dependencies
          and pydantic-ai-slim[mcp]>=2.82.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.82.0 cannot be used.
          And because you require pydantic-ai-slim[mcp]==2.82.0, we can conclude that your requirements are unsatisfiable.
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### PBT campaign (`.github/workflows/pbt-campaign.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49999711735 — dark (conclusion: `cancelled`), 2026-12-17 07:19 UTC
+- Dark since: 2026-12-17 07:19 UTC (first run of the current streak)
+- Job / step: `campaign` → `Hunt`
+- Likely cause: The job has exceeded the maximum execution time of 20m0s
+
+<details><summary>End of the job log</summary>
+
+```
+ + watchfiles==1.2.0
+ + wcwidth==0.8.2
+ + websockets==16.1.1
+##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=3850]
+Cache not found for input keys: pbt-db-49999711735-1, pbt-db-
+bringing up nodes...
+bringing up nodes...
+##[error]The operation was canceled.
 ```
 
 </details>

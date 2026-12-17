@@ -4,36 +4,45 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/kajisho5/ffmpeg-skill/issues/new
-- **Stars:** 17305 · **Generated:** 2026-12-17T06:42:03.659Z
+- **Stars:** 17380 · **Generated:** 2026-12-17T12:38:58.365Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "pages" workflow getting cancelled on main since 2026-12-03
+CI: 2 workflows dark on main ("pages", "tests")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **pages** workflow (`.github/workflows/pages.yml`) on `main` has been getting cancelled since 2026-12-03. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/48614275623 — dark (conclusion: `cancelled`), 2026-12-10 18:16 UTC
+### pages (`.github/workflows/pages.yml`)
+
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50048616689 — dark (conclusion: `cancelled`), 2026-12-17 12:04 UTC
 - Dark since: 2026-12-03 13:19 UTC (first run of the current streak)
-- Job / step: `build` → `Run actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d`
+- Job / step: `deploy`
 - Likely cause: Canceling since a higher priority waiting request for pages exists
+
+### tests (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50046599817 — dark (conclusion: `cancelled`), 2026-12-17 11:53 UTC
+- Dark since: 2026-12-17 08:16 UTC (first run of the current streak)
+- Job / step: `test (debian-trixie container, py3.13, ffmpeg 7.1 apt, 1/3)` → `Run python3 tests/run_parallel.py --part 1/3 --first git:HEAD^1`
+- Likely cause: Canceling since a higher priority waiting request for tests-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-includeif.gitdir:/github/workspace/.git/worktrees/*.path
-/home/runner/work/_temp/git-credentials-898703b1-ba4c-4462-8a70-9df125d02e97.config
-/home/runner/work/_temp/git-credentials-898703b1-ba4c-4462-8a70-9df125d02e97.config
-/github/runner_temp/git-credentials-898703b1-ba4c-4462-8a70-9df125d02e97.config
-/github/runner_temp/git-credentials-898703b1-ba4c-4462-8a70-9df125d02e97.config
-Removing credentials config '/home/runner/work/_temp/git-credentials-898703b1-ba4c-4462-8a70-9df125d02e97.config'
-build_pages: 18 pages, 86 assets -> _pages
+Uploaded bytes 17138
+Finished uploading artifact content to blob storage!
+SHA256 digest of uploaded artifact is 97af8e028552ee5e75a1658f5fce695dd32e5d1edcc3c8e53dd7f62401ecd033
+Finalizing artifact upload
+Artifact ffmpeg-listings-debian-trixie-ffmpeg7-1 successfully finalized. Artifact ID 17112595226
+Artifact ffmpeg-listings-debian-trixie-ffmpeg7-1 has been successfully uploaded! Final size is 17138 bytes. Artifact ID is 17112595226
+Artifact download URL: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50046599817/artifacts/17112595226
 ##[error]The operation was canceled.
 ```
 

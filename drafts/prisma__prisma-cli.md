@@ -4,36 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/prisma/prisma-cli/issues/new
-- **Stars:** 26 · **Generated:** 2026-12-17T06:42:03.659Z
+- **Stars:** 26 · **Generated:** 2026-12-17T12:38:58.365Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Publish to npm" workflow failing on main since 2026-12-17
+CI: "Test" workflow failing on main since 2026-12-17
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Publish to npm** workflow (`.github/workflows/publish.yml`) on `main` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
+Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/49992378913 — dark (conclusion: `failure`), 2026-12-17 06:29 UTC
-- Dark since: 2026-12-17 06:29 UTC (first run of the current streak)
-- Job / step: `Publish the release` → `Check the release`
-- Likely cause: command (/home/runner/work/prisma-cli/prisma-cli/packages/cli) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run conformance exited (1)
+- Latest run on `main`: https://github.com/prisma/prisma-cli/actions/runs/50036015196 — dark (conclusion: `failure`), 2026-12-17 10:53 UTC
+- Dark since: 2026-12-17 10:50 UTC (first run of the current streak)
+- Job / step: `test (windows-latest)` → `Run CLI tests`
+- Likely cause: [ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @prisma/cli@8.0.0-rc.44 test: 'pnpm run build && vitest run'
 
 <details><summary>End of the job log</summary>
 
 ```
-ℹ 14 files, total: 844.89 kB
-✔ Build complete in 1237ms
-wrote 60 result schemas to /home/runner/work/prisma-cli/prisma-cli/packages/prisma/dist/cli
-@prisma/cli:conformance
-cache bypass, force executing ad27751eef1f6a2e
-$ tsx scripts/conformance.ts
-conformance: publishing as a release
-##[error]command (/home/runner/work/prisma-cli/prisma-cli/packages/cli) /home/runner/setup-pnpm/node_modules/.bin/bin/pnpm run conformance exited (1)
+ Test Files  1 failed | 83 passed | 1 skipped (85)
+      Tests  1 failed | 1923 passed | 16 skipped (1940)
+   Start at  10:54:39
+   Duration  48.16s (transform 4.85s, setup 0ms, import 61.55s, tests 60.83s, environment 7ms)
+D:\a\prisma-cli\prisma-cli\packages\cli:
+[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @prisma/cli@8.0.0-rc.44 test: `pnpm run build && vitest run`
+Exit status 1
+##[error]Process completed with exit code 1.
 ```
 
 </details>

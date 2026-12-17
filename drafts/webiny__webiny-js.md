@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8054 · **Generated:** 2026-12-17T06:42:03.659Z
+- **Stars:** 8054 · **Generated:** 2026-12-17T12:38:58.365Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,22 +42,22 @@ Waiting 14 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49957531402 — dark (conclusion: `failure`), 2026-12-17 02:14 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49997254860 — dark (conclusion: `failure`), 2026-12-17 07:03 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
-- Job / step: `[SQL] workflows (4/4)` → `Run tests`
-- Likely cause: TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name '/Test routing/' (v6/packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.people.test.tsx:166)
+- Job / step: `[SQL] workflows (2/4)` → `Run tests`
+- Likely cause: TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name "General, 2 errors" (v6/packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.chrome.test.tsx:281)
 
 <details><summary>End of the job log</summary>
 
 ```
- ❯ process.env.NODE_ENV.exports.act node_modules/react/cjs/react.development.js:890:22
- ❯ Proxy.<anonymous> node_modules/@testing-library/react/dist/act-compat.js:46:25
- ❯ activateTab packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.people.test.tsx:165:5
- ❯ packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.people.test.tsx:268:9
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯
-    Isolate  100 workers spawned · ~310ms startup each (spawn + environment, per file)
-             at least ~30.72s faster with isolate: false — reuses workers across files instead of one per file
-##[error]TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name `/General/`
+    304|         });
+    305|
+    306|         expect(screen.getByRole("dialog").style.width).toBe("560px");
+       |                       ^
+    307|         act(() => {
+    308|             fireEvent.click(screen.getByRole("checkbox", { name: /E-ma…
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/12]⎯
+##[error]TestingLibraryElementError: Unable to find an accessible element with the role "tab"
 ```
 
 </details>

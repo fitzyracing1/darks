@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 26151 · **Generated:** 2026-12-17T06:42:03.659Z
+- **Stars:** 26155 · **Generated:** 2026-12-17T12:38:58.365Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("DAST (ZAP) — Staging", "Sync AI Model Catalog")
+CI: "DAST (ZAP) — Staging" workflow failing on main since 2026-12-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### DAST (ZAP) — Staging (`.github/workflows/dast.yml`)
+Hi! The **DAST (ZAP) — Staging** workflow (`.github/workflows/dast.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/49964879347 — dark (conclusion: `failure`), 2026-12-17 03:06 UTC
 - Dark since: 2026-12-01 03:11 UTC (first run of the current streak)
@@ -36,28 +34,6 @@ Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
 5bb0f4a575bbe2dd4e0ee761751cc8a71a051278
 ##[error]Sign-in to staging failed (no token returned).
-```
-
-</details>
-
-### Sync AI Model Catalog (`.github/workflows/sync-model-catalog.yml`)
-
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/49227294624 — dark (conclusion: `failure`), 2026-12-14 06:28 UTC
-- Dark since: 2026-12-14 06:28 UTC (first run of the current streak)
-- Job / step: `sync` → `Regenerate catalog`
-- Likely cause: refusing to write: provider(s) lost models upstream — nvidia 43 -> 32
-
-<details><summary>End of the job log</summary>
-
-```
-+ webpack@5.104.1
-+ webpack-cli@5.1.4
-+ jsonwebtoken@9.0.1
-3122 packages installed [176.78s]
-> activepieces@0.95.0 sync-model-catalog
-> npx tsx tools/scripts/sync-model-catalog.ts
-refusing to write: provider(s) lost models upstream — nvidia 43 -> 32
-##[error]Process completed with exit code 1.
 ```
 
 </details>
