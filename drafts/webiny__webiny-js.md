@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8055 · **Generated:** 2026-12-17T00:49:18.339Z
+- **Stars:** 8054 · **Generated:** 2026-12-17T06:42:03.659Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `next` have been dark recently. Details below, in case th
 
 ### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49714867379 — dark (conclusion: `failure`), 2026-12-16 04:01 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49972382139 — dark (conclusion: `failure`), 2026-12-17 04:01 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -32,9 +32,9 @@ hint:
 hint: Disable this message with "git config set advice.defaultBranchName false"
 Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.git/
 The process '/usr/bin/git' failed with exit code 1
-Waiting 16 seconds before trying again
+Waiting 14 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
-Waiting 15 seconds before trying again
+Waiting 14 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
 ```
 
@@ -42,7 +42,7 @@ Waiting 15 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49831670310 — dark (conclusion: `failure`), 2026-12-16 15:22 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49957531402 — dark (conclusion: `failure`), 2026-12-17 02:14 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
 - Job / step: `[SQL] workflows (4/4)` → `Run tests`
 - Likely cause: TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name '/Test routing/' (v6/packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.people.test.tsx:166)
@@ -50,13 +50,13 @@ Waiting 15 seconds before trying again
 <details><summary>End of the job log</summary>
 
 ```
+ ❯ process.env.NODE_ENV.exports.act node_modules/react/cjs/react.development.js:890:22
+ ❯ Proxy.<anonymous> node_modules/@testing-library/react/dist/act-compat.js:46:25
+ ❯ activateTab packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.people.test.tsx:165:5
+ ❯ packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.people.test.tsx:268:9
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯
- Test Files  1 failed | 99 passed (100)
-      Tests  6 failed | 1327 passed (1333)
-   Start at  15:29:11
-   Duration  217.74s (setup 65%, transform 13%, environment 9%, import 7%, tests 5%)
-    Isolate  100 workers spawned · ~257ms startup each (spawn + environment, per file)
-             at least ~25.40s faster with isolate: false — reuses workers across files instead of one per file
+    Isolate  100 workers spawned · ~310ms startup each (spawn + environment, per file)
+             at least ~30.72s faster with isolate: false — reuses workers across files instead of one per file
 ##[error]TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name `/General/`
 ```
 

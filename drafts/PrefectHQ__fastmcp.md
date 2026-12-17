@@ -4,14 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29026 · **Generated:** 2026-12-17T00:49:18.339Z
+- **Stars:** 29033 · **Generated:** 2026-12-17T06:42:03.659Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- Upgrade checks (`.github/workflows/run-upgrade-checks.yml`): [issue #7394](https://github.com/PrefectHQ/fastmcp/issues/7394) "Upgrade checks failing on main branch"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign")
+CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "Downstream smoke")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +26,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### TypeScript MCP conformance nightly (main) (`.github/workflows/ts-conformance-nightly.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49734637126 — dark (conclusion: `failure`), 2026-12-16 06:24 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49991824057 — dark (conclusion: `failure`), 2026-12-17 06:25 UTC
 - Dark since: 2026-12-16 06:24 UTC (first run of the current streak)
 - Job / step: `TS MCP conformance vs main (server)` → `Run conformance (server, suite=all)`
 - Likely cause: Unexpected failures detected: these are not in your expected-failures baseline.
@@ -41,24 +46,24 @@ Unexpected failures detected: these are not in your expected-failures baseline.
 
 </details>
 
-### PBT campaign (`.github/workflows/pbt-campaign.yml`)
+### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49742681846 — dark (conclusion: `cancelled`), 2026-12-16 07:19 UTC
-- Dark since: 2026-12-16 07:19 UTC (first run of the current streak)
-- Job / step: `campaign` → `Hunt`
-- Likely cause: The job has exceeded the maximum execution time of 20m0s
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49959940745 — dark (conclusion: `failure`), 2026-12-17 02:31 UTC
+- Dark since: 2026-12-17 02:31 UTC (first run of the current streak)
+- Job / step: `pydantic-ai smoke` → `Resolve pydantic-ai environment`
+- Likely cause: and pydantic-ai-slim[mcp]>=2.82.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.82.0 cannot be used.
 
 <details><summary>End of the job log</summary>
 
 ```
- + watchfiles==1.2.0
- + wcwidth==0.8.2
- + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4017]
-Cache not found for input keys: pbt-db-49742681846-1, pbt-db-
-bringing up nodes...
-bringing up nodes...
-##[error]The operation was canceled.
+Download artifact has finished successfully
+error: No solution found when resolving `--with` dependencies
+  cause: Because only the following versions of fastmcp-slim[client] are available:
+             fastmcp-slim[client]<3.3.0
+             fastmcp-slim[client]>=4.2.6
+         and pydantic-ai-slim[mcp]>=2.82.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.82.0 cannot be used.
+         And because you require pydantic-ai-slim[mcp]==2.82.0, we can conclude that your requirements are unsatisfiable.
+##[error]Process completed with exit code 1.
 ```
 
 </details>

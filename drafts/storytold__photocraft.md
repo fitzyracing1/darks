@@ -4,10 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84804 · **Generated:** 2026-12-17T00:49:18.339Z
+- **Stars:** 84845 · **Generated:** 2026-12-17T06:42:03.659Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
@@ -22,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49701167616 — dark (conclusion: `failure`), 2026-12-16 02:24 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49959083217 — dark (conclusion: `failure`), 2026-12-17 02:25 UTC
 - Dark since: 2026-12-05 02:26 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: The action has timed out.
@@ -30,13 +29,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-test scratch_file::tests::alloc_reuses_and_coalesces ... ok
-test scratch_file::tests::best_fit_splits_larger_holes ... ok
-test scratch_file::tests::cleanup_names_are_strict ... ok
-running 1 test
-error: test failed, to rerun pass `-p photocraft-raster --lib`
-Caused by:
-  process didn't exit successfully: `/var/tmp/craft-target/debug/build/photocraft-raster/c246381111bf4153/out/photocraft_raster-c246381111bf4153` (signal: 11, SIGSEGV: invalid memory reference)
+    dialogs::droplet_ok_validation_tests::stop_for_errors_needs_no_log_file
+    menus::perspective_crop_menu_states_tests::a_complete_quad_gates_file_and_window_actions_until_cleared
+    tools::type_tool::font_picker_first_style_tests::a_style_row_under_the_chevron_still_applies_that_style
+    tools::type_tool::font_picker_recent_tests::a_search_hides_the_recent_section
+    tools::type_tool::font_picker_recent_tests::picks_by_click_right_click_and_enter_head_the_reopened_list_newest_first
+test result: FAILED. 11497 passed; 8 failed; 5 ignored; 0 measured; 0 filtered out; finished in 1837.90s
+error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 ##[error]Process completed with exit code 101.
 ```
 
@@ -44,7 +43,7 @@ Caused by:
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49710128337 — dark (conclusion: `cancelled`), 2026-12-16 03:27 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49967746707 — dark (conclusion: `cancelled`), 2026-12-17 03:27 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -52,12 +51,12 @@ Caused by:
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling photocraft-gpu v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/gpu)
-   Compiling kittest v0.5.0
-   Compiling memory-stats v1.2.0
+   Compiling photocraft-engine-vector v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
+   Compiling photocraft-engine v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine)
    Compiling open v5.4.5
-   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=dab3e05b3ee4636814834c5d846e12ebcf133dc6#dab3e05b)
+   Compiling memory-stats v1.2.0
    Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
+   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=2bb73d8a200c75634e547460124e6ed1b280547f#2bb73d8a)
    Compiling wat v1.263.0
 ##[error]The operation was canceled.
 ```
@@ -66,14 +65,29 @@ Caused by:
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49938588607 — dark (conclusion: `cancelled`), 2026-12-17 00:09 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49966141202 — dark (conclusion: `failure`), 2026-12-17 03:15 UTC
 - Dark since: 2026-12-16 11:46 UTC (first run of the current streak)
-- Job / step: `turn / main CI turn`
-- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
+- Job / step: `gate / lint (artcraft-k8s-main)` → `Gate`
+- Likely cause: ModuleNotFoundError: No module named 'yaml'
+
+<details><summary>End of the job log</summary>
+
+```
+----------------------------------------------------------------------
+Ran 28 tests in 0.100s
+OK
+Traceback (most recent call last):
+  File "/home/runner/_work/photocraft/photocraft/scripts/test-ci-draft-fast-path.py", line 13, in <module>
+    import yaml
+ModuleNotFoundError: No module named 'yaml'
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49930173784 — dark (conclusion: `failure`), 2026-12-16 23:18 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49938632834 — dark (conclusion: `failure`), 2026-12-17 00:09 UTC
 - Dark since: 2026-12-16 23:01 UTC (first run of the current streak)
 - Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
 - Likely cause: Coverage shard 4 tests failed (exit 100)
@@ -81,14 +95,14 @@ Caused by:
 <details><summary>End of the job log</summary>
 
 ```
-00:32:19.996 INFO  ------------- Upload SCA dependency files
-00:32:21.914 INFO  Successfully sent architecture data
-00:32:24.256 INFO  Sensor cache published successfully
-00:32:25.794 INFO  Analysis total time: 5:35.122 min
-00:32:25.796 INFO  SonarScanner Engine completed successfully
-00:32:25.916 INFO  EXECUTION SUCCESS
-00:32:25.917 INFO  Total time: 5:41.493s
-##[error]Coverage shard 2 tests failed (exit 100)
+01:25:41.158 INFO  ------------- Upload SCA dependency files
+01:25:42.468 INFO  Successfully sent architecture data
+01:25:44.101 INFO  Sensor cache published successfully
+01:25:47.416 INFO  Analysis total time: 5:45.954 min
+01:25:47.420 INFO  SonarScanner Engine completed successfully
+01:25:47.533 INFO  EXECUTION SUCCESS
+01:25:47.534 INFO  Total time: 5:51.974s
+##[error]Coverage shard 1 tests failed (exit 100)
 ```
 
 </details>

@@ -4,22 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/prettier/prettier/issues/new
-- **Stars:** 52817 · **Generated:** 2026-12-17T00:49:18.339Z
+- **Stars:** 52817 · **Generated:** 2026-12-17T06:42:03.659Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Dev Package Test", "Prod", "Dev")
+CI: "Dev Package Test" workflow failing on main since 2026-12-13
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Dev Package Test (`.github/workflows/dev-package-test.yml`)
+Hi! The **Dev Package Test** workflow (`.github/workflows/dev-package-test.yml`) on `main` has been failing since 2026-12-13. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/prettier/prettier/actions/runs/49044732778 — dark (conclusion: `failure`), 2026-12-13 00:16 UTC
 - Dark since: 2026-12-13 00:16 UTC (first run of the current streak)
@@ -40,18 +37,6 @@ Removing installed Prettier:
 ```
 
 </details>
-
-### Prod (`.github/workflows/prod-test.yml`)
-
-- Latest run on `main`: https://github.com/prettier/prettier/actions/runs/49789086784 — dark (conclusion: `cancelled`), 2026-12-16 11:46 UTC
-- Dark since: 2026-12-16 11:34 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Dev (`.github/workflows/dev-test.yml`)
-
-- Latest run on `main`: https://github.com/prettier/prettier/actions/runs/49789086599 — dark (conclusion: `cancelled`), 2026-12-16 11:46 UTC
-- Dark since: 2026-12-16 11:34 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining prettier!
 

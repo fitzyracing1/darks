@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 214372 · **Generated:** 2026-12-17T00:49:18.339Z
+- **Stars:** 214401 · **Generated:** 2026-12-17T06:42:03.659Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on master ("Security: Sync from Public", "Test: Encryption Rollout")
+CI: 5 workflows dark on master ("Security: Sync from Public", "Test: Encryption Rollout", "Test: E2E Coverage Nightly", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +22,7 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/49941131649 — dark (conclusion: `skipped`), 2026-12-17 00:25 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/49990672696 — dark (conclusion: `skipped`), 2026-12-17 06:17 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 
@@ -46,6 +47,40 @@ ERROR: target runners: failed to solve: failed to fetch oauth token: [redacted] 
 ```
 
 </details>
+
+### Test: E2E Coverage Nightly (`.github/workflows/test-e2e-coverage-nightly.yml`)
+
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/49956058626 — dark (conclusion: `failure`), 2026-12-17 02:04 UTC
+- Dark since: 2026-12-17 02:04 UTC (first run of the current streak)
+- Job / step: `E2E (coverage) / Shard 5` → `Run Tests`
+- Likely cause: × "pnpm recursive run" failed in /home/runner/_work/n8n/n8n/packages/
+
+<details><summary>End of the job log</summary>
+
+```
+emit-spec-lcovs: 10 dirs, 10 with .spec, 10 with raw → 10 per-spec lcov(s) in coverage/by-spec
+$ tsx scripts/emit-spec-backend-lcovs.ts
+emit-spec-backend-lcovs: 14 dirs → 14 per-spec backend lcov(s) in coverage/by-spec (124582 seen → 59350 resolved (noPkg 13014, noJs 0, noMap 6060, other 46158))
+[ELIFECYCLE] Command failed with exit code 1.
+Error: ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL
+  × "pnpm recursive run" failed in /home/runner/_work/n8n/n8n/packages/
+  │ quality/testing/playwright
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Security: Sync Bundle Branches (`.github/workflows/sec-sync-bundle-branches.yml`)
+
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/49965283894 — dark (conclusion: `skipped`), 2026-12-17 03:09 UTC
+- Dark since: 2026-12-17 03:09 UTC (first run of the current streak)
+- Likely cause: run skipped
+
+### Test: Benchmark Nightly (`.github/workflows/test-benchmark-nightly.yml`)
+
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/49968445301 — dark (conclusion: `cancelled`), 2026-12-17 03:32 UTC
+- Dark since: 2026-12-17 03:32 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining n8n!
 
