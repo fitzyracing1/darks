@@ -4,48 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29022 · **Generated:** 2026-12-16T18:33:46.139Z
+- **Stars:** 29026 · **Generated:** 2026-12-17T00:49:18.339Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Upgrade checks (`.github/workflows/run-upgrade-checks.yml`): [issue #7394](https://github.com/PrefectHQ/fastmcp/issues/7394) "Upgrade checks failing on main branch"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Downstream smoke", "TypeScript MCP conformance nightly (main)", "PBT campaign")
+CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
-
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49702217764 — dark (conclusion: `failure`), 2026-12-16 02:31 UTC
-- Dark since: 2026-12-16 02:31 UTC (first run of the current streak)
-- Job / step: `pydantic-ai smoke` → `Resolve pydantic-ai environment`
-- Likely cause: and pydantic-ai-slim[mcp]>=2.81.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.81.0 cannot be used.
-
-<details><summary>End of the job log</summary>
-
-```
-Download artifact has finished successfully
-error: No solution found when resolving `--with` dependencies
-  cause: Because only the following versions of fastmcp-slim[client] are available:
-             fastmcp-slim[client]<3.3.0
-             fastmcp-slim[client]>=4.2.6
-         and pydantic-ai-slim[mcp]>=2.81.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.81.0 cannot be used.
-         And because you require pydantic-ai-slim[mcp]==2.81.0, we can conclude that your requirements are unsatisfiable.
-##[error]Process completed with exit code 1.
-```
-
-</details>
 
 ### TypeScript MCP conformance nightly (main) (`.github/workflows/ts-conformance-nightly.yml`)
 

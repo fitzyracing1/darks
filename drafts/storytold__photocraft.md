@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84768 · **Generated:** 2026-12-16T18:33:46.139Z
+- **Stars:** 84804 · **Generated:** 2026-12-17T00:49:18.339Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -66,22 +66,29 @@ Caused by:
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49863755728 — dark (conclusion: `cancelled`), 2026-12-16 17:48 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49938588607 — dark (conclusion: `cancelled`), 2026-12-17 00:09 UTC
 - Dark since: 2026-12-16 11:46 UTC (first run of the current streak)
-- Job / step: `turn / main CI turn` → `Wait for the turn`
+- Job / step: `turn / main CI turn`
 - Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49930173784 — dark (conclusion: `failure`), 2026-12-16 23:18 UTC
+- Dark since: 2026-12-16 23:01 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 4 tests failed (exit 100)
 
 <details><summary>End of the job log</summary>
 
 ```
-✅ Checksum verification passed. checksum=804116410d1a061f68de628c1554aeb5033aa1fb39d8458bc8c14bc4db9d75de
-[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/529d91d3-cbda-4da1-9110-93a92e8870ac -f /home/runner/work/_temp/30b997c6-6611-4394-bfaf-d17c0373cd5e
-Initialized
-[harden-runner] main-step
-View security insights and recommended policy at:
-https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/49863755728
-##[start-action display=Wait for the turn;id=turn.turn]
-##[error]The operation was canceled.
+00:32:19.996 INFO  ------------- Upload SCA dependency files
+00:32:21.914 INFO  Successfully sent architecture data
+00:32:24.256 INFO  Sensor cache published successfully
+00:32:25.794 INFO  Analysis total time: 5:35.122 min
+00:32:25.796 INFO  SonarScanner Engine completed successfully
+00:32:25.916 INFO  EXECUTION SUCCESS
+00:32:25.917 INFO  Total time: 5:41.493s
+##[error]Coverage shard 2 tests failed (exit 100)
 ```
 
 </details>

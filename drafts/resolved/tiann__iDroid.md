@@ -1,8 +1,8 @@
 <!-- dark-draft: tiann/iDroid -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: tiann/iDroid
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** resolved — lit again (2026-12-17); nothing to file
 - **Would be filed at:** https://github.com/tiann/iDroid/issues/new
 - **Stars:** 14650 · **Generated:** 2026-12-16T18:33:46.139Z
 - Nothing in this file has been sent anywhere.

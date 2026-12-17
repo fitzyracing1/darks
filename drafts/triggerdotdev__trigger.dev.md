@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/triggerdotdev/trigger.dev/issues/new
-- **Stars:** 16962 · **Generated:** 2026-12-16T18:33:46.139Z
+- **Stars:** 16964 · **Generated:** 2026-12-17T00:49:18.339Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

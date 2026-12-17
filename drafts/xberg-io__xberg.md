@@ -4,9 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9711 · **Generated:** 2026-12-16T18:33:46.139Z
+- **Stars:** 9713 · **Generated:** 2026-12-17T00:49:18.339Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
 
@@ -17,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("CI Rust", "CI Integrations", "CI NLI Advisories", +2 more)
+CI: 6 workflows dark on main ("CI Rust", "CI Integrations", "CI NLI Advisories", +3 more)
 <!-- END TITLE -->
 
 ## Body
@@ -27,21 +27,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49736996087 — dark (conclusion: `cancelled`), 2026-12-16 06:41 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49922660348 — dark (conclusion: `cancelled`), 2026-12-16 22:37 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04-arm)` → `Run tests`
-- Likely cause: The job has exceeded the maximum execution time of 6h0m0s
+- Job / step: `Rust test shard coverage` → `Setup Rust`
+- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name security_validators --edition=2024 crates/xberg/tests/security_validators.rs --error-format=json --json=diag…
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name serialization_integration --edition=2024 crates/xberg/tests/serialization_integration.rs --error-format=json…
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name sparse_embedding_preset_live --edition=2024 crates/xberg/tests/sparse_embedding_preset_live.rs --error-forma…
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name split_and_extract --edition=2024 crates/xberg/tests/split_and_extract.rs --error-format=json --json=diagnost…
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name spreadsheet_page_output_pins --edition=2024 crates/xberg/tests/spreadsheet_page_output_pins.rs --error-forma…
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name sqlite_geopackage_extraction --edition=2024 crates/xberg/tests/sqlite_geopackage_extraction.rs --error-forma…
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name standard_inline_binary_outputs_2358 --edition=2024 crates/xberg/tests/standard_inline_binary_outputs_2358.rs…
+ * [new ref]         b98fb19e68e42b24b956cf659d6e7eca11b78e11 -> origin/main
+  origin/main
+b98fb19e68e42b24b956cf659d6e7eca11b78e11
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+b98fb19e68e42b24b956cf659d6e7eca11b78e11
+##[start-action display=Setup Rust;id=__xberg-io_actions.__run]
 ##[error]The operation was canceled.
 ```
 
@@ -49,22 +49,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49802346871 — dark (conclusion: `failure`), 2026-12-16 12:59 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49922660353 — dark (conclusion: `cancelled`), 2026-12-16 22:37 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
-- Likely cause: [integrations:ci:test:python-all] ERROR task failed
+- Job / step: `Build local integration bindings` → `Setup Rust`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/test_pipeline.py::test_to_documents_single_string_returns_flat_list - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_ato_documents_matches_sync - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_to_documents_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_input_list - AttributeError: 'NoneType' object has no attribute 'copy'
-26 failed, 7 passed in 1.25s
-[integrations:ci:test:python-all] ERROR task failed
-##[error]Process completed with exit code 1.
+warn: to install the active toolchain, use `rustup install` instead
+warn: see <https://github.com/rust-lang/rustup/issues/4836> for more info
+1.100.1-x86_64-unknown-linux-gnu (overridden by '/home/runner/work/xberg/xberg/rust-toolchain.toml')
+info: component rustfmt is up to date
+info: component clippy is up to date
+info: component rust-src is up to date
+info: downloading component llvm-tools
+##[error]The operation was canceled.
 ```
 
 </details>
@@ -93,7 +93,7 @@ advisories FAILED, bans ok, licenses ok, sources ok
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49802346901 — dark (conclusion: `failure`), 2026-12-16 12:59 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49922715373 — dark (conclusion: `failure`), 2026-12-16 22:37 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
 - Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
 - Likely cause: CHECKED 3777 documents, 0 noisy, 521 findings, lists in /home/runner/work/_temp/words
@@ -130,6 +130,28 @@ LOST vendored/pdfplumber/pdf/WARN-Report-for-7-1-2015-to-03-25-2016.pdf _ x1
 LOST vendored/pdfplumber/pdfs/WARN-Report-for-7-1-2015-to-03-25-2016.pdf _ x1
 LOST vendored/python-docx/having-images.docx A x2
 CHECKED 1888 documents, 0 noisy, 251 findings, lists in /home/runner/work/_temp/words
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI Lint (`.github/workflows/ci-lint.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/49922716104 — dark (conclusion: `failure`), 2026-12-16 22:37 UTC
+- Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
+- Job / step: `Generated e2e suites freshness` → `Verify generated e2e suites are current`
+- Likely cause: [e2e:verify] ERROR task failed
+
+<details><summary>End of the job log</summary>
+
+```
+ // To verify freshness: alef verify
+ import { describe, expect, it } from "vitest";
+-import { extract, clearValidators, listValidators, WasmAccelerationConfig, WasmBedrockConfig, WasmBrowserConfig, WasmCaptioningConfig, WasmChunkClassificationConfig, WasmChunkClassificationDefinition, WasmChunkingConfi…
++import { extract, clearValidators, listValidators, WasmAccelerationConfig, WasmBedrockConfig, WasmBrowserConfig, WasmCaptioningConfig, WasmChunkClassificationConfig, WasmChunkClassificationDefinition, WasmChunkingConfi…
+ process.env.CRAWLBERG_ALLOW_PRIVATE_NETWORK ??= "true";
+ process.env.RUST_MIN_STACK ??= "16777216";
+[e2e:verify] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 

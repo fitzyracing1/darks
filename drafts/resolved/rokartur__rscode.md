@@ -1,8 +1,8 @@
 <!-- dark-draft: rokartur/rscode -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: rokartur/rscode
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-17); nothing to file
 - **Would be filed at:** https://github.com/rokartur/rscode/issues/new
 - **Stars:** 11628 · **Generated:** 2026-12-16T18:33:46.139Z
 - Nothing in this file has been sent anywhere.

@@ -4,14 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/LNPANDY/NX2Apple/issues/new
-- **Stars:** 10422 · **Generated:** 2026-12-16T18:33:46.139Z
+- **Stars:** 10431 · **Generated:** 2026-12-17T00:49:18.339Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- Daily health check (`.github/workflows/daily-health.yml`): [issue #1943](https://github.com/LNPANDY/NX2Apple/issues/1943) "Daily health check failed 2026-12-15", [issue #1902](https://github.com/LNPANDY/NX2Apple/issues/1902) "Daily health check failed 2026-12-10"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -24,7 +18,7 @@ CI: "Sync upstream" workflow failing on main since 2026-12-15
 <!-- BEGIN BODY -->
 Hi! The **Sync upstream** workflow (`.github/workflows/sync-upstream.yml`) on `main` has been failing since 2026-12-15. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/LNPANDY/NX2Apple/actions/runs/49652825034 — dark (conclusion: `failure`), 2026-12-15 21:33 UTC
+- Latest run on `main`: https://github.com/LNPANDY/NX2Apple/actions/runs/49910128486 — dark (conclusion: `failure`), 2026-12-16 21:32 UTC
 - Dark since: 2026-12-15 21:33 UTC (first run of the current streak)
 - Job / step: `publish-experimental` → `Main's tests must be green`
 - Likely cause: tests.yml on main is not green: not publishing

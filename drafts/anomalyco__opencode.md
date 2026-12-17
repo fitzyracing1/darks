@@ -4,36 +4,37 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 233554 · **Generated:** 2026-12-16T18:33:46.139Z
+- **Stars:** 233591 · **Generated:** 2026-12-17T00:49:18.339Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "check-test" workflow failing on dev since 2026-12-15
+CI: "bot-nix-hashes" workflow getting cancelled on dev since 2026-12-16
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **check-test** workflow (`.github/workflows/check-test.yml`) on `dev` has been failing since 2026-12-15. Here is what I saw, in case it's useful:
+Hi! The **bot-nix-hashes** workflow (`.github/workflows/bot-nix-hashes.yml`) on `dev` has been getting cancelled since 2026-12-16. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/49870152579 — dark (conclusion: `failure`), 2026-12-16 18:18 UTC
-- Dark since: 2026-12-15 12:31 UTC (first run of the current streak)
-- Job / step: `build web` → `Build Rune Web`
-- Likely cause: | web-icons failed (1)
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/49939630275 — dark (conclusion: `cancelled`), 2026-12-17 00:15 UTC
+- Dark since: 2026-12-16 23:37 UTC (first run of the current streak)
+- Job / step: `hash-desktop` → `Compute desktop FOD hashes`
+- Likely cause: The job has exceeded the maximum execution time of 15m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
-Node.js v22.23.4
-Exception: /home/runner/_work/opencode/opencode/packages/desktop/scripts/web.ps1:446
-Line |
- 446 |    if ($LASTEXITCODE) { throw "web-icons failed ($LASTEXITCODE)" }
-     |                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     | web-icons failed (1)
-##[error]Process completed with exit code 1.
+this derivation will be built:
+  /nix/store/rvaa770zsachwd7p1qf67b7j6a22aw0q-zig-aarch64-linux-0.17.0.tar.xz.drv
+building '/nix/store/rvaa770zsachwd7p1qf67b7j6a22aw0q-zig-aarch64-linux-0.17.0.tar.xz.drv'...
+warning: Git tree '/home/runner/_work/opencode/opencode' is dirty
+this derivation will be built:
+  /nix/store/6dia7sha9c13hj92k817bmz7kfhyfjs0-zig-aarch64-macos-0.17.0.tar.xz.drv
+building '/nix/store/6dia7sha9c13hj92k817bmz7kfhyfjs0-zig-aarch64-macos-0.17.0.tar.xz.drv'...
+##[error]The operation was canceled.
 ```
 
 </details>
