@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84889 · **Generated:** 2026-12-17T12:38:58.365Z
+- **Stars:** 84919 · **Generated:** 2026-12-17T18:36:26.750Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +2 more)
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -44,7 +43,7 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49710128337 — dark (conclusion: `cancelled`), 2026-12-16 03:27 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49967746707 — dark (conclusion: `cancelled`), 2026-12-17 03:27 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -52,11 +51,11 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling photocraft-gpu v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/gpu)
-   Compiling kittest v0.5.0
+   Compiling photocraft-engine-vector v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
+   Compiling photocraft-engine v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine)
    Compiling memory-stats v1.2.0
    Compiling open v5.4.5
-   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=dab3e05b3ee4636814834c5d846e12ebcf133dc6#dab3e05b)
+   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=2bb73d8a200c75634e547460124e6ed1b280547f#2bb73d8a)
    Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
    Compiling wat v1.263.0
 ##[error]The operation was canceled.
@@ -66,44 +65,22 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50041498683 — dark (conclusion: `cancelled`), 2026-12-17 11:23 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50041868384 — dark (conclusion: `failure`), 2026-12-17 11:25 UTC
 - Dark since: 2026-12-16 11:46 UTC (first run of the current streak)
-- Job / step: `turn / main CI turn` → `Wait for the turn`
-- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
+- Job / step: `gate / lint (artcraft-k8s-main)` → `Gate`
+- Likely cause: ModuleNotFoundError: No module named 'yaml'
 
 <details><summary>End of the job log</summary>
 
 ```
-✅ Checksum verification passed. checksum=804116410d1a061f68de628c1554aeb5033aa1fb39d8458bc8c14bc4db9d75de
-[command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/9c552688-6d4f-4b92-897c-6015ac0d112a -f /home/runner/work/_temp/e776a07b-f0b1-49c2-a543-31f5f6e11603
-Initialized
-[harden-runner] main-step
-View security insights and recommended policy at:
-https://app.stepsecurity.io/github/storytold/photocraft/actions/runs/50041498683
-##[start-action display=Wait for the turn;id=turn.turn]
-##[error]The operation was canceled.
-```
-
-</details>
-
-### SonarCloud (`.github/workflows/sonarcloud.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50034928246 — dark (conclusion: `failure`), 2026-12-17 10:46 UTC
-- Dark since: 2026-12-16 23:01 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 4 tests failed (exit 100)
-
-<details><summary>End of the job log</summary>
-
-```
-12:16:46.418 INFO  ------------- Upload SCA dependency files
-12:16:48.485 INFO  Successfully sent architecture data
-12:16:50.582 INFO  Sensor cache published successfully
-12:16:53.840 INFO  Analysis total time: 5:00.553 min
-12:16:53.841 INFO  SonarScanner Engine completed successfully
-12:16:54.027 INFO  EXECUTION SUCCESS
-12:16:54.028 INFO  Total time: 5:06.204s
-##[error]Coverage shard 4 tests failed (exit 100)
+----------------------------------------------------------------------
+Ran 28 tests in 0.149s
+OK
+Traceback (most recent call last):
+  File "/home/runner/_work/photocraft/photocraft/scripts/test-ci-draft-fast-path.py", line 13, in <module>
+    import yaml
+ModuleNotFoundError: No module named 'yaml'
+##[error]Process completed with exit code 1.
 ```
 
 </details>

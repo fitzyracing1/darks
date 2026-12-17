@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157347 · **Generated:** 2026-12-17T12:38:58.365Z
+- **Stars:** 157354 · **Generated:** 2026-12-17T18:36:26.750Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "Deploy Storybook to GitHub Pages")
+CI: 2 workflows dark on main ("GP Download Translations", "Nightly Build")
 <!-- END TITLE -->
 
 ## Body
@@ -45,28 +45,6 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49940084854 — dark (conclusion: `failure`), 2026-12-17 00:18 UTC
 - Dark since: 2026-12-08 00:21 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
-
-### Deploy Storybook to GitHub Pages (`.github/workflows/deploy-storybook.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49638610260 — dark (conclusion: `failure`), 2026-12-15 20:22 UTC
-- Dark since: 2026-12-15 20:22 UTC (first run of the current streak)
-- Job / step: `Deploy Storybook` → `Deploy to GitHub Pages`
-- Likely cause: Error: Failed to create deployment (status: 400) with build version b9ba7fa3c00f41809ed0ba8e012e84b2f302e741. Request ID D401:2EC216:592024:1005E06:6B21A224 Responded with: Missing environment. Ensure your workflow's deployment job has an e
-
-<details><summary>End of the job log</summary>
-
-```
-Found 1 artifact(s)
-Creating Pages deployment with payload:
-{
-	"artifact_id": 16925054934,
-	"pages_build_version": "b9ba7fa3c00f41809ed0ba8e012e84b2f302e741",
-	"oidc_token": "***"
-}
-##[error]Creating Pages deployment failed
-```
-
-</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining langflow!
 

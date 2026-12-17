@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8054 · **Generated:** 2026-12-17T12:38:58.365Z
+- **Stars:** 8054 · **Generated:** 2026-12-17T18:36:26.750Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,21 +42,21 @@ Waiting 14 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/49997254860 — dark (conclusion: `failure`), 2026-12-17 07:03 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/50082428143 — dark (conclusion: `failure`), 2026-12-17 14:59 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
-- Job / step: `[SQL] workflows (2/4)` → `Run tests`
+- Job / step: `[PG,SQL] workflows (2/4)` → `Run tests`
 - Likely cause: TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name "General, 2 errors" (v6/packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.chrome.test.tsx:281)
 
 <details><summary>End of the job log</summary>
 
 ```
-    304|         });
-    305|
-    306|         expect(screen.getByRole("dialog").style.width).toBe("560px");
-       |                       ^
-    307|         act(() => {
-    308|             fireEvent.click(screen.getByRole("checkbox", { name: /E-ma…
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/12]⎯
+ Test Files  1 failed | 100 passed (101)
+      Tests  12 failed | 1410 passed (1422)
+   Start at  15:06:32
+   Duration  382.52s (setup 73%, tests 10%, transform 7%, environment 5%, import 5%)
+    Isolate  101 workers spawned · ~255ms startup each (spawn + environment, per file)
+             at least ~25.51s faster with isolate: false — reuses workers across files instead of one per file
 ##[error]TestingLibraryElementError: Unable to find an accessible element with the role "tab"
 ```
 

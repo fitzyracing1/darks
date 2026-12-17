@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150900 · **Generated:** 2026-12-17T12:38:58.365Z
+- **Stars:** 150909 · **Generated:** 2026-12-17T18:36:26.750Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/49803148461 — dark (conclusion: `failure`), 2026-12-16 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/50059294942 — dark (conclusion: `failure`), 2026-12-17 13:03 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.14: libs/partners/xai` → `🚀 Run Integration Tests`
-- Likely cause: ======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 4 warnings in 28.54s =======
+- Job / step: `🐍 Python 3.11: libs/partners/xai` → `🚀 Run Integration Tests`
+- Likely cause: ============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 28.03s =============
 
 <details><summary>End of the job log</summary>
 
 ```
 FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_message_with_name - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error':…
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argumen…
 FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model1] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error'…
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argumen…
 FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'error'…
 FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400 - {'code': 'invalid-argument', 'erro…
-======= 39 failed, 2 passed, 12 skipped, 2 xfailed, 4 warnings in 28.54s =======
+============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 28.03s =============
 make: *** [Makefile:22: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```

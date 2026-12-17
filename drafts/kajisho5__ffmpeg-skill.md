@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/kajisho5/ffmpeg-skill/issues/new
-- **Stars:** 17380 · **Generated:** 2026-12-17T12:38:58.365Z
+- **Stars:** 17424 · **Generated:** 2026-12-17T18:36:26.750Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("pages", "tests")
+CI: 2 workflows dark on main ("pages", "release")
 <!-- END TITLE -->
 
 ## Body
@@ -21,29 +21,44 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### pages (`.github/workflows/pages.yml`)
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50048616689 — dark (conclusion: `cancelled`), 2026-12-17 12:04 UTC
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50088057258 — dark (conclusion: `cancelled`), 2026-12-17 15:25 UTC
 - Dark since: 2026-12-03 13:19 UTC (first run of the current streak)
-- Job / step: `deploy`
+- Job / step: `deploy` → `Run actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346`
 - Likely cause: Canceling since a higher priority waiting request for pages exists
-
-### tests (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50046599817 — dark (conclusion: `cancelled`), 2026-12-17 11:53 UTC
-- Dark since: 2026-12-17 08:16 UTC (first run of the current streak)
-- Job / step: `test (debian-trixie container, py3.13, ffmpeg 7.1 apt, 1/3)` → `Run python3 tests/run_parallel.py --part 1/3 --first git:HEAD^1`
-- Likely cause: Canceling since a higher priority waiting request for tests-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-Uploaded bytes 17138
-Finished uploading artifact content to blob storage!
-SHA256 digest of uploaded artifact is 97af8e028552ee5e75a1658f5fce695dd32e5d1edcc3c8e53dd7f62401ecd033
-Finalizing artifact upload
-Artifact ffmpeg-listings-debian-trixie-ffmpeg7-1 successfully finalized. Artifact ID 17112595226
-Artifact ffmpeg-listings-debian-trixie-ffmpeg7-1 has been successfully uploaded! Final size is 17138 bytes. Artifact ID is 17112595226
-Artifact download URL: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50046599817/artifacts/17112595226
+	"oidc_token": "***"
+}
+Created deployment for 032b8e4da36288bd931f201c35d798b832a8e84b, ID: 032b8e4da36288bd931f201c35d798b832a8e84b
+Getting Pages deployment status...
+Current status: syncing_files
+Canceling Pages deployment...
+Canceled deployment with ID 032b8e4da36288bd931f201c35d798b832a8e84b
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### release (`.github/workflows/release.yml`)
+
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50088057287 — dark (conclusion: `failure`), 2026-12-17 15:25 UTC
+- Dark since: 2026-12-17 15:25 UTC (first run of the current streak)
+- Job / step: `release` → `Fail the job when the plugin branch was not published`
+- Likely cause: the plugin branch was not updated for this release (see the 'Publish the plugin branch' step); npm and the GitHub Release are unaffected. Run .github/scripts/publish_plugin_branch.sh from the release commit to publish it.
+
+<details><summary>End of the job log</summary>
+
+```
+yarn: 1.22.22
+plugin commit d6cb56d51defa03889cc9cbd4cf713c0225c7092 (tree 49f10d97077b1a9a32ada7e629a5e5e81f4ce03f) for 4.40.23
+remote: fatal error in commit_refs_rules
+To https://github.com/kajisho5/ffmpeg-skill
+ ! [remote rejected]   d6cb56d51defa03889cc9cbd4cf713c0225c7092 -> plugin (fatal error in commit_refs_rules
+)
+error: failed to push some refs to 'https://github.com/kajisho5/ffmpeg-skill'
+##[error]Process completed with exit code 1.
 ```
 
 </details>

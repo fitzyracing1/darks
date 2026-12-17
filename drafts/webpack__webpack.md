@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66006 · **Generated:** 2026-12-17T12:38:58.365Z
+- **Stars:** 66005 · **Generated:** 2026-12-17T18:36:26.750Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Documentation Links", "Github Actions")
+CI: "Documentation Links" workflow failing on main since 2026-12-16
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Documentation Links (`.github/workflows/docs-links.yml`)
+Hi! The **Documentation Links** workflow (`.github/workflows/docs-links.yml`) on `main` has been failing since 2026-12-16. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/webpack/webpack/actions/runs/50050894149 — dark (conclusion: `failure`), 2026-12-17 12:17 UTC
 - Dark since: 2026-12-16 17:37 UTC (first run of the current streak)
@@ -33,28 +31,6 @@ README.md:756:4: WARN HTTP 429: https://opencollective.com/webpack/backer/100/we
 README.md:778:1: WARN HTTP 403: https://npmjs.com/package/webpack
   [npm-url]: https://npmjs.com/package/webpack
 Checked 122 documents, 988 links, 660 unique HTTP URLs: 1 broken, 81 unverified.
-error Command failed with exit code 1.
-info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Github Actions (`.github/workflows/test.yml`)
-
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/49994349603 — dark (conclusion: `failure`), 2026-12-17 06:43 UTC
-- Dark since: 2026-12-17 02:50 UTC (first run of the current streak)
-- Job / step: `integration (macos-latest, 26.x)` → `Run yarn test:integration --maxWorkers=100% --ci --cacheDirectory .jest-cache`
-- Likely cause: Tests:       2 failed, 355 skipped, 96408 passed, 96765 total
-
-<details><summary>End of the job log</summary>
-
-```
-Snapshots:   3323 passed, 3323 total
-Time:        2016.218 s
-Ran all test suites.
-error Command failed with exit code 1.
-info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
 error Command failed with exit code 1.
 info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
 ##[error]Process completed with exit code 1.
