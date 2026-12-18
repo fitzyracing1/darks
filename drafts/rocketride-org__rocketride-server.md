@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19846 · **Generated:** 2026-12-17T18:36:26.750Z
+- **Stars:** 19845 · **Generated:** 2026-12-18T00:47:50.478Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on develop ("check-externals", "Sync LLM Models")
+CI: "check-externals" workflow failing on develop since 2026-12-10
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `develop` have been dark recently. Details below, in case they're useful:
-
-### check-externals (`.github/workflows/check-externals.yml`)
+Hi! The **check-externals** workflow (`.github/workflows/check-externals.yml`) on `develop` has been failing since 2026-12-10. Here is what I saw, in case it's useful:
 
 - Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/49965028509 — dark (conclusion: `failure`), 2026-12-17 03:07 UTC
 - Dark since: 2026-12-10 03:10 UTC (first run of the current streak)
@@ -35,28 +33,6 @@ Hi! A few workflows on `develop` have been dark recently. Details below, in case
 /home/runner/work/rocketride-server/rocketride-server/dist/server/lib/python3.12/site-packages/torch/jit/_script.py:1480: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.…
   warnings.warn(
 libc++abi: terminating due to uncaught exception of type pybind11::attribute_error: module 'matplotlib.ft2font' has no attribute '__path__'
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Sync LLM Models (`.github/workflows/sync-models.yml`)
-
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/49216488788 — dark (conclusion: `failure`), 2026-12-14 05:02 UTC
-- Dark since: 2026-12-14 05:02 UTC (first run of the current streak)
-- Job / step: `sync` → `Fail if a sync step reported findings`
-- Likely cause: A sync step exited non-zero — a provider failed to sync, or the catalogue gate found a profile sending its context window as max_tokens. See the step logs and the PR body.
-
-<details><summary>End of the job log</summary>
-
-```
-- `llm_anthropic` — `claude-sonnet-4-6` (128,000 / 128,000)
-### Profiles with `modelOutputTokens` equal to `modelTotalTokens`
-Legitimate where the provider has no separate completion limit. Confirm one by adding it to `model_output_tokens.overrides`.
-- `llm_deepseek` — `deepseek-flash` (393,216)
-- `llm_xai` — `grok-4-20-0309-non-reasoning` (1,000,000)
-- `llm_xai` — `grok-4-20-0309-reasoning` (1,000,000)
-- `llm_mistral` — `codestral-latest` (8,191)
 ##[error]Process completed with exit code 1.
 ```
 

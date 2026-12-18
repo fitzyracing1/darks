@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tailwindlabs/tailwindcss/issues/new
-- **Stars:** 99215 · **Generated:** 2026-12-17T18:36:26.750Z
+- **Stars:** 99218 · **Generated:** 2026-12-18T00:47:50.478Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

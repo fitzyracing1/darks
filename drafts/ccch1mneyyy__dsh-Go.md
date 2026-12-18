@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 61360 · **Generated:** 2026-12-17T18:36:26.750Z
+- **Stars:** 61555 · **Generated:** 2026-12-18T00:47:50.478Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,21 +42,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50104605288 — dark (conclusion: `failure`), 2026-12-17 16:43 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50129853833 — dark (conclusion: `failure`), 2026-12-17 18:45 UTC
 - Dark since: 2026-12-17 15:25 UTC (first run of the current streak)
 - Job / step: `Runtime, bridge and memory replay` → `Unit tests`
-- Likely cause: expected: 'log-only title',
+- Likely cause: 'test timed out after 60000ms'
 
 <details><summary>End of the job log</summary>
 
 ```
-    generatedMessage: true,
-    code: 'ERR_ASSERTION',
-    actual: null,
-    expected: 'log-only title',
-    operator: 'strictEqual',
-    diff: 'simple'
-  }
+ℹ skipped 230
+ℹ todo 0
+ℹ duration_ms 69559.951888
+✖ failing tests:
+test at runtime/tests/agent-gateway.test.mjs:321:1
+✖ gateway: a large transfer is not held up by a stream nobody reads, which is held to its credit (60011.254382ms)
+  'test timed out after 60000ms'
 ##[error]Process completed with exit code 1.
 ```
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/public-apis/public-apis/issues/new
-- **Stars:** 505283 · **Generated:** 2026-12-17T18:36:26.750Z
+- **Stars:** 505311 · **Generated:** 2026-12-18T00:47:50.478Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Tests of push & pull (`.github/workflows/test_of_push_and_pull.yml`)
 
-- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/50125664453 — dark (conclusion: `failure`), 2026-12-17 18:24 UTC
+- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/50129605252 — dark (conclusion: `failure`), 2026-12-17 18:44 UTC
 - Dark since: 2026-10-02 22:11 UTC (first run of the current streak)
 - Job / step: `Validate README.md changes` → `Validate Markdown format`
-- Likely cause: (L3259) :--- is not a valid CORS option
+- Likely cause: (L3277) :--- is not a valid CORS option
 
 <details><summary>End of the job log</summary>
 
 ```
-(L3259) each segment must start and end with exactly 1 space
-(L3259) Title syntax should be "[TITLE](LINK)"
-(L3259) description should not end with -
-(L3259) auth value is not enclosed with `backticks`
-(L3259) :--- is not a valid Auth option
-(L3259) :--- is not a valid HTTPS option
-(L3259) :--- is not a valid CORS option
+(L3277) each segment must start and end with exactly 1 space
+(L3277) Title syntax should be "[TITLE](LINK)"
+(L3277) description should not end with -
+(L3277) auth value is not enclosed with `backticks`
+(L3277) :--- is not a valid Auth option
+(L3277) :--- is not a valid HTTPS option
+(L3277) :--- is not a valid CORS option
 ##[error]Process completed with exit code 1.
 ```
 
@@ -42,7 +42,7 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Validate links (`.github/workflows/validate_links.yml`)
 
-- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/49939488635 — dark (conclusion: `failure`), 2026-12-17 00:15 UTC
+- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/50190692819 — dark (conclusion: `failure`), 2026-12-18 00:15 UTC
 - Dark since: 2026-10-03 00:29 UTC (first run of the current streak)
 - Job / step: `Check all links are working` → `Validate all links from README.md`
 - Likely cause: https://open-meteo.com

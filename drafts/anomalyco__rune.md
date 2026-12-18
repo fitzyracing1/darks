@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 11159 · **Generated:** 2026-12-17T18:36:26.750Z
+- **Stars:** 11320 · **Generated:** 2026-12-18T00:47:50.478Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -20,20 +21,20 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### macOS tests (`.github/workflows/macos-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/50121507495 — dark (conclusion: `failure`), 2026-12-17 18:04 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/50189866488 — dark (conclusion: `failure`), 2026-12-18 00:10 UTC
 - Dark since: 2026-12-15 18:49 UTC (first run of the current streak)
-- Job / step: `macOS — Shard 3 (kit-and-web-apps)` → `Run rune-kit, rune-headless, rune-mermaid, rune-www, and kit-gallery tests`
+- Job / step: `macOS — Shard 2 (rune-core-suite)` → `Run unified rune unit, integration, motion stability, and macos_harness tests`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   0.072s] (3761/3763) rune-www tests::the_breakpoint_follows_the_window
-        PASS [   0.192s] (3762/3763) rune-www tests::every_breakpoint_builds_the_same_tree
-        PASS [   1.887s] (3763/3763) rune-mermaid canvas::parts::tests::routes_keep_their_labels_and_ports_through_both_turns
-────────────
-     Summary [  34.151s] 3763 tests run: 3762 passed, 1 failed, 7 skipped
-        FAIL [   0.064s] (2096/3763) rune-kit-core markdown::block_window_tests::windowed_copy_parses_chunked_streaming_list_endpoints
+        FAIL [   0.058s] ( 3518/14265) rune platform::web_math::present::text_fill_skip_tests::frame_cap_paces_skipped_text_fill_and_preserves_rest_past_two_point_five_seconds
+        FAIL [   0.080s] ( 7206/14265) rune runtime::paint::keep::layout_shift_tests::virtual_growth_resize_layout_shift_and_offscreen_overscan_strict_parity
+        FAIL [   0.077s] ( 7291/14265) rune runtime::paint::keep::shift::fling_virtual_tests::shifted_sibling_coalescing_absorbs_mounted_rows_and_bounds_inh_cold_before_and_after_rebase
+        FAIL [   0.093s] ( 7364/14265) rune runtime::paint::keep::shift::virtual_tests::virtual_rows_fractional_scales_shift_copy_with_nonzero_origin_and_match_fresh
+        FAIL [   0.059s] ( 7365/14265) rune runtime::paint::keep::shift::virtual_tests::virtual_rows_hits_unsnapped_and_rounded_borders_at_fractional_scales
+        FAIL [   0.042s] (12868/14265) rune window::host::events::window::pointer_tests::wayland_button_target_recovers_stationary_press_after_blur_without_reviving_release_hover
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
@@ -64,25 +65,9 @@ ShellError: Failed with exit code 1
 
 ### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/50097652196 — dark (conclusion: `failure`), 2026-12-17 16:11 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/50169547108 — dark (conclusion: `cancelled`), 2026-12-17 22:08 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Job / step: `Windows — Shard 1 (foundation)` → `Run foundation crate tests (WARP)`
-- Likely cause: warning: build failed, waiting for other jobs to finish...
-
-<details><summary>End of the job log</summary>
-
-```
-    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ evaluation of `layers::tiles::_` failed here
-For more information about this error, try `rustc --explain E0080`.
-error: could not compile `rune-render-fx` (lib) due to 1 previous error
-warning: build failed, waiting for other jobs to finish...
-warning: `rune-text` (lib) generated 1 warning (run `cargo fix --lib -p rune-text` to apply 1 suggestion)
-warning: `rune-runtime` (lib) generated 9 warnings (run `cargo fix --lib -p rune-runtime` to apply 9 suggestions)
-error: command `'C:\Users\runneradmin\.rustup\toolchains\1.99.1-x86_64-pc-windows-msvc\bin\cargo.exe' '--color=auto' test --no-run '--message-format=json-render-diagnostics' '--package=rune-core' '--package=rune-cpu-boo…
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rune!
 
