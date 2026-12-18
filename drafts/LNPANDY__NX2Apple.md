@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/LNPANDY/NX2Apple/issues/new
-- **Stars:** 10548 · **Generated:** 2026-12-18T12:38:32.097Z
+- **Stars:** 10566 · **Generated:** 2026-12-18T18:36:04.820Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

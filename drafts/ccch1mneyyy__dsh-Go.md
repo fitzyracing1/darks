@@ -4,60 +4,37 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 62772 · **Generated:** 2026-12-18T12:38:32.097Z
+- **Stars:** 63398 · **Generated:** 2026-12-18T18:36:04.820Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("iOS compile", "CI")
+CI: "iOS compile" workflow getting cancelled on main since 2026-12-17
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **iOS compile** workflow (`.github/workflows/ios-compile.yml`) on `main` has been getting cancelled since 2026-12-17. Here is what I saw, in case it's useful:
 
-### iOS compile (`.github/workflows/ios-compile.yml`)
-
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50276287937 — dark (conclusion: `failure`), 2026-12-18 10:28 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50342155519 — dark (conclusion: `cancelled`), 2026-12-18 16:48 UTC
 - Dark since: 2026-12-17 03:32 UTC (first run of the current streak)
-- Job / step: `engine` → `Prepare the engine`
-- Likely cause: OHOS composition refused: OH deletion source changed; review the new input: runtime/bridge/dsh-go-bridge/lib/session-deletion.js
+- Job / step: `engine` → `Capture the native pet renderer in the simulator`
+- Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-Ran 12 tests in 0.911s
-OK
-PASS: production pause/ACK ownership, superseding ACKs, expiry, foreground, idle and denial
-PASS: 26 production lifecycle messages preserve independent PiP/continued/audio/location/voiceCall sources
-Background protection: consent, demand, arbitration, revocation and source composition passed
-Python 3.15.3
-OHOS composition refused: OH deletion source changed; review the new input: runtime/bridge/dsh-go-bridge/lib/session-deletion.js
-##[error]OHOS composition refused: OH deletion source changed; review the new input: runtime/bridge/dsh-go-bridge/lib/session-deletion.js
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50276288160 — dark (conclusion: `failure`), 2026-12-18 10:28 UTC
-- Dark since: 2026-12-17 15:25 UTC (first run of the current streak)
-- Job / step: `Dart packages` → `Analyze and test the packages side by side`
-- Likely cause: packages/dsh_remote failed; its log is in the group above
-
-<details><summary>End of the job log</summary>
-
-```
-Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
-⏭️ test/live_remote_test.dart: the app-facing DshClient API works remotely (no prompts) (skipped)
-Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
-⏭️ test/live_remote_test.dart: file upload is unary and does not enable stream uplinks (skipped)
-Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
-⏭️ test/live_remote_test.dart: reconnect resyncs watch(); a rotated token keeps working (skipped)
-Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
-##[error]830 tests passed, 1 failed, 4 skipped.
+/Users/runner/work/dsh-Go/dsh-Go/app/ios/Runner/PetOverlay/PetOverlayFrameRenderer.swift:168:5: error: cannot find 'AppLocalizer' in scope
+166 |
+167 |   private static var pausedLine: String {
+168 |     AppLocalizer.string("Paused · Return to DSH Go to continue or stop")
+    |     `- error: cannot find 'AppLocalizer' in scope
+169 |   }
+170 | }
+##[error]Process completed with exit code 1.
 ```
 
 </details>

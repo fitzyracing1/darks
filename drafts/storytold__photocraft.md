@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85011 · **Generated:** 2026-12-18T12:38:32.097Z
+- **Stars:** 85051 · **Generated:** 2026-12-18T18:36:04.820Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -81,6 +81,28 @@ Caused by:
   ))) & (binary_id(=photocraft-cli) | binary_id(=photocraft-cli::it) | binary_id(=photocraft-compose::global_state) | binary_id(=photocraft-engine-paint) | binary_id(=photocraft-format) | binary_id(=photocraft-io::it) |…
   skip  panic_hunt
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50314372103 — dark (conclusion: `failure`), 2026-12-18 14:21 UTC
+- Dark since: 2026-12-18 11:07 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 3 tests failed (exit 100)
+
+<details><summary>End of the job log</summary>
+
+```
+15:41:57.657 INFO  ------------- Upload SCA dependency files
+15:41:58.895 INFO  Successfully sent architecture data
+15:42:00.471 INFO  Sensor cache published successfully
+15:42:03.936 INFO  Analysis total time: 6:49.303 min
+15:42:03.958 INFO  SonarScanner Engine completed successfully
+15:42:04.197 INFO  EXECUTION SUCCESS
+15:42:04.198 INFO  Total time: 6:56.113s
+##[error]Coverage shard 1 tests failed (exit 100)
 ```
 
 </details>

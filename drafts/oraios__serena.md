@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/oraios/serena/issues/new
-- **Stars:** 32347 · **Generated:** 2026-12-18T12:38:32.097Z
+- **Stars:** 32350 · **Generated:** 2026-12-18T18:36:04.820Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8054 · **Generated:** 2026-12-18T12:38:32.097Z
+- **Stars:** 8055 · **Generated:** 2026-12-18T18:36:04.820Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
@@ -43,22 +42,22 @@ Waiting 20 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/50292503245 — dark (conclusion: `cancelled`), 2026-12-18 12:10 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/50306847865 — dark (conclusion: `failure`), 2026-12-18 13:38 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
-- Job / step: `Static code analysis (TypeScript)` → `Run actions/cache@caa296126883cff596d87d8935842f9db880ef25`
-- Likely cause: Canceling since a higher priority waiting request for push-refs/heads/next exists
+- Job / step: `[DDB-OS,DDB] api-headless-cms-ddb-es` → `Run tests`
+- Likely cause: AssertionError: expected { must: [ { …(1) } ], …(4) } to deeply equal { must: [ { …(1) } ], …(4) } (v6/packages/api-headless-cms-ddb-es/__tests__/filtering.test.ts:666)
 
 <details><summary>End of the job log</summary>
 
 ```
-Switched to a new branch 'next'
-branch 'next' set up to track 'origin/next'.
-df1ad022ffa9d3e862ace6c1a7e340c6ecbf9469
-Cache hit for: yarn-Linux-f663fc2858f3153686edd0cd4e122dfd3b384997f990150c2e8ba196298c2cfa
-Received 134217728 of 822067829 (16.3%), 128.0 MBs/sec
-Received 390070272 of 822067829 (47.4%), 185.9 MBs/sec
-Received 603979776 of 822067829 (73.5%), 191.9 MBs/sec
-##[error]The operation was canceled.
+ ❯ packages/api-headless-cms-ddb-es/__tests__/filtering.test.ts:472:23
+    470|         });
+    471|
+    472|         expect(query).toEqual(expected);
+       |                       ^
+    473|     });
+    474|
+##[error]AssertionError: expected { must: [], must_not: [], …(2) } to deeply equal { must: [], must_not: [], …(2) }
 ```
 
 </details>

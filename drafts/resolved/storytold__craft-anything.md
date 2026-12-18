@@ -1,8 +1,8 @@
 <!-- dark-draft: storytold/craft-anything -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: storytold/craft-anything
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-18); nothing to file
 - **Would be filed at:** https://github.com/storytold/craft-anything/issues/new
 - **Stars:** 53814 · **Generated:** 2026-12-18T12:38:32.097Z
 - Nothing in this file has been sent anywhere.
