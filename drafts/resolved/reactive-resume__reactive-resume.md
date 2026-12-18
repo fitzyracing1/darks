@@ -1,8 +1,8 @@
 <!-- dark-draft: reactive-resume/reactive-resume -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: reactive-resume/reactive-resume
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-18); nothing to file
 - **Would be filed at:** https://github.com/reactive-resume/reactive-resume/issues/new
 - **Stars:** 46696 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 62143 · **Generated:** 2026-12-18T06:41:44.184Z
+- **Stars:** 62772 · **Generated:** 2026-12-18T12:38:32.097Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,44 +20,44 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### iOS compile (`.github/workflows/ios-compile.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50216319877 — dark (conclusion: `failure`), 2026-12-18 03:19 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50276287937 — dark (conclusion: `failure`), 2026-12-18 10:28 UTC
 - Dark since: 2026-12-17 03:32 UTC (first run of the current streak)
-- Job / step: `engine` → `Exercise Swift phone and companion voice contracts`
-- Likely cause: IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption() Failed IOSAudioSessionCoordinatorTests.swift:837: Asynchronous wait failed: Exceeded timeout of 2 seconds, with unfulfilled expectations: "q
+- Job / step: `engine` → `Prepare the engine`
+- Likely cause: OHOS composition refused: OH deletion source changed; review the new input: runtime/bridge/dsh-go-bridge/lib/session-deletion.js
 
 <details><summary>End of the job log</summary>
 
 ```
-Test session results, code coverage, and logs:
-	/Users/runner/work/_temp/swift-contracts.xcresult
-Failing tests:
-	IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption()
-** TEST FAILED **
-Testing started
-##[notice]IOSPhoneSelfRunnerTests 16, IOSPhonePairingStoreTests 13, IOSPhoneCoreDeviceTests 39, IOSPhoneScreenTests 38, IOSPhoneDDIBackgroundTests 5, IOSPhoneOperationTests 36, IOSPhoneApprovalTests 8, IOSPhoneClipboard…
-##[error]IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption() Failed IOSAudioSessionCoordinatorTests.swift:837: Asynchronous wait failed: Exceeded timeout of 2 seconds, wit…
+Ran 12 tests in 0.911s
+OK
+PASS: production pause/ACK ownership, superseding ACKs, expiry, foreground, idle and denial
+PASS: 26 production lifecycle messages preserve independent PiP/continued/audio/location/voiceCall sources
+Background protection: consent, demand, arbitration, revocation and source composition passed
+Python 3.15.3
+OHOS composition refused: OH deletion source changed; review the new input: runtime/bridge/dsh-go-bridge/lib/session-deletion.js
+##[error]OHOS composition refused: OH deletion source changed; review the new input: runtime/bridge/dsh-go-bridge/lib/session-deletion.js
 ```
 
 </details>
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50216319686 — dark (conclusion: `failure`), 2026-12-18 03:19 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50276288160 — dark (conclusion: `failure`), 2026-12-18 10:28 UTC
 - Dark since: 2026-12-17 15:25 UTC (first run of the current streak)
-- Job / step: `Flutter 3` → `Test this shard's files one by one`
-- Likely cause: 1858 tests passed, 1 failed, 8 skipped.
+- Job / step: `Dart packages` → `Analyze and test the packages side by side`
+- Likely cause: packages/dsh_remote failed; its log is in the group above
 
 <details><summary>End of the job log</summary>
 
 ```
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: a new conversation with no workspace selected lists that never arrive still let the conversation start
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: a new conversation with no workspace selected a remote host with its own directory keeps it
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: a new conversation with no workspace selected this phone keeps its own default directory
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: a new conversation with no workspace selected a remote host with no workspace at all runs it in the host default, and says so
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: small screen, large text: nothing overflows drawer + switcher sheet
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: small screen, large text: nothing overflows browser
-✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: small screen, large text: nothing overflows management page + sheet
-##[error]1858 tests passed, 1 failed, 8 skipped.
+Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
+⏭️ test/live_remote_test.dart: the app-facing DshClient API works remotely (no prompts) (skipped)
+Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
+⏭️ test/live_remote_test.dart: file upload is unary and does not enable stream uplinks (skipped)
+Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
+⏭️ test/live_remote_test.dart: reconnect resyncs watch(); a rotated token keeps working (skipped)
+Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
+##[error]830 tests passed, 1 failed, 4 skipped.
 ```
 
 </details>

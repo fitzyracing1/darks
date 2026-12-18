@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/zylon-ai/private-gpt/issues/new
-- **Stars:** 57685 · **Generated:** 2026-12-18T06:41:44.184Z
+- **Stars:** 57684 · **Generated:** 2026-12-18T12:38:32.097Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84969 · **Generated:** 2026-12-18T06:41:44.184Z
+- **Stars:** 85011 · **Generated:** 2026-12-18T12:38:32.097Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -80,28 +80,6 @@ Caused by:
     test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
   ))) & (binary_id(=photocraft-cli) | binary_id(=photocraft-cli::it) | binary_id(=photocraft-compose::global_state) | binary_id(=photocraft-engine-paint) | binary_id(=photocraft-format) | binary_id(=photocraft-io::it) |…
   skip  panic_hunt
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### PhotoCraft unsigned nightly (`.github/workflows/nightly.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49980372433 — dark (conclusion: `failure`), 2026-12-17 05:02 UTC
-- Dark since: 2026-12-17 05:02 UTC (first run of the current streak)
-- Job / step: `unsigned / build-macos` → `Prepare exact original-run identity without editing source`
-- Likely cause: release-ref nightly refused: current triggering actor is not approved for manual runs or re-runs; never overwrite/delete/retry an existing tag or release
-
-<details><summary>End of the job log</summary>
-
-```
-[command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/github/workspace/.nightly-tools/.git.path \/github\/runner_temp\/git\-credentials\-29237edc\-8e09\-4f6b\-8645\-2f37fb50afd5\.config
-[command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/github/workspace/.nightly-tools/.git/worktrees/*.path
-/github/runner_temp/git-credentials-29237edc-8e09-4f6b-8645-2f37fb50afd5.config
-[command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/github/workspace/.nightly-tools/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-29237edc\-8e09\-4f6b\-8645\-2f37fb50afd5\.config
-[command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-Removing credentials config '/Users/runner/work/_temp/git-credentials-29237edc-8e09-4f6b-8645-2f37fb50afd5.config'
-release-ref nightly refused: current triggering actor is not approved for manual runs or re-runs; never overwrite/delete/retry an existing tag or release
 ##[error]Process completed with exit code 1.
 ```
 

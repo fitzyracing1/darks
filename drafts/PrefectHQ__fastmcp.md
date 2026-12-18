@@ -1,10 +1,10 @@
 <!-- dark-draft: PrefectHQ/fastmcp -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: PrefectHQ/fastmcp
 
-- **Status:** resolved — lit again (2026-12-18); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29045 · **Generated:** 2026-12-17T18:36:26.750Z
+- **Stars:** 29054 · **Generated:** 2026-12-18T12:38:32.097Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign")
+CI: 3 workflows dark on main ("Downstream smoke", "TypeScript MCP conformance nightly (main)", "PBT campaign")
 <!-- END TITLE -->
 
 ## Body
@@ -25,10 +25,32 @@ CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
+### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50210048995 — dark (conclusion: `failure`), 2026-12-18 02:31 UTC
+- Dark since: 2026-12-18 02:31 UTC (first run of the current streak)
+- Job / step: `pydantic-ai smoke` → `Resolve pydantic-ai environment`
+- Likely cause: and pydantic-ai-slim[mcp]>=2.82.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.82.0 cannot be used.
+
+<details><summary>End of the job log</summary>
+
+```
+Download artifact has finished successfully
+error: No solution found when resolving `--with` dependencies
+  cause: Because only the following versions of fastmcp-slim[client] are available:
+             fastmcp-slim[client]<3.3.0
+             fastmcp-slim[client]>=4.2.6
+         and pydantic-ai-slim[mcp]>=2.82.0 depends on fastmcp-slim[client]>=3.3.0,<4.2.6, we can conclude that pydantic-ai-slim[mcp]>=2.82.0 cannot be used.
+         And because you require pydantic-ai-slim[mcp]==2.82.0, we can conclude that your requirements are unsatisfiable.
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
 ### TypeScript MCP conformance nightly (main) (`.github/workflows/ts-conformance-nightly.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49991824057 — dark (conclusion: `failure`), 2026-12-17 06:25 UTC
-- Dark since: 2026-12-16 06:24 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50239757597 — dark (conclusion: `failure`), 2026-12-18 06:24 UTC
+- Dark since: 2026-12-18 06:24 UTC (first run of the current streak)
 - Job / step: `TS MCP conformance vs main (server)` → `Run conformance (server, suite=all)`
 - Likely cause: Unexpected failures detected: these are not in your expected-failures baseline.
 
@@ -49,8 +71,8 @@ Unexpected failures detected: these are not in your expected-failures baseline.
 
 ### PBT campaign (`.github/workflows/pbt-campaign.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/49999711735 — dark (conclusion: `cancelled`), 2026-12-17 07:19 UTC
-- Dark since: 2026-12-17 07:19 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50247348655 — dark (conclusion: `cancelled`), 2026-12-18 07:20 UTC
+- Dark since: 2026-12-18 07:20 UTC (first run of the current streak)
 - Job / step: `campaign` → `Hunt`
 - Likely cause: The job has exceeded the maximum execution time of 20m0s
 
@@ -60,8 +82,8 @@ Unexpected failures detected: these are not in your expected-failures baseline.
  + watchfiles==1.2.0
  + wcwidth==0.8.2
  + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=3850]
-Cache not found for input keys: pbt-db-49999711735-1, pbt-db-
+##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=3842]
+Cache not found for input keys: pbt-db-50247348655-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.

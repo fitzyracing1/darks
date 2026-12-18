@@ -4,39 +4,32 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 503202 · **Generated:** 2026-12-18T06:41:44.184Z
+- **Stars:** 503520 · **Generated:** 2026-12-18T12:38:32.097Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow failing on main since 2026-12-18
+CI: 2 workflows dark on main ("CI", "CodeQL production")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-18. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50231972199 — dark (conclusion: `failure`), 2026-12-18 05:24 UTC
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50293813071 — dark (conclusion: `cancelled`), 2026-12-18 12:19 UTC
 - Dark since: 2026-12-18 05:24 UTC (first run of the current streak)
-- Job / step: `Test shard (7/10)` → `Run built-dependent tests for fast feedback`
-- Likely cause: Tests  1 failed | 2857 passed | 39 skipped (2897)
+- Likely cause: run cancelled
 
-<details><summary>End of the job log</summary>
+### CodeQL production (`.github/workflows/codeql.yml`)
 
-```
-    409| );
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
- Test Files  1 failed | 266 passed | 2 skipped (269)
-      Tests  1 failed | 2857 passed | 39 skipped (2897)
-   Start at  05:26:11
-   Duration  479.16s (tests 78%, import 17%, transform 5%)
-blob report written to /home/runner/work/rea/rea/.vitest/blob/blob-built-6-7-9.json
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50293812857 — dark (conclusion: `cancelled`), 2026-12-18 12:19 UTC
+- Dark since: 2026-12-18 11:47 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rea!
 

@@ -4,48 +4,27 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9719 · **Generated:** 2026-12-18T06:41:44.184Z
+- **Stars:** 9719 · **Generated:** 2026-12-18T12:38:32.097Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
 
+- CI Rust (`.github/workflows/ci-rust.yaml`): [issue #4514](https://github.com/xberg-io/xberg/issues/4514) "bug(test): the xberg lib tests do not compile with layout detection since the images DPI fields became optional"
 - CI E2E (`.github/workflows/ci-e2e.yaml`): [issue #4315](https://github.com/xberg-io/xberg/issues/4315) "ci(e2e): nine E2E legs fail on main"
-- CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`): [issue #4475](https://github.com/xberg-io/xberg/issues/4475) "bug(docx): 5 documents lose words since 965ac5e", [issue #4477](https://github.com/xberg-io/xberg/issues/4477) "bug(ipynb): 2 documents lose words since 965ac5e", [issue #4474](https://github.com/xberg-io/xberg/issues/4474) "bug(pdf): 31 documents lose words since 965ac5e"
+- CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`): [issue #4479](https://github.com/xberg-io/xberg/issues/4479) "bug(rtf): 1 RTF document loses words", [issue #4478](https://github.com/xberg-io/xberg/issues/4478) "bug(epub): 1 EPUB document loses only OCR noise", [issue #4480](https://github.com/xberg-io/xberg/issues/4480) "bug(msg): 1 MSG document loses words", [issue #4476](https://github.com/xberg-io/xberg/issues/4476) "bug(tex): 5 TEX documents lose words", [issue #4475](https://github.com/xberg-io/xberg/issues/4475) "bug(docx): 4 DOCX documents lose words"
 
 These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CI Rust", "CI Integrations", "CI Focused PR", +1 more)
+CI: 3 workflows dark on main ("CI Integrations", "CI Focused PR", "CI Lint")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### CI Rust (`.github/workflows/ci-rust.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50007052432 — dark (conclusion: `failure`), 2026-12-17 08:08 UTC
-- Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04-arm)` → `Run clippy`
-- Likely cause: mismatched types (crates/xberg/src/extractors/pdf/layout_runner.rs:3559)
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling swift-bridge-macro v0.1.59
-   Compiling wasm-bindgen-test-macro v0.3.80
-    Checking wasm-bindgen-test-shared v0.2.130
-    Checking swift-bridge v0.1.59
-    Checking wasm-bindgen-test v0.3.80
-    Checking xberg-jni v1.6.0 (/home/runner/work/xberg/xberg/crates/xberg-jni)
-error[E0308]: mismatched types
-##[error]    --> crates/xberg/src/extractors/pdf/layout_runner.rs:3559:17
-```
-
-</details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
