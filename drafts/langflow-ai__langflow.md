@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157359 · **Generated:** 2026-12-18T00:47:50.478Z
+- **Stars:** 157363 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/49940084854 — dark (conclusion: `failure`), 2026-12-17 00:18 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50191269520 — dark (conclusion: `failure`), 2026-12-18 00:19 UTC
 - Dark since: 2026-12-08 00:21 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 

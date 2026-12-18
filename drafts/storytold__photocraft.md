@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 84940 · **Generated:** 2026-12-18T00:47:50.478Z
+- **Stars:** 84969 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49959083217 — dark (conclusion: `failure`), 2026-12-17 02:25 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50209169540 — dark (conclusion: `failure`), 2026-12-18 02:24 UTC
 - Dark since: 2026-12-05 02:26 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: The action has timed out.
@@ -29,13 +29,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-    dialogs::droplet_ok_validation_tests::stop_for_errors_needs_no_log_file
-    menus::perspective_crop_menu_states_tests::a_complete_quad_gates_file_and_window_actions_until_cleared
-    tools::type_tool::font_picker_first_style_tests::a_style_row_under_the_chevron_still_applies_that_style
-    tools::type_tool::font_picker_recent_tests::a_search_hides_the_recent_section
-    tools::type_tool::font_picker_recent_tests::picks_by_click_right_click_and_enter_head_the_reopened_list_newest_first
-test result: FAILED. 11497 passed; 8 failed; 5 ignored; 0 measured; 0 filtered out; finished in 1837.90s
-error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
+test spill::tests::an_unreadable_tile_reads_zeros_without_allocating ... ok
+test spill::tests::failed_read_retains_backing_and_blocks_commit_until_repaired ... ok
+test spill::tests::scratch_growth_preserves_the_larger_of_one_gib_or_five_percent ... ok
+test spill::tests::placeholders_of_an_unreadable_tile_never_abort_on_allocation ... ok
+error: test failed, to rerun pass `-p photocraft-raster --lib`
+Caused by:
+  process didn't exit successfully: `/var/tmp/craft-target/debug/build/photocraft-raster/0eb71f03a022b31e/out/photocraft_raster-0eb71f03a022b31e` (signal: 11, SIGSEGV: invalid memory reference)
 ##[error]Process completed with exit code 101.
 ```
 
@@ -43,7 +43,7 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/49967746707 — dark (conclusion: `cancelled`), 2026-12-17 03:27 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50217374297 — dark (conclusion: `cancelled`), 2026-12-18 03:28 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -51,12 +51,12 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 <details><summary>End of the job log</summary>
 
 ```
+   Compiling memory-stats v1.2.0
+   Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
+   Compiling photocraft-engine-paint v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-paint)
    Compiling photocraft-engine-vector v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
    Compiling photocraft-engine v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine)
-   Compiling memory-stats v1.2.0
-   Compiling open v5.4.5
    Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=2bb73d8a200c75634e547460124e6ed1b280547f#2bb73d8a)
-   Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
    Compiling wat v1.263.0
 ##[error]The operation was canceled.
 ```
@@ -65,21 +65,21 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50041868384 — dark (conclusion: `failure`), 2026-12-17 11:25 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50215901419 — dark (conclusion: `failure`), 2026-12-18 03:16 UTC
 - Dark since: 2026-12-16 11:46 UTC (first run of the current streak)
-- Job / step: `gate / lint (artcraft-k8s-main)` → `Gate`
-- Likely cause: ModuleNotFoundError: No module named 'yaml'
+- Job / step: `gate / test 1/4 (artcraft-k8s-main)` → `Gate`
+- Likely cause: skip  panic_hunt
 
 <details><summary>End of the job log</summary>
 
 ```
-----------------------------------------------------------------------
-Ran 28 tests in 0.149s
-OK
-Traceback (most recent call last):
-  File "/home/runner/_work/photocraft/photocraft/scripts/test-ci-draft-fast-path.py", line 13, in <module>
-    import yaml
-ModuleNotFoundError: No module named 'yaml'
+  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
+    test(=gpu::explicit_flags_override_environment) |
+    test(=gpu::convert_and_run_honor_gpu_flag_and_preserve_stdout_protocol) |
+    test(=gpu::batch_recovers_renderer_after_failed_item_and_preserves_gpu_policy) |
+    test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
+  ))) & (binary_id(=photocraft-cli) | binary_id(=photocraft-cli::it) | binary_id(=photocraft-compose::global_state) | binary_id(=photocraft-engine-paint) | binary_id(=photocraft-format) | binary_id(=photocraft-io::it) |…
+  skip  panic_hunt
 ##[error]Process completed with exit code 1.
 ```
 

@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ruvnet/ruflo/issues/new
-- **Stars:** 84613 · **Generated:** 2026-12-18T00:47:50.478Z
+- **Stars:** 84636 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Clone Tracker (14-day rolling)", "CVE Audit Gate")
+CI: 3 workflows dark on main ("Clone Tracker (14-day rolling)", "CVE Audit Gate", "CI/CD Pipeline")
 <!-- END TITLE -->
 
 ## Body
@@ -42,7 +42,7 @@ clone tracker: 5/5 repo(s) failed (ruvnet/ruflo, ruvnet/agentdb, ruvnet/agentic-
 
 ### CVE Audit Gate (`.github/workflows/cve-audit.yml`)
 
-- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/49970559996 — dark (conclusion: `failure`), 2026-12-17 03:48 UTC
+- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/50219863213 — dark (conclusion: `failure`), 2026-12-18 03:48 UTC
 - Dark since: 2026-12-17 03:48 UTC (first run of the current streak)
 - Job / step: `Audit v3 (critical-blocking)` → `npm audit v3 — critical gate (must be 0)`
 - Likely cause: undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor - https://github.com/advisories/GHSA-55wc-3pg8-jfw6
@@ -57,6 +57,28 @@ To address issues that do not require attention, run:
   npm audit fix
 To address all issues (including breaking changes), run:
   npm audit fix --force
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI/CD Pipeline (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/50206891080 — dark (conclusion: `failure`), 2026-12-18 02:08 UTC
+- Dark since: 2026-12-18 02:08 UTC (first run of the current streak)
+- Job / step: `Test Suite (ubuntu-latest)` → `Run all tests`
+- Likely cause: AssertionError: expected 'mock' to be 'onnx' // Object.is equality
+
+<details><summary>End of the job log</summary>
+
+```
+  duration_ms: 1.680084
+  ...
+JSON report written to /home/runner/work/ruflo/ruflo/.test-results/vitest.json
+CI test ratchet: FAILED — 1 unexpected failing file(s)
+  + v3/@claude-flow/cli/__tests__/issue-5347-onnx-platform.test.ts
+      ✗ loader reports the missing binding stays quiet when a bundled MiniLM fallback loads after the import failure
+        AssertionError: expected 'mock' to be 'onnx' // Object.is equality
 ##[error]Process completed with exit code 1.
 ```
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 150920 · **Generated:** 2026-12-18T00:47:50.478Z
+- **Stars:** 150926 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

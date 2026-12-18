@@ -4,15 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50118 · **Generated:** 2026-12-18T00:47:50.478Z
+- **Stars:** 50132 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("test-impact-artifact", "Cache warm", "Release", +1 more)
+CI: 3 workflows dark on main ("test-impact-artifact", "Cache warm", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -22,16 +20,32 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50188500568 — dark (conclusion: `cancelled`), 2026-12-18 00:01 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50223072071 — dark (conclusion: `failure`), 2026-12-18 04:13 UTC
 - Dark since: 2026-12-05 02:16 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `publish` → `Publish the bundle`
+- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 216 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+
+<details><summary>End of the job log</summary>
+
+```
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 4.4 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 3.1 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 9.5 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 7.3 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.5 s
+map: 11389 tests, 337 incomplete, 30883 functions -> /tmp/tmp.bSjeTLg7tZ/coverage
+test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 216 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 ### Cache warm (`.github/workflows/cache-warm.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/49958665643 — dark (conclusion: `failure`), 2026-12-17 02:22 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50208740303 — dark (conclusion: `failure`), 2026-12-18 02:21 UTC
 - Dark since: 2026-12-12 02:27 UTC (first run of the current streak)
 - Job / step: `warm-unix (macos-15-intel, cc, c++)` → `ccache stats`
-- Likely cause: /Users/runner/work/_temp/fe31d8bf-5917-4a14-b48b-abff1078e096.sh: line 1: ccache: command not found
+- Likely cause: /Users/runner/work/_temp/07cfbd5c-6736-4f5e-8c99-b98253ac694b.sh: line 1: ccache: command not found
 
 <details><summary>End of the job log</summary>
 
@@ -41,8 +55,8 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 		build/c/t/tests/test_main.o build/c/t/tests/test_coverage_children.o build/c/t/tests/test_coverage_parent_failure.o build/c/t/tests/test_arena.o build/c/t/tests/test_hash_table.o build/c/t/tests/test_dyn_array.o build…
 		build/c/mimalloc.o build/c/sqlite3.o  build/c/grammar_ada.o build/c/grammar_agda.o build/c/grammar_apex.o build/c/grammar_arkts.o build/c/grammar_assembly.o build/c/grammar_astro.o build/c/grammar_awk.o build/c/gramma…
 		-lm -lstdc++ -lpthread -lz -fsanitize=address,undefined -fno-omit-frame-pointer
-/Users/runner/work/_temp/fe31d8bf-5917-4a14-b48b-abff1078e096.sh: line 1: ccache: command not found
-/Users/runner/work/_temp/fe31d8bf-5917-4a14-b48b-abff1078e096.sh: line 1: ccache: command not found
+/Users/runner/work/_temp/07cfbd5c-6736-4f5e-8c99-b98253ac694b.sh: line 1: ccache: command not found
+/Users/runner/work/_temp/07cfbd5c-6736-4f5e-8c99-b98253ac694b.sh: line 1: ccache: command not found
 ##[error]Process completed with exit code 127.
 ```
 
@@ -66,28 +80,6 @@ warning: failed to retrieve some files
  mingw-w64-clang-x86_64-compiler-rt-22.1.8-3-any downloading...
  mingw-w64-clang-x86_64-crt-14.0.0.r426.g4564ee4b5-1-any downloading...
 ##[error]Process completed with exit code 255.
-```
-
-</details>
-
-### CodeQL SAST (`.github/workflows/codeql.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50188500930 — dark (conclusion: `cancelled`), 2026-12-18 00:01 UTC
-- Dark since: 2026-12-17 22:14 UTC (first run of the current streak)
-- Job / step: `analyze (c-cpp, manual, codeql-cpp)` → `Perform CodeQL Analysis`
-- Likely cause: Canceling since a higher priority waiting request for codeql-c-cpp-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-[34/61 eval 5m30s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/Memory Management/PointerOverflow.bqrs.
-[35/61 eval 4m42s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/Memory Management/SuspiciousCallToStrncat.bqrs.
-[36/61 eval 5m42s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/Memory Management/ReturnStackAllocatedMemory.bqrs.
-[37/61 eval 8m20s] Evaluation done; writing results to codeql/cpp-queries/Critical/IncorrectCheckScanf.bqrs.
-[38/61 eval 6m16s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/OO/UnsafeUseOfThis.bqrs.
-[39/61 eval 6m24s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/Memory Management/UsingExpiredStackAddress.bqrs.
-[40/61 eval 6m28s] Evaluation done; writing results to codeql/cpp-queries/Likely Bugs/RedundantNullCheckSimple.bqrs.
-##[error]The operation was canceled.
 ```
 
 </details>

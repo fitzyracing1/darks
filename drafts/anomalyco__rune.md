@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 11320 · **Generated:** 2026-12-18T00:47:50.478Z
+- **Stars:** 11517 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -21,7 +20,7 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### macOS tests (`.github/workflows/macos-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/50189866488 — dark (conclusion: `failure`), 2026-12-18 00:10 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/50237314246 — dark (conclusion: `failure`), 2026-12-18 06:06 UTC
 - Dark since: 2026-12-15 18:49 UTC (first run of the current streak)
 - Job / step: `macOS — Shard 2 (rune-core-suite)` → `Run unified rune unit, integration, motion stability, and macos_harness tests`
 - Likely cause: error: test run failed
@@ -29,12 +28,12 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   0.058s] ( 3518/14265) rune platform::web_math::present::text_fill_skip_tests::frame_cap_paces_skipped_text_fill_and_preserves_rest_past_two_point_five_seconds
-        FAIL [   0.080s] ( 7206/14265) rune runtime::paint::keep::layout_shift_tests::virtual_growth_resize_layout_shift_and_offscreen_overscan_strict_parity
-        FAIL [   0.077s] ( 7291/14265) rune runtime::paint::keep::shift::fling_virtual_tests::shifted_sibling_coalescing_absorbs_mounted_rows_and_bounds_inh_cold_before_and_after_rebase
-        FAIL [   0.093s] ( 7364/14265) rune runtime::paint::keep::shift::virtual_tests::virtual_rows_fractional_scales_shift_copy_with_nonzero_origin_and_match_fresh
-        FAIL [   0.059s] ( 7365/14265) rune runtime::paint::keep::shift::virtual_tests::virtual_rows_hits_unsnapped_and_rounded_borders_at_fractional_scales
-        FAIL [   0.042s] (12868/14265) rune window::host::events::window::pointer_tests::wayland_button_target_recovers_stationary_press_after_blur_without_reviving_release_hover
+        FAIL [   0.070s] ( 8497/14382) rune runtime::selection::field_lines::deferred_line_tests::deferred_fractional_dpi_line_bounds_and_first_edit_caret_in_view
+        FAIL [   0.070s] ( 8498/14382) rune runtime::selection::field_lines::deferred_line_tests::deferred_input_queries_stay_exact_under_active_shift_table_crlf_and_display_transforms
+        FAIL [   0.049s] (10309/14382) rune runtime::web::runtime::mirror_tests::clamped_mirror_repeating_char_replacement_and_ime_cancel_and_copy_then
+        FAIL [   0.060s] (10319/14382) rune runtime::web::runtime::tests::clamped_mirror_bounds_large_selection_and_preserves_edit_ime_copy_cut
+        FAIL [   0.028s] (12978/14382) rune window::host::events::window::pointer_tests::wayland_button_target_recovers_stationary_press_after_blur_without_reviving_release_hover
+        FAIL [   0.025s] (13065/14382) rune window::host::present::lease_tests::drain_does_not_attribute_or_drop_pending_ui_input
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
@@ -65,9 +64,25 @@ ShellError: Failed with exit code 1
 
 ### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/50169547108 — dark (conclusion: `cancelled`), 2026-12-17 22:08 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/50222920636 — dark (conclusion: `failure`), 2026-12-18 04:12 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Linux — Shard 3 (kit-and-web-apps)` → `Run rune-kit, rune-headless, rune-mermaid, rune-www, and kit-gallery tests`
+- Likely cause: error: test run failed
+
+<details><summary>End of the job log</summary>
+
+```
+        SLOW [  38.821s] (3499/3805) rune-kit-core markdown::table::window_tests::windowed_gfm_table_append_under_bottom_pinned_growth_all_variants
+        FAIL [   0.016s] (  28/3805) rune-headless combobox::tests::combobox_chains_caller_trigger_search_and_option_handlers
+        FAIL [   0.033s] ( 504/3805) rune-headless tree::builder_tests::headless_tree_default_and_custom_labels_render_and_typeahead
+        FAIL [   0.027s] (1307/3805) rune-kit::markdown markdown_table_card::an_outlined_table_header_rounds_inside_the_outline
+        FAIL [   0.085s] (2131/3805) rune-kit-core markdown::block_window_tests::windowed_copy_parses_chunked_streaming_list_endpoints
+        FAIL [   0.060s] (2308/3805) rune-kit-core markdown::render::code::tests::table_radius_applies_across_outlined_framed_scroll_wide_hover_and_plan
+error: test run failed
+##[error]Process completed with exit code 100.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining rune!
 

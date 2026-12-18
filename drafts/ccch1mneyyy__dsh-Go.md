@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 61555 · **Generated:** 2026-12-18T00:47:50.478Z
+- **Stars:** 62143 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,44 +20,44 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### iOS compile (`.github/workflows/ios-compile.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50104605353 — dark (conclusion: `failure`), 2026-12-17 16:43 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50216319877 — dark (conclusion: `failure`), 2026-12-18 03:19 UTC
 - Dark since: 2026-12-17 03:32 UTC (first run of the current streak)
-- Job / step: `engine` → `Capture the native pet renderer in the simulator`
-- Likely cause: |     '- error: cannot find 'AppLocalizer' in scope
+- Job / step: `engine` → `Exercise Swift phone and companion voice contracts`
+- Likely cause: IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption() Failed IOSAudioSessionCoordinatorTests.swift:837: Asynchronous wait failed: Exceeded timeout of 2 seconds, with unfulfilled expectations: "q
 
 <details><summary>End of the job log</summary>
 
 ```
-/Users/runner/work/dsh-Go/dsh-Go/app/ios/Runner/PetOverlay/PetOverlayFrameRenderer.swift:168:5: error: cannot find 'AppLocalizer' in scope
-166 |
-167 |   private static var pausedLine: String {
-168 |     AppLocalizer.string("Paused · Return to DSH Go to continue or stop")
-    |     `- error: cannot find 'AppLocalizer' in scope
-169 |   }
-170 | }
-##[error]Process completed with exit code 1.
+Test session results, code coverage, and logs:
+	/Users/runner/work/_temp/swift-contracts.xcresult
+Failing tests:
+	IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption()
+** TEST FAILED **
+Testing started
+##[notice]IOSPhoneSelfRunnerTests 16, IOSPhonePairingStoreTests 13, IOSPhoneCoreDeviceTests 39, IOSPhoneScreenTests 38, IOSPhoneDDIBackgroundTests 5, IOSPhoneOperationTests 36, IOSPhoneApprovalTests 8, IOSPhoneClipboard…
+##[error]IOSAudioSessionCoordinatorTests.testBackgroundLeaseDestructionStillStopsItsOutputBeforePreemption() Failed IOSAudioSessionCoordinatorTests.swift:837: Asynchronous wait failed: Exceeded timeout of 2 seconds, wit…
 ```
 
 </details>
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50129853833 — dark (conclusion: `failure`), 2026-12-17 18:45 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50216319686 — dark (conclusion: `failure`), 2026-12-18 03:19 UTC
 - Dark since: 2026-12-17 15:25 UTC (first run of the current streak)
-- Job / step: `Runtime, bridge and memory replay` → `Unit tests`
-- Likely cause: 'test timed out after 60000ms'
+- Job / step: `Flutter 3` → `Test this shard's files one by one`
+- Likely cause: 1858 tests passed, 1 failed, 8 skipped.
 
 <details><summary>End of the job log</summary>
 
 ```
-ℹ skipped 230
-ℹ todo 0
-ℹ duration_ms 69559.951888
-✖ failing tests:
-test at runtime/tests/agent-gateway.test.mjs:321:1
-✖ gateway: a large transfer is not held up by a stream nobody reads, which is held to its credit (60011.254382ms)
-  'test timed out after 60000ms'
-##[error]Process completed with exit code 1.
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: a new conversation with no workspace selected lists that never arrive still let the conversation start
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: a new conversation with no workspace selected a remote host with its own directory keeps it
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: a new conversation with no workspace selected this phone keeps its own default directory
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: a new conversation with no workspace selected a remote host with no workspace at all runs it in the host default, and says so
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: small screen, large text: nothing overflows drawer + switcher sheet
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: small screen, large text: nothing overflows browser
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/workspace/workspace_flows_test.dart: small screen, large text: nothing overflows management page + sheet
+##[error]1858 tests passed, 1 failed, 8 skipped.
 ```
 
 </details>

@@ -4,24 +4,39 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 502923 · **Generated:** 2026-12-18T00:47:50.478Z
+- **Stars:** 503202 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CodeQL production" workflow getting cancelled on main since 2026-12-18
+CI: "CI" workflow failing on main since 2026-12-18
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CodeQL production** workflow (`.github/workflows/codeql.yml`) on `main` has been getting cancelled since 2026-12-18. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-18. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50192532329 — dark (conclusion: `cancelled`), 2026-12-18 00:27 UTC
-- Dark since: 2026-12-18 00:27 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50231972199 — dark (conclusion: `failure`), 2026-12-18 05:24 UTC
+- Dark since: 2026-12-18 05:24 UTC (first run of the current streak)
+- Job / step: `Test shard (7/10)` → `Run built-dependent tests for fast feedback`
+- Likely cause: Tests  1 failed | 2857 passed | 39 skipped (2897)
+
+<details><summary>End of the job log</summary>
+
+```
+    409| );
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+ Test Files  1 failed | 266 passed | 2 skipped (269)
+      Tests  1 failed | 2857 passed | 39 skipped (2897)
+   Start at  05:26:11
+   Duration  479.16s (tests 78%, import 17%, transform 5%)
+blob report written to /home/runner/work/rea/rea/.vitest/blob/blob-built-6-7-9.json
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining rea!
 

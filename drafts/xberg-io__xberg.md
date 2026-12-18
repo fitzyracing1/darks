@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9717 · **Generated:** 2026-12-18T00:47:50.478Z
+- **Stars:** 9719 · **Generated:** 2026-12-18T06:41:44.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
 
 - CI E2E (`.github/workflows/ci-e2e.yaml`): [issue #4315](https://github.com/xberg-io/xberg/issues/4315) "ci(e2e): nine E2E legs fail on main"
-- CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`): [issue #4479](https://github.com/xberg-io/xberg/issues/4479) "bug(rtf): 1 document loses words since 965ac5e", [issue #4478](https://github.com/xberg-io/xberg/issues/4478) "bug(epub): 1 document loses words since 965ac5e", [issue #4480](https://github.com/xberg-io/xberg/issues/4480) "bug(msg): 1 document loses words since 965ac5e", [issue #4476](https://github.com/xberg-io/xberg/issues/4476) "bug(tex): 5 documents lose words since 965ac5e", [issue #4475](https://github.com/xberg-io/xberg/issues/4475) "bug(docx): 5 documents lose words since 965ac5e"
+- CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`): [issue #4475](https://github.com/xberg-io/xberg/issues/4475) "bug(docx): 5 documents lose words since 965ac5e", [issue #4477](https://github.com/xberg-io/xberg/issues/4477) "bug(ipynb): 2 documents lose words since 965ac5e", [issue #4474](https://github.com/xberg-io/xberg/issues/4474) "bug(pdf): 31 documents lose words since 965ac5e"
 
 These workflows are left out of the body below.
 
