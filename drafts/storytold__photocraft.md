@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85051 · **Generated:** 2026-12-18T18:36:04.820Z
+- **Stars:** 85076 · **Generated:** 2026-12-19T00:47:18.152Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -85,24 +85,24 @@ Caused by:
 
 </details>
 
-### SonarCloud (`.github/workflows/sonarcloud.yml`)
+### Nix (`.github/workflows/nix.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50314372103 — dark (conclusion: `failure`), 2026-12-18 14:21 UTC
-- Dark since: 2026-12-18 11:07 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 3 tests failed (exit 100)
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50374247075 — dark (conclusion: `failure`), 2026-12-18 19:42 UTC
+- Dark since: 2026-12-18 19:42 UTC (first run of the current streak)
+- Job / step: `nix / eval` → `Check flake evaluation`
+- Likely cause: error: Failed to fetch git repository 'https://github.com/storytold/craft-ai-integrations'
 
 <details><summary>End of the job log</summary>
 
 ```
-15:41:57.657 INFO  ------------- Upload SCA dependency files
-15:41:58.895 INFO  Successfully sent architecture data
-15:42:00.471 INFO  Sensor cache published successfully
-15:42:03.936 INFO  Analysis total time: 6:49.303 min
-15:42:03.958 INFO  SonarScanner Engine completed successfully
-15:42:04.197 INFO  EXECUTION SUCCESS
-15:42:04.198 INFO  Total time: 6:56.113s
-##[error]Coverage shard 1 tests failed (exit 100)
+         at «builtin-flake-schemas»/flake.nix:23:11:
+           22|           && app ? program
+           23|           && builtins.isString app.program
+             |           ^
+           24|           &&
+       (stack trace truncated; use '--show-trace' to show the full, detailed trace)
+       error: Failed to fetch git repository 'https://github.com/storytold/craft-ai-integrations'
+##[error]Process completed with exit code 1.
 ```
 
 </details>

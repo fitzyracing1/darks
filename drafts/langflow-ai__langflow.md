@@ -4,23 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157375 · **Generated:** 2026-12-18T18:36:04.820Z
+- **Stars:** 157375 · **Generated:** 2026-12-19T00:47:18.152Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("GP Download Translations", "Nightly Build")
+CI: "GP Download Translations" workflow failing on main since 2026-11-16
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **GP Download Translations** workflow (`.github/workflows/gp-download.yml`) on `main` has been failing since 2026-11-16. Here is what I saw, in case it's useful:
 
-### GP Download Translations (`.github/workflows/gp-download.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50178741590 — dark (conclusion: `failure`), 2026-12-17 23:00 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50406542154 — dark (conclusion: `failure`), 2026-12-18 23:00 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
 - Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
 - Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
@@ -29,22 +27,16 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ```
 Downloading 'pt' translations...
-  Error downloading 'pt': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/pt
+  Error downloading 'pt': 403 Client Error: Forbidden for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/pt
 Downloading 'zh-Hans' translations...
-  Error downloading 'zh-Hans': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans
+  Error downloading 'zh-Hans': 403 Client Error: Forbidden for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans
 Downloading 'tr' translations...
-  Error downloading 'tr': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
+  Error downloading 'tr': 403 Client Error: Forbidden for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
 FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 ##[error]Process completed with exit code 1.
 ```
 
 </details>
-
-### Nightly Build (`.github/workflows/nightly_build.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50191269520 — dark (conclusion: `failure`), 2026-12-18 00:19 UTC
-- Dark since: 2026-12-08 00:21 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
 
 If this is already known or expected, feel free to close. Thanks for maintaining langflow!
 

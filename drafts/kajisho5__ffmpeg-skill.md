@@ -4,49 +4,25 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/kajisho5/ffmpeg-skill/issues/new
-- **Stars:** 17657 · **Generated:** 2026-12-18T18:36:04.820Z
+- **Stars:** 17708 · **Generated:** 2026-12-19T00:47:18.152Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("pages", "tests")
+CI: "pages" workflow getting cancelled on main since 2026-12-03
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **pages** workflow (`.github/workflows/pages.yml`) on `main` has been getting cancelled since 2026-12-03. Here is what I saw, in case it's useful:
 
-### pages (`.github/workflows/pages.yml`)
-
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50340090925 — dark (conclusion: `cancelled`), 2026-12-18 16:37 UTC
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50409186363 — dark (conclusion: `cancelled`), 2026-12-18 23:18 UTC
 - Dark since: 2026-12-03 13:19 UTC (first run of the current streak)
-- Job / step: `build`
+- Job / step: `deploy`
 - Likely cause: Canceling since a higher priority waiting request for pages exists
-
-### tests (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50337014770 — dark (conclusion: `cancelled`), 2026-12-18 16:21 UTC
-- Dark since: 2026-12-18 13:07 UTC (first run of the current streak)
-- Job / step: `test (debian-trixie container, py3.13, ffmpeg 7.1 apt, 1/3)` → `Run python3 tests/run_parallel.py --part 1/3 --first git:HEAD^1`
-- Likely cause: Canceling since a higher priority waiting request for tests-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-===== test_contract[3/3]: OK in 496s () =====
-OK (skipped=1)
-===== test_orchestration[3/3]: OK in 631s () =====
-OK (skipped=1)
-===== test_cut_copy[1/2]: OK in 246s (OK) =====
-Ran 92 tests in 245.585s
-OK
-##[error]The operation was canceled.
-```
-
-</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining ffmpeg-skill!
 

@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50144 · **Generated:** 2026-12-18T18:36:04.820Z
+- **Stars:** 50153 · **Generated:** 2026-12-19T00:47:18.152Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("test-impact-artifact", "Cache warm", "Release")
+CI: 4 workflows dark on main ("test-impact-artifact", "Cache warm", "Release", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -83,6 +84,13 @@ warning: failed to retrieve some files
 ```
 
 </details>
+
+### CodeQL SAST (`.github/workflows/codeql.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50415153643 — dark (conclusion: `cancelled`), 2026-12-19 00:03 UTC
+- Dark since: 2026-12-19 00:03 UTC (first run of the current streak)
+- Job / step: `analyze (c-cpp, manual, codeql-cpp)`
+- Likely cause: Canceling since a higher priority waiting request for codeql-c-cpp-refs/heads/main exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining codebase-memory-mcp!
 

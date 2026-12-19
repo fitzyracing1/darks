@@ -1,8 +1,8 @@
 <!-- dark-draft: NousResearch/hermes-agent -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: NousResearch/hermes-agent
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** resolved — lit again (2026-12-19); nothing to file
 - **Would be filed at:** https://github.com/NousResearch/hermes-agent/issues/new
 - **Stars:** 274201 · **Generated:** 2026-12-18T18:36:04.820Z
 - Nothing in this file has been sent anywhere.

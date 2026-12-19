@@ -4,44 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9126 · **Generated:** 2026-12-18T18:36:04.820Z
+- **Stars:** 9145 · **Generated:** 2026-12-19T00:47:18.152Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Publish Images", "Grading integrity")
+CI: "Publish Images" workflow failing on main since 2026-12-16
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Publish Images** workflow (`.github/workflows/publish-images.yml`) on `main` has been failing since 2026-12-16. Here is what I saw, in case it's useful:
 
-### Publish Images (`.github/workflows/publish-images.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50328851110 — dark (conclusion: `failure`), 2026-12-18 15:39 UTC
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50406624948 — dark (conclusion: `failure`), 2026-12-18 23:01 UTC
 - Dark since: 2026-12-16 20:48 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
-
-### Grading integrity (`.github/workflows/grading-integrity.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50328850942 — dark (conclusion: `failure`), 2026-12-18 15:39 UTC
-- Dark since: 2026-12-16 20:48 UTC (first run of the current streak)
-- Job / step: `No run on main ended cancelled` → `Ask the Actions API what actually ran`
-- Likely cause: the cancellation is correct, record it in that gate's EXCEPTIONS with the
+- Job / step: `connectors (amd64)` → `Run docker/setup-buildx-action@37fe631027851001ddb9b187196cc803df7f5f0e`
+- Likely cause: ERROR: Error response from daemon: Head "https://registry-1.docker.io/v2/moby/buildkit/manifests/buildx-stable-1": denied: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/
 
 <details><summary>End of the job log</summary>
 
 ```
-Find out why it was cancelled. If a concurrency group did it,
-scripts/check_workflow_concurrency.py explains the shape and the fix. If
-the cancellation is correct, record it in that gate's EXCEPTIONS with the
-reason and what is lost.
-Re-run it rather than excusing it, and do so now: the window above is the
-whole of what this gate can see, so once the run ages out of it this
-report goes green with nothing fixed.
-##[error]Process completed with exit code 1.
+#1 pulling image moby/buildkit:buildx-stable-1
+#1 pulling image moby/buildkit:buildx-stable-1 0.2s done
+#1 ERROR: Error response from daemon: Head "https://registry-1.docker.io/v2/moby/buildkit/manifests/buildx-stable-1": denied: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Cont…
+------
+ > [internal] booting buildkit:
+------
+ERROR: Error response from daemon: Head "https://registry-1.docker.io/v2/moby/buildkit/manifests/buildx-stable-1": denied: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content…
+##[error]ERROR: Error response from daemon: Head "https://registry-1.docker.io/v2/moby/buildkit/manifests/buildx-stable-1": denied: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv…
 ```
 
 </details>

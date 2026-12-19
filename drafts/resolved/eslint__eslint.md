@@ -1,8 +1,8 @@
 <!-- dark-draft: eslint/eslint -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: eslint/eslint
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-19); nothing to file
 - **Would be filed at:** https://github.com/eslint/eslint/issues/new
 - **Stars:** 27710 · **Generated:** 2026-12-18T18:36:04.820Z
 - Nothing in this file has been sent anywhere.
