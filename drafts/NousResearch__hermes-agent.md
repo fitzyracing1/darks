@@ -1,12 +1,30 @@
 <!-- dark-draft: NousResearch/hermes-agent -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: ready -->
 # Upstream issue draft: NousResearch/hermes-agent
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/NousResearch/hermes-agent/issues/new
-- **Stars:** 274407 · **Generated:** 2026-12-19T12:35:44.445Z
+- **Stars:** 274510 · **Generated:** 2026-12-19T18:34:09.980Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
-## Skipped: upstream already tracking
+## Suggested title
 
-- Docker Build, Test, and Publish (`.github/workflows/docker.yml`): [issue #155129](https://github.com/NousResearch/hermes-agent/issues/155129) "Docker Build, Test, and Publish on main stuck since Nov 5 — run 42066863849 holds the concurrency group (publish jobs waiting on never-evaluated container-publish deployments)"
+<!-- BEGIN TITLE -->
+CI: "Language pack catalog update" workflow not completing (runs skipped) on main since 2026-12-19
+<!-- END TITLE -->
+
+## Body
+
+<!-- BEGIN BODY -->
+Hi! The **Language pack catalog update** workflow (`.github/workflows/language-packs-pin.yml`) on `main` has been not completing (runs skipped) since 2026-12-19. Here is what I saw, in case it's useful:
+
+- Latest run on `main`: https://github.com/NousResearch/hermes-agent/actions/runs/50510191154 — dark (conclusion: `skipped`), 2026-12-19 16:19 UTC
+- Dark since: 2026-12-19 16:19 UTC (first run of the current streak)
+- Likely cause: run skipped
+
+If this is already known or expected, feel free to close. Thanks for maintaining hermes-agent!
+
+---
+<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
+<!-- END BODY -->

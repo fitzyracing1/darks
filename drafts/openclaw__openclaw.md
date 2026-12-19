@@ -4,24 +4,24 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openclaw/openclaw/issues/new
-- **Stars:** 396441 · **Generated:** 2026-12-19T12:35:44.445Z
+- **Stars:** 396454 · **Generated:** 2026-12-19T18:34:09.980Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Docs" workflow not completing (runs skipped) on main since 2026-12-19
+CI: "CI" workflow getting cancelled on main since 2026-12-17
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Docs** workflow (`.github/workflows/docs.yml`) on `main` has been not completing (runs skipped) since 2026-12-19. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-17. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/50486767265 — dark (conclusion: `skipped`), 2026-12-19 12:21 UTC
-- Dark since: 2026-12-19 06:26 UTC (first run of the current streak)
-- Likely cause: run skipped
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/50105448581 — dark (conclusion: `cancelled`), 2026-12-17 16:47 UTC
+- Dark since: 2026-12-17 16:47 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openclaw!
 

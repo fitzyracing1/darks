@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 163333 · **Generated:** 2026-12-19T12:35:44.445Z
+- **Stars:** 163346 · **Generated:** 2026-12-19T18:34:09.980Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Build and Push API & Web", "DB Compatibility Matrix")
+CI: 3 workflows dark on main ("Build and Push API & Web", "DB Compatibility Matrix", "Post-Merge Checks")
 <!-- END TITLE -->
 
 ## Body
@@ -20,20 +20,20 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Build and Push API & Web (`.github/workflows/build-push.yml`)
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/50484902977 — dark (conclusion: `failure`), 2026-12-19 12:02 UTC
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/50521963506 — dark (conclusion: `failure`), 2026-12-19 18:12 UTC
 - Dark since: 2026-12-19 00:44 UTC (first run of the current streak)
-- Job / step: `build (build-agent-arm64, DIFY_AGENT_IMAGE_NAME, agent, {{defaultContext}}, dify-agent/Dockerfile...` → `Build Docker image`
+- Job / step: `build (build-web-amd64, DIFY_WEB_IMAGE_NAME, web, {{defaultContext}}, web/Dockerfile, linux/amd64...` → `Build Docker image`
 - Likely cause: The strategy configuration was canceled because "build.build-api-amd64_DIFY_API_" failed
 
 <details><summary>End of the job log</summary>
 
 ```
+#17 CACHED
+#13 [packages 1/9] WORKDIR /app
 #13 CACHED
-#14 [production 3/4] COPY --from=packages --chown=dify:dify /app/api/.venv /app/api/.venv
-#14 CACHED
-#15 [production 4/4] RUN mkdir -p /app/api/storage && chown -R dify:dify /app/api
-#15 CANCELED
-Build Summary: https://depot.dev/orgs/mx7lpzp5dl/projects/smkxz53ddb/builds/x1njqbs479
+#18 [builder 2/5] COPY --from=packages /app/ .
+#18 CANCELED
+Build Summary: https://depot.dev/orgs/mx7lpzp5dl/projects/smkxz53ddb/builds/8snbqtzds6
 failed to solve: Canceled: context canceled
 ##[error]failed with: failed to solve: Canceled: context canceled
 ```
@@ -57,6 +57,28 @@ FAILED api/tests/e2e_tests/containers/repositories/knowledge/test_dataset_creati
 [parameters: {'id_1': '4672eda7-d3b6-4566-af48-69158ffbd94d'}]
 (Background on this error at: https://sqlalche.me/e/20/e3q8)
 ===== 1 failed, 2062 passed, 31 skipped, 343 warnings in 406.65s (0:06:46) =====
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Post-Merge Checks (`.github/workflows/post-merge.yml`)
+
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/50521963483 — dark (conclusion: `failure`), 2026-12-19 18:12 UTC
+- Dark since: 2026-12-19 17:26 UTC (first run of the current streak)
+- Job / step: `External Runtime E2E / Web Full-Stack E2E` → `Run prepared and external runtime E2E tests`
+- Likely cause: 4 seed tasks blocked. Re-run with --allow-blocked only when partial readiness is intentional.
+
+<details><summary>End of the job log</summary>
+
+```
+ Container docker-ssrf_proxy-1  Removed
+ Container docker-sandbox-1  Removed
+ Network docker_ssrf_proxy_network  Removing
+ Network docker_default  Removing
+ Network docker_ssrf_proxy_network  Removed
+ Network docker_default  Removed
+4 seed tasks blocked. Re-run with --allow-blocked only when partial readiness is intentional.
 ##[error]Process completed with exit code 1.
 ```
 

@@ -4,10 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9720 · **Generated:** 2026-12-19T12:35:44.445Z
+- **Stars:** 9721 · **Generated:** 2026-12-19T18:34:09.980Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
 
@@ -29,29 +27,29 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50473556373 — dark (conclusion: `cancelled`), 2026-12-19 09:58 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50492378821 — dark (conclusion: `failure`), 2026-12-19 13:20 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Narrow feature leg (wasm-target, wasm32)` → `cargo check -p xberg --no-default-features --features wasm-target --target wasm32-unknown-unknown`
-- Likely cause: function 'images_block_is_set' is never used (crates/xberg/src/image/dpi.rs:177)
+- Job / step: `Rust tract-only (no-ORT)` → `Run ./.github/actions/qualify-ocr-orientation`
+- Likely cause: [rust:test:khmer-number-recovery] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling xberg-tesseract v1.6.0 (/home/runner/work/xberg/xberg/crates/xberg-tesseract)
-warning: xberg-tesseract@1.6.0: Patch command failed, will apply programmatic fixups.
-warning: xberg-tesseract@1.6.0: wasm32-wasi-clang: warning: argument '--target=wasm32-wasi' is deprecated, use --target=wasm32-wasip1 instead [-Wdeprecated]
-warning: xberg-tesseract@1.6.0: wasm32-wasi-clang: warning: argument '--target=wasm32-wasi' is deprecated, use --target=wasm32-wasip1 instead [-Wdeprecated]
-warning: xberg-tesseract@1.6.0: wasm32-wasi-clang: warning: argument '--target=wasm32-wasi' is deprecated, use --target=wasm32-wasip1 instead [-Wdeprecated]
-warning: xberg-tesseract@1.6.0: wasm32-wasi-clang: warning: argument '--target=wasm32-wasi' is deprecated, use --target=wasm32-wasip1 instead [-Wdeprecated]
-error: function `images_block_is_set` is never used
-##[error]   --> crates/xberg/src/image/dpi.rs:177:15
+   6: <pdf_khmer_number_2408::deskewed_primary_does_not_promote_a_number_in_the_original_source_frame::{closure#0} as core::ops::function::FnOnce<()>>::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+failures:
+    deskewed_primary_does_not_promote_a_number_in_the_original_source_frame
+test result: FAILED. 12 passed; 1 failed; 0 ignored; 0 measured; 2 filtered out; finished in 442.52s
+error: test failed, to rerun pass `-p xberg --test pdf_khmer_number_2408`
+[rust:test:khmer-number-recovery] ERROR task failed
+##[error]Process completed with exit code 101.
 ```
 
 </details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50473556358 — dark (conclusion: `failure`), 2026-12-19 09:58 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50492378852 — dark (conclusion: `failure`), 2026-12-19 13:20 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
 - Likely cause: [integrations:ci:test:python-all] ERROR task failed
@@ -59,12 +57,12 @@ error: function `images_block_is_set` is never used
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/test_pipeline.py::test_to_documents_single_string_returns_flat_list - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_ato_documents_matches_sync - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_to_documents_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
-FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_input_list - AttributeError: 'NoneType' object has no attribute 'copy'
-26 failed, 7 passed in 1.18s
+Using CPython 3.11.18 interpreter at: /home/runner/.local/share/mise/installs/python/3.11.18/bin/python3
+Creating virtual environment at: .venv
+Resolving despite existing lockfile due to change in pre-release mode: `if-necessary` vs. `allow`
+error: No solution found when resolving dependencies for split (markers: python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32')
+  cause: your project depends on xberg<2 and xberg>=2.0.0, which are incompatible
+hint: While the active Python version is 3.11, the resolution failed for other Python versions supported by your project. Consider limiting your project's supported Python versions using `requires-python`.
 [integrations:ci:test:python-all] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
@@ -73,43 +71,43 @@ FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50482077643 — dark (conclusion: `cancelled`), 2026-12-19 11:31 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50492378644 — dark (conclusion: `failure`), 2026-12-19 13:20 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Word check of the changed formats` → `Build the release CLI`
-- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
+- Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
+- Likely cause: CHECKED 3777 documents, 0 noisy, 3773 findings, lists in /home/runner/work/_temp/words
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling lru v0.19.2
-   Compiling minijinja v3.1.0
-   Compiling org v0.3.1
-   Compiling xberg-cli v1.6.0 (/home/runner/work/xberg/xberg/crates/xberg-cli)
-   Compiling similar v3.2.1
-   Compiling jotdown v0.10.0
-   Compiling clap_complete v4.6.12
-##[error]The operation was canceled.
+LOST vendored/pdfplumber/pdf/issue-192-example.pdf wabbaAgbabaA x1
+LOST vendored/pdfplumber/pdfs/WARN-Report-for-7-1-2015-to-03-25-2016.pdf _ x1
+LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg AK x1
+LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg V x2
+LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg WL x1
+LOST vendored/unstructured/msg/fake-email-multiple-attachments.msg snowflake x1
+CHECKED 3777 documents, 0 noisy, 3773 findings, lists in /home/runner/work/_temp/words
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50482077990 — dark (conclusion: `failure`), 2026-12-19 11:31 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50494481611 — dark (conclusion: `failure`), 2026-12-19 13:42 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `Alef-generated bindings freshness` → `Verify alef-generated bindings are current`
-- Likely cause: [alef:verify] ERROR task failed
+- Job / step: `Benchmark script regressions` → `Enforce main-only CI`
+- Likely cause: [ci:verify:main-only] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-      of which 324 are excluded from the missing-file headings by `[crates.verify].ignore_ephemeral` (declared ephemeral and never committed; still counted in the 347 absent listed above)
-    17 declared user-owned by `[workspace.ownership] user_owned` in alef.toml: not written, stamped or content-checked. Remove the pattern to hand a path back to alef (-vv lists them)
-  tree walk: 11493 file(s) opened, 1012 never examined (name and extension outside the ownership walk's scan set, or not readable as text)
-Stale bindings detected:
-  /home/runner/work/xberg/xberg/README.md
-ERROR generated bindings, versions, or snippet coverage are out of date
-[alef:verify] ERROR task failed
+    assert self.wiring_problems(load_workflow()) == []
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+----------------------------------------------------------------------
+Ran 68 tests in 120.201s
+FAILED (failures=4)
+[ci:verify:main-only] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 
@@ -117,7 +115,7 @@ ERROR generated bindings, versions, or snippet coverage are out of date
 
 ### CI Scripts (`.github/workflows/ci-scripts.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50486173121 — dark (conclusion: `failure`), 2026-12-19 12:15 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50490681993 — dark (conclusion: `failure`), 2026-12-19 13:03 UTC
 - Dark since: 2026-12-18 21:31 UTC (first run of the current streak)
 - Job / step: `Bats on macos-26` → `Run the shell contract tests`
 - Likely cause: ok 851 WASM test runner should propagate the actual wasm-pack test failure

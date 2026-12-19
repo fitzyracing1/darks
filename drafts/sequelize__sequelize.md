@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/sequelize/sequelize/issues/new
-- **Stars:** 30358 · **Generated:** 2026-12-19T12:35:44.445Z
+- **Stars:** 30358 · **Generated:** 2026-12-19T18:34:09.980Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "auto-update PRs & label conflicts" workflow failing on main since 2026-10-3
 <!-- BEGIN BODY -->
 Hi! The **auto-update PRs & label conflicts** workflow (`.github/workflows/autoupdate.yml`) on `main` has been failing since 2026-10-31. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/sequelize/sequelize/actions/runs/50470080654 — dark (conclusion: `failure`), 2026-12-19 09:20 UTC
+- Latest run on `main`: https://github.com/sequelize/sequelize/actions/runs/50507870807 — dark (conclusion: `failure`), 2026-12-19 15:56 UTC
 - Dark since: 2026-10-31 00:50 UTC (first run of the current streak)
 - Job / step: `autoupdate` → `Run sequelize/pr-auto-update-and-handle-conflicts@fcc8633eb414be54676e16dc17f3340ec40dda27`
 - Likely cause: "fatal: Authentication failed for 'https://github.com/jyhro/sequelize.git/'\n"

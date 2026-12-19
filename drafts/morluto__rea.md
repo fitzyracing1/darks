@@ -4,43 +4,23 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 504411 · **Generated:** 2026-12-19T12:35:44.445Z
+- **Stars:** 504648 · **Generated:** 2026-12-19T18:34:09.980Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CI", "CodeQL production", "Release", +1 more)
+CI: "CodeQL production" workflow getting cancelled on main since 2026-12-18
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **CodeQL production** workflow (`.github/workflows/codeql.yml`) on `main` has been getting cancelled since 2026-12-18. Here is what I saw, in case it's useful:
 
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50487251521 — dark (conclusion: `cancelled`), 2026-12-19 12:26 UTC
-- Dark since: 2026-12-18 05:24 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### CodeQL production (`.github/workflows/codeql.yml`)
-
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50487209520 — dark (conclusion: `cancelled`), 2026-12-19 12:26 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50522069776 — dark (conclusion: `cancelled`), 2026-12-19 18:13 UTC
 - Dark since: 2026-12-18 11:47 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Release (`.github/workflows/release.yml`)
-
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50487251509 — dark (conclusion: `cancelled`), 2026-12-19 12:26 UTC
-- Dark since: 2026-12-18 18:24 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Scorecard analysis (`.github/workflows/scorecard.yml`)
-
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50487251382 — dark (conclusion: `cancelled`), 2026-12-19 12:26 UTC
-- Dark since: 2026-12-19 12:26 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rea!
