@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 163315 · **Generated:** 2026-12-19T06:41:04.461Z
+- **Stars:** 163333 · **Generated:** 2026-12-19T12:35:44.445Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,22 +20,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Build and Push API & Web (`.github/workflows/build-push.yml`)
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/50420326667 — dark (conclusion: `failure`), 2026-12-19 00:44 UTC
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/50484902977 — dark (conclusion: `failure`), 2026-12-19 12:02 UTC
 - Dark since: 2026-12-19 00:44 UTC (first run of the current streak)
-- Job / step: `build (build-web-amd64, DIFY_WEB_IMAGE_NAME, web, {{defaultContext}}, web/Dockerfile, linux/amd64...` → `Build Docker image`
-- Likely cause: failed with: fatal: unable to access 'https://github.com/langgenius/dify.git/': Connection timed out after 300096 milliseconds
+- Job / step: `build (build-agent-arm64, DIFY_AGENT_IMAGE_NAME, agent, {{defaultContext}}, dify-agent/Dockerfile...` → `Build Docker image`
+- Likely cause: The strategy configuration was canceled because "build.build-api-amd64_DIFY_API_" failed
 
 <details><summary>End of the job log</summary>
 
 ```
-1.278 fatal: Not a valid object name 59de75c46f122b7939644932ebed538227f1f58b^{commit}
-301.4 fatal: unable to access 'https://github.com/langgenius/dify.git/': Connection timed out after 300096 milliseconds
-------
-Build Summary: https://depot.dev/orgs/mx7lpzp5dl/projects/smkxz53ddb/builds/sftg7thw8t
-failed to solve: failed to read dockerfile: failed to fetch remote https://github.com/langgenius/dify.git: git error: exit status 128
-stderr:
-fatal: unable to access 'https://github.com/langgenius/dify.git/': Connection timed out after 300096 milliseconds
-##[error]failed with: fatal: unable to access 'https://github.com/langgenius/dify.git/': Connection timed out after 300096 milliseconds
+#13 CACHED
+#14 [production 3/4] COPY --from=packages --chown=dify:dify /app/api/.venv /app/api/.venv
+#14 CACHED
+#15 [production 4/4] RUN mkdir -p /app/api/storage && chown -R dify:dify /app/api
+#15 CANCELED
+Build Summary: https://depot.dev/orgs/mx7lpzp5dl/projects/smkxz53ddb/builds/x1njqbs479
+failed to solve: Canceled: context canceled
+##[error]failed with: failed to solve: Canceled: context canceled
 ```
 
 </details>

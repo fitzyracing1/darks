@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 169990 · **Generated:** 2026-12-19T06:41:04.461Z
+- **Stars:** 170005 · **Generated:** 2026-12-19T12:35:44.445Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,19 +12,13 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 8 workflows dark on main ("PR CI", "Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", +5 more)
+CI: 8 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +5 more)
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### PR CI (`.github/workflows/pr-ci-caller.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50388379947 — dark (conclusion: `failure`), 2026-12-18 21:06 UTC
-- Dark since: 2026-12-18 17:54 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
 
 ### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
 
@@ -101,6 +95,28 @@ models_hgnet_v2
 (node:469) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilit…
 fatal: unable to access 'https://github.com/huggingface/transformers/': SSL connection timeout
 ##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/fb1d80d0-fb56-11f1-b3fb-b94d21ea9366.sh], exit code 128
+```
+
+</details>
+
+### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50431176470 — dark (conclusion: `failure`), 2026-12-19 02:22 UTC
+- Dark since: 2026-12-19 02:22 UTC (first run of the current streak)
+- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-12xlarge-cache)` → `Run all pipeline tests on GPU`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+FAILED tests/pipelines/test_pipelines_keypoint_matching.py::KeypointMatchingPipelineTests::test_single_pair - torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_large_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+===== 143 failed, 158 passed, 11 skipped, 41 warnings in 780.06s (0:13:00) =====
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/559cc1f0-fb53-11f1-afe1-1591e562e19f.sh], exit code 1
 ```
 
 </details>

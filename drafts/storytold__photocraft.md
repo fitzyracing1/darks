@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85105 · **Generated:** 2026-12-19T06:41:04.461Z
+- **Stars:** 85148 · **Generated:** 2026-12-19T12:35:44.445Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +2 more)
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -80,28 +80,6 @@ error: test failed, to rerun pass `-p photocraft-ui-egui --lib`
     test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
   ))) & (binary_id(=photocraft-automation) | binary_id(=photocraft-automation::global_state) | binary_id(=photocraft-doc) | binary_id(=photocraft-engine-paint) | binary_id(=photocraft-engine::panic_hunt) | binary_id(=ph…
   skip  panic_hunt
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Nix (`.github/workflows/nix.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50374247075 — dark (conclusion: `failure`), 2026-12-18 19:42 UTC
-- Dark since: 2026-12-18 19:42 UTC (first run of the current streak)
-- Job / step: `nix / eval` → `Check flake evaluation`
-- Likely cause: error: Failed to fetch git repository 'https://github.com/storytold/craft-ai-integrations'
-
-<details><summary>End of the job log</summary>
-
-```
-         at «builtin-flake-schemas»/flake.nix:23:11:
-           22|           && app ? program
-           23|           && builtins.isString app.program
-             |           ^
-           24|           &&
-       (stack trace truncated; use '--show-trace' to show the full, detailed trace)
-       error: Failed to fetch git repository 'https://github.com/storytold/craft-ai-integrations'
 ##[error]Process completed with exit code 1.
 ```
 

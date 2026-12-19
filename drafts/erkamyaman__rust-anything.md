@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 17478 · **Generated:** 2026-12-19T06:41:04.461Z
+- **Stars:** 17529 · **Generated:** 2026-12-19T12:35:44.445Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "CI" workflow failing on main since 2026-12-18
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-18. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50391018538 — dark (conclusion: `failure`), 2026-12-18 21:21 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50468091331 — dark (conclusion: `failure`), 2026-12-19 08:59 UTC
 - Dark since: 2026-12-18 15:28 UTC (first run of the current streak)
 - Job / step: `check` → `Run cargo test`
-- Likely cause: error: test failed, to rerun pass '--lib'
+- Likely cause: error: test failed, to rerun pass '--test held_out'
 
 <details><summary>End of the job log</summary>
 
 ```
-Caused by:
-    Too many levels of symbolic links (os error 40))
+thread 'new_inputs_the_original_never_answers_are_counted_and_not_called_tried' (228098) panicked at tests/held_out.rs:70:26:
+called `Result::unwrap()` on an `Err` value: no library for `calc_rs` in /tmp/rust-anything-held-out-no-answer-207939/rust/unit/target/release
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 failures:
-    spec::tests::case_hash_skips_directory_symlink_cycles
-test result: FAILED. 3153 passed; 1 failed; 3 ignored; 0 measured; 0 filtered out; finished in 88.74s
-error: test failed, to rerun pass `--lib`
+    new_inputs_the_original_never_answers_are_counted_and_not_called_tried
+test result: FAILED. 26 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 487.28s
+error: test failed, to rerun pass `--test held_out`
 ##[error]Process completed with exit code 101.
 ```
 

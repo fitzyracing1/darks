@@ -1,8 +1,8 @@
 <!-- dark-draft: react/react -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: react/react
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-19); nothing to file
 - **Would be filed at:** https://github.com/react/react/issues/new
 - **Stars:** 251501 · **Generated:** 2026-12-19T06:41:04.461Z
 - Nothing in this file has been sent anywhere.

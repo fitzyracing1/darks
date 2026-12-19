@@ -4,8 +4,10 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9720 · **Generated:** 2026-12-19T06:41:04.461Z
+- **Stars:** 9720 · **Generated:** 2026-12-19T12:35:44.445Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
 
@@ -27,7 +29,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50392661877 — dark (conclusion: `failure`), 2026-12-18 21:31 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50473556373 — dark (conclusion: `cancelled`), 2026-12-19 09:58 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
 - Job / step: `Narrow feature leg (wasm-target, wasm32)` → `cargo check -p xberg --no-default-features --features wasm-target --target wasm32-unknown-unknown`
 - Likely cause: function 'images_block_is_set' is never used (crates/xberg/src/image/dpi.rs:177)
@@ -49,7 +51,7 @@ error: function `images_block_is_set` is never used
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50392661968 — dark (conclusion: `failure`), 2026-12-18 21:31 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50473556358 — dark (conclusion: `failure`), 2026-12-19 09:58 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
 - Likely cause: [integrations:ci:test:python-all] ERROR task failed
@@ -62,7 +64,7 @@ FAILED tests/test_pipeline.py::test_ato_documents_matches_sync - AttributeError:
 FAILED tests/test_pipeline.py::test_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_to_documents_more_than_one_group_preserves_input_order - AttributeError: 'NoneType' object has no attribute 'copy'
 FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_input_list - AttributeError: 'NoneType' object has no attribute 'copy'
-26 failed, 7 passed in 0.98s
+26 failed, 7 passed in 1.18s
 [integrations:ci:test:python-all] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
@@ -71,43 +73,43 @@ FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50426913949 — dark (conclusion: `failure`), 2026-12-19 01:41 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50482077643 — dark (conclusion: `cancelled`), 2026-12-19 11:31 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
-- Likely cause: READ ok=3756 error=24 timeout=0
+- Job / step: `Word check of the changed formats` → `Build the release CLI`
+- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
 
 <details><summary>End of the job log</summary>
 
 ```
-	librt.so.1 => /usr/lib/x86_64-linux-gnu/librt.so.1 (0x00007fa01d0bf000)
-	libpthread.so.0 => /usr/lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fa01d0ba000)
-/home/runner/work/_temp/tessdata/eng.traineddata: OK
-/home/runner/work/_temp/tessdata/osd.traineddata: OK
-documents on disk: 3907
-READ ok=3756 error=24 timeout=0
-wordfreq is missing. Run: python3 -m pip install -r scripts/ci/corpus-baseline/python-requirements.txt
-##[error]Process completed with exit code 1.
+   Compiling lru v0.19.2
+   Compiling minijinja v3.1.0
+   Compiling org v0.3.1
+   Compiling xberg-cli v1.6.0 (/home/runner/work/xberg/xberg/crates/xberg-cli)
+   Compiling similar v3.2.1
+   Compiling jotdown v0.10.0
+   Compiling clap_complete v4.6.12
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50426914311 — dark (conclusion: `failure`), 2026-12-19 01:41 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50482077990 — dark (conclusion: `failure`), 2026-12-19 11:31 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `Generated e2e suites freshness` → `Install poly`
-- Likely cause: ✗ could not download https://github.com/polylint/polylint/releases/download/v0.36.1/sha256sums.txt — refusing to install an unverified binary
+- Job / step: `Alef-generated bindings freshness` → `Verify alef-generated bindings are current`
+- Likely cause: [alef:verify] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-##[start-action display=Run actions/cache@v6;id=__polylint_polylint.cache]
-Cache not found for input keys: poly-archive-v0.36.1-Linux-X64
-##[end-action id=__polylint_polylint.cache;outcome=success;conclusion=success;duration_ms=225]
-##[start-action display=Run set -euo pipefail;id=__polylint_polylint.__run]
-✓ Platform: x86_64-unknown-linux-gnu
-✓ Installing poly 0.36.1
-✗ could not download https://github.com/polylint/polylint/releases/download/v0.36.1/sha256sums.txt — refusing to install an unverified binary
+      of which 324 are excluded from the missing-file headings by `[crates.verify].ignore_ephemeral` (declared ephemeral and never committed; still counted in the 347 absent listed above)
+    17 declared user-owned by `[workspace.ownership] user_owned` in alef.toml: not written, stamped or content-checked. Remove the pattern to hand a path back to alef (-vv lists them)
+  tree walk: 11493 file(s) opened, 1012 never examined (name and extension outside the ownership walk's scan set, or not readable as text)
+Stale bindings detected:
+  /home/runner/work/xberg/xberg/README.md
+ERROR generated bindings, versions, or snippet coverage are out of date
+[alef:verify] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 
@@ -115,7 +117,7 @@ Cache not found for input keys: poly-archive-v0.36.1-Linux-X64
 
 ### CI Scripts (`.github/workflows/ci-scripts.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50426913911 — dark (conclusion: `failure`), 2026-12-19 01:41 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50486173121 — dark (conclusion: `failure`), 2026-12-19 12:15 UTC
 - Dark since: 2026-12-18 21:31 UTC (first run of the current streak)
 - Job / step: `Bats on macos-26` → `Run the shell contract tests`
 - Likely cause: ok 851 WASM test runner should propagate the actual wasm-pack test failure

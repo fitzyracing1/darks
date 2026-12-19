@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 504150 · **Generated:** 2026-12-19T06:41:04.461Z
+- **Stars:** 504411 · **Generated:** 2026-12-19T12:35:44.445Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "CodeQL production", "Release")
+CI: 4 workflows dark on main ("CI", "CodeQL production", "Release", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,20 +21,26 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50454542083 — dark (conclusion: `cancelled`), 2026-12-19 06:29 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50487251521 — dark (conclusion: `cancelled`), 2026-12-19 12:26 UTC
 - Dark since: 2026-12-18 05:24 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### CodeQL production (`.github/workflows/codeql.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50454533689 — dark (conclusion: `cancelled`), 2026-12-19 06:29 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50487209520 — dark (conclusion: `cancelled`), 2026-12-19 12:26 UTC
 - Dark since: 2026-12-18 11:47 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50454542198 — dark (conclusion: `cancelled`), 2026-12-19 06:29 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50487251509 — dark (conclusion: `cancelled`), 2026-12-19 12:26 UTC
 - Dark since: 2026-12-18 18:24 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### Scorecard analysis (`.github/workflows/scorecard.yml`)
+
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50487251382 — dark (conclusion: `cancelled`), 2026-12-19 12:26 UTC
+- Dark since: 2026-12-19 12:26 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rea!
