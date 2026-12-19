@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/vercel-labs/ui/issues/new
-- **Stars:** 9140 · **Generated:** 2026-12-19T00:47:18.152Z
+- **Stars:** 9142 · **Generated:** 2026-12-19T06:41:04.461Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -16,37 +16,13 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Nightly", "Release")
+CI: "Release" workflow failing on main since 2026-12-18
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Nightly (`.github/workflows/nightly.yml`)
-
-- Latest run on `main`: https://github.com/vercel-labs/ui/actions/runs/50213881288 — dark (conclusion: `failure`), 2026-12-18 03:01 UTC
-- Dark since: 2026-12-17 03:01 UTC (first run of the current streak)
-- Job / step: `WebKit and Firefox / Docs tests` → `Run docs tests`
-- Likely cause: 3) docs/props.spec.ts:1246:5 › every public stepper prop appears in a Solid example ────────────── (tests/docs/props.spec.ts:1260)
-
-<details><summary>End of the job log</summary>
-
-```
-[WebServer]     ./apps/docs/app/for/[framework]/docs/page.tsx
-[WebServer]
-[WebServer]
-Running 1081 tests using 2 workers
-················································································
-···············································································×
-··×··
-##[error]  1) docs/core/behaviors/bind-drag.spec.ts:12:1 › collapse: below the minimum the sidebar eases toward collapsing or the minimum, and lands on one
-```
-
-</details>
-
-### Release (`.github/workflows/release.yml`)
+Hi! The **Release** workflow (`.github/workflows/release.yml`) on `main` has been failing since 2026-12-18. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/vercel-labs/ui/actions/runs/50203943728 — dark (conclusion: `failure`), 2026-12-18 01:46 UTC
 - Dark since: 2026-12-18 01:46 UTC (first run of the current streak)

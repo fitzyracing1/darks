@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9722 · **Generated:** 2026-12-19T00:47:18.152Z
+- **Stars:** 9720 · **Generated:** 2026-12-19T06:41:04.461Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
 
 - CI E2E (`.github/workflows/ci-e2e.yaml`): [issue #4315](https://github.com/xberg-io/xberg/issues/4315) "ci(e2e): nine E2E legs fail on main"
-- CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`): [issue #4479](https://github.com/xberg-io/xberg/issues/4479) "bug(rtf): 1 RTF document loses words", [issue #4478](https://github.com/xberg-io/xberg/issues/4478) "bug(epub): 1 EPUB document loses only OCR noise", [issue #4480](https://github.com/xberg-io/xberg/issues/4480) "bug(msg): 1 MSG document loses words", [issue #4476](https://github.com/xberg-io/xberg/issues/4476) "bug(tex): 5 TEX documents lose words", [issue #4475](https://github.com/xberg-io/xberg/issues/4475) "bug(docx): 4 DOCX documents lose words"
+- CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`): [issue #4479](https://github.com/xberg-io/xberg/issues/4479) "bug(rtf): 1 RTF document loses words", [issue #4478](https://github.com/xberg-io/xberg/issues/4478) "bug(epub): 1 EPUB document loses only OCR noise", [issue #4480](https://github.com/xberg-io/xberg/issues/4480) "bug(msg): 1 MSG document loses words", [issue #4475](https://github.com/xberg-io/xberg/issues/4475) "bug(docx): 4 DOCX documents lose words", [issue #4476](https://github.com/xberg-io/xberg/issues/4476) "bug(tex): 5 TEX documents lose words"
 
 These workflows are left out of the body below.
 
@@ -27,22 +27,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50007052432 — dark (conclusion: `failure`), 2026-12-17 08:08 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50392661877 — dark (conclusion: `failure`), 2026-12-18 21:31 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (ubuntu-24.04-arm)` → `Run clippy`
-- Likely cause: mismatched types (crates/xberg/src/extractors/pdf/layout_runner.rs:3559)
+- Job / step: `Narrow feature leg (wasm-target, wasm32)` → `cargo check -p xberg --no-default-features --features wasm-target --target wasm32-unknown-unknown`
+- Likely cause: function 'images_block_is_set' is never used (crates/xberg/src/image/dpi.rs:177)
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling swift-bridge-macro v0.1.59
-   Compiling wasm-bindgen-test-macro v0.3.80
-    Checking wasm-bindgen-test-shared v0.2.130
-    Checking swift-bridge v0.1.59
-    Checking wasm-bindgen-test v0.3.80
-    Checking xberg-jni v1.6.0 (/home/runner/work/xberg/xberg/crates/xberg-jni)
-error[E0308]: mismatched types
-##[error]    --> crates/xberg/src/extractors/pdf/layout_runner.rs:3559:17
+   Compiling xberg-tesseract v1.6.0 (/home/runner/work/xberg/xberg/crates/xberg-tesseract)
+warning: xberg-tesseract@1.6.0: Patch command failed, will apply programmatic fixups.
+warning: xberg-tesseract@1.6.0: wasm32-wasi-clang: warning: argument '--target=wasm32-wasi' is deprecated, use --target=wasm32-wasip1 instead [-Wdeprecated]
+warning: xberg-tesseract@1.6.0: wasm32-wasi-clang: warning: argument '--target=wasm32-wasi' is deprecated, use --target=wasm32-wasip1 instead [-Wdeprecated]
+warning: xberg-tesseract@1.6.0: wasm32-wasi-clang: warning: argument '--target=wasm32-wasi' is deprecated, use --target=wasm32-wasip1 instead [-Wdeprecated]
+warning: xberg-tesseract@1.6.0: wasm32-wasi-clang: warning: argument '--target=wasm32-wasi' is deprecated, use --target=wasm32-wasip1 instead [-Wdeprecated]
+error: function `images_block_is_set` is never used
+##[error]   --> crates/xberg/src/image/dpi.rs:177:15
 ```
 
 </details>
@@ -71,7 +71,7 @@ FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50392661862 — dark (conclusion: `failure`), 2026-12-18 21:31 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50426913949 — dark (conclusion: `failure`), 2026-12-19 01:41 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
 - Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
 - Likely cause: READ ok=3756 error=24 timeout=0
@@ -79,8 +79,8 @@ FAILED tests/test_pipeline.py::test_error_in_second_group_reports_index_in_full_
 <details><summary>End of the job log</summary>
 
 ```
-	librt.so.1 => /usr/lib/x86_64-linux-gnu/librt.so.1 (0x00007efe516de000)
-	libpthread.so.0 => /usr/lib/x86_64-linux-gnu/libpthread.so.0 (0x00007efe516d9000)
+	librt.so.1 => /usr/lib/x86_64-linux-gnu/librt.so.1 (0x00007fa01d0bf000)
+	libpthread.so.0 => /usr/lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fa01d0ba000)
 /home/runner/work/_temp/tessdata/eng.traineddata: OK
 /home/runner/work/_temp/tessdata/osd.traineddata: OK
 documents on disk: 3907
@@ -93,21 +93,21 @@ wordfreq is missing. Run: python3 -m pip install -r scripts/ci/corpus-baseline/p
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50392663213 — dark (conclusion: `failure`), 2026-12-18 21:31 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50426914311 — dark (conclusion: `failure`), 2026-12-19 01:41 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `validate / Validate (poly)` → `Format check`
-- Likely cause: ##[start-action display=Run set -euo pipefail;id=__polylint_polylint.__run_4]
+- Job / step: `Generated e2e suites freshness` → `Install poly`
+- Likely cause: ✗ could not download https://github.com/polylint/polylint/releases/download/v0.36.1/sha256sums.txt — refusing to install an unverified binary
 
 <details><summary>End of the job log</summary>
 
 ```
-  pass --verbose to list every skipped file, or --format json for the full set
-2 files will change.
-  5,091 files checked
-  1,756 files skipped: 1,755 hash-stamped generated file (pass --fix-generated to format)
-                       1 markup_fmt would rewrite template-literal content in a <script> block (https://github.com/g-plane/markup_fmt/issues/280)
-  81 files and 50 directories excluded by config
-  222 files of unrecognized type not checked
+##[start-action display=Run actions/cache@v6;id=__polylint_polylint.cache]
+Cache not found for input keys: poly-archive-v0.36.1-Linux-X64
+##[end-action id=__polylint_polylint.cache;outcome=success;conclusion=success;duration_ms=225]
+##[start-action display=Run set -euo pipefail;id=__polylint_polylint.__run]
+✓ Platform: x86_64-unknown-linux-gnu
+✓ Installing poly 0.36.1
+✗ could not download https://github.com/polylint/polylint/releases/download/v0.36.1/sha256sums.txt — refusing to install an unverified binary
 ##[error]Process completed with exit code 1.
 ```
 
@@ -115,7 +115,7 @@ wordfreq is missing. Run: python3 -m pip install -r scripts/ci/corpus-baseline/p
 
 ### CI Scripts (`.github/workflows/ci-scripts.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50392661947 — dark (conclusion: `failure`), 2026-12-18 21:31 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50426913911 — dark (conclusion: `failure`), 2026-12-19 01:41 UTC
 - Dark since: 2026-12-18 21:31 UTC (first run of the current streak)
 - Job / step: `Bats on macos-26` → `Run the shell contract tests`
 - Likely cause: ok 851 WASM test runner should propagate the actual wasm-pack test failure

@@ -1,8 +1,8 @@
 <!-- dark-draft: alesha-pro/llm.asm -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: alesha-pro/llm.asm
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-19); nothing to file
 - **Would be filed at:** https://github.com/alesha-pro/llm.asm/issues/new
 - **Stars:** 8920 · **Generated:** 2026-12-19T00:47:18.152Z
 - Nothing in this file has been sent anywhere.

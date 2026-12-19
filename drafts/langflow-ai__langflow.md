@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157375 · **Generated:** 2026-12-19T00:47:18.152Z
+- **Stars:** 157383 · **Generated:** 2026-12-19T06:41:04.461Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "GP Download Translations" workflow failing on main since 2026-11-16
+CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **GP Download Translations** workflow (`.github/workflows/gp-download.yml`) on `main` has been failing since 2026-11-16. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### GP Download Translations (`.github/workflows/gp-download.yml`)
 
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50406542154 — dark (conclusion: `failure`), 2026-12-18 23:00 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
@@ -33,6 +35,34 @@ Downloading 'zh-Hans' translations...
 Downloading 'tr' translations...
   Error downloading 'tr': 403 Client Error: Forbidden for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
 FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Nightly Build (`.github/workflows/nightly_build.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50417045148 — dark (conclusion: `failure`), 2026-12-19 00:18 UTC
+- Dark since: 2026-12-19 00:18 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
+
+### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50429997170 — dark (conclusion: `failure`), 2026-12-19 02:11 UTC
+- Dark since: 2026-12-19 02:11 UTC (first run of the current streak)
+- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
+- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
+
+<details><summary>End of the job log</summary>
+
+```
+    )
+    ^
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/1jEYZJvg1R4R7p7U/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
 ##[error]Process completed with exit code 1.
 ```
 

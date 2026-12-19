@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/kajisho5/ffmpeg-skill/issues/new
-- **Stars:** 17708 · **Generated:** 2026-12-19T00:47:18.152Z
+- **Stars:** 17753 · **Generated:** 2026-12-19T06:41:04.461Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
@@ -19,10 +19,25 @@ CI: "pages" workflow getting cancelled on main since 2026-12-03
 <!-- BEGIN BODY -->
 Hi! The **pages** workflow (`.github/workflows/pages.yml`) on `main` has been getting cancelled since 2026-12-03. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50409186363 — dark (conclusion: `cancelled`), 2026-12-18 23:18 UTC
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50430801458 — dark (conclusion: `cancelled`), 2026-12-19 02:18 UTC
 - Dark since: 2026-12-03 13:19 UTC (first run of the current streak)
-- Job / step: `deploy`
+- Job / step: `build` → `Run actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9`
 - Likely cause: Canceling since a higher priority waiting request for pages exists
+
+<details><summary>End of the job log</summary>
+
+```
+##[end-action id=__actions_upload-pages-artifact.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+##[start-action display=Upload artifact;id=__actions_upload-pages-artifact.upload-artifact]
+With the provided path, there will be 1 file uploaded
+Artifact name is valid!
+Root directory input is valid!
+Uploading artifact: github-pages.zip
+Beginning upload of artifact content to blob storage
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining ffmpeg-skill!
 

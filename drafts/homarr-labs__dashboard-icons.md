@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/homarr-labs/dashboard-icons/issues/new
-- **Stars:** 9277 · **Generated:** 2026-12-19T00:47:18.152Z
+- **Stars:** 9279 · **Generated:** 2026-12-19T06:41:04.461Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

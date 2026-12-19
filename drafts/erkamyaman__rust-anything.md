@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 17447 · **Generated:** 2026-12-19T00:47:18.152Z
+- **Stars:** 17478 · **Generated:** 2026-12-19T06:41:04.461Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "website")
+CI: "CI" workflow failing on main since 2026-12-18
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### CI (`.github/workflows/ci.yml`)
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-18. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50391018538 — dark (conclusion: `failure`), 2026-12-18 21:21 UTC
 - Dark since: 2026-12-18 15:28 UTC (first run of the current streak)
@@ -36,28 +34,6 @@ failures:
 test result: FAILED. 3153 passed; 1 failed; 3 ignored; 0 measured; 0 filtered out; finished in 88.74s
 error: test failed, to rerun pass `--lib`
 ##[error]Process completed with exit code 101.
-```
-
-</details>
-
-### website (`.github/workflows/website.yml`)
-
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50390315833 — dark (conclusion: `failure`), 2026-12-18 21:17 UTC
-- Dark since: 2026-12-18 15:28 UTC (first run of the current streak)
-- Job / step: `build` → `Run npm test`
-- Likely cause: 5 failed
-
-<details><summary>End of the job log</summary>
-
-```
-  5 failed
-    tests/website.spec.ts:63:3 › compare free, monthly and yearly plans at 320px ───────────────────
-    tests/website.spec.ts:63:3 › compare free, monthly and yearly plans at 390px ───────────────────
-    tests/website.spec.ts:63:3 › compare free, monthly and yearly plans at 768px ───────────────────
-    tests/website.spec.ts:63:3 › compare free, monthly and yearly plans at 1024px ──────────────────
-    tests/website.spec.ts:63:3 › compare free, monthly and yearly plans at 1360px ──────────────────
-  33 passed (1.0m)
-##[error]Process completed with exit code 1.
 ```
 
 </details>

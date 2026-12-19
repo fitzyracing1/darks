@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ReactiveX/rxjs/issues/new
-- **Stars:** 31738 · **Generated:** 2026-12-19T00:47:18.152Z
+- **Stars:** 31738 · **Generated:** 2026-12-19T06:41:04.461Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on master ("Extended property fuzzing", "OSV vulnerability policy")
+CI: "Extended property fuzzing" workflow failing on master since 2026-09-16
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `master` have been dark recently. Details below, in case they're useful:
-
-### Extended property fuzzing (`.github/workflows/fuzz.yml`)
+Hi! The **Extended property fuzzing** workflow (`.github/workflows/fuzz.yml`) on `master` has been failing since 2026-09-16. Here is what I saw, in case it's useful:
 
 - Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/49735461093 — dark (conclusion: `failure`), 2026-12-16 06:30 UTC
 - Dark since: 2026-09-16 06:45 UTC (first run of the current streak)
@@ -37,28 +35,6 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
    Duration  880ms (transform 63ms, setup 0ms, import 84ms, tests 701ms, environment 0ms)
 Could not find 'scripts/release/authorize-stage.test.mjs, scripts/release/install-pinned-npm.test.mjs, scripts/release/release-policy.test.mjs, scripts/release/release-candidate.test.mjs, scripts/release/stage-release.t…
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### OSV vulnerability policy (`.github/workflows/osv.yml`)
-
-- Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/49238580101 — dark (conclusion: `failure`), 2026-12-14 07:49 UTC
-- Dark since: 2026-11-23 07:41 UTC (first run of the current streak)
-- Job / step: `No unreviewed release-reachable vulnerabilities` → `Run full OSV scan with only reviewed docs-tooling exceptions`
-- Likely cause: - GHSA-86w9-cpqp-85rv
-
-<details><summary>End of the job log</summary>
-
-```
-GHSA-58qx-3vcg-4xpx and 1 alias have been filtered out because: workspace=apps/rxjs.dev; owner=benlesh; tracking=docs/security/LEGACY_DOCS_VULNERABILITIES.md; reviewed=2026-11-19; unreachable=apps/rxjs.dev is excluded f…
-GHSA-96hv-2xvq-fx4p and 1 alias have been filtered out because: workspace=apps/rxjs.dev; owner=benlesh; tracking=docs/security/LEGACY_DOCS_VULNERABILITIES.md; reviewed=2026-11-19; unreachable=apps/rxjs.dev is excluded f…
-GHSA-776f-qx25-q3cc and 1 alias have been filtered out because: workspace=apps/rxjs.dev; owner=benlesh; tracking=docs/security/LEGACY_DOCS_VULNERABILITIES.md; reviewed=2026-11-19; unreachable=apps/rxjs.dev is excluded f…
-Filtered 371 vulnerabilities from output
-osv-scanner.toml has unused ignores:
- - GHSA-86w9-cpqp-85rv
-Exit code: 1
-##[warning]No files were found with the provided path: .security. No artifacts will be uploaded.
 ```
 
 </details>

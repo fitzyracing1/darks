@@ -4,36 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
-- **Stars:** 194471 · **Generated:** 2026-12-19T00:47:18.152Z
+- **Stars:** 195015 · **Generated:** 2026-12-19T06:41:04.461Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Cloud Verify" workflow failing on main since 2026-12-18
+CI: "Computer-use e2e" workflow failing on main since 2026-12-19
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Cloud Verify** workflow (`.github/workflows/cloud-verify.yml`) on `main` has been failing since 2026-12-18. Here is what I saw, in case it's useful:
+Hi! The **Computer-use e2e** workflow (`.github/workflows/computer-e2e.yml`) on `main` has been failing since 2026-12-19. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/50406666608 — dark (conclusion: `failure`), 2026-12-18 23:01 UTC
-- Dark since: 2026-12-18 23:01 UTC (first run of the current streak)
-- Job / step: `Secret scan` → `Scan the single-commit Cloud snapshot with TruffleHog`
-- Likely cause: 2026-12-18T23:04:54Z	info-0	trufflehog	finished scanning	{"chunks": 583, "bytes": 3398633, "verified_secrets": 0, "unverified_secrets": 1, "scan_duration": "522.836335ms", "trufflehog_version": "3.90.8", "verification_c…
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/50452686882 — dark (conclusion: `failure`), 2026-12-19 06:09 UTC
+- Dark since: 2026-12-19 06:09 UTC (first run of the current streak)
+- Job / step: `windows` → `Run pnpm test:e2e:computer --reporter=verbose tests/e2e/desktop/computer-use/computer-windows.e2e.ts tests/e2e/desktop/computer-use/computer-windows-background.e2e.ts`
+- Likely cause: Tests  1 failed | 14 passed (15)
 
 <details><summary>End of the job log</summary>
 
 ```
-Decoder Type: PLAIN
-Raw result: 90fbedd016aef8b782982a2a6a015fa4087bf28c
-Rotation_guide: https://howtorotate.com/docs/tutorials/github/
-Version: 1
-File: /repo/cloud/pnpm-lock.yaml
-Line: 68
-2026-12-18T23:04:54Z	info-0	trufflehog	finished scanning	{"chunks": 583, "bytes": 3398633, "verified_secrets": 0, "unverified_secrets": 1, "scan_duration": "522.836335ms", "trufflehog_version": "3.90.8", "verification_c…
-##[error]Process completed with exit code 183.
+    172|         (await runOrcaCli(['computer', 'get-app-state', '--app', app, …
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+ Test Files  1 failed | 1 passed (2)
+      Tests  1 failed | 14 passed (15)
+   Start at  06:11:29
+   Duration  147.26s (tests 100%)
+[ELIFECYCLE] Command failed with exit code 1.
+##[error]Process completed with exit code 1.
 ```
 
 </details>
