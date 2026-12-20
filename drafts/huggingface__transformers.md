@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170031 · **Generated:** 2026-12-20T00:49:26.794Z
+- **Stars:** 170037 · **Generated:** 2026-12-20T06:40:22.542Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 9 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +6 more)
+CI: 10 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +7 more)
 <!-- END TITLE -->
 
 ## Body
@@ -22,7 +22,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50419007242 — dark (conclusion: `failure`), 2026-12-19 00:34 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50560149159 — dark (conclusion: `failure`), 2026-12-20 00:35 UTC
 - Dark since: 2026-12-19 00:34 UTC (first run of the current streak)
 - Job / step: `Doc builder` → `Build and push`
 - Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
@@ -35,7 +35,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
   26 |
 --------------------
 ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
-builder-1488e8ac-ff77-4bcf-abb7-6eddaa43a2a3/builder-1488e8ac-ff77-4bcf-abb7-6eddaa43a2a30/720oa140k91prbv7bxqphiez4
+builder-caa2a012-70db-414b-a0d7-d243bae2cded/builder-caa2a012-70db-414b-a0d7-d243bae2cded0/frkjs1k3mtltcigegkrpef56l
 Build summary supported!
 ##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
 ```
@@ -44,60 +44,28 @@ Build summary supported!
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50497855859 — dark (conclusion: `startup_failure`), 2026-12-19 14:17 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50569717754 — dark (conclusion: `startup_failure`), 2026-12-20 02:19 UTC
 - Dark since: 2026-12-19 02:19 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
 ### Self-hosted runner (Intel Gaudi3 scheduled CI caller) (`.github/workflows/self-scheduled-intel-gaudi3-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50430852575 — dark (conclusion: `failure`), 2026-12-19 02:19 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50569725115 — dark (conclusion: `failure`), 2026-12-20 02:19 UTC
 - Dark since: 2026-12-19 02:19 UTC (first run of the current streak)
-- Job / step: `DeepSpeed CI / Intel Gaudi deepspeed tests (1gaudi)`
-- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-1gaudi' not found
+- Job / step: `Pipeline CI / Pipelines (2gaudi)`
+- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-2gaudi' not found
 
 ### Doctests (`.github/workflows/doctests.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50431010518 — dark (conclusion: `failure`), 2026-12-19 02:20 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50569851398 — dark (conclusion: `failure`), 2026-12-20 02:21 UTC
 - Dark since: 2026-12-19 02:20 UTC (first run of the current streak)
-- Job / step: `Call doctest jobs (docs/source/en, docs/source/en/community_integrations, docs/source/en/internal... / run_doctests (docs/source/en/community_integrations)` → `Update clone`
-- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
-
-<details><summary>End of the job log</summary>
-
-```
-(node:360) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-(Use `node --trace-deprecation ...` to show where the warning was created)
-(node:360) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilit…
-(node:415) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-(Use `node --trace-deprecation ...` to show where the warning was created)
-(node:415) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilit…
-fatal: unable to access 'https://github.com/huggingface/transformers/': SSL connection timeout
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/b0407e30-fb53-11f1-b8d0-49cdaa859498.sh], exit code 128
-```
-
-</details>
+- Likely cause: no cause found in annotations
 
 ### Nvidia CI - Flash Attn (`.github/workflows/self-scheduled-flash-attn-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50431132340 — dark (conclusion: `failure`), 2026-12-19 02:21 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50569966559 — dark (conclusion: `failure`), 2026-12-20 02:22 UTC
 - Dark since: 2026-12-19 02:21 UTC (first run of the current streak)
-- Job / step: `Model CI / run_models_gpu (aws-g5-12xlarge-cache, 1) / run_models_gpu (models/hgnet_v2)` → `Update clone`
-- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
-
-<details><summary>End of the job log</summary>
-
-```
-(node:450) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilit…
-models/hgnet_v2
-models_hgnet_v2
-(node:469) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-(Use `node --trace-deprecation ...` to show where the warning was created)
-(node:469) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilit…
-fatal: unable to access 'https://github.com/huggingface/transformers/': SSL connection timeout
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/fb1d80d0-fb56-11f1-b3fb-b94d21ea9366.sh], exit code 128
-```
-
-</details>
+- Likely cause: no cause found in annotations
 
 ### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
 
@@ -167,7 +135,7 @@ FAILED tests/test_config.py::test_mamba_ssm_cache_dtype_requires_automatic_ssu_a
 
 ### SGLang Integration Tests (`.github/workflows/sglang-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50435993107 — dark (conclusion: `failure`), 2026-12-19 03:10 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50574297388 — dark (conclusion: `failure`), 2026-12-20 03:12 UTC
 - Dark since: 2026-12-19 03:10 UTC (first run of the current streak)
 - Job / step: `SGLang integration (processors-and-mappings)` → `Run canonical SGLang integration tests`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
@@ -181,8 +149,30 @@ FAILED tests/test_config.py::test_mamba_ssm_cache_dtype_requires_automatic_ssu_a
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_dict_without_rope_type - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_non_dict_rope_scaling - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle::test_tied_embedding_plan_normalizes - Exception: retry() exceed maximum number of retries.
-======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 9.51s =========
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/85689860-fb61-11f1-89b1-fbd22411f330.sh], exit code 1
+======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 9.15s =========
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/e18c50f0-fc3d-11f1-af5c-2b3cd297a468.sh], exit code 1
+```
+
+</details>
+
+### vLLM Integration Tests (GPU) (`.github/workflows/vllm-ci-gpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50573911933 — dark (conclusion: `failure`), 2026-12-20 03:07 UTC
+- Dark since: 2026-12-20 03:07 UTC (first run of the current streak)
+- Job / step: `Test vLLM transformers backend (shard 0 / 4)` → `Test: test_transformers (shard 0 / 4)`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+E           ValueError: expected exactly one KV expansion method call
+vllm/model_executor/models/transformers/fusers/mla.py:113: ValueError
+------------------------------ Captured log call -------------------------------
+WARNING  transformers.modeling_utils:logging.py:340 You tried to access the `AttentionInterface` with a `config._attn_implementation` set to `None`. This is expected if you use an Attention Module as a standalone Module…
+=========================== short test summary info ============================
+FAILED tests/models/transformers/fusers/test_mla.py::test_update_forward_rewrites_real_attention[None] - ValueError: expected exactly one KV expansion method call
+=================== 1 failed, 44 passed, 2 xfailed in 16.99s ===================
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/d7b27340-fc22-11f1-833a-416ecd980ad2.sh], exit code 1
 ```
 
 </details>

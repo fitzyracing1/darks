@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9205 · **Generated:** 2026-12-20T00:49:26.794Z
+- **Stars:** 9213 · **Generated:** 2026-12-20T06:40:22.542Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,9 +20,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Publish Images (`.github/workflows/publish-images.yml`)
 
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50535702268 — dark (conclusion: `failure`), 2026-12-19 20:25 UTC
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50572607770 — dark (conclusion: `failure`), 2026-12-20 02:52 UTC
 - Dark since: 2026-12-16 20:48 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
+- Job / step: `connectors (amd64)` → `Run docker/setup-buildx-action@37fe631027851001ddb9b187196cc803df7f5f0e`
+- Likely cause: ERROR: received unexpected HTTP status: 502 Bad Gateway
+
+<details><summary>End of the job log</summary>
+
+```
+#1 pulling image moby/buildkit:buildx-stable-1
+#1 pulling image moby/buildkit:buildx-stable-1 4.9s done
+#1 ERROR: received unexpected HTTP status: 502 Bad Gateway
+------
+ > [internal] booting buildkit:
+------
+ERROR: received unexpected HTTP status: 502 Bad Gateway
+##[error]ERROR: received unexpected HTTP status: 502 Bad Gateway
+```
+
+</details>
 
 ### Image availability (`.github/workflows/image-availability.yml`)
 

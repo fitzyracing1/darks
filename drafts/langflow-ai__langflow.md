@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157389 · **Generated:** 2026-12-20T00:49:26.794Z
+- **Stars:** 157393 · **Generated:** 2026-12-20T06:40:22.542Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans")
+CI: 2 workflows dark on main ("GP Download Translations", "Nightly Build")
 <!-- END TITLE -->
 
 ## Body
@@ -42,27 +42,21 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50417045148 — dark (conclusion: `failure`), 2026-12-19 00:18 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50558674460 — dark (conclusion: `failure`), 2026-12-20 00:20 UTC
 - Dark since: 2026-12-19 00:18 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
-
-### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
-
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50429997170 — dark (conclusion: `failure`), 2026-12-19 02:11 UTC
-- Dark since: 2026-12-19 02:11 UTC (first run of the current streak)
-- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
-- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
+- Job / step: `Run Frontend Tests - Linux / Live provider smoke tests` → `Run live-provider smoke tests`
+- Likely cause: 1 failed
 
 <details><summary>End of the job log</summary>
 
 ```
-    )
-    ^
-  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/1jEYZJvg1R4R7p7U/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
+Removing the temp database
+tempDbPath /home/runner/work/langflow/langflow/src/frontend/temp
+Temp database directory does not exist, skipping removal
+  1 failed
+    [chromium] › tests/live/llm-provider-smoke.spec.ts:9:5 › live OpenAI Basic Prompting reaches terminal success with output @release @starter-projects
+  2 skipped
+  4 passed (6.1m)
 ##[error]Process completed with exit code 1.
 ```
 

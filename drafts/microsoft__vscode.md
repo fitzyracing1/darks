@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/microsoft/vscode/issues/new
-- **Stars:** 194583 · **Generated:** 2026-12-20T00:49:26.794Z
+- **Stars:** 194586 · **Generated:** 2026-12-20T06:40:22.542Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "CSS Cascade-Order Scan" workflow failing on main since 2026-12-19
 <!-- BEGIN BODY -->
 Hi! The **CSS Cascade-Order Scan** workflow (`.github/workflows/css-order-scan.yml`) on `main` has been failing since 2026-12-19. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/microsoft/vscode/actions/runs/50448115054 — dark (conclusion: `failure`), 2026-12-19 05:18 UTC
+- Latest run on `main`: https://github.com/microsoft/vscode/actions/runs/50585236444 — dark (conclusion: `failure`), 2026-12-20 05:18 UTC
 - Dark since: 2026-12-19 05:18 UTC (first run of the current streak)
 - Job / step: `Scan CSS cascade-order dependencies` → `Run CSS order scan`
 - Likely cause: at wrappedFn (node:internal/errors:540:14)

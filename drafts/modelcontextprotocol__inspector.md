@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/modelcontextprotocol/inspector/issues/new
-- **Stars:** 11524 · **Generated:** 2026-12-20T00:49:26.794Z
+- **Stars:** 11524 · **Generated:** 2026-12-20T06:40:22.542Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "SDK Watch" workflow failing on main since 2026-12-17
 <!-- BEGIN BODY -->
 Hi! The **SDK Watch** workflow (`.github/workflows/sdk-watch.yml`) on `main` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/modelcontextprotocol/inspector/actions/runs/50450375607 — dark (conclusion: `failure`), 2026-12-19 05:43 UTC
+- Latest run on `main`: https://github.com/modelcontextprotocol/inspector/actions/runs/50587413579 — dark (conclusion: `failure`), 2026-12-20 05:43 UTC
 - Dark since: 2026-12-17 05:43 UTC (first run of the current streak)
-- Job / step: `analyze (3337, MCP TypeScript SDK, modelcontextprotocol/typescript-sdk, 2.5.0, 2.6.0)` → `Review the SDK changes with Claude`
-- Likely cause: The template is not valid. .github/workflows/sdk-watch.yml (Line: 331, Col: 21): Error reading JToken from JsonReader. Path '', line 0, position 0.
+- Job / step: `post (3337, MCP TypeScript SDK, modelcontextprotocol/typescript-sdk, 2.5.0, 2.6.0)` → `Post the analysis to the issue`
+- Likely cause: failed to run git: fatal: not a git repository (or any of the parent directories): .git
 
 <details><summary>End of the job log</summary>
 
 ```
-      "contextWindow": 1000000,
-      "maxOutputTokens": 64000
-    }
-  }
-}
-Log saved to /home/runner/work/_temp/claude-execution-output.json
-Set session_id: b25069a6-b62e-40d4-95d8-34112f5f63a0
-##[error]Claude reported a successful result after 45 turns, exceeding the configured maximum of 40
+(node:1981) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+SHA256 digest of downloaded artifact is a32f22ce4081dfe228aa02079cff854f878154634ae724fd716151f3ec7afb3d
+Artifact download completed successfully.
+Total of 1 artifact(s) downloaded
+Download artifact has finished successfully
+failed to run git: fatal: not a git repository (or any of the parent directories): .git
+##[error]Process completed with exit code 1.
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ruvnet/ruflo/issues/new
-- **Stars:** 84770 · **Generated:** 2026-12-20T00:49:26.794Z
+- **Stars:** 84779 · **Generated:** 2026-12-20T06:40:22.542Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ clone tracker: 5/5 repo(s) failed (ruvnet/ruflo, ruvnet/agentdb, ruvnet/agentic-
 
 ### CVE Audit Gate (`.github/workflows/cve-audit.yml`)
 
-- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/50439646231 — dark (conclusion: `failure`), 2026-12-19 03:48 UTC
+- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/50577452486 — dark (conclusion: `failure`), 2026-12-20 03:48 UTC
 - Dark since: 2026-12-17 03:48 UTC (first run of the current streak)
 - Job / step: `Audit v3 (critical-blocking)` → `npm audit v3 — critical gate (must be 0)`
 - Likely cause: undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor - https://github.com/advisories/GHSA-55wc-3pg8-jfw6

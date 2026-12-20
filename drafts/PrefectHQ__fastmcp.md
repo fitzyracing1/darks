@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29064 · **Generated:** 2026-12-20T00:49:26.794Z
+- **Stars:** 29066 · **Generated:** 2026-12-20T06:40:22.542Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign")
+CI: 3 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign", "Downstream smoke")
 <!-- END TITLE -->
 
 ## Body
@@ -27,7 +27,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### TypeScript MCP conformance nightly (main) (`.github/workflows/ts-conformance-nightly.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50453960421 — dark (conclusion: `failure`), 2026-12-19 06:22 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50590861357 — dark (conclusion: `failure`), 2026-12-20 06:23 UTC
 - Dark since: 2026-12-18 06:24 UTC (first run of the current streak)
 - Job / step: `TS MCP conformance vs main (server)` → `Run conformance (server, suite=all)`
 - Likely cause: Unexpected failures detected: these are not in your expected-failures baseline.
@@ -65,6 +65,28 @@ Cache not found for input keys: pbt-db-50459127204-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50570778961 — dark (conclusion: `failure`), 2026-12-20 02:31 UTC
+- Dark since: 2026-12-20 02:31 UTC (first run of the current streak)
+- Job / step: `agno test suite` → `Run agno's MCP tests`
+- Likely cause: ====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 405.88s (0:06:45) ======
+
+<details><summary>End of the job log</summary>
+
+```
+------- generated xml file: /home/runner/work/fastmcp/fastmcp/junit.xml --------
+=========================== short test summary info ============================
+FAILED tests/unit/os/test_mcp_auth_tier2.py::test_tier2_authorize_gate_reads_the_path_as_the_router_does[/mcp%0A] - assert 404 == 401
+ +  where 404 = <Response [404 Not Found]>.status_code
+FAILED tests/unit/os/test_mcp_auth_tier2.py::test_tier2_authorize_gate_reads_the_path_as_the_router_does[/mcp%0A/] - assert 404 == 401
+ +  where 404 = <Response [404 Not Found]>.status_code
+====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 405.88s (0:06:45) ======
+##[error]Process completed with exit code 1.
 ```
 
 </details>

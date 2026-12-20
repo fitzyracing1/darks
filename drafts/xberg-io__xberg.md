@@ -4,9 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9720 · **Generated:** 2026-12-20T00:49:26.794Z
+- **Stars:** 9720 · **Generated:** 2026-12-20T06:40:22.542Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
 
@@ -27,117 +27,80 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50541491782 — dark (conclusion: `cancelled`), 2026-12-19 21:23 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590336671 — dark (conclusion: `cancelled`), 2026-12-20 06:17 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `xberg-cli feature leg (all)` → `cargo clippy -p xberg-cli --features all`
-- Likely cause: this function has too many arguments (8/7) (crates/xberg/src/chunking/core.rs:167)
-
-<details><summary>End of the job log</summary>
-
-```
-    Checking minijinja v3.1.0
-    Checking jotdown v0.10.0
-   Compiling xberg-cli v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-cli)
-    Checking similar v3.2.1
-    Checking org v0.3.1
-    Checking clap_complete v4.6.12
-error: manual implementation of `.is_multiple_of()`
-##[error]   --> crates/xberg/src/text/redaction/patterns/national/validate/vat.rs:178:55
-```
-
-</details>
+- Job / step: `Rust tests (macos-26, integration-1-and-workspace)`
+- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50541491728 — dark (conclusion: `failure`), 2026-12-19 21:23 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590336642 — dark (conclusion: `cancelled`), 2026-12-20 06:17 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
-- Likely cause: [integrations:ci:test:python-all] ERROR task failed
+- Job / step: `Build local integration bindings` → `Install system dependencies`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-Using CPython 3.11.18 interpreter at: /home/runner/.local/share/mise/installs/python/3.11.18/bin/python3
-Creating virtual environment at: .venv
-Resolving despite existing lockfile due to change in pre-release mode: `if-necessary` vs. `allow`
-error: No solution found when resolving dependencies for split (markers: python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32')
-  cause: your project depends on xberg<2 and xberg>=2.0.0, which are incompatible
-hint: While the active Python version is 3.11, the resolution failed for other Python versions supported by your project. Consider limiting your project's supported Python versions using `requires-python`.
-[integrations:ci:test:python-all] ERROR task failed
-##[error]Process completed with exit code 1.
+[ 83%] Building C object src/CMakeFiles/leptonica.dir/rotateshear.c.o
+[ 83%] Building C object src/CMakeFiles/leptonica.dir/runlength.c.o
+[ 84%] Building C object src/CMakeFiles/leptonica.dir/sarray1.c.o
+[ 84%] Building C object src/CMakeFiles/leptonica.dir/sarray2.c.o
+[ 85%] Building C object src/CMakeFiles/leptonica.dir/scale1.c.o
+[ 85%] Building C object src/CMakeFiles/leptonica.dir/scale2.c.o
+[ 86%] Building C object src/CMakeFiles/leptonica.dir/seedfill.c.o
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50543466038 — dark (conclusion: `failure`), 2026-12-19 21:43 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590336626 — dark (conclusion: `cancelled`), 2026-12-20 06:17 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Shipped license graphs` → `Check the third-party notice bundle is current`
-- Likely cause: /home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
+- Job / step: `Word check of the changed formats` → `Run ./.github/actions/install-system-deps`
+- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
 
 <details><summary>End of the job log</summary>
 
 ```
-ok   xberg-wasm (default): 0 errors, 51 warnings, 744 licenses accepted
-ok   xberg-swift (default): 0 errors, 26 warnings, 879 licenses accepted
-ok   xberg-dart (default): 0 errors, 28 warnings, 879 licenses accepted
-ok   xberg_nif (default): 0 errors, 33 warnings, 841 licenses accepted
-ok   xberg-rb (default): 0 errors, 30 warnings, 851 licenses accepted
-checked 12 graphs; 14 license exceptions, each matched by at least one graph
-[notices:check] $ python3 scripts/ci/generate-notices.py --check
-##[error]/home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
-```
-
-</details>
-
-### CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50437295870 — dark (conclusion: `failure`), 2026-12-19 03:23 UTC
-- Dark since: 2026-12-16 03:23 UTC (first run of the current streak)
-- Job / step: `Check shard 1/2` → `Read the documents of shard 1/2 and compare them with the reference`
-- Likely cause: CHECKED 1890 documents, 0 noisy, 1549 findings, lists in /home/runner/work/_temp/words
-
-<details><summary>End of the job log</summary>
-
-```
-LOST pdf/xerox_alta_link_series_mfp_sag_en_us_2.pdf on x1
-LOST pdf/xerox_alta_link_series_mfp_sag_en_us_2.pdf or x1
-LOST pdf/xerox_alta_link_series_mfp_sag_en_us_2.pdf the x2
-LOST pdf/xerox_alta_link_series_mfp_sag_en_us_2.pdf to x3
-LOST rtf/word_sample.rtf ch x1
-LOST vendored/docling/docx/word_sample.docx ch x1
-CHECKED 1890 documents, 0 noisy, 1549 findings, lists in /home/runner/work/_temp/words
-##[error]Process completed with exit code 1.
+[  3%] Building CXX object CMakeFiles/libtesseract.dir/src/api/pdfrenderer.cpp.o
+[  4%] Building CXX object CMakeFiles/libtesseract.dir/src/api/renderer.cpp.o
+[  4%] Building CXX object CMakeFiles/libtesseract.dir/src/api/wordstrboxrenderer.cpp.o
+[  5%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/adaptions.cpp.o
+[  5%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/applybox.cpp.o
+[  5%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/control.cpp.o
+[  6%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/docqual.cpp.o
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50556796283 — dark (conclusion: `failure`), 2026-12-20 00:00 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590555080 — dark (conclusion: `cancelled`), 2026-12-20 06:20 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `Benchmark script regressions` → `Enforce main-only CI`
-- Likely cause: [ci:verify:main-only] ERROR task failed
+- Job / step: `Docs snippets gate` → `Run docs snippets gate`
+- Likely cause: Canceling since a higher priority waiting request for ci-lint-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-----------------------------------------------------------------------
-Ran 68 tests in 101.508s
-FAILED (failures=4)
-Checked 91 CI checkout steps
-Checked 92 jobs across 20 CI workflows
-Checked latest-only groups for 20 CI workflows and 92 jobs
-[ci:verify:main-only] ERROR task failed
-##[error]Process completed with exit code 1.
+ INFO Finished batched snippet validation language=elixir snippet_count=113 duration_ms=375
+ INFO Starting batched snippet validation language=rust snippet_count=172 timeout_secs=39600
+ INFO Finished batched snippet validation language=ruby snippet_count=144 duration_ms=618
+ INFO Finished batched snippet validation language=c snippet_count=112 duration_ms=2526
+ INFO Finished batched snippet validation language=csharp snippet_count=147 duration_ms=25759
+ WARN First snippet validation unavailability for this language language=csharp path=docs-site/src/snippets/api_server/csharp.md line=1 snippet_count=147 unresolved_dependency=true error=could not validate at compile: c…
+ WARN Finished snippet validation for this language with every result unvalidated language=csharp unavailable=147 snippet_count=147
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Scripts (`.github/workflows/ci-scripts.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50543466073 — dark (conclusion: `failure`), 2026-12-19 21:43 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50586482415 — dark (conclusion: `failure`), 2026-12-20 05:32 UTC
 - Dark since: 2026-12-18 21:31 UTC (first run of the current streak)
 - Job / step: `Bats on macos-26` → `Run the shell contract tests`
 - Likely cause: ok 851 WASM test runner should propagate the actual wasm-pack test failure
@@ -153,6 +116,28 @@ BW02: Using flags on `run` requires at least BATS_VERSION=1.5.0. Use `bats_requi
        from function `run' in file /Users/runner/work/_temp/bats/bats-core-1.14.0/lib/bats-core/test_functions.bash, line 359,
        in test file scripts/tests/bats/benchmark_liteparse.bats, line 26)
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI Mobile (`.github/workflows/ci-mobile.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590336623 — dark (conclusion: `cancelled`), 2026-12-20 06:17 UTC
+- Dark since: 2026-12-20 05:32 UTC (first run of the current streak)
+- Job / step: `iOS cargo check (aarch64-apple-ios)` → `cargo check xberg-dart`
+- Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+    Checking nom-language v0.1.0
+    Checking string-interner v0.20.0
+   Compiling phf_codegen v0.14.0
+    Checking approx v0.5.1
+    Checking raw-cpuid v11.6.0
+   Compiling blake3 v1.8.9
+    Checking byteorder-lite v0.1.0
+##[error]The operation was canceled.
 ```
 
 </details>
