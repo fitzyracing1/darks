@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 66046 · **Generated:** 2026-12-20T06:40:22.542Z
+- **Stars:** 66526 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,44 +20,44 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### iOS compile (`.github/workflows/ios-compile.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50540202294 — dark (conclusion: `failure`), 2026-12-19 21:11 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50615152444 — dark (conclusion: `failure`), 2026-12-20 10:46 UTC
 - Dark since: 2026-12-17 03:32 UTC (first run of the current streak)
-- Job / step: `engine` → `Capture the native pet renderer in the simulator`
-- Likely cause: |     '- error: cannot find 'AppLocalizer' in scope
+- Job / step: `engine` → `Run the engine inside the app`
+- Likely cause: searchd EXC_CRASH SIGABRT  Abort trap: 6 | libsystem_kernel.dylib __pthread_kill+8 | libsystem_pthread.dylib pthread_kill+264 | libsystem_c.dylib abort+116 | libsystem_c.dylib abort_report_np+80 | SpotlightIndex __si_indexingWatchdogInit_bl
 
 <details><summary>End of the job log</summary>
 
 ```
-/Users/runner/work/dsh-Go/dsh-Go/app/ios/Runner/PetOverlay/PetOverlayFrameRenderer.swift:168:5: error: cannot find 'AppLocalizer' in scope
-166 |
-167 |   private static var pausedLine: String {
-168 |     AppLocalizer.string("Paused · Return to DSH Go to continue or stop")
-    |     `- error: cannot find 'AppLocalizer' in scope
-169 |   }
-170 | }
-##[error]Process completed with exit code 1.
+{"step":"install","ms":33368,"phase":"installed","progressEvents":197}
+{"step":"install again","ms":7874,"phase":"installed"}
+{"step":"start","ms":10226,"phase":"running","mode":"ios-embedded"}
+{"step":"login","status":303,"cookie":true}
+{"step":"capabilities","status":200,"v":1,"platform":"openharmony","shell":{"kind":"virtual","commands":["echo","cat","printf","ls","mkdir","mktemp","rmdir","touch","rm","cp","mv","ln","chmod","pwd","readlink","head","t…
+{"step":"first round","dequeued":true,"streamed":true,"toolRead":true}
+{"step":"failed","error":"Bad state: Foreground restored a different engine","stack":"#0      _foreground (file:///Users/runner/work/dsh-Go/dsh-Go/app/integration_test/ios_engine_check.dart:70:35) | <asynchronous suspen…
+##[error]Bad state: Foreground restored a different engine #0      _foreground (file:///Users/runner/work/dsh-Go/dsh-Go/app/integration_test/ios_engine_check.dart:70:35) | <asynchronous suspension> | #1      _check (fil…
 ```
 
 </details>
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50540202319 — dark (conclusion: `failure`), 2026-12-19 21:11 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50622021345 — dark (conclusion: `failure`), 2026-12-20 11:57 UTC
 - Dark since: 2026-12-19 21:11 UTC (first run of the current streak)
-- Job / step: `Dart packages` → `Analyze and test the packages side by side`
-- Likely cause: packages/dsh_remote failed; its log is in the group above
+- Job / step: `Flutter 9` → `Test this shard's files one by one`
+- Likely cause: 1787 tests passed, 1 failed, 3 skipped.
 
 <details><summary>End of the job log</summary>
 
 ```
-Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
-⏭️ test/live_remote_test.dart: the app-facing DshClient API works remotely (no prompts) (skipped)
-Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
-⏭️ test/live_remote_test.dart: file upload is unary and does not enable stream uplinks (skipped)
-Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
-⏭️ test/live_remote_test.dart: reconnect resyncs watch(); a rotated token keeps working (skipped)
-Skip: set DSH_REMOTE_LIVE_SERVER, DSH_REMOTE_LIVE_EMAIL, DSH_REMOTE_PASSWORD
-##[error]830 tests passed, 1 failed, 4 skipped.
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: letting go of the local record an unknown result with its dialog and its refusal fits 360dp at 1.3×
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: letting go of the local record a result with its record kept with its dialog and its refusal fits 360dp at 1.3×
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: narrow screen, large type disclosure fits 360dp at 1.3×
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: narrow screen, large type form with every error fits 360dp at 1.3×
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: narrow screen, large type packed result fits 360dp at 1.3×
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: narrow screen, large type unknown result fits 360dp at 1.3×
+✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: theme source prefills description, tags, bilingual title, category, and allows recommended tag chips
+##[error]1787 tests passed, 1 failed, 3 skipped.
 ```
 
 </details>

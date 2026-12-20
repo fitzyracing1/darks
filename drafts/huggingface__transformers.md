@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170037 · **Generated:** 2026-12-20T06:40:22.542Z
+- **Stars:** 170045 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 10 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +7 more)
+CI: 9 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -69,9 +69,9 @@ Build summary supported!
 
 ### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50431176470 — dark (conclusion: `failure`), 2026-12-19 02:22 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50569995703 — dark (conclusion: `failure`), 2026-12-20 02:22 UTC
 - Dark since: 2026-12-19 02:22 UTC (first run of the current streak)
-- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-12xlarge-cache)` → `Run all pipeline tests on GPU`
+- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-4xlarge-cache)` → `Run all pipeline tests on GPU`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
@@ -83,52 +83,30 @@ FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroSho
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - torch.AcceleratorError: CUDA error: unknown error
 Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
-===== 143 failed, 158 passed, 11 skipped, 41 warnings in 780.06s (0:13:00) =====
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/559cc1f0-fb53-11f1-afe1-1591e562e19f.sh], exit code 1
-```
-
-</details>
-
-### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50431392911 — dark (conclusion: `failure`), 2026-12-19 02:24 UTC
-- Dark since: 2026-12-19 02:24 UTC (first run of the current streak)
-- Job / step: `Pipeline CI / PyTorch pipelines (multi-gpu) / Tests (multi-gpu, 0)` → `Run the tests (multi-gpu)`
-- Likely cause: [03:31:56] done in 3730 s
-
-<details><summary>End of the job log</summary>
-
-```
-overlay              587G   28G  560G   5% /
-10.61.112.146:/vol1  984G  838G   96G  90% /mnt/cache
-tmpfs                 16G     0   16G   0% /dev/shm
-Hub cache on the local disk (560 GB free)
-[02:29:46] multi-gpu: 1 folders, 1 worker(s)
-[03:31:56] worker 0: pipelines took 3730 s, exit code 1, 0 left
-[03:31:56] done in 3730 s
-##[error]Process completed with exit code 1.
+===== 95 failed, 205 passed, 12 skipped, 32 warnings in 884.82s (0:14:44) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/585008c0-fc1c-11f1-b63d-4b73eb61d16b.sh], exit code 1
 ```
 
 </details>
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50435786567 — dark (conclusion: `failure`), 2026-12-19 03:08 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50574048122 — dark (conclusion: `failure`), 2026-12-20 03:09 UTC
 - Dark since: 2026-12-19 03:08 UTC (first run of the current streak)
-- Job / step: `Test vLLM tokenizers, chat templates and configs` → `Test: vLLM config from Hub configs`
+- Job / step: `Test vLLM transformers backend (shard 0 / 4)` → `Test: test_transformers (shard 0 / 4)`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
-    warnings.warn(
+    check_logprobs_close(
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 =========================== short test summary info ============================
-FAILED tests/test_config.py::test_mamba_ssm_cache_dtype_rejected_by_flashinfer_prefill[fp8] - Failed: DID NOT RAISE ValueError
-FAILED tests/test_config.py::test_mamba_ssm_cache_dtype_rejected_by_flashinfer_prefill[int8] - Failed: DID NOT RAISE ValueError
-FAILED tests/test_config.py::test_mamba_ssm_cache_dtype_requires_automatic_ssu_algorithm - Failed: DID NOT RAISE ValueError
-= 3 failed, 659 passed, 11 skipped, 144 deselected, 4 warnings in 400.03s (0:06:40) =
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/76a88810-fb5e-11f1-b93a-ff141385bcbd.sh], exit code 1
+FAILED tests/models/transformers/fusers/test_mla.py::test_update_forward_rewrites_real_attention[None] - ValueError: expected exactly one KV expansion method call
+= 1 failed, 60 passed, 2 skipped, 2 deselected, 2 xfailed, 3 warnings in 419.55s (0:06:59) =
+/root/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutd…
+  warnings.warn('resource_tracker: There appear to be %d '
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/85823040-fc24-11f1-979f-d1e2863ba734.sh], exit code 1
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9213 · **Generated:** 2026-12-20T06:40:22.542Z
+- **Stars:** 9227 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ ERROR: received unexpected HTTP status: 502 Bad Gateway
 
 ### Image availability (`.github/workflows/image-availability.yml`)
 
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50455911188 — dark (conclusion: `failure`), 2026-12-19 06:43 UTC
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50592655260 — dark (conclusion: `failure`), 2026-12-20 06:43 UTC
 - Dark since: 2026-12-19 06:43 UTC (first run of the current streak)
 - Job / step: `Every image the deployment files name exists` → `Every reference resolves, at the version and the commit the tree is on`
 - Likely cause: not resolved (published by somebody else): apache/kafka:3.9.1, clickhouse/clickhouse-server:23.8, confluentinc/cp-kafka:7.5.0, confluentinc/cp-zookeeper:7.5.0, ghcr.io/berriai/litellm:v1.102.1, grafana/grafana:10.2.0, g…
@@ -54,8 +54,8 @@ ERROR: received unexpected HTTP status: 502 Bad Gateway
   present    ghcr.io/beenuar/aisoc-enrichment:v12.0.0   apps/docs/docs/deployment/kubernetes.md (prose)  holds 12.0.0
   present    ghcr.io/beenuar/aisoc-web:v12.0.0          apps/docs/docs/deployment/kubernetes.md (prose)  holds 12.0.0
   present    ghcr.io/beenuar/aisoc-devcontainer:latest  apps/docs/docs/operations/codespaces.md (prose)  holds 24.4.0
-  present    ghcr.io/beenuar/aisoc-ueba:latest          docs/decisions/0011-behavioural-baselines-in-core.md (prose)  holds 24.4.0
-  present    ghcr.io/beenuar/aisoc-web:latest           docs/operations/publishing.md (prose)  holds 24.4.0
+  present    ghcr.io/beenuar/aisoc-ueba:latest          docs/decisions/0011-behavioural-baselines-in-core.md (prose)  holds 24.5.0
+  present    ghcr.io/beenuar/aisoc-web:latest           docs/operations/publishing.md (prose)  holds 24.5.0
   not resolved (published by somebody else): apache/kafka:3.9.1, clickhouse/clickhouse-server:23.8, confluentinc/cp-kafka:7.5.0, confluentinc/cp-zookeeper:7.5.0, ghcr.io/berriai/litellm:v1.102.1, grafana/grafana:10.2.0,…
 ##[error]Process completed with exit code 1.
 ```

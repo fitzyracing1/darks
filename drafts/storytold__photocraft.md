@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85227 · **Generated:** 2026-12-20T06:40:22.542Z
+- **Stars:** 85260 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI")
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -84,6 +84,13 @@ test spill::tests::failed_read_retains_backing_and_blocks_commit_until_repaired 
 ```
 
 </details>
+
+### PhotoCraft unsigned nightly (`.github/workflows/nightly.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50583750992 — dark (conclusion: `failure`), 2026-12-20 05:01 UTC
+- Dark since: 2026-12-20 05:01 UTC (first run of the current streak)
+- Job / step: `unsigned / build-freebsd-packages / FreeBSD 15 x86_64 (build + test)` → `Create FreeBSD 15.1 native packages`
+- Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
 
 If this is already known or expected, feel free to close. Thanks for maintaining photocraft!
 

@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50183 · **Generated:** 2026-12-20T06:40:22.542Z
+- **Stars:** 50189 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Cache warm", "Release", "test-impact-artifact")
+CI: 4 workflows dark on main ("Cache warm", "Release", "Nightly Soak", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -58,6 +58,28 @@ warning: failed to retrieve some files
  mingw-w64-clang-x86_64-compiler-rt-22.1.8-3-any downloading...
  mingw-w64-clang-x86_64-crt-14.0.0.r426.g4564ee4b5-1-any downloading...
 ##[error]Process completed with exit code 255.
+```
+
+</details>
+
+### Nightly Soak (`.github/workflows/nightly-soak.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50568224655 — dark (conclusion: `failure`), 2026-12-20 02:03 UTC
+- Dark since: 2026-12-20 02:03 UTC (first run of the current streak)
+- Job / step: `fuzz` → `Fuzz exploration (30 min per target)`
+- Likely cause: stat::peak_rss_mb:              656
+
+<details><summary>End of the job log</summary>
+
+```
+###### End of recommended dictionary. ######
+Done 4738215 runs in 1801 second(s)
+stat::number_of_executed_units: 4738215
+stat::average_exec_per_sec:     2630
+stat::new_units_added:          13829
+stat::slowest_unit_time_sec:    0
+stat::peak_rss_mb:              656
+##[error]Process completed with exit code 1.
 ```
 
 </details>

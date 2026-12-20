@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9720 · **Generated:** 2026-12-20T06:40:22.542Z
+- **Stars:** 9723 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
@@ -27,89 +27,104 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590336671 — dark (conclusion: `cancelled`), 2026-12-20 06:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50621427238 — dark (conclusion: `cancelled`), 2026-12-20 11:51 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust tests (macos-26, integration-1-and-workspace)`
+- Job / step: `Rust (windows-latest, static-embeddings link)` → `Install system dependencies`
 - Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
-
-### CI Integrations (`.github/workflows/ci-integrations.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590336642 — dark (conclusion: `cancelled`), 2026-12-20 06:17 UTC
-- Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings` → `Install system dependencies`
-- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-[ 83%] Building C object src/CMakeFiles/leptonica.dir/rotateshear.c.o
-[ 83%] Building C object src/CMakeFiles/leptonica.dir/runlength.c.o
-[ 84%] Building C object src/CMakeFiles/leptonica.dir/sarray1.c.o
-[ 84%] Building C object src/CMakeFiles/leptonica.dir/sarray2.c.o
-[ 85%] Building C object src/CMakeFiles/leptonica.dir/scale1.c.o
-[ 85%] Building C object src/CMakeFiles/leptonica.dir/scale2.c.o
-[ 86%] Building C object src/CMakeFiles/leptonica.dir/seedfill.c.o
+  Compiling...
+  osdetect.cpp
+  output.cpp
+  pageiterator.cpp
+  pagesegmain.cpp
+  pagewalk.cpp
+Attempting to cancel the build...
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### CI Integrations (`.github/workflows/ci-integrations.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50622900766 — dark (conclusion: `failure`), 2026-12-20 12:06 UTC
+- Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
+- Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
+- Likely cause: file not found for module 'rectify' (crates/xberg/src/layout/mod.rs:52)
+
+<details><summary>End of the job log</summary>
+
+```
+   Compiling xberg-py v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-py)
+   Compiling minijinja v3.1.0
+   Compiling jotdown v0.10.0
+   Compiling org v0.3.1
+   Compiling pyo3-async-runtimes v0.30.0
+warning: ignoring -C extra-filename flag due to -o flag
+error[E0583]: file not found for module `pp_doclayout_v4`
+##[error] --> crates/xberg/src/layout/models/mod.rs:9:1
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590336626 — dark (conclusion: `cancelled`), 2026-12-20 06:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50622900726 — dark (conclusion: `failure`), 2026-12-20 12:06 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Word check of the changed formats` → `Run ./.github/actions/install-system-deps`
-- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
+- Job / step: `Word check of the changed formats` → `Build the release CLI`
+- Likely cause: file not found for module 'rectify' (crates/xberg/src/layout/mod.rs:52)
 
 <details><summary>End of the job log</summary>
 
 ```
-[  3%] Building CXX object CMakeFiles/libtesseract.dir/src/api/pdfrenderer.cpp.o
-[  4%] Building CXX object CMakeFiles/libtesseract.dir/src/api/renderer.cpp.o
-[  4%] Building CXX object CMakeFiles/libtesseract.dir/src/api/wordstrboxrenderer.cpp.o
-[  5%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/adaptions.cpp.o
-[  5%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/applybox.cpp.o
-[  5%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/control.cpp.o
-[  6%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/docqual.cpp.o
-##[error]The operation was canceled.
+   Compiling xberg-cli v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-cli)
+   Compiling similar v3.2.1
+   Compiling minijinja v3.1.0
+   Compiling org v0.3.1
+   Compiling clap_complete v4.6.12
+warning: ignoring -C extra-filename flag due to -o flag
+error[E0583]: file not found for module `pp_doclayout_v4`
+##[error] --> crates/xberg/src/layout/models/mod.rs:9:1
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590555080 — dark (conclusion: `cancelled`), 2026-12-20 06:20 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50622901099 — dark (conclusion: `failure`), 2026-12-20 12:06 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
 - Job / step: `Docs snippets gate` → `Run docs snippets gate`
-- Likely cause: Canceling since a higher priority waiting request for ci-lint-refs/heads/main exists
+- Likely cause: [docs:snippets:all] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
- INFO Finished batched snippet validation language=elixir snippet_count=113 duration_ms=375
- INFO Starting batched snippet validation language=rust snippet_count=172 timeout_secs=39600
- INFO Finished batched snippet validation language=ruby snippet_count=144 duration_ms=618
- INFO Finished batched snippet validation language=c snippet_count=112 duration_ms=2526
- INFO Finished batched snippet validation language=csharp snippet_count=147 duration_ms=25759
- WARN First snippet validation unavailability for this language language=csharp path=docs-site/src/snippets/api_server/csharp.md line=1 snippet_count=147 unresolved_dependency=true error=could not validate at compile: c…
- WARN Finished snippet validation for this language with every result unvalidated language=csharp unavailable=147 snippet_count=147
-##[error]The operation was canceled.
+ WARN snippet audit: docs-site/src/content/docs/reference/api-rust.md:37240 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not …
+ WARN snippet audit: docs-site/src/content/docs/reference/api-swift.md:9821 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not …
+ WARN snippet audit: docs-site/src/content/docs/reference/api-typescript.md:10081 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it wil…
+ WARN snippet audit: docs-site/src/content/docs/reference/api-wasm.md:9432 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not b…
+ WARN snippet audit: docs-site/src/content/docs/reference/api-zig.md:9940 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not be…
+ WARN snippet audit: docs-site/src/content/docs/reference/errors.md:56 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not be va…
+[docs:snippets:all] ERROR task failed
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Scripts (`.github/workflows/ci-scripts.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50586482415 — dark (conclusion: `failure`), 2026-12-20 05:32 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50611685448 — dark (conclusion: `failure`), 2026-12-20 10:10 UTC
 - Dark since: 2026-12-18 21:31 UTC (first run of the current streak)
 - Job / step: `Bats on macos-26` → `Run the shell contract tests`
-- Likely cause: ok 851 WASM test runner should propagate the actual wasm-pack test failure
+- Likely cause: ok 854 WASM test runner should propagate the actual wasm-pack test failure
 
 <details><summary>End of the job log</summary>
 
 ```
-ok 850 WASM test runner should reject a failing executed POSIX probe rather than only checking the binary exists
-ok 851 WASM test runner should propagate the actual wasm-pack test failure
+ok 853 WASM test runner should reject a failing executed POSIX probe rather than only checking the binary exists
+ok 854 WASM test runner should propagate the actual wasm-pack test failure
 The following warnings were encountered during tests:
 BW02: Using flags on `run` requires at least BATS_VERSION=1.5.0. Use `bats_require_minimum_version 1.5.0` to fix this message.
       (from function `bats_warn_minimum_guaranteed_version' in file /Users/runner/work/_temp/bats/bats-core-1.14.0/lib/bats-core/warnings.bash, line 32,
@@ -122,21 +137,21 @@ BW02: Using flags on `run` requires at least BATS_VERSION=1.5.0. Use `bats_requi
 
 ### CI Mobile (`.github/workflows/ci-mobile.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50590336623 — dark (conclusion: `cancelled`), 2026-12-20 06:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50621427214 — dark (conclusion: `cancelled`), 2026-12-20 11:51 UTC
 - Dark since: 2026-12-20 05:32 UTC (first run of the current streak)
-- Job / step: `iOS cargo check (aarch64-apple-ios)` → `cargo check xberg-dart`
+- Job / step: `iOS cargo check (aarch64-apple-ios)` → `cargo check xberg-swift`
 - Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-    Checking nom-language v0.1.0
-    Checking string-interner v0.20.0
-   Compiling phf_codegen v0.14.0
-    Checking approx v0.5.1
-    Checking raw-cpuid v11.6.0
-   Compiling blake3 v1.8.9
-    Checking byteorder-lite v0.1.0
+    Checking rustls-platform-verifier v0.7.1
+    Checking rand_distr v0.5.1
+    Checking rustls-native-certs v0.8.5
+    Checking half v2.7.1
+    Checking hyper-rustls v0.27.10
+   Compiling thiserror-impl v1.0.69
+    Checking tower-http v0.6.11
 ##[error]The operation was canceled.
 ```
 

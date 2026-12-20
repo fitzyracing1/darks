@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16122 · **Generated:** 2026-12-20T06:40:22.542Z
+- **Stars:** 16123 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("monitor-slack-link", "ci-nightly", "Storybook nightly build", +2 more)
+CI: 4 workflows dark on main ("monitor-slack-link", "Storybook nightly build", "py-cli-e2e-tests-v1", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/50590002814 — dark (conclusion: `failure`), 2026-12-20 06:14 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/50623386868 — dark (conclusion: `failure`), 2026-12-20 12:11 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -28,36 +28,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  99% (30595/30904)
-Updating files: 100% (30904/30904)
-Updating files: 100% (30904/30904), done.
+Updating files:  99% (30704/31014)
+Updating files: 100% (31014/31014)
+Updating files: 100% (31014/31014), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-503fb3133b545e3ad83e20cd323e7f1f84fb2cee
+9a06dfdae088b8b6e32285122751905a818118ee
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
-```
-
-</details>
-
-### ci-nightly (`.github/workflows/ci-nightly.yml`)
-
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/50563346772 — dark (conclusion: `failure`), 2026-12-20 01:09 UTC
-- Dark since: 2026-12-20 01:09 UTC (first run of the current streak)
-- Job / step: `it-mysql-elasticsearch / Integration Test Lane (mysql-elasticsearch, parallel-4)` → `Run Integration Tests (mysql-elasticsearch)`
-- Likely cause: release read of 3 classes 62 ==> expected: <true> but was: <false> (openmetadata-integration-tests/src/test/java/org/openmetadata/it/tests/OntologyTableMappingsIT.java:673)
-
-<details><summary>End of the job log</summary>
-
-```
-[ERROR] -> [Help 1]
-[ERROR]
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR]
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-##[error]Process completed with exit code 1.
 ```
 
 </details>

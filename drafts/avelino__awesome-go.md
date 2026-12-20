@@ -1,38 +1,38 @@
 <!-- dark-draft: avelino/awesome-go -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: avelino/awesome-go
 
-- **Status:** resolved — lit again (2026-12-17); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/avelino/awesome-go/issues/new
-- **Stars:** 199997 · **Generated:** 2026-12-17T06:42:03.659Z
+- **Stars:** 200662 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Check For Stale Repositories" workflow failing on main since 2026-12-13
+CI: "Check For Stale Repositories" workflow failing on main since 2026-12-20
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Check For Stale Repositories** workflow (`.github/workflows/run-check.yaml`) on `main` has been failing since 2026-12-13. Here is what I saw, in case it's useful:
+Hi! The **Check For Stale Repositories** workflow (`.github/workflows/run-check.yaml`) on `main` has been failing since 2026-12-20. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/avelino/awesome-go/actions/runs/49044615491 — dark (conclusion: `failure`), 2026-12-13 00:15 UTC
-- Dark since: 2026-12-13 00:15 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/avelino/awesome-go/actions/runs/50557851013 — dark (conclusion: `failure`), 2026-12-20 00:11 UTC
+- Dark since: 2026-12-20 00:11 UTC (first run of the current streak)
 - Job / step: `Running test` → `run script`
-- Likely cause: FAIL	github.com/avelino/awesome-go	0.129s
+- Likely cause: FAIL	github.com/avelino/awesome-go	0.134s
 
 <details><summary>End of the job log</summary>
 
 ```
-46f64e6a35a8c3978cbd3058f0f09796f7b36c16
+14f57a757b7bb1635ad53f112cb58f2f57a77830
 === RUN   TestStaleRepository
     stale_repositories_test.go:274: getAllFlaggedRepositories: rate limit or auth failure (status 401)
 --- FAIL: TestStaleRepository (0.12s)
 FAIL
 exit status 1
-FAIL	github.com/avelino/awesome-go	0.129s
+FAIL	github.com/avelino/awesome-go	0.134s
 ##[error]Process completed with exit code 1.
 ```
 

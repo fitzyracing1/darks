@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29066 · **Generated:** 2026-12-20T06:40:22.542Z
+- **Stars:** 29066 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign", "Downstream smoke")
+CI: 4 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign", "Downstream smoke", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -49,7 +49,7 @@ Unexpected failures detected: these are not in your expected-failures baseline.
 
 ### PBT campaign (`.github/workflows/pbt-campaign.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50459127204 — dark (conclusion: `cancelled`), 2026-12-19 07:19 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50595747434 — dark (conclusion: `cancelled`), 2026-12-20 07:19 UTC
 - Dark since: 2026-12-19 07:19 UTC (first run of the current streak)
 - Job / step: `campaign` → `Hunt`
 - Likely cause: The job has exceeded the maximum execution time of 20m0s
@@ -60,8 +60,8 @@ Unexpected failures detected: these are not in your expected-failures baseline.
  + watchfiles==1.2.0
  + wcwidth==0.8.2
  + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=3515]
-Cache not found for input keys: pbt-db-50459127204-1, pbt-db-
+##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4222]
+Cache not found for input keys: pbt-db-50595747434-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.
@@ -87,6 +87,28 @@ FAILED tests/unit/os/test_mcp_auth_tier2.py::test_tier2_authorize_gate_reads_the
  +  where 404 = <Response [404 Not Found]>.status_code
 ====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 405.88s (0:06:45) ======
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Require Issue Link (`.github/workflows/require-issue-link.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50624339456 — dark (conclusion: `failure`), 2026-12-20 12:20 UTC
+- Dark since: 2026-12-20 12:20 UTC (first run of the current streak)
+- Job / step: `check-issue-link` → `Enforce issue link`
+- Likely cause: PR author must be assigned to the referenced issue.
+
+<details><summary>End of the job log</summary>
+
+```
+Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+Complete job name: check-issue-link
+Sweep: 39 open PR(s) opened in the last 7 days
+GET /repos/PrefectHQ/fastmcp/collaborators/cavalcanticampos - 404 with id B001:B4251:7006A7E:14122B89:6B27C815 in 369ms
+cavalcanticampos is not a repository collaborator
+Contributor graph: cavalcanticampos is unknown
+PR author cavalcanticampos is NOT assigned to #7563 (assignees: none)
+##[error]PR author must be assigned to the referenced issue.
 ```
 
 </details>

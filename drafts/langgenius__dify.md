@@ -4,43 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 163368 · **Generated:** 2026-12-20T06:40:22.542Z
+- **Stars:** 163380 · **Generated:** 2026-12-20T12:37:03.294Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Build and Push API & Web", "DB Compatibility Matrix")
+CI: "DB Compatibility Matrix" workflow failing on main since 2026-12-19
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Build and Push API & Web (`.github/workflows/build-push.yml`)
-
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/50591564846 — dark (conclusion: `failure`), 2026-12-20 06:31 UTC
-- Dark since: 2026-12-19 00:44 UTC (first run of the current streak)
-- Job / step: `build (build-agent-local-sandbox-arm64, DIFY_AGENT_LOCAL_SANDBOX_IMAGE_NAME, local-sandbox, {{def...` → `Build Docker image`
-- Likely cause: The strategy configuration was canceled because "build.build-api-amd64_DIFY_API_" failed
-
-<details><summary>End of the job log</summary>
-
-```
-#11 9.747 Setting up libcap2-bin (1:2.66-4+deb12u3+b1) ...
-#11 9.771 Setting up zip (3.0-13+deb12u1) ...
-#11 9.792 Setting up perl-modules-5.36 (5.36.0-7+deb12u4) ...
-#11 9.815 Setting up librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2+b2) ...
-#11 CANCELED
-Build Summary: https://depot.dev/orgs/mx7lpzp5dl/projects/smkxz53ddb/builds/sgb6nlz7vv
-failed to solve: Canceled: context canceled
-##[error]failed with: failed to solve: Canceled: context canceled
-```
-
-</details>
-
-### DB Compatibility Matrix (`.github/workflows/db-compatibility-matrix.yml`)
+Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibility-matrix.yml`) on `main` has been failing since 2026-12-19. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/langgenius/dify/actions/runs/50568871059 — dark (conclusion: `failure`), 2026-12-20 02:10 UTC
 - Dark since: 2026-12-19 02:10 UTC (first run of the current streak)
