@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8055 · **Generated:** 2026-12-19T18:34:09.980Z
+- **Stars:** 8056 · **Generated:** 2026-12-20T00:49:26.794Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Waiting 13 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/50306847865 — dark (conclusion: `failure`), 2026-12-18 13:38 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/50530874789 — dark (conclusion: `failure`), 2026-12-19 19:38 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
 - Job / step: `[DDB-OS,DDB] api-headless-cms-ddb-es` → `Run tests`
 - Likely cause: AssertionError: expected { must: [ { …(1) } ], …(4) } to deeply equal { must: [ { …(1) } ], …(4) } (v6/packages/api-headless-cms-ddb-es/__tests__/filtering.test.ts:666)
@@ -50,13 +50,13 @@ Waiting 13 seconds before trying again
 <details><summary>End of the job log</summary>
 
 ```
- ❯ packages/api-headless-cms-ddb-es/__tests__/filtering.test.ts:472:23
-    470|         });
-    471|
-    472|         expect(query).toEqual(expected);
+    666|         expect(query).toEqual(expected);
        |                       ^
-    473|     });
-    474|
+    667|     });
+    668|
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/7]⎯
+   Start at  19:47:02
+   Duration  71.63s (setup 62%, tests 28%, transform 9%, import 1%)
 ##[error]AssertionError: expected { must: [], must_not: [], …(2) } to deeply equal { must: [], must_not: [], …(2) }
 ```
 

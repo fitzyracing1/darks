@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29062 · **Generated:** 2026-12-19T18:34:09.980Z
+- **Stars:** 29064 · **Generated:** 2026-12-20T00:49:26.794Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,35 +17,13 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Downstream smoke", "TypeScript MCP conformance nightly (main)", "PBT campaign")
+CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
-
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50432036951 — dark (conclusion: `failure`), 2026-12-19 02:30 UTC
-- Dark since: 2026-12-18 02:31 UTC (first run of the current streak)
-- Job / step: `agno test suite` → `Run agno's MCP tests`
-- Likely cause: ====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 423.04s (0:07:03) ======
-
-<details><summary>End of the job log</summary>
-
-```
-------- generated xml file: /home/runner/work/fastmcp/fastmcp/junit.xml --------
-=========================== short test summary info ============================
-FAILED tests/unit/os/test_mcp_auth_tier2.py::test_tier2_authorize_gate_reads_the_path_as_the_router_does[/mcp%0A] - assert 404 == 401
- +  where 404 = <Response [404 Not Found]>.status_code
-FAILED tests/unit/os/test_mcp_auth_tier2.py::test_tier2_authorize_gate_reads_the_path_as_the_router_does[/mcp%0A/] - assert 404 == 401
- +  where 404 = <Response [404 Not Found]>.status_code
-====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 423.04s (0:07:03) ======
-##[error]Process completed with exit code 1.
-```
-
-</details>
 
 ### TypeScript MCP conformance nightly (main) (`.github/workflows/ts-conformance-nightly.yml`)
 

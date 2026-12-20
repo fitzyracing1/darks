@@ -4,32 +4,39 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 15745 · **Generated:** 2026-12-19T18:34:09.980Z
+- **Stars:** 15757 · **Generated:** 2026-12-20T00:49:26.794Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Language smoke")
+CI: "CI" workflow failing on main since 2026-12-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/50522225932 — dark (conclusion: `cancelled`), 2026-12-19 18:14 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/50540867049 — dark (conclusion: `failure`), 2026-12-19 21:17 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Rust (windows-latest)` → `Run cargo nextest run --workspace --no-fail-fast`
+- Likely cause: error: test run failed
 
-### Language smoke (`.github/workflows/language-smoke.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/50522075076 — dark (conclusion: `cancelled`), 2026-12-19 18:13 UTC
-- Dark since: 2026-12-17 18:19 UTC (first run of the current streak)
-- Likely cause: run cancelled
+```
+        PASS [   0.045s] (9735/9737) openidea-mobile unpair::tests::a_pending_desktop_unpair_survives_restart_without_touching_a_direct_grant
+        PASS [   5.067s] (9736/9737) openidea remote_iroh::tests::iroh_tunnel_forwards_local_tcp_over_multiplexed_quic
+        PASS [   5.080s] (9737/9737) openidea remote_iroh::tests::remote_service_executes_full_remote_host_ops_over_iroh_fs
+────────────
+     Summary [1171.714s] 9737 tests run: 9736 passed (7 slow), 1 failed, 299 skipped
+        FAIL [   0.193s] (1748/9737) ide-dap attach::tests::ignores_go_magic_outside_the_buildinfo_section
+error: test run failed
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

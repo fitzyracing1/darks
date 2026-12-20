@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/NousResearch/hermes-agent/issues/new
-- **Stars:** 274510 · **Generated:** 2026-12-19T18:34:09.980Z
+- **Stars:** 274591 · **Generated:** 2026-12-20T00:49:26.794Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -19,7 +19,7 @@ CI: "Language pack catalog update" workflow not completing (runs skipped) on mai
 <!-- BEGIN BODY -->
 Hi! The **Language pack catalog update** workflow (`.github/workflows/language-packs-pin.yml`) on `main` has been not completing (runs skipped) since 2026-12-19. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/NousResearch/hermes-agent/actions/runs/50510191154 — dark (conclusion: `skipped`), 2026-12-19 16:19 UTC
+- Latest run on `main`: https://github.com/NousResearch/hermes-agent/actions/runs/50560101017 — dark (conclusion: `skipped`), 2026-12-20 00:35 UTC
 - Dark since: 2026-12-19 16:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9188 · **Generated:** 2026-12-19T18:34:09.980Z
+- **Stars:** 9205 · **Generated:** 2026-12-20T00:49:26.794Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Publish Images (`.github/workflows/publish-images.yml`)
 
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50449631883 — dark (conclusion: `failure`), 2026-12-19 05:35 UTC
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50535702268 — dark (conclusion: `failure`), 2026-12-19 20:25 UTC
 - Dark since: 2026-12-16 20:48 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 

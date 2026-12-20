@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170017 · **Generated:** 2026-12-19T18:34:09.980Z
+- **Stars:** 170031 · **Generated:** 2026-12-20T00:49:26.794Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 8 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +5 more)
+CI: 9 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -117,6 +117,28 @@ FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroSho
 Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
 ===== 143 failed, 158 passed, 11 skipped, 41 warnings in 780.06s (0:13:00) =====
 ##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/559cc1f0-fb53-11f1-afe1-1591e562e19f.sh], exit code 1
+```
+
+</details>
+
+### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50431392911 — dark (conclusion: `failure`), 2026-12-19 02:24 UTC
+- Dark since: 2026-12-19 02:24 UTC (first run of the current streak)
+- Job / step: `Pipeline CI / PyTorch pipelines (multi-gpu) / Tests (multi-gpu, 0)` → `Run the tests (multi-gpu)`
+- Likely cause: [03:31:56] done in 3730 s
+
+<details><summary>End of the job log</summary>
+
+```
+overlay              587G   28G  560G   5% /
+10.61.112.146:/vol1  984G  838G   96G  90% /mnt/cache
+tmpfs                 16G     0   16G   0% /dev/shm
+Hub cache on the local disk (560 GB free)
+[02:29:46] multi-gpu: 1 folders, 1 worker(s)
+[03:31:56] worker 0: pipelines took 3730 s, exit code 1, 0 left
+[03:31:56] done in 3730 s
+##[error]Process completed with exit code 1.
 ```
 
 </details>
