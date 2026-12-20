@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50189 · **Generated:** 2026-12-20T12:37:03.294Z
+- **Stars:** 50198 · **Generated:** 2026-12-20T18:37:50.633Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -86,25 +87,9 @@ stat::peak_rss_mb:              656
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50575725232 — dark (conclusion: `failure`), 2026-12-20 03:27 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50651959992 — dark (conclusion: `cancelled`), 2026-12-20 16:42 UTC
 - Dark since: 2026-12-20 02:22 UTC (first run of the current streak)
-- Job / step: `publish` → `Publish the bundle`
-- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 217 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
-
-<details><summary>End of the job log</summary>
-
-```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 3.1 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.1 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 5.9 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 4.7 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.6 s
-map: 11424 tests, 336 incomplete, 31006 functions -> /tmp/tmp.jYp5vR5Fth/coverage
-test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 217 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining codebase-memory-mcp!
 

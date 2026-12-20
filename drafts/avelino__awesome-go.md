@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/avelino/awesome-go/issues/new
-- **Stars:** 200662 · **Generated:** 2026-12-20T12:37:03.294Z
+- **Stars:** 200725 · **Generated:** 2026-12-20T18:37:50.633Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

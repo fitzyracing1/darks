@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/homarr-labs/dashboard-icons/issues/new
-- **Stars:** 9290 · **Generated:** 2026-12-20T12:37:03.294Z
+- **Stars:** 9290 · **Generated:** 2026-12-20T18:37:50.633Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Main CI" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **Main CI** workflow (`.github/workflows/docker.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/homarr-labs/dashboard-icons/actions/runs/49168659741 — dark (conclusion: `failure`), 2026-12-13 21:51 UTC
+- Latest run on `main`: https://github.com/homarr-labs/dashboard-icons/actions/runs/50625503236 — dark (conclusion: `failure`), 2026-12-20 12:31 UTC
 - Dark since: 2026-12-01 19:45 UTC (first run of the current streak)
 - Job / step: `build-and-push` → `Back up PocketBase before updating its image or schema`
 - Likely cause: Deployment incomplete. Check backend startup/schema verification before retrying the frontend rollout.
@@ -32,7 +32,7 @@ node:internal/modules/run_main:107
     triggerUncaughtException(
     ^
 [DOMException [TimeoutError]: The operation was aborted due to timeout]
-Node.js v24.22.3
+Node.js v24.24.0
 ##[error]Process completed with exit code 1.
 ```
 

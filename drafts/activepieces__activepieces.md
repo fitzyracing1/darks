@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 26212 · **Generated:** 2026-12-20T12:37:03.294Z
+- **Stars:** 26215 · **Generated:** 2026-12-20T18:37:50.633Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

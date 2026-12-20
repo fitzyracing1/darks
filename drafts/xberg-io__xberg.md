@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9723 · **Generated:** 2026-12-20T12:37:03.294Z
+- **Stars:** 9723 · **Generated:** 2026-12-20T18:37:50.633Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
@@ -27,7 +27,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50621427238 — dark (conclusion: `cancelled`), 2026-12-20 11:51 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50654537587 — dark (conclusion: `cancelled`), 2026-12-20 17:07 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
 - Job / step: `Rust (windows-latest, static-embeddings link)` → `Install system dependencies`
 - Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
@@ -35,13 +35,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-  Compiling...
-  osdetect.cpp
-  output.cpp
-  pageiterator.cpp
-  pagesegmain.cpp
-  pagewalk.cpp
-Attempting to cancel the build...
+Building boost-throw-exception:x64-windows-static-md@1.92.0...
+Downloading https://github.com/boostorg/throw_exception/archive/boost-1.92.0.tar.gz -> boostorg-throw_exception-boost-1.92.0.tar.gz
+Successfully downloaded boostorg-throw_exception-boost-1.92.0.tar.gz
+-- Extracting source C:/xberg-vcpkg-5363acb7/downloads/boostorg-throw_exception-boost-1.92.0.tar.gz
+-- Using source at C:/xberg-vcpkg-5363acb7/buildtrees/boost-throw-exception/src/ost-1.92.0-bd59294578.clean
+-- Configuring x64-windows-static-md
+-- Building x64-windows-static-md-rel
 ##[error]The operation was canceled.
 ```
 
@@ -49,65 +49,65 @@ Attempting to cancel the build...
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50622900766 — dark (conclusion: `failure`), 2026-12-20 12:06 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50654537646 — dark (conclusion: `cancelled`), 2026-12-20 17:07 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
-- Likely cause: file not found for module 'rectify' (crates/xberg/src/layout/mod.rs:52)
+- Job / step: `Build local integration bindings` → `Install system dependencies`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling xberg-py v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-py)
-   Compiling minijinja v3.1.0
-   Compiling jotdown v0.10.0
-   Compiling org v0.3.1
-   Compiling pyo3-async-runtimes v0.30.0
-warning: ignoring -C extra-filename flag due to -o flag
-error[E0583]: file not found for module `pp_doclayout_v4`
-##[error] --> crates/xberg/src/layout/models/mod.rs:9:1
+[ 92%] Building CXX object CMakeFiles/libtesseract.dir/src/wordrec/tface.cpp.o
+[ 93%] Building CXX object CMakeFiles/libtesseract.dir/src/wordrec/wordclass.cpp.o
+[ 93%] Building CXX object CMakeFiles/libtesseract.dir/src/wordrec/wordrec.cpp.o
+[ 94%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/dotproduct.cpp.o
+[ 94%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/simddetect.cpp.o
+[ 95%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/intsimdmatrix.cpp.o
+[ 95%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/dotproductavx.cpp.o
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50622900726 — dark (conclusion: `failure`), 2026-12-20 12:06 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50655115117 — dark (conclusion: `failure`), 2026-12-20 17:12 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Word check of the changed formats` → `Build the release CLI`
-- Likely cause: file not found for module 'rectify' (crates/xberg/src/layout/mod.rs:52)
+- Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
+- Likely cause: the reference reference was built by tokenizer unrecorded, this checker uses tokenizer 2; its words are not comparable. Run the workflow with 'rebaseline' to replace the reference.
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling xberg-cli v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-cli)
-   Compiling similar v3.2.1
-   Compiling minijinja v3.1.0
-   Compiling org v0.3.1
-   Compiling clap_complete v4.6.12
-warning: ignoring -C extra-filename flag due to -o flag
-error[E0583]: file not found for module `pp_doclayout_v4`
-##[error] --> crates/xberg/src/layout/models/mod.rs:9:1
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 829.0/829.0 kB 220.5 MB/s eta 0:00:00
+Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 214.8 MB/s eta 0:00:00
+Installing collected packages: wcwidth, regex, msgpack, locate, langcodes, ftfy, wordfreq
+Successfully installed ftfy-6.3.1 langcodes-3.5.1 locate-1.1.1 msgpack-1.2.4 regex-2026.12.19 wcwidth-0.9.6 wordfreq-3.1.1
+documents on disk: 3903
+the reference reference was built by tokenizer unrecorded, this checker uses tokenizer 2; its words are not comparable. Run the workflow with `rebaseline` to replace the reference.
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50622901099 — dark (conclusion: `failure`), 2026-12-20 12:06 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50655115616 — dark (conclusion: `failure`), 2026-12-20 17:12 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `Docs snippets gate` → `Run docs snippets gate`
-- Likely cause: [docs:snippets:all] ERROR task failed
+- Job / step: `Benchmark script regressions` → `Enforce main-only CI`
+- Likely cause: [ci:verify:main-only] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
- WARN snippet audit: docs-site/src/content/docs/reference/api-rust.md:37240 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not …
- WARN snippet audit: docs-site/src/content/docs/reference/api-swift.md:9821 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not …
- WARN snippet audit: docs-site/src/content/docs/reference/api-typescript.md:10081 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it wil…
- WARN snippet audit: docs-site/src/content/docs/reference/api-wasm.md:9432 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not b…
- WARN snippet audit: docs-site/src/content/docs/reference/api-zig.md:9940 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not be…
- WARN snippet audit: docs-site/src/content/docs/reference/errors.md:56 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not be va…
-[docs:snippets:all] ERROR task failed
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+----------------------------------------------------------------------
+Ran 68 tests in 127.947s
+FAILED (failures=7)
+Checked 93 jobs across 20 CI workflows
+[ci:verify:main-only] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 
@@ -115,7 +115,7 @@ error[E0583]: file not found for module `pp_doclayout_v4`
 
 ### CI Scripts (`.github/workflows/ci-scripts.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50611685448 — dark (conclusion: `failure`), 2026-12-20 10:10 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50653666993 — dark (conclusion: `failure`), 2026-12-20 16:59 UTC
 - Dark since: 2026-12-18 21:31 UTC (first run of the current streak)
 - Job / step: `Bats on macos-26` → `Run the shell contract tests`
 - Likely cause: ok 854 WASM test runner should propagate the actual wasm-pack test failure
@@ -135,24 +135,24 @@ BW02: Using flags on `run` requires at least BATS_VERSION=1.5.0. Use `bats_requi
 
 </details>
 
-### CI Mobile (`.github/workflows/ci-mobile.yaml`)
+### AI-Rulez validation (`.github/workflows/ai-rulez-validation.yml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50621427214 — dark (conclusion: `cancelled`), 2026-12-20 11:51 UTC
-- Dark since: 2026-12-20 05:32 UTC (first run of the current streak)
-- Job / step: `iOS cargo check (aarch64-apple-ios)` → `cargo check xberg-swift`
-- Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50654538070 — dark (conclusion: `failure`), 2026-12-20 17:07 UTC
+- Dark since: 2026-12-20 17:07 UTC (first run of the current streak)
+- Job / step: `validate / Validate AI-Rulez` → `Validate AI-Rulez`
+- Likely cause: risk (advisory, never fails the run): high (score 26/100)
 
 <details><summary>End of the job log</summary>
 
 ```
-    Checking rustls-platform-verifier v0.7.1
-    Checking rand_distr v0.5.1
-    Checking rustls-native-certs v0.8.5
-    Checking half v2.7.1
-    Checking hyper-rustls v0.27.10
-   Compiling thiserror-impl v1.0.69
-    Checking tower-http v0.6.11
-##[error]The operation was canceled.
+validation: 1 error(s), 0 warning(s), 1 info across 1 root(s)
+  AR752 sbom-lock-out-of-sync        1
+  AR964 load-budget-exceeded         1
+risk (advisory, never fails the run): high (score 26/100)
+  high       25  .ai-rulez/ai-rulez.lock
+  low         1  .ai-rulez/config.toml
+AI-Rulez validation failed: Command ('ai-rulez', '-C', '/home/runner/work/xberg/xberg/.ai-rulez', 'validate', '--strict', '--no-local') returned non-zero exit status 2.
+##[error]Process completed with exit code 1.
 ```
 
 </details>

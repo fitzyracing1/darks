@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85260 · **Generated:** 2026-12-20T12:37:03.294Z
+- **Stars:** 85283 · **Generated:** 2026-12-20T18:37:50.633Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
+CI: 5 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -91,6 +91,28 @@ test spill::tests::failed_read_retains_backing_and_blocks_commit_until_repaired 
 - Dark since: 2026-12-20 05:01 UTC (first run of the current streak)
 - Job / step: `unsigned / build-freebsd-packages / FreeBSD 15 x86_64 (build + test)` → `Create FreeBSD 15.1 native packages`
 - Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50642974711 — dark (conclusion: `failure`), 2026-12-20 15:19 UTC
+- Dark since: 2026-12-20 12:21 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 2 tests failed (exit 100)
+
+<details><summary>End of the job log</summary>
+
+```
+16:58:58.070 INFO  ------------- Upload SCA dependency files
+16:58:59.692 INFO  Successfully sent architecture data
+16:59:01.344 INFO  Sensor cache published successfully
+16:59:06.381 INFO  Analysis total time: 4:37.050 min
+16:59:06.383 INFO  SonarScanner Engine completed successfully
+16:59:06.397 INFO  EXECUTION SUCCESS
+16:59:06.398 INFO  Total time: 4:41.490s
+##[error]Coverage shard 2 tests failed (exit 100)
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining photocraft!
 
