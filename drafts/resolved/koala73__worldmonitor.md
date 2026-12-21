@@ -1,8 +1,8 @@
 <!-- dark-draft: koala73/worldmonitor -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: koala73/worldmonitor
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** resolved — lit again (2026-12-21); nothing to file
 - **Would be filed at:** https://github.com/koala73/worldmonitor/issues/new
 - **Stars:** 95907 · **Generated:** 2026-12-21T12:40:06.397Z
 - Nothing in this file has been sent anywhere.

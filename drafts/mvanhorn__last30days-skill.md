@@ -4,30 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mvanhorn/last30days-skill/issues/new
-- **Stars:** 86350 · **Generated:** 2026-12-21T12:40:06.397Z
+- **Stars:** 86427 · **Generated:** 2026-12-21T18:37:09.029Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Tag release", "Reddit canary")
+CI: "Reddit canary" workflow failing on main since 2026-12-20
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Reddit canary** workflow (`.github/workflows/reddit-canary.yml`) on `main` has been failing since 2026-12-20. Here is what I saw, in case it's useful:
 
-### Tag release (`.github/workflows/tag-release.yml`)
-
-- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/50547121995 — dark (conclusion: `skipped`), 2026-12-19 22:20 UTC
-- Dark since: 2026-12-19 22:03 UTC (first run of the current streak)
-- Likely cause: run skipped
-
-### Reddit canary (`.github/workflows/reddit-canary.yml`)
-
-- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/50631359039 — dark (conclusion: `failure`), 2026-12-20 13:29 UTC
+- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/50810854723 — dark (conclusion: `failure`), 2026-12-21 13:26 UTC
 - Dark since: 2026-12-20 13:29 UTC (first run of the current streak)
 - Job / step: `Reddit canary` → `Run canary`
 - Likely cause: FAIL

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/public-apis/public-apis/issues/new
-- **Stars:** 505760 · **Generated:** 2026-12-21T12:40:06.397Z
+- **Stars:** 505796 · **Generated:** 2026-12-21T18:37:09.029Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Tests of push & pull (`.github/workflows/test_of_push_and_pull.yml`)
 
-- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/50679419723 — dark (conclusion: `failure`), 2026-12-20 21:01 UTC
+- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/50848873031 — dark (conclusion: `failure`), 2026-12-21 16:41 UTC
 - Dark since: 2026-10-02 22:11 UTC (first run of the current streak)
 - Job / step: `Validate README.md changes` → `Validate Markdown format`
-- Likely cause: (L3341) :--- is not a valid CORS option
+- Likely cause: (L3357) :--- is not a valid CORS option
 
 <details><summary>End of the job log</summary>
 
 ```
-(L3341) each segment must start and end with exactly 1 space
-(L3341) Title syntax should be "[TITLE](LINK)"
-(L3341) description should not end with -
-(L3341) auth value is not enclosed with `backticks`
-(L3341) :--- is not a valid Auth option
-(L3341) :--- is not a valid HTTPS option
-(L3341) :--- is not a valid CORS option
+(L3357) each segment must start and end with exactly 1 space
+(L3357) Title syntax should be "[TITLE](LINK)"
+(L3357) description should not end with -
+(L3357) auth value is not enclosed with `backticks`
+(L3357) :--- is not a valid Auth option
+(L3357) :--- is not a valid HTTPS option
+(L3357) :--- is not a valid CORS option
 ##[error]Process completed with exit code 1.
 ```
 

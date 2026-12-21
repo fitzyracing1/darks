@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 151023 · **Generated:** 2026-12-21T12:40:06.397Z
+- **Stars:** 151034 · **Generated:** 2026-12-21T18:37:09.029Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -18,22 +19,22 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/50628699385 — dark (conclusion: `failure`), 2026-12-20 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/50806756867 — dark (conclusion: `failure`), 2026-12-21 13:03 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.14: libs/partners/aws` → `🚀 Run Integration Tests`
-- Likely cause: = 249 failed, 264 passed, 267 skipped, 12 xfailed, 5 xpassed, 4 warnings in 137.29s (0:02:17) =
+- Job / step: `🐍 Python 3.14: libs/partners/google-genai` → `🚀 Run Integration Tests`
+- Likely cause: The job has exceeded the maximum execution time of 30m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_tool_use_and_result_events - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_reasoning_with_different_effort_levels - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_chunk_content_structure - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_string_tool_names - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_empty_chunks_handling - botocore.exceptions.ClientError: An error occurred (501) when calling the ConverseStream operation:
-= 249 failed, 264 passed, 267 skipped, 12 xfailed, 5 xpassed, 4 warnings in 137.29s (0:02:17) =
-make: *** [Makefile:33: integration_tests] Error 1
-##[error]Process completed with exit code 2.
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+created: 4/4 workers
+4 workers [271 items]
+ss.RRRRFFFFRRRRFFFFRRRRFFFRRFRFFRRFFFRRRFFFRRRFFRFRRFRF.RFRFRFRFRFRFRFRF [ 14%]
+RFRFRFRFRFRFRFRFR.RFRFFRRFFRxxFRRFRFFRRFRFRFFRRFRFsssRFRFsFFRFRFR.FRFRFR [ 29%]
+FR.RFRFRFRFFRFRFFRFRFRFRFRRFRFRFRFRFRFRFRFRFRRFRRFRFRFRFsRFRFFFRFRRFRRFR [ 43%]
+FRFRFRFRF.RFRFRFRFRFRF..RFFRFRFRFFRFRFRFRFRRRF.FRFRRFFRFRRFFRFRRFFFRFRRR [ 57%]
+##[error]The operation was canceled.
 ```
 
 </details>

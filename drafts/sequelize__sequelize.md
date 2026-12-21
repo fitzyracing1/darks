@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/sequelize/sequelize/issues/new
-- **Stars:** 30359 · **Generated:** 2026-12-21T12:40:06.397Z
+- **Stars:** 30359 · **Generated:** 2026-12-21T18:37:09.029Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "auto-update PRs & label conflicts" workflow failing on main since 2026-10-3
 <!-- BEGIN BODY -->
 Hi! The **auto-update PRs & label conflicts** workflow (`.github/workflows/autoupdate.yml`) on `main` has been failing since 2026-10-31. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/sequelize/sequelize/actions/runs/50554141483 — dark (conclusion: `failure`), 2026-12-19 23:31 UTC
+- Latest run on `main`: https://github.com/sequelize/sequelize/actions/runs/50813244796 — dark (conclusion: `failure`), 2026-12-21 13:39 UTC
 - Dark since: 2026-10-31 00:50 UTC (first run of the current streak)
 - Job / step: `autoupdate` → `Run sequelize/pr-auto-update-and-handle-conflicts@fcc8633eb414be54676e16dc17f3340ec40dda27`
-- Likely cause: "fatal: Authentication failed for 'https://github.com/SippieCup/sequelize.git/'\n"
+- Likely cause: "fatal: Authentication failed for 'https://github.com/jyhro/sequelize.git/'\n"
 
 <details><summary>End of the job log</summary>
 
 ```
   killed: false,
   signal: null,
-  cmd: 'git push --quiet origin fix/sqlite-field-test-race',
+  cmd: 'git push --quiet origin fix/camelize-trailing-separator',
   stdout: '',
   stderr: 'remote: Invalid username or token. Password authentication is not supported for Git operations.\n' +
-    "fatal: Authentication failed for 'https://github.com/SippieCup/sequelize.git/'\n"
+    "fatal: Authentication failed for 'https://github.com/jyhro/sequelize.git/'\n"
 }
 Node.js v24.22.1
 ```
