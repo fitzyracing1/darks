@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ChromeDevTools/chrome-devtools-mcp/issues/new
-- **Stars:** 64002 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 64011 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

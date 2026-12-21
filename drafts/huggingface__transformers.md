@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170055 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 170060 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 9 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +6 more)
+CI: 10 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +7 more)
 <!-- END TITLE -->
 
 ## Body
@@ -129,6 +129,28 @@ FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScal
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle::test_tied_embedding_plan_normalizes - Exception: retry() exceed maximum number of retries.
 ======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 9.15s =========
 ##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/e18c50f0-fc3d-11f1-af5c-2b3cd297a468.sh], exit code 1
+```
+
+</details>
+
+### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50570152007 — dark (conclusion: `failure`), 2026-12-20 02:24 UTC
+- Dark since: 2026-12-20 02:24 UTC (first run of the current streak)
+- Job / step: `Pipeline CI / PyTorch pipelines (multi-gpu) / Tests (multi-gpu, 0)` → `Run the tests (multi-gpu)`
+- Likely cause: [03:36:09] done in 4009 s
+
+<details><summary>End of the job log</summary>
+
+```
+overlay              587G   28G  560G   5% /
+10.61.112.146:/vol1  984G  850G   84G  92% /mnt/cache
+tmpfs                 16G     0   16G   0% /dev/shm
+Hub cache on the local disk (560 GB free)
+[02:29:19] multi-gpu: 1 folders, 1 worker(s)
+[03:36:09] worker 0: pipelines took 4009 s, exit code 1, 0 left
+[03:36:09] done in 4009 s
+##[error]Process completed with exit code 1.
 ```
 
 </details>

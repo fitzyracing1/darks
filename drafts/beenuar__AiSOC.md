@@ -4,43 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9242 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 9251 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Publish Images", "Image availability")
+CI: "Image availability" workflow failing on main since 2026-12-19
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Publish Images (`.github/workflows/publish-images.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50572607770 — dark (conclusion: `failure`), 2026-12-20 02:52 UTC
-- Dark since: 2026-12-16 20:48 UTC (first run of the current streak)
-- Job / step: `connectors (amd64)` → `Run docker/setup-buildx-action@37fe631027851001ddb9b187196cc803df7f5f0e`
-- Likely cause: ERROR: received unexpected HTTP status: 502 Bad Gateway
-
-<details><summary>End of the job log</summary>
-
-```
-#1 pulling image moby/buildkit:buildx-stable-1
-#1 pulling image moby/buildkit:buildx-stable-1 4.9s done
-#1 ERROR: received unexpected HTTP status: 502 Bad Gateway
-------
- > [internal] booting buildkit:
-------
-ERROR: received unexpected HTTP status: 502 Bad Gateway
-##[error]ERROR: received unexpected HTTP status: 502 Bad Gateway
-```
-
-</details>
-
-### Image availability (`.github/workflows/image-availability.yml`)
+Hi! The **Image availability** workflow (`.github/workflows/image-availability.yml`) on `main` has been failing since 2026-12-19. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/50592655260 — dark (conclusion: `failure`), 2026-12-20 06:43 UTC
 - Dark since: 2026-12-19 06:43 UTC (first run of the current streak)

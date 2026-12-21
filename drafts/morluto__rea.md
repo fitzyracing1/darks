@@ -4,44 +4,39 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 505494 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 505667 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CodeQL production", "CI", "Release", +1 more)
+CI: "Release" workflow failing on main since 2026-12-20
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Release** workflow (`.github/workflows/release.yml`) on `main` has been failing since 2026-12-20. Here is what I saw, in case it's useful:
 
-### CodeQL production (`.github/workflows/codeql.yml`)
-
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50663047921 — dark (conclusion: `cancelled`), 2026-12-20 18:26 UTC
-- Dark since: 2026-12-20 12:04 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50663113628 — dark (conclusion: `cancelled`), 2026-12-20 18:27 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50700853630 — dark (conclusion: `failure`), 2026-12-21 00:26 UTC
 - Dark since: 2026-12-20 12:28 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Update release proposal` → `Respect finalized release notes`
+- Likely cause: gh: API rate limit already exceeded for site ID installation.
 
-### Release (`.github/workflows/release.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50663113653 — dark (conclusion: `cancelled`), 2026-12-20 18:27 UTC
-- Dark since: 2026-12-20 12:28 UTC (first run of the current streak)
-- Likely cause: run cancelled
+```
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Download action repository 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce' (SHA:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)
+Complete job name: Update release proposal
+gh: API rate limit already exceeded for site ID installation.
+##[error]Process completed with exit code 1.
+```
 
-### Scorecard analysis (`.github/workflows/scorecard.yml`)
-
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/50663098509 — dark (conclusion: `cancelled`), 2026-12-20 18:26 UTC
-- Dark since: 2026-12-20 12:33 UTC (first run of the current streak)
-- Likely cause: run cancelled
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining rea!
 

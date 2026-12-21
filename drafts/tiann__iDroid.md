@@ -4,25 +4,32 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tiann/iDroid/issues/new
-- **Stars:** 17604 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 17683 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "PR Review" workflow getting cancelled on main since 2026-12-20
+CI: 2 workflows dark on main ("Test", "APK")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **PR Review** workflow (`.github/workflows/pr-review.yml`) on `main` has been getting cancelled since 2026-12-20. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/tiann/iDroid/actions/runs/50631958714 — dark (conclusion: `cancelled`), 2026-12-20 13:34 UTC
-- Dark since: 2026-12-20 13:34 UTC (first run of the current streak)
-- Job / step: `discover`
-- Likely cause: Canceling since a higher priority waiting request for pr-review-discover-sweep exists
+### Test (`.github/workflows/test.yml`)
+
+- Latest run on `main`: https://github.com/tiann/iDroid/actions/runs/50703314761 — dark (conclusion: `cancelled`), 2026-12-21 00:48 UTC
+- Dark since: 2026-12-21 00:22 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### APK (`.github/workflows/apk.yml`)
+
+- Latest run on `main`: https://github.com/tiann/iDroid/actions/runs/50703314805 — dark (conclusion: `cancelled`), 2026-12-21 00:48 UTC
+- Dark since: 2026-12-21 00:39 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining iDroid!
 

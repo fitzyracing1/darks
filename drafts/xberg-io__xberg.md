@@ -4,20 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9723 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 9724 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
-
-## Skipped: upstream already tracking
-
-- CI E2E (`.github/workflows/ci-e2e.yaml`): [issue #4315](https://github.com/xberg-io/xberg/issues/4315) "ci(e2e): nine E2E legs fail on main"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("CI Rust", "CI Integrations", "CI Focused PR", +3 more)
+CI: 7 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +4 more)
 <!-- END TITLE -->
 
 ## Body
@@ -27,21 +21,43 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50654537587 — dark (conclusion: `cancelled`), 2026-12-20 17:07 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50681432481 — dark (conclusion: `cancelled`), 2026-12-20 21:20 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (windows-latest, static-embeddings link)` → `Install system dependencies`
+- Job / step: `Rust tests (ubuntu-24.04, lib-and-integration-0)` → `Run tests (lib,integration, shard 0/2)`
 - Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-Building boost-throw-exception:x64-windows-static-md@1.92.0...
-Downloading https://github.com/boostorg/throw_exception/archive/boost-1.92.0.tar.gz -> boostorg-throw_exception-boost-1.92.0.tar.gz
-Successfully downloaded boostorg-throw_exception-boost-1.92.0.tar.gz
--- Extracting source C:/xberg-vcpkg-5363acb7/downloads/boostorg-throw_exception-boost-1.92.0.tar.gz
--- Using source at C:/xberg-vcpkg-5363acb7/buildtrees/boost-throw-exception/src/ost-1.92.0-bd59294578.clean
--- Configuring x64-windows-static-md
--- Building x64-windows-static-md-rel
+test extractors::pdf::unreadable_script::tests::a_kept_page_and_a_read_page_each_get_one_warning ... ok
+test extractors::pdf::unreadable_script::tests::a_khm_first_pipeline_keeps_a_complete_page_although_it_holds_lost_glyph_markers ... ok
+test extractors::pdf::unreadable_script::tests::a_khm_first_pipeline_leaves_a_page_that_lost_text_to_ocr ... ok
+test extractors::pdf::unreadable_script::tests::a_khm_first_pipeline_leaves_the_page_to_ocr_and_marks_it_for_the_script_check ... ok
+test extractors::pdf::unreadable_script::tests::a_khmer_page_with_inline_latin_is_marked_while_a_latin_majority_page_is_not ... ok
+test extractors::pdf::unreadable_script::tests::a_language_code_with_a_plus_names_each_model_it_joins ... ok
+test extractors::pdf::unreadable_script::tests::a_latin_page_with_one_marked_khmer_word_is_not_marked ... ok
+##[error]The operation was canceled.
+```
+
+</details>
+
+### CI E2E (`.github/workflows/ci-e2e.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50681432498 — dark (conclusion: `cancelled`), 2026-12-20 21:20 UTC
+- Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
+- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build CLI`
+- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+   Compiling lru v0.19.2
+   Compiling org v0.3.1
+   Compiling xberg-cli v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-cli)
+   Compiling jotdown v0.10.0
+   Compiling similar v3.2.1
+   Compiling minijinja v3.1.0
+   Compiling clap_complete v4.6.12
 ##[error]The operation was canceled.
 ```
 
@@ -49,21 +65,21 @@ Successfully downloaded boostorg-throw_exception-boost-1.92.0.tar.gz
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50654537646 — dark (conclusion: `cancelled`), 2026-12-20 17:07 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50681432532 — dark (conclusion: `cancelled`), 2026-12-20 21:20 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings` → `Install system dependencies`
+- Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
 - Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-[ 92%] Building CXX object CMakeFiles/libtesseract.dir/src/wordrec/tface.cpp.o
-[ 93%] Building CXX object CMakeFiles/libtesseract.dir/src/wordrec/wordclass.cpp.o
-[ 93%] Building CXX object CMakeFiles/libtesseract.dir/src/wordrec/wordrec.cpp.o
-[ 94%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/dotproduct.cpp.o
-[ 94%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/simddetect.cpp.o
-[ 95%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/intsimdmatrix.cpp.o
-[ 95%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/dotproductavx.cpp.o
+   Compiling lru v0.19.2
+   Compiling minijinja v3.1.0
+   Compiling jotdown v0.10.0
+   Compiling org v0.3.1
+   Compiling similar v3.2.1
+   Compiling xberg-py v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-py)
+   Compiling pyo3-async-runtimes v0.30.0
 ##[error]The operation was canceled.
 ```
 
@@ -71,29 +87,29 @@ Successfully downloaded boostorg-throw_exception-boost-1.92.0.tar.gz
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50655115117 — dark (conclusion: `failure`), 2026-12-20 17:12 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50684994838 — dark (conclusion: `failure`), 2026-12-20 21:54 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
-- Likely cause: the reference reference was built by tokenizer unrecorded, this checker uses tokenizer 2; its words are not comparable. Run the workflow with 'rebaseline' to replace the reference.
+- Job / step: `Focused pdf-ocr` → `Run exact regression tests`
+- Likely cause: no associated function or constant named 'from_paddle' found for struct 'ocr_elements::OcrConfidence' in the current scope (crates/xberg/src/extractors/image.rs:11018)
 
 <details><summary>End of the job log</summary>
 
 ```
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 829.0/829.0 kB 220.5 MB/s eta 0:00:00
-Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 214.8 MB/s eta 0:00:00
-Installing collected packages: wcwidth, regex, msgpack, locate, langcodes, ftfy, wordfreq
-Successfully installed ftfy-6.3.1 langcodes-3.5.1 locate-1.1.1 msgpack-1.2.4 regex-2026.12.19 wcwidth-0.9.6 wordfreq-3.1.1
-documents on disk: 3903
-the reference reference was built by tokenizer unrecorded, this checker uses tokenizer 2; its words are not comparable. Run the workflow with `rebaseline` to replace the reference.
-##[error]Process completed with exit code 1.
+    Finished `test` profile [unoptimized] target(s) in 0.26s
+     Running tests/pdf_scanned_hyphenation_3170.rs (target/debug/build/xberg/caf8794502ddbc09/out/pdf_scanned_hyphenation_3170-caf8794502ddbc09)
+running 1 test
+test scanned_lexical_wrap_keeps_hyphen_despite_closed_spelling ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 1.27s
+   Compiling xberg v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg)
+error: unused import: `super::*`
+##[error] --> crates/xberg/src/pdf/structure/pipeline/tests/table_model_parallelism.rs:1:5
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50655115616 — dark (conclusion: `failure`), 2026-12-20 17:12 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50684995179 — dark (conclusion: `failure`), 2026-12-20 21:54 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
 - Job / step: `Benchmark script regressions` → `Enforce main-only CI`
 - Likely cause: [ci:verify:main-only] ERROR task failed
@@ -101,12 +117,12 @@ the reference reference was built by tokenizer unrecorded, this checker uses tok
 <details><summary>End of the job log</summary>
 
 ```
+    assert self.wiring_problems(load_workflow()) == []
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError
 ----------------------------------------------------------------------
-Ran 68 tests in 127.947s
+Ran 68 tests in 88.572s
 FAILED (failures=7)
-Checked 93 jobs across 20 CI workflows
 [ci:verify:main-only] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
@@ -115,7 +131,7 @@ Checked 93 jobs across 20 CI workflows
 
 ### CI Scripts (`.github/workflows/ci-scripts.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50653666993 — dark (conclusion: `failure`), 2026-12-20 16:59 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50670452288 — dark (conclusion: `failure`), 2026-12-20 19:35 UTC
 - Dark since: 2026-12-18 21:31 UTC (first run of the current streak)
 - Job / step: `Bats on macos-26` → `Run the shell contract tests`
 - Likely cause: ok 854 WASM test runner should propagate the actual wasm-pack test failure

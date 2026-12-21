@@ -4,19 +4,22 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mksglu/context-mode/issues/new
-- **Stars:** 43153 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 43236 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "weekly" workflow failing on main since 2026-11-09
+CI: 2 workflows dark on main ("weekly", "ci")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **weekly** workflow (`.github/workflows/weekly.yml`) on `main` has been failing since 2026-11-09. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### weekly (`.github/workflows/weekly.yml`)
 
 - Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/49210453657 — dark (conclusion: `failure`), 2026-12-14 04:11 UTC
 - Dark since: 2026-11-09 04:09 UTC (first run of the current streak)
@@ -34,6 +37,28 @@ Hi! The **weekly** workflow (`.github/workflows/weekly.yml`) on `main` has been 
 }
 Node.js v24.22.3
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### ci (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/50703251831 — dark (conclusion: `cancelled`), 2026-12-21 00:48 UTC
+- Dark since: 2026-12-20 22:53 UTC (first run of the current streak)
+- Job / step: `setup e2e (ubuntu-latest)` → `GP-SETUP npm pack, global install, setup twice, remove byte for byte`
+- Likely cause: The run was canceled by @mksglu.
+
+<details><summary>End of the job log</summary>
+
+```
+added 119 packages, and audited 120 packages in 5s
+47 packages are looking for funding
+  run `npm fund` for details
+2 vulnerabilities (1 moderate, 1 high)
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+Run `npm audit` for details.
+##[error]The operation was canceled.
 ```
 
 </details>

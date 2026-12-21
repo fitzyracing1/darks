@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 67097 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 67279 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
@@ -21,32 +20,32 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### iOS compile (`.github/workflows/ios-compile.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50656981810 — dark (conclusion: `cancelled`), 2026-12-20 17:30 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50692268559 — dark (conclusion: `failure`), 2026-12-20 23:03 UTC
 - Dark since: 2026-12-17 03:32 UTC (first run of the current streak)
-- Job / step: `engine` → `Call the browser and system tools inside the app`
-- Likely cause: Canceling since a higher priority waiting request for ios-compile-refs/heads/main exists
+- Job / step: `engine` → `Run the engine inside the app`
+- Likely cause: searchd EXC_CRASH SIGABRT  Abort trap: 6 | libsystem_kernel.dylib __pthread_kill+8 | libsystem_pthread.dylib pthread_kill+264 | libsystem_c.dylib abort+116 | libsystem_c.dylib abort_report_np+80 | SpotlightIndex __si_indexingWatchdogInit_bl
 
 <details><summary>End of the job log</summary>
 
 ```
-screen {} 200 2096ms ok
-type {"screen":"s13","id":37,"text":"wifi"} 200 18370ms ok
-screen {} 200 2159ms ok
-key {"screen":"s15","key":"home"} 200 6786ms ok
-apps {} 200 14ms ok
-nonsense {} 200 6ms error: 没有这个工具：nonsense
-done in 88191 ms
-##[error]The operation was canceled.
+{"step":"status","phase":"notInstalled","bundled":"ios-8b74eb2373983f3d3cc1fb1c","node":"24.22.1","error":null}
+{"step":"install","ms":23731,"phase":"installed","progressEvents":197}
+{"step":"install again","ms":7721,"phase":"installed"}
+{"step":"start","ms":9412,"phase":"running","mode":"ios-embedded"}
+{"step":"login","status":303,"cookie":true}
+{"step":"capabilities","status":200,"v":1,"platform":"openharmony","shell":{"kind":"virtual","commands":["echo","cat","printf","ls","mkdir","mktemp","rmdir","touch","rm","cp","mv","ln","chmod","pwd","readlink","head","t…
+{"step":"failed","error":"DshTransportException: POST /api/session/selectModel failed: Connection closed before full header was received","stack":"#0      DshConnection._exchange (package:dsh_client/src/connection.dart:…
+##[error]DshTransportException: POST /api/session/selectModel failed: Connection closed before full header was received #0      DshConnection._exchange (package:dsh_client/src/connection.dart:738:7) | <asynchronous susp…
 ```
 
 </details>
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50661145953 — dark (conclusion: `failure`), 2026-12-20 18:09 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/50692268531 — dark (conclusion: `failure`), 2026-12-20 23:03 UTC
 - Dark since: 2026-12-19 21:11 UTC (first run of the current streak)
-- Job / step: `Flutter 0` → `Test this shard's files one by one`
-- Likely cause: 1697 tests passed, 1 failed, 2 skipped.
+- Job / step: `Flutter 5` → `Test this shard's files one by one`
+- Likely cause: 1899 tests passed, 1 failed, 9 skipped.
 
 <details><summary>End of the job log</summary>
 
@@ -58,7 +57,7 @@ done in 88191 ms
 ✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: narrow screen, large type packed result fits 360dp at 1.3×
 ✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: narrow screen, large type unknown result fits 360dp at 1.3×
 ✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: theme source prefills description, tags, bilingual title, category, and allows recommended tag chips
-##[error]1697 tests passed, 1 failed, 2 skipped.
+##[error]1899 tests passed, 1 failed, 9 skipped.
 ```
 
 </details>

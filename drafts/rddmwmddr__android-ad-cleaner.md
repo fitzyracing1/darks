@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rddmwmddr/android-ad-cleaner/issues/new
-- **Stars:** 9875 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 9879 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "triage-audit" workflow failing on main since 2026-12-02
 <!-- BEGIN BODY -->
 Hi! The **triage-audit** workflow (`.github/workflows/triage-audit.yml`) on `main` has been failing since 2026-12-02. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/rddmwmddr/android-ad-cleaner/actions/runs/50545814777 — dark (conclusion: `failure`), 2026-12-19 22:07 UTC
+- Latest run on `main`: https://github.com/rddmwmddr/android-ad-cleaner/actions/runs/50686713484 — dark (conclusion: `failure`), 2026-12-20 22:10 UTC
 - Dark since: 2026-12-02 22:12 UTC (first run of the current streak)
 - Job / step: `triage-audit` → `审计标签集`
 - Likely cause: #1604  doc.triage.one-category-label  in-progress

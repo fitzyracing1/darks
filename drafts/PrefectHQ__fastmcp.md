@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29067 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 29070 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign", "Downstream smoke")
+CI: 4 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign", "Downstream smoke", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -87,6 +87,28 @@ FAILED tests/unit/os/test_mcp_auth_tier2.py::test_tier2_authorize_gate_reads_the
  +  where 404 = <Response [404 Not Found]>.status_code
 ====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 405.88s (0:06:45) ======
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### TypeScript release (`.github/workflows/ts-release.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50678454101 — dark (conclusion: `failure`), 2026-12-20 20:52 UTC
+- Dark since: 2026-12-20 20:52 UTC (first run of the current streak)
+- Job / step: `TS release` → `Create Release PR or publish to npm`
+- Likely cause: GitHub Actions is not permitted to create or approve pull requests. - https://docs.github.com/rest/pulls/pulls#create-a-pull-request
+
+<details><summary>End of the job log</summary>
+
+```
+6 vulnerabilities (1 low, 4 moderate, 1 high)
+To address issues that do not require attention, run:
+  npm audit fix
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+Run `npm audit` for details.
+Creating pull request
+##[error]GitHub Actions is not permitted to create or approve pull requests. - https://docs.github.com/rest/pulls/pulls#create-a-pull-request
 ```
 
 </details>

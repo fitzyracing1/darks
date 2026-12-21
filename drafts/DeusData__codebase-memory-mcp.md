@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50198 · **Generated:** 2026-12-20T18:37:50.633Z
+- **Stars:** 50209 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("Cache warm", "Release", "Nightly Soak", +1 more)
+CI: 2 workflows dark on main ("Cache warm", "Nightly Soak")
 <!-- END TITLE -->
 
 ## Body
@@ -41,28 +40,6 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 
 </details>
 
-### Release (`.github/workflows/release.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50148991181 — dark (conclusion: `failure`), 2026-12-17 20:21 UTC
-- Dark since: 2026-12-14 20:24 UTC (first run of the current streak)
-- Job / step: `test / test-windows (windows-latest, CLANG64, x86_64, 2/4)` → `Pin the CLANG64 toolchain (LLVM 22.1.8, mingw-w64 r426)`
-- Likely cause: warning: failed to retrieve some files
-
-<details><summary>End of the job log</summary>
-
-```
-error: failed retrieving file 'mingw-w64-clang-x86_64-compiler-rt-22.1.8-3-any.pkg.tar.zst' from repo.msys2.org : Failed to connect to repo.msys2.org:443 after 2743 ms: Could not connect to server
-error: failed retrieving file 'mingw-w64-clang-x86_64-crt-14.0.0.r426.g4564ee4b5-1-any.pkg.tar.zst' from repo.msys2.org : Failed to connect to repo.msys2.org:443 after 2745 ms: Could not connect to server
-warning: failed to retrieve some files
- mingw-w64-clang-x86_64-clang-22.1.8-3-any downloading...
- mingw-w64-clang-x86_64-clang-libs-22.1.8-3-any downloading...
- mingw-w64-clang-x86_64-compiler-rt-22.1.8-3-any downloading...
- mingw-w64-clang-x86_64-crt-14.0.0.r426.g4564ee4b5-1-any downloading...
-##[error]Process completed with exit code 255.
-```
-
-</details>
-
 ### Nightly Soak (`.github/workflows/nightly-soak.yml`)
 
 - Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50568224655 — dark (conclusion: `failure`), 2026-12-20 02:03 UTC
@@ -84,12 +61,6 @@ stat::peak_rss_mb:              656
 ```
 
 </details>
-
-### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50651959992 — dark (conclusion: `cancelled`), 2026-12-20 16:42 UTC
-- Dark since: 2026-12-20 02:22 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining codebase-memory-mcp!
 
