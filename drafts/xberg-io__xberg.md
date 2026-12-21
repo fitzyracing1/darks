@@ -4,13 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9725 · **Generated:** 2026-12-21T06:50:21.259Z
+- **Stars:** 9726 · **Generated:** 2026-12-21T12:40:06.397Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- CI Pdfium Scheduled (`.github/workflows/ci-pdfium-scheduled.yaml`): [issue #4752](https://github.com/xberg-io/xberg/issues/4752) "fix(ci): scheduled pdfium check fails on main lint warnings"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 11 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +8 more)
+CI: 9 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -194,28 +200,6 @@ the reference reference was built by tokenizer unrecorded, this checker uses tok
 
 </details>
 
-### CI Mobile (`.github/workflows/ci-mobile.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50730225052 — dark (conclusion: `failure`), 2026-12-21 04:44 UTC
-- Dark since: 2026-12-21 04:44 UTC (first run of the current streak)
-- Job / step: `iOS cargo check (aarch64-apple-ios)` → `cargo check xberg-dart`
-- Likely cause: cannot borrow data in an 'Arc' as mutable (crates/xberg/src/extractors/pdf/ocr/orientation_retry.rs:772)
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling delegate-attr v0.3.1
-    Checking fs2 v0.4.3
-   Compiling xberg-dart v2.0.0 (/Users/runner/work/xberg/xberg/packages/dart/rust)
-    Checking org v0.3.1
-    Checking similar v3.2.1
-    Checking jotdown v0.10.0
-error[E0308]: mismatched types
-##[error]    --> crates/xberg/src/paddle_ocr/backend.rs:2395:13
-```
-
-</details>
-
 ### CI Docker (`.github/workflows/ci-docker.yaml`)
 
 - Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50730225143 — dark (conclusion: `failure`), 2026-12-21 04:44 UTC
@@ -234,28 +218,6 @@ ERROR: failed to build: failed to solve: process "/bin/ash -o pipefail -c : \"${
 builder-93554716-83d4-4018-bd2a-8fbb249bcb01/builder-93554716-83d4-4018-bd2a-8fbb249bcb010/0c7gm28hmvakn6tk70dcpabbv
 Build summary supported!
 ##[error]buildx failed with: failed to build: failed to solve: process "/bin/ash -o pipefail -c : \"${XBERG_BUILD_ID:?must be passed: --build-arg XBERG_BUILD_ID=<commit sha>; see crates/xberg/build.rs}\" &&     cargo bu…
-```
-
-</details>
-
-### CI Pdfium Scheduled (`.github/workflows/ci-pdfium-scheduled.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50735699413 — dark (conclusion: `failure`), 2026-12-21 05:30 UTC
-- Dark since: 2026-12-21 05:30 UTC (first run of the current streak)
-- Job / step: `Pinned build (ubuntu-latest)` → `Test against the pinned build`
-- Likely cause: function 'normalize_page_content' is never used (crates/xberg/src/core/pipeline/features.rs:70)
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling pastey v0.2.3
-   Compiling hex v0.4.3
-   Compiling jotdown v0.10.0
-   Compiling jpeg-encoder v0.7.1
-   Compiling dotenvy v0.15.7
-   Compiling xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
-error: unused import: `super::*`
-##[error] --> crates/xberg/src/pdf/structure/pipeline/tests/table_model_parallelism.rs:1:5
 ```
 
 </details>

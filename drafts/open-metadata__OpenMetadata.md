@@ -4,36 +4,42 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16134 · **Generated:** 2026-12-21T06:50:21.259Z
+- **Stars:** 16138 · **Generated:** 2026-12-21T12:40:06.397Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- monitor-slack-link (`.github/workflows/monitor-slack-link.yml`): [issue #41232](https://github.com/open-metadata/OpenMetadata/issues/41232) "monitor-slack-link workflow fails on ubuntu-latest (Python 3.9 unavailable) and fails silently"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "monitor-slack-link" workflow failing on main since 2026-11-06
+CI: "UI Browser Tests" workflow failing on main since 2026-12-21
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **monitor-slack-link** workflow (`.github/workflows/monitor-slack-link.yml`) on `main` has been failing since 2026-11-06. Here is what I saw, in case it's useful:
+Hi! The **UI Browser Tests** workflow (`.github/workflows/ui-browser-tests.yml`) on `main` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/50742376996 — dark (conclusion: `failure`), 2026-12-21 06:22 UTC
-- Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
-- Job / step: `monitor-slack-link` → `Set up Python 3.9`
-- Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/50796072873 — dark (conclusion: `failure`), 2026-12-21 12:01 UTC
+- Dark since: 2026-12-21 12:01 UTC (first run of the current streak)
+- Job / step: `browser tests + coverage (shard 6)` → `Fail if tests failed`
+- Likely cause: Tests  1 failed | 759 passed | 35 skipped (795)
 
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  99% (30750/31060)
-Updating files: 100% (31060/31060)
-Updating files: 100% (31060/31060), done.
-Switched to a new branch 'main'
-branch 'main' set up to track 'origin/main'.
-350ca754e10f27f5993774bea4ea2954badc2989
-Version 3.9 was not found in the local cache
-##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
+ % Coverage report from istanbul
+=============================== Coverage summary ===============================
+Statements   : 55.31% ( 54090/97788 )
+Branches     : 36.58% ( 22377/61165 )
+Functions    : 46.28% ( 13250/28626 )
+Lines        : 55.69% ( 53041/95239 )
+================================================================================
+##[error]Process completed with exit code 1.
 ```
 
 </details>

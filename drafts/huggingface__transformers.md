@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170074 · **Generated:** 2026-12-21T06:50:21.259Z
+- **Stars:** 170086 · **Generated:** 2026-12-21T12:40:06.397Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 9 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", "Doctests", +6 more)
+CI: 8 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", "Doctests", +5 more)
 <!-- END TITLE -->
 
 ## Body
@@ -111,46 +111,24 @@ FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle:
 
 </details>
 
-### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
+### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50570152007 — dark (conclusion: `failure`), 2026-12-20 02:24 UTC
-- Dark since: 2026-12-20 02:24 UTC (first run of the current streak)
-- Job / step: `Pipeline CI / PyTorch pipelines (multi-gpu) / Tests (multi-gpu, 0)` → `Run the tests (multi-gpu)`
-- Likely cause: [03:36:09] done in 4009 s
-
-<details><summary>End of the job log</summary>
-
-```
-overlay              587G   28G  560G   5% /
-10.61.112.146:/vol1  984G  850G   84G  92% /mnt/cache
-tmpfs                 16G     0   16G   0% /dev/shm
-Hub cache on the local disk (560 GB free)
-[02:29:19] multi-gpu: 1 folders, 1 worker(s)
-[03:36:09] worker 0: pipelines took 4009 s, exit code 1, 0 left
-[03:36:09] done in 4009 s
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### vLLM Integration Tests (GPU) (`.github/workflows/vllm-ci-gpu-caller.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50573911933 — dark (conclusion: `failure`), 2026-12-20 03:07 UTC
-- Dark since: 2026-12-20 03:07 UTC (first run of the current streak)
-- Job / step: `Test vLLM transformers backend (shard 0 / 4)` → `Test: test_transformers (shard 0 / 4)`
-- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50702594243 — dark (conclusion: `failure`), 2026-12-21 00:42 UTC
+- Dark since: 2026-12-21 00:42 UTC (first run of the current streak)
+- Job / step: `Doc builder` → `Build and push`
+- Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
 
 <details><summary>End of the job log</summary>
 
 ```
-E           ValueError: expected exactly one KV expansion method call
-vllm/model_executor/models/transformers/fusers/mla.py:113: ValueError
------------------------------- Captured log call -------------------------------
-WARNING  transformers.modeling_utils:logging.py:340 You tried to access the `AttentionInterface` with a `config._attn_implementation` set to `None`. This is expected if you use an Attention Module as a standalone Module…
-=========================== short test summary info ============================
-FAILED tests/models/transformers/fusers/test_mla.py::test_update_forward_rewrites_real_attention[None] - ValueError: expected exactly one KV expansion method call
-=================== 1 failed, 44 passed, 2 xfailed in 16.99s ===================
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/d7b27340-fc22-11f1-833a-416ecd980ad2.sh], exit code 1
+  24 | >>> RUN doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean
+  25 |     RUN rm -rf doc-build-dev
+  26 |
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
+builder-8c400d74-6e9a-449e-a509-6f7a6d99d868/builder-8c400d74-6e9a-449e-a509-6f7a6d99d8680/bui6h9oi01m9sfh4f3ecqaycg
+Build summary supported!
+##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
 ```
 
 </details>

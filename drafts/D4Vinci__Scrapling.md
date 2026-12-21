@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/D4Vinci/Scrapling/issues/new
-- **Stars:** 110109 · **Generated:** 2026-12-21T06:50:21.259Z
+- **Stars:** 110144 · **Generated:** 2026-12-21T12:40:06.397Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "Tests" workflow failing on main since 2026-12-17
 <!-- BEGIN BODY -->
 Hi! The **Tests** workflow (`.github/workflows/tests.yml`) on `main` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/D4Vinci/Scrapling/actions/runs/50111050313 — dark (conclusion: `failure`), 2026-12-17 17:13 UTC
+- Latest run on `main`: https://github.com/D4Vinci/Scrapling/actions/runs/50774596218 — dark (conclusion: `failure`), 2026-12-21 09:54 UTC
 - Dark since: 2026-12-17 17:13 UTC (first run of the current streak)
-- Job / step: `tests (3.12, macos-latest, py312)` → `Run tests`
-- Likely cause: evaluation failed :( (668.58 seconds)
+- Job / step: `tests (3.11, macos-latest, py311)` → `Run tests`
+- Likely cause: evaluation failed :( (642.26 seconds)
 
 <details><summary>End of the job log</summary>
 
 ```
-assert False
- +  where False = is_checked()
- +    where is_checked = <Locator frame=<Frame name= url='https://cloudflare-readiness.test/busy'> selector='iframe >> internal:control=enter-frame >> input[type="checkbox"]'>.is_checked
-========== 1 failed, 166 passed, 2557 deselected in 638.54s (0:10:38) ==========
-py312: exit 1 (639.98 seconds) /Users/runner/work/Scrapling/Scrapling/tests> pytest --cov=scrapling --cov-report=xml -m browser --verbose pid=1599
-  py312: FAIL code 1 (664.94=setup[24.96]+cmd[639.98] seconds)
-  evaluation failed :( (668.58 seconds)
+Coverage XML written to file coverage.xml
+=========================== short test summary info ============================
+FAILED ai/test_ai_mcp.py::TestRequestProfiles::test_profile_schemas_share_the_enum_and_keep_titles - KeyError: 'title'
+========== 1 failed, 1381 passed, 1342 deselected in 97.39s (0:01:37) ==========
+py311: exit 1 (99.36 seconds) /Users/runner/work/Scrapling/Scrapling/tests> pytest --cov=scrapling --cov-report=xml -m 'asyncio and not browser' --verbose --cov-append pid=16359
+  py311: FAIL code 1 (638.30=setup[23.57]+cmd[515.37,99.36] seconds)
+  evaluation failed :( (642.26 seconds)
 ##[error]Process completed with exit code 1.
 ```
 

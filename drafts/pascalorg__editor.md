@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/pascalorg/editor/issues/new
-- **Stars:** 26546 · **Generated:** 2026-12-21T06:50:21.259Z
+- **Stars:** 26572 · **Generated:** 2026-12-21T12:40:06.397Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 17782 · **Generated:** 2026-12-21T06:50:21.259Z
+- **Stars:** 17815 · **Generated:** 2026-12-21T12:40:06.397Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50683027291 — dark (conclusion: `failure`), 2026-12-20 21:35 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50748896759 — dark (conclusion: `failure`), 2026-12-21 07:10 UTC
 - Dark since: 2026-12-18 15:28 UTC (first run of the current streak)
 - Job / step: `macos` → `Gate every demo port`
 - Likely cause: rests on  16 error messages not compared
@@ -29,7 +29,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ```
 pass  canary       8 recorded calls of 1 function replayed with a changed expected answer, and every one was reported as different
-pass  held-out     44 fresh and 50 perturbed inputs match the original (seed 61120487, 0.7s); boundary: 0 inputs around 0 constants; 15 constants unused; asked again, the original gives the recorded answer to all 265 re…
+pass  held-out     44 fresh and 50 perturbed inputs match the original (seed 381710403, 0.7s); boundary: 0 inputs around 0 constants; 15 constants unused; asked again, the original gives the recorded answer to all 265 r…
 Gate failed.
 Not ready. No difference was found, but a check failed.
   tested    265 recorded calls, the replay with 8 changed answers, 94 new inputs

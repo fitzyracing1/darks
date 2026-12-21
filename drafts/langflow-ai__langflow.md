@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157405 · **Generated:** 2026-12-21T06:50:21.259Z
+- **Stars:** 157404 · **Generated:** 2026-12-21T12:40:06.397Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans")
+CI: 4 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -80,6 +80,28 @@ playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
 Call log:
   - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Store pytest durations (`.github/workflows/store_pytest_durations.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/50745354972 — dark (conclusion: `failure`), 2026-12-21 06:44 UTC
+- Dark since: 2026-12-21 06:44 UTC (first run of the current streak)
+- Job / step: `measure (main) / Unit Tests - Python 3.14 - Group 8` → `Run unit tests`
+- Likely cause: TestAPIRequestSSRFProtection.test_ssrf_protection_allows_public_urls (src/backend/tests/unit/components/data_source/test_api_request_component.py:610)
+
+<details><summary>End of the job log</summary>
+
+```
+[gw0] [ 35%] PASSED src/backend/tests/unit/components/bundles/google/test_google_bq_sql_executor_component.py::TestBigQueryExecutorComponent::test_execute_sql_success
+src/backend/tests/unit/components/bundles/google/test_google_search_api.py::TestGoogleSearchAPICore::test_search_google_success
+[gw0] [ 35%] PASSED src/backend/tests/unit/components/bundles/google/test_google_search_api.py::TestGoogleSearchAPICore::test_search_google_success
+src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_make_request_timeout
+[gw0] [ 35%] PASSED src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_make_request_timeout
+src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_response_info_content_disposition_path_traversal
+[gw0] [ 35%] PASSED src/backend/tests/unit/components/data_source/test_api_request_component.py::TestAPIRequestComponent::test_response_info_content_disposition_path_traversal
+##[error]TestAPIRequestSSRFProtection.test_ssrf_protection_allows_public_urls
 ```
 
 </details>

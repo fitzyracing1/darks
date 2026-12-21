@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29071 · **Generated:** 2026-12-21T06:50:21.259Z
+- **Stars:** 29071 · **Generated:** 2026-12-21T12:40:06.397Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -49,7 +49,7 @@ Unexpected failures detected: these are not in your expected-failures baseline.
 
 ### PBT campaign (`.github/workflows/pbt-campaign.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50595747434 — dark (conclusion: `cancelled`), 2026-12-20 07:19 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50750640423 — dark (conclusion: `cancelled`), 2026-12-21 07:22 UTC
 - Dark since: 2026-12-19 07:19 UTC (first run of the current streak)
 - Job / step: `campaign` → `Hunt`
 - Likely cause: The job has exceeded the maximum execution time of 20m0s
@@ -60,8 +60,8 @@ Unexpected failures detected: these are not in your expected-failures baseline.
  + watchfiles==1.2.0
  + wcwidth==0.8.2
  + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4222]
-Cache not found for input keys: pbt-db-50595747434-1, pbt-db-
+##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4106]
+Cache not found for input keys: pbt-db-50750640423-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.
