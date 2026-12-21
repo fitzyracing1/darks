@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16130 · **Generated:** 2026-12-21T00:57:22.137Z
+- **Stars:** 16134 · **Generated:** 2026-12-21T06:50:21.259Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "monitor-slack-link" workflow failing on main since 2026-11-06
 <!-- BEGIN BODY -->
 Hi! The **monitor-slack-link** workflow (`.github/workflows/monitor-slack-link.yml`) on `main` has been failing since 2026-11-06. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/50701153644 — dark (conclusion: `failure`), 2026-12-21 00:29 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/50742376996 — dark (conclusion: `failure`), 2026-12-21 06:22 UTC
 - Dark since: 2026-11-06 22:08 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Set up Python 3.9`
 - Likely cause: The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
@@ -31,7 +31,7 @@ Updating files: 100% (31060/31060)
 Updating files: 100% (31060/31060), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-a06e336915a197a7c42107b14de7c49263097a28
+350ca754e10f27f5993774bea4ea2954badc2989
 Version 3.9 was not found in the local cache
 ##[error]The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04.
 ```

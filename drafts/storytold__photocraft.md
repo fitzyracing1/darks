@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85296 · **Generated:** 2026-12-21T00:57:22.137Z
+- **Stars:** 85335 · **Generated:** 2026-12-21T06:50:21.259Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "PhotoCraft unsigned nightly")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50570128858 — dark (conclusion: `failure`), 2026-12-20 02:24 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50714321310 — dark (conclusion: `failure`), 2026-12-21 02:26 UTC
 - Dark since: 2026-12-05 02:26 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: The action has timed out.
@@ -29,13 +29,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-test spill::tests::placeholders_of_an_unreadable_tile_never_abort_on_allocation ... ok
-test spill::tests::an_unreadable_tile_reads_zeros_without_allocating ... ok
-test spill::tests::scratch_growth_preserves_the_larger_of_one_gib_or_five_percent ... ok
-error: test failed, to rerun pass `-p photocraft-raster --lib`
+   Compiling cap v0.1.2
+   Compiling photocraft-web v0.24.6 (/home/runner/work/photocraft/photocraft/apps/photocraft-web)
+   Compiling photocraft-oil-round-proof v0.24.6 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
+error: could not compile `photocraft-ui-egui` (lib test)
 Caused by:
-  process didn't exit successfully: `/var/tmp/craft-target/debug/build/photocraft-raster/544aca01dda4de15/out/photocraft_raster-544aca01dda4de15` (signal: 11, SIGSEGV: invalid memory reference)
-test spill::tests::failed_read_retains_backing_and_blocks_commit_until_repaired ...
+  process didn't exit successfully: `/root/.rustup/toolchains/1.100.0-x86_64-unknown-freebsd/bin/rustc --crate-name photocraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=diagnostic-rende…
+warning: build failed, waiting for other jobs to finish...
 ##[error]Process completed with exit code 101.
 ```
 
@@ -43,7 +43,7 @@ test spill::tests::failed_read_retains_backing_and_blocks_commit_until_repaired 
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50575727962 — dark (conclusion: `cancelled`), 2026-12-20 03:28 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50721665475 — dark (conclusion: `cancelled`), 2026-12-21 03:30 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -53,34 +53,12 @@ test spill::tests::failed_read_retains_backing_and_blocks_commit_until_repaired 
 ```
    Compiling photocraft-gpu v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/gpu)
    Compiling kittest v0.5.0
-   Compiling memory-stats v1.2.0
    Compiling open v5.4.5
-   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=327a96f97134fe6b677b902a02534d4583043c4c#327a96f9)
+   Compiling memory-stats v1.2.0
    Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
+   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=600b52a40c0198f45567e3768eb359182aae7675#600b52a4)
    Compiling wat v1.263.0
 ##[error]The operation was canceled.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50574714320 — dark (conclusion: `failure`), 2026-12-20 03:16 UTC
-- Dark since: 2026-12-16 11:46 UTC (first run of the current streak)
-- Job / step: `gate / test 1/4 (artcraft-k8s-main)` → `Gate`
-- Likely cause: skip  panic_hunt
-
-<details><summary>End of the job log</summary>
-
-```
-  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
-    test(=gpu::explicit_flags_override_environment) |
-    test(=gpu::convert_and_run_honor_gpu_flag_and_preserve_stdout_protocol) |
-    test(=gpu::batch_recovers_renderer_after_failed_item_and_preserves_gpu_policy) |
-    test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
-  ))) & (binary_id(=photocraft-cli::it) | binary_id(=photocraft-compose::global_state) | binary_id(=photocraft-engine-paint) | binary_id(=photocraft-engine::panic_hunt) | binary_id(=photocraft-format::it) | binary_id(=p…
-  skip  panic_hunt
-##[error]Process completed with exit code 1.
 ```
 
 </details>

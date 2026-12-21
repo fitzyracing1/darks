@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mksglu/context-mode/issues/new
-- **Stars:** 43236 · **Generated:** 2026-12-21T00:57:22.137Z
+- **Stars:** 43390 · **Generated:** 2026-12-21T06:50:21.259Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -21,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### weekly (`.github/workflows/weekly.yml`)
 
-- Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/49210453657 — dark (conclusion: `failure`), 2026-12-14 04:11 UTC
+- Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/50725854481 — dark (conclusion: `failure`), 2026-12-21 04:08 UTC
 - Dark since: 2026-11-09 04:09 UTC (first run of the current streak)
 - Job / step: `weekly` → `Run node scripts/release/smoke.mjs --ref release --agent claude-code`
 - Likely cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@modelcontextprotocol/sdk' imported from /home/runner/work/context-mode/context-mode/scripts/release/smoke.mjs
@@ -35,7 +34,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
     at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33) {
   code: 'ERR_MODULE_NOT_FOUND'
 }
-Node.js v24.22.3
+Node.js v24.24.0
 ##[error]Process completed with exit code 1.
 ```
 
@@ -43,22 +42,22 @@ Node.js v24.22.3
 
 ### ci (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/50703251831 — dark (conclusion: `cancelled`), 2026-12-21 00:48 UTC
+- Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/50727460964 — dark (conclusion: `failure`), 2026-12-21 04:21 UTC
 - Dark since: 2026-12-20 22:53 UTC (first run of the current streak)
-- Job / step: `setup e2e (ubuntu-latest)` → `GP-SETUP npm pack, global install, setup twice, remove byte for byte`
-- Likely cause: The run was canceled by @mksglu.
+- Job / step: `ci (windows-latest, node 26)` → `v2 unit tests (TECH-SPEC 6.2a, DEVIATIONS D-M1-13, same as gate layer v2-unit)`
+- Likely cause: expected: 0,
 
 <details><summary>End of the job log</summary>
 
 ```
-added 119 packages, and audited 120 packages in 5s
-47 packages are looking for funding
-  run `npm fund` for details
-2 vulnerabilities (1 moderate, 1 high)
-To address all issues (including breaking changes), run:
-  npm audit fix --force
-Run `npm audit` for details.
-##[error]The operation was canceled.
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 1,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+##[error]Process completed with exit code 1.
 ```
 
 </details>

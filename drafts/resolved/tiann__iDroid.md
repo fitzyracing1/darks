@@ -1,8 +1,8 @@
 <!-- dark-draft: tiann/iDroid -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: tiann/iDroid
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-21); nothing to file
 - **Would be filed at:** https://github.com/tiann/iDroid/issues/new
 - **Stars:** 17683 · **Generated:** 2026-12-21T00:57:22.137Z
 - Nothing in this file has been sent anywhere.

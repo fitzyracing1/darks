@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8056 · **Generated:** 2026-12-21T00:57:22.137Z
+- **Stars:** 8056 · **Generated:** 2026-12-21T06:50:21.259Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `next` have been dark recently. Details below, in case th
 
 ### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/50578603955 — dark (conclusion: `failure`), 2026-12-20 04:01 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/50725181811 — dark (conclusion: `failure`), 2026-12-21 04:02 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -32,9 +32,9 @@ hint:
 hint: Disable this message with "git config set advice.defaultBranchName false"
 Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.git/
 The process '/usr/bin/git' failed with exit code 1
-Waiting 10 seconds before trying again
+Waiting 12 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
-Waiting 11 seconds before trying again
+Waiting 13 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
 ```
 
@@ -42,25 +42,9 @@ Waiting 11 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/50530874789 — dark (conclusion: `failure`), 2026-12-19 19:38 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/50713509730 — dark (conclusion: `failure`), 2026-12-21 02:19 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
-- Job / step: `[DDB-OS,DDB] api-headless-cms-ddb-es` → `Run tests`
-- Likely cause: AssertionError: expected { must: [ { …(1) } ], …(4) } to deeply equal { must: [ { …(1) } ], …(4) } (v6/packages/api-headless-cms-ddb-es/__tests__/filtering.test.ts:666)
-
-<details><summary>End of the job log</summary>
-
-```
-    666|         expect(query).toEqual(expected);
-       |                       ^
-    667|     });
-    668|
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/7]⎯
-   Start at  19:47:02
-   Duration  71.63s (setup 62%, tests 28%, transform 9%, import 1%)
-##[error]AssertionError: expected { must: [], must_not: [], …(2) } to deeply equal { must: [], must_not: [], …(2) }
-```
-
-</details>
+- Likely cause: no cause found in annotations
 
 If this is already known or expected, feel free to close. Thanks for maintaining webiny-js!
 

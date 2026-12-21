@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170060 · **Generated:** 2026-12-21T00:57:22.137Z
+- **Stars:** 170074 · **Generated:** 2026-12-21T06:50:21.259Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 10 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +7 more)
+CI: 9 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", "Doctests", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -20,56 +20,34 @@ CI: 10 workflows dark on main ("Build docker images (scheduled)", "Self-hosted r
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50560149159 — dark (conclusion: `failure`), 2026-12-20 00:35 UTC
-- Dark since: 2026-12-19 00:34 UTC (first run of the current streak)
-- Job / step: `Doc builder` → `Build and push`
-- Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
-
-<details><summary>End of the job log</summary>
-
-```
-  24 | >>> RUN doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean
-  25 |     RUN rm -rf doc-build-dev
-  26 |
---------------------
-ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
-builder-caa2a012-70db-414b-a0d7-d243bae2cded/builder-caa2a012-70db-414b-a0d7-d243bae2cded0/frkjs1k3mtltcigegkrpef56l
-Build summary supported!
-##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
-```
-
-</details>
-
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50636568754 — dark (conclusion: `startup_failure`), 2026-12-20 14:19 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50713809178 — dark (conclusion: `startup_failure`), 2026-12-21 02:22 UTC
 - Dark since: 2026-12-19 02:19 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
 ### Self-hosted runner (Intel Gaudi3 scheduled CI caller) (`.github/workflows/self-scheduled-intel-gaudi3-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50569725115 — dark (conclusion: `failure`), 2026-12-20 02:19 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50713823176 — dark (conclusion: `failure`), 2026-12-21 02:22 UTC
 - Dark since: 2026-12-19 02:19 UTC (first run of the current streak)
-- Job / step: `Pipeline CI / Pipelines (2gaudi)`
-- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-2gaudi' not found
+- Job / step: `Pipeline CI / Pipelines (1gaudi)`
+- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-1gaudi' not found
 
 ### Doctests (`.github/workflows/doctests.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50569851398 — dark (conclusion: `failure`), 2026-12-20 02:21 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50713977112 — dark (conclusion: `failure`), 2026-12-21 02:23 UTC
 - Dark since: 2026-12-19 02:20 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### Nvidia CI - Flash Attn (`.github/workflows/self-scheduled-flash-attn-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50569966559 — dark (conclusion: `failure`), 2026-12-20 02:22 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50714147679 — dark (conclusion: `failure`), 2026-12-21 02:25 UTC
 - Dark since: 2026-12-19 02:21 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50569995703 — dark (conclusion: `failure`), 2026-12-20 02:22 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50714236245 — dark (conclusion: `failure`), 2026-12-21 02:26 UTC
 - Dark since: 2026-12-19 02:22 UTC (first run of the current streak)
 - Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-4xlarge-cache)` → `Run all pipeline tests on GPU`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
@@ -83,37 +61,37 @@ FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroSho
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - torch.AcceleratorError: CUDA error: unknown error
 Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
-===== 95 failed, 205 passed, 12 skipped, 32 warnings in 884.82s (0:14:44) ======
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/585008c0-fc1c-11f1-b63d-4b73eb61d16b.sh], exit code 1
+===== 95 failed, 205 passed, 12 skipped, 32 warnings in 865.31s (0:14:25) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/0b148d90-fce6-11f1-9ae9-237a480cf2d9.sh], exit code 1
 ```
 
 </details>
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50574048122 — dark (conclusion: `failure`), 2026-12-20 03:09 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50719259475 — dark (conclusion: `failure`), 2026-12-21 03:10 UTC
 - Dark since: 2026-12-19 03:08 UTC (first run of the current streak)
-- Job / step: `Test vLLM transformers backend (shard 0 / 4)` → `Test: test_transformers (shard 0 / 4)`
+- Job / step: `Test vLLM vs transformers outputs (shard 0 / 4)` → `Test: pooling API and logprobs`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
-    check_logprobs_close(
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=========================== short test summary info ============================
-FAILED tests/models/transformers/fusers/test_mla.py::test_update_forward_rewrites_real_attention[None] - ValueError: expected exactly one KV expansion method call
-= 1 failed, 60 passed, 2 skipped, 2 deselected, 2 xfailed, 3 warnings in 419.55s (0:06:59) =
-/root/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutd…
-  warnings.warn('resource_tracker: There appear to be %d '
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/85823040-fc24-11f1-979f-d1e2863ba734.sh], exit code 1
+configfile: pyproject.toml
+plugins: platformdirs-4.16.0, random-order-1.2.0, env-1.2.0, rich-0.3.0, rerunfailures-15.1, xdist-3.9.0, anyio-4.16.0, timeout-2.4.0, asyncio-1.5.0, order-1.5.0, hf-doc-builder-0.6.0, huggingface_hub-2.8.0, opentelemet…
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+ERROR: file or directory not found: tests/entrypoints/pooling/embed/test_online.py::test_completion_request
+collecting ... collected 0 items
+Running 0 items in this shard:
+============================ no tests ran in 0.01s =============================
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/8179a9d0-fcf4-11f1-bd6f-593cab1d92d9.sh], exit code 4
 ```
 
 </details>
 
 ### SGLang Integration Tests (`.github/workflows/sglang-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50574297388 — dark (conclusion: `failure`), 2026-12-20 03:12 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50719632821 — dark (conclusion: `failure`), 2026-12-21 03:13 UTC
 - Dark since: 2026-12-19 03:10 UTC (first run of the current streak)
 - Job / step: `SGLang integration (processors-and-mappings)` → `Run canonical SGLang integration tests`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
@@ -127,8 +105,8 @@ FAILED tests/models/transformers/fusers/test_mla.py::test_update_forward_rewrite
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_dict_without_rope_type - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_non_dict_rope_scaling - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle::test_tied_embedding_plan_normalizes - Exception: retry() exceed maximum number of retries.
-======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 9.15s =========
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/e18c50f0-fc3d-11f1-af5c-2b3cd297a468.sh], exit code 1
+======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 8.80s =========
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/4301d790-fcf4-11f1-b962-850d261239c5.sh], exit code 1
 ```
 
 </details>

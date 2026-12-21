@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29070 · **Generated:** 2026-12-21T00:57:22.137Z
+- **Stars:** 29071 · **Generated:** 2026-12-21T06:50:21.259Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -27,7 +27,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### TypeScript MCP conformance nightly (main) (`.github/workflows/ts-conformance-nightly.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50590861357 — dark (conclusion: `failure`), 2026-12-20 06:23 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50743783717 — dark (conclusion: `failure`), 2026-12-21 06:32 UTC
 - Dark since: 2026-12-18 06:24 UTC (first run of the current streak)
 - Job / step: `TS MCP conformance vs main (server)` → `Run conformance (server, suite=all)`
 - Likely cause: Unexpected failures detected: these are not in your expected-failures baseline.
@@ -71,10 +71,10 @@ bringing up nodes...
 
 ### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50570778961 — dark (conclusion: `failure`), 2026-12-20 02:31 UTC
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50714930200 — dark (conclusion: `failure`), 2026-12-21 02:32 UTC
 - Dark since: 2026-12-20 02:31 UTC (first run of the current streak)
 - Job / step: `agno test suite` → `Run agno's MCP tests`
-- Likely cause: ====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 405.88s (0:06:45) ======
+- Likely cause: ====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 337.46s (0:05:37) ======
 
 <details><summary>End of the job log</summary>
 
@@ -85,30 +85,30 @@ FAILED tests/unit/os/test_mcp_auth_tier2.py::test_tier2_authorize_gate_reads_the
  +  where 404 = <Response [404 Not Found]>.status_code
 FAILED tests/unit/os/test_mcp_auth_tier2.py::test_tier2_authorize_gate_reads_the_path_as_the_router_does[/mcp%0A/] - assert 404 == 401
  +  where 404 = <Response [404 Not Found]>.status_code
-====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 405.88s (0:06:45) ======
+====== 2 failed, 1127 passed, 1 skipped, 29 warnings in 337.46s (0:05:37) ======
 ##[error]Process completed with exit code 1.
 ```
 
 </details>
 
-### TypeScript release (`.github/workflows/ts-release.yml`)
+### Conformance pin check (`.github/workflows/check-conformance-pin.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50678454101 — dark (conclusion: `failure`), 2026-12-20 20:52 UTC
-- Dark since: 2026-12-20 20:52 UTC (first run of the current streak)
-- Job / step: `TS release` → `Create Release PR or publish to npm`
-- Likely cause: GitHub Actions is not permitted to create or approve pull requests. - https://docs.github.com/rest/pulls/pulls#create-a-pull-request
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50719101497 — dark (conclusion: `failure`), 2026-12-21 03:09 UTC
+- Dark since: 2026-12-21 03:09 UTC (first run of the current streak)
+- Job / step: `Check conformance pin` → `Compare pin with newest published version`
+- Likely cause: @modelcontextprotocol/conformance 0.2.0 is published; tests/conformance pins 0.2.0-alpha.12. Bump CONFORMANCE_VERSION (or unpin if 0.2.0 is stable).
 
 <details><summary>End of the job log</summary>
 
 ```
-6 vulnerabilities (1 low, 4 moderate, 1 high)
-To address issues that do not require attention, run:
-  npm audit fix
-To address all issues (including breaking changes), run:
-  npm audit fix --force
-Run `npm audit` for details.
-Creating pull request
-##[error]GitHub Actions is not permitted to create or approve pull requests. - https://docs.github.com/rest/pulls/pulls#create-a-pull-request
+/home/runner/work/_temp/git-credentials-20bf3b10-8142-4576-a4cf-eea7f469ab2c.config
+/home/runner/work/_temp/git-credentials-20bf3b10-8142-4576-a4cf-eea7f469ab2c.config
+/github/runner_temp/git-credentials-20bf3b10-8142-4576-a4cf-eea7f469ab2c.config
+/github/runner_temp/git-credentials-20bf3b10-8142-4576-a4cf-eea7f469ab2c.config
+Removing credentials config '/home/runner/work/_temp/git-credentials-20bf3b10-8142-4576-a4cf-eea7f469ab2c.config'
+Pinned: 0.2.0-alpha.12
+Newest: 0.2.0
+##[error]@modelcontextprotocol/conformance 0.2.0 is published; tests/conformance pins 0.2.0-alpha.12. Bump CONFORMANCE_VERSION (or unpin if 0.2.0 is stable).
 ```
 
 </details>

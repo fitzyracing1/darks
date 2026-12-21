@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50209 · **Generated:** 2026-12-21T00:57:22.137Z
+- **Stars:** 50216 · **Generated:** 2026-12-21T06:50:21.259Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,10 +20,10 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Cache warm (`.github/workflows/cache-warm.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50569869131 — dark (conclusion: `failure`), 2026-12-20 02:21 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50714006704 — dark (conclusion: `failure`), 2026-12-21 02:24 UTC
 - Dark since: 2026-12-12 02:27 UTC (first run of the current streak)
 - Job / step: `warm-unix (macos-15-intel, cc, c++)` → `ccache stats`
-- Likely cause: /Users/runner/work/_temp/76fd2507-20f6-4e6d-a858-50e7dc161370.sh: line 1: ccache: command not found
+- Likely cause: /Users/runner/work/_temp/87a3b10a-2d24-4495-b085-1594e7e7307a.sh: line 1: ccache: command not found
 
 <details><summary>End of the job log</summary>
 
@@ -33,8 +33,8 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 		build/c/t/tests/test_main.o build/c/t/tests/test_coverage_children.o build/c/t/tests/test_coverage_parent_failure.o build/c/t/tests/test_arena.o build/c/t/tests/test_hash_table.o build/c/t/tests/test_dyn_array.o build…
 		build/c/mimalloc.o build/c/sqlite3.o  build/c/grammar_ada.o build/c/grammar_agda.o build/c/grammar_apex.o build/c/grammar_arkts.o build/c/grammar_assembly.o build/c/grammar_astro.o build/c/grammar_awk.o build/c/gramma…
 		-lm -lstdc++ -lpthread -lz -fsanitize=address,undefined -fno-omit-frame-pointer
-/Users/runner/work/_temp/76fd2507-20f6-4e6d-a858-50e7dc161370.sh: line 1: ccache: command not found
-/Users/runner/work/_temp/76fd2507-20f6-4e6d-a858-50e7dc161370.sh: line 1: ccache: command not found
+/Users/runner/work/_temp/87a3b10a-2d24-4495-b085-1594e7e7307a.sh: line 1: ccache: command not found
+/Users/runner/work/_temp/87a3b10a-2d24-4495-b085-1594e7e7307a.sh: line 1: ccache: command not found
 ##[error]Process completed with exit code 127.
 ```
 
