@@ -4,34 +4,45 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66013 · **Generated:** 2026-12-22T00:48:04.744Z
+- **Stars:** 66024 · **Generated:** 2026-12-22T06:43:13.671Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- Fuzz (`.github/workflows/fuzz.yml`): [issue #24237](https://github.com/webpack/webpack/issues/24237) "Fuzz: syntax invariants"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Github Actions", "Benchmarks")
+CI: "Github Actions" workflow failing on main since 2026-12-21
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
 
-### Github Actions (`.github/workflows/test.yml`)
-
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/50929807369 — dark (conclusion: `cancelled`), 2026-12-21 23:54 UTC
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/50974631990 — dark (conclusion: `failure`), 2026-12-22 04:44 UTC
 - Dark since: 2026-12-21 13:18 UTC (first run of the current streak)
-- Job / step: `validate-legacy-node`
-- Likely cause: The run was canceled by @alexander-akait.
+- Job / step: `lint` → `Run yarn lint`
+- Likely cause: lib/javascript/parse-error-codes.js is up to date
 
-### Benchmarks (`.github/workflows/benchmarks.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/50929807333 — dark (conclusion: `cancelled`), 2026-12-21 23:54 UTC
-- Dark since: 2026-12-21 23:15 UTC (first run of the current streak)
-- Job / step: `benchmark (4/8)`
-- Likely cause: The run was canceled by @alexander-akait.
+```
+$ yarn lint:types-module-test
+$ yarn lint:types-benchmark
+$ yarn lint:types
+$ yarn lint:types-test
+$ yarn lint:code
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining webpack!
 

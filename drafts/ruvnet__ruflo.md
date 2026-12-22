@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ruvnet/ruflo/issues/new
-- **Stars:** 84889 · **Generated:** 2026-12-22T00:48:04.744Z
+- **Stars:** 84904 · **Generated:** 2026-12-22T06:43:13.671Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ clone tracker: 5/5 repo(s) failed (ruvnet/ruflo, ruvnet/agentdb, ruvnet/agentic-
 
 ### CVE Audit Gate (`.github/workflows/cve-audit.yml`)
 
-- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/50723633140 — dark (conclusion: `failure`), 2026-12-21 03:48 UTC
+- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/50966278662 — dark (conclusion: `failure`), 2026-12-22 03:47 UTC
 - Dark since: 2026-12-17 03:48 UTC (first run of the current streak)
 - Job / step: `Audit root (critical-blocking)` → `npm audit — critical gate (must be 0)`
 - Likely cause: undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor - https://github.com/advisories/GHSA-55wc-3pg8-jfw6
@@ -52,7 +52,7 @@ clone tracker: 5/5 repo(s) failed (ruvnet/ruflo, ruvnet/agentdb, ruvnet/agentic-
 ```
   Depends on vulnerable versions of zod
   node_modules/@claude-flow/plugin-gastown-bridge
-36 vulnerabilities (19 moderate, 16 high, 1 critical)
+34 vulnerabilities (1 low, 16 moderate, 16 high, 1 critical)
 To address issues that do not require attention, run:
   npm audit fix
 To address all issues (including breaking changes), run:

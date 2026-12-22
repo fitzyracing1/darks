@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9728 · **Generated:** 2026-12-22T00:48:04.744Z
+- **Stars:** 9729 · **Generated:** 2026-12-22T06:43:13.671Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 8 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +5 more)
+CI: 9 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -152,22 +152,22 @@ BW02: Using flags on `run` requires at least BATS_VERSION=1.5.0. Use `bats_requi
 
 ### CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50721216108 — dark (conclusion: `failure`), 2026-12-21 03:26 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50962794612 — dark (conclusion: `failure`), 2026-12-22 03:24 UTC
 - Dark since: 2026-12-21 03:26 UTC (first run of the current streak)
-- Job / step: `Check shard 0/2` → `Read the documents of shard 0/2 and compare them with the reference`
-- Likely cause: {"expected_inputs": 1, "actual_ocr_inputs": 1, "expected_tokens": 60, "actual_tokens": 60}
+- Job / step: `Build the CLI` → `Build the release CLI`
+- Likely cause: associated function 'new' is never used (crates/xberg/src/paddle_ocr/backend.rs:245)
 
 <details><summary>End of the job log</summary>
 
 ```
-	libpthread.so.0 => /usr/lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fadb59c9000)
-/home/runner/work/_temp/tessdata/eng.traineddata: OK
-/home/runner/work/_temp/tessdata/osd.traineddata: OK
-Reference: run 50575386348, commit ce2d287a808675f76ea884c7376da62c2fc81684
-documents on disk: 3903
-documents in the reference: 3777
-the reference reference was built by tokenizer unrecorded, this checker uses tokenizer 2; its words are not comparable. Run the workflow with `rebaseline` to replace the reference.
-##[error]Process completed with exit code 1.
+   Compiling minijinja v3.1.0
+   Compiling org v0.3.1
+   Compiling xberg-cli v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-cli)
+   Compiling similar v3.2.1
+   Compiling jotdown v0.10.0
+   Compiling clap_complete v4.6.12
+error: associated function `new` is never used
+##[error]   --> crates/xberg/src/paddle_ocr/backend.rs:245:8
 ```
 
 </details>
@@ -190,6 +190,28 @@ the reference reference was built by tokenizer unrecorded, this checker uses tok
    Compiling xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
 error: unused import: `super::*`
 ##[error] --> crates/xberg/src/pdf/structure/pipeline/tests/table_model_parallelism.rs:1:5
+```
+
+</details>
+
+### CI Newest Dependencies (`.github/workflows/ci-newest-deps.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50974601444 — dark (conclusion: `failure`), 2026-12-22 04:44 UTC
+- Dark since: 2026-12-22 04:44 UTC (first run of the current streak)
+- Job / step: `Newest compatible dependencies` → `Check the shipped feature closure`
+- Likely cause: this function has too many arguments (8/7) (crates/xberg/src/extractors/pdf/extraction.rs:466)
+
+<details><summary>End of the job log</summary>
+
+```
+    Checking wiremock v0.6.5
+    Checking tokio-test v0.4.6
+    Checking qrcode v0.15.0
+    Checking jpeg-encoder v0.7.1
+    Checking dotenvy v0.15.7
+    Checking xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
+error[E0308]: mismatched types
+##[error]   --> crates/xberg/src/extractors/pdf/ocr/read_reuse_tests.rs:565:73
 ```
 
 </details>

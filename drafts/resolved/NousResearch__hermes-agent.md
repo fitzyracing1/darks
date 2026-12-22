@@ -1,8 +1,8 @@
 <!-- dark-draft: NousResearch/hermes-agent -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: NousResearch/hermes-agent
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-22); nothing to file
 - **Would be filed at:** https://github.com/NousResearch/hermes-agent/issues/new
 - **Stars:** 275216 · **Generated:** 2026-12-22T00:48:04.744Z
 - Nothing in this file has been sent anywhere.

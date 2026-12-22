@@ -4,8 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19822 · **Generated:** 2026-12-22T00:48:04.744Z
+- **Stars:** 19819 · **Generated:** 2026-12-22T06:43:13.671Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- check-externals (`.github/workflows/check-externals.yml`): [issue #4699](https://github.com/rocketride-org/rocketride-server/issues/4699) "check-externals CI lane: the job token reaches the step that runs third-party packages, and a result row can start a line with ::", [issue #4523](https://github.com/rocketride-org/rocketride-server/issues/4523) "Nightly check-externals: the engine aborts on Linux importing matplotlib, so the run reports nothing", [issue #4534](https://github.com/rocketride-org/rocketride-server/issues/4534) "check-externals: read client-python's run-time dependencies from pyproject.toml, not a copied file", [issue #4553](https://github.com/rocketride-org/rocketride-server/issues/4553) "check-externals own-folder: a process of its own can install into the engine's packages when its compile succeeds"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -18,21 +24,21 @@ CI: "CI" workflow failing on develop since 2026-12-21
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `develop` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
 
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/50843095382 — dark (conclusion: `failure`), 2026-12-21 16:12 UTC
+- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/50951201721 — dark (conclusion: `failure`), 2026-12-22 02:09 UTC
 - Dark since: 2026-12-21 16:11 UTC (first run of the current streak)
-- Job / step: `Build / Windows Server 2022` → `Run the test suites`
+- Job / step: `Build / Ubuntu 22.04` → `Test the node container image / Linux`
 - Likely cause: Message: Python error 1
 
 <details><summary>End of the job log</summary>
 
 ```
-= 1 failed, 17391 passed, 299 skipped, 363 deselected, 43 warnings in 1328.26s (0:22:08) =
-[648MB] Exit: Python (ap:0x3c) init.cpp:690
         Message: Python error 1
-    at ChildProcess.<anonymous> (D:\a\rocketride-server\rocketride-server\scripts\lib\exec.js:266:12)
+    at ChildProcess.<anonymous> (/home/runner/work/rocketride-server/rocketride-server/scripts/lib/exec.js:266:12)
     at ChildProcess.emit (node:events:519:28)
     at maybeClose (node:internal/child_process:1101:16)
-    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
+    at Socket.<anonymous> (node:internal/child_process:456:11)
+    at Socket.emit (node:events:519:28)
+    at Pipe.<anonymous> (node:net:347:12)
 ##[error]Process completed with exit code 1.
 ```
 
