@@ -4,15 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50251 · **Generated:** 2026-12-22T06:43:13.671Z
+- **Stars:** 50263 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("Cache warm", "Nightly Soak", "Release", +2 more)
+CI: 3 workflows dark on main ("Cache warm", "Nightly Soak", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -85,34 +83,6 @@ PROVENANCE AUDIT FAILED: 1 unexplained verdict(s)
 ```
 
 </details>
-
-### CodeQL SAST (`.github/workflows/codeql.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50988174449 — dark (conclusion: `cancelled`), 2026-12-22 06:13 UTC
-- Dark since: 2026-12-22 05:33 UTC (first run of the current streak)
-- Job / step: `analyze (c-cpp, manual, codeql-cpp)` → `Build for CodeQL analysis (full)`
-- Likely cause: Canceling since a higher priority waiting request for codeql-c-cpp-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-gcc   -std=c11 -D_DEFAULT_SOURCE -O2 -w -Iinternal/cbm -Iinternal/cbm/vendored/ts_runtime/include -Iinternal/cbm/vendored/ts_runtime/src   -c -o build/c/prod_grammar_zsh.o internal/cbm/grammar_zsh.c
-gcc   -std=c11 -D_DEFAULT_SOURCE -O2 -w -Iinternal/cbm -Iinternal/cbm/vendored/ts_runtime/include -Iinternal/cbm/vendored/ts_runtime/src   -c -o build/c/prod_ts_runtime.o internal/cbm/ts_runtime.c
-gcc   -std=c11 -D_DEFAULT_SOURCE -O2 -w -Iinternal/cbm -Iinternal/cbm/vendored/ts_runtime/include -Iinternal/cbm/vendored/ts_runtime/src    -MMD -MP -MF build/c/prod_lsp_all.d -c -o build/c/prod_lsp_all.o internal/cbm/l…
-g++   -std=c++14 -Wall -Wextra -Werror -Wno-unused-parameter -Iinternal/cbm -Iinternal/cbm/vendored/ts_runtime/include -O2   -w -Iinternal/cbm/vendored -c -o build/c/prod_preprocessor.o internal/cbm/preprocessor.cpp
-gcc   -std=c11 -D_DEFAULT_SOURCE -O2 -w  -Iinternal/cbm -c -o build/c/prod_lz4.o internal/cbm/vendored/lz4/lz4.c
-gcc   -std=c11 -D_DEFAULT_SOURCE -O2 -w  -Iinternal/cbm/vendored/lz4 -c -o build/c/prod_lz4hc.o internal/cbm/vendored/lz4/lz4hc.c
-gcc   -std=c11 -D_DEFAULT_SOURCE -O2 -w  -Iinternal/cbm/vendored/zstd -c -o build/c/prod_zstd.o internal/cbm/vendored/zstd/zstd.c
-##[error]The operation was canceled.
-```
-
-</details>
-
-### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50988174602 — dark (conclusion: `cancelled`), 2026-12-22 06:13 UTC
-- Dark since: 2026-12-22 05:33 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining codebase-memory-mcp!
 

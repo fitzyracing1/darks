@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66024 · **Generated:** 2026-12-22T06:43:13.671Z
+- **Stars:** 66033 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -24,7 +24,7 @@ CI: "Github Actions" workflow failing on main since 2026-12-21
 <!-- BEGIN BODY -->
 Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/50974631990 — dark (conclusion: `failure`), 2026-12-22 04:44 UTC
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/50979019849 — dark (conclusion: `failure`), 2026-12-22 05:13 UTC
 - Dark since: 2026-12-21 13:18 UTC (first run of the current streak)
 - Job / step: `lint` → `Run yarn lint`
 - Likely cause: lib/javascript/parse-error-codes.js is up to date

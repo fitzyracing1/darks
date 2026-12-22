@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170122 · **Generated:** 2026-12-22T06:43:13.671Z
+- **Stars:** 170144 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", "Doctests", +3 more)
+CI: 8 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Build docker images (scheduled)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +5 more)
 <!-- END TITLE -->
 
 ## Body
@@ -25,6 +25,28 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 - Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50953079543 — dark (conclusion: `startup_failure`), 2026-12-22 02:21 UTC
 - Dark since: 2026-12-19 02:19 UTC (first run of the current streak)
 - Likely cause: run startup_failure
+
+### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50936537032 — dark (conclusion: `failure`), 2026-12-22 00:35 UTC
+- Dark since: 2026-12-22 00:35 UTC (first run of the current streak)
+- Job / step: `Doc builder` → `Build and push`
+- Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
+
+<details><summary>End of the job log</summary>
+
+```
+  24 | >>> RUN doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean
+  25 |     RUN rm -rf doc-build-dev
+  26 |
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
+builder-158f18e9-75c7-47de-8f98-8f5137b5eb2e/builder-158f18e9-75c7-47de-8f98-8f5137b5eb2e0/cd3dttnf2mrh6oihwayu95p19
+Build summary supported!
+##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
+```
+
+</details>
 
 ### Self-hosted runner (Intel Gaudi3 scheduled CI caller) (`.github/workflows/self-scheduled-intel-gaudi3-caller.yml`)
 
@@ -44,6 +66,28 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 - Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50953639776 — dark (conclusion: `failure`), 2026-12-22 02:24 UTC
 - Dark since: 2026-12-22 02:24 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
+
+### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/50953691114 — dark (conclusion: `failure`), 2026-12-22 02:24 UTC
+- Dark since: 2026-12-22 02:24 UTC (first run of the current streak)
+- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-12xlarge-cache)` → `Run all pipeline tests on GPU`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+FAILED tests/pipelines/test_pipelines_keypoint_matching.py::KeypointMatchingPipelineTests::test_single_pair - torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_large_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+===== 142 failed, 159 passed, 11 skipped, 41 warnings in 801.04s (0:13:21) =====
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/203ba540-fdaf-11f1-b54c-29a4e8dce1a3.sh], exit code 1
+```
+
+</details>
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 

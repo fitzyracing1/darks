@@ -4,19 +4,22 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29081 · **Generated:** 2026-12-22T06:43:13.671Z
+- **Stars:** 29079 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "TypeScript MCP conformance nightly (main)" workflow failing on main since 2026-12-18
+CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **TypeScript MCP conformance nightly (main)** workflow (`.github/workflows/ts-conformance-nightly.yml`) on `main` has been failing since 2026-12-18. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### TypeScript MCP conformance nightly (main) (`.github/workflows/ts-conformance-nightly.yml`)
 
 - Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50990210691 — dark (conclusion: `failure`), 2026-12-22 06:26 UTC
 - Dark since: 2026-12-18 06:24 UTC (first run of the current streak)
@@ -34,6 +37,28 @@ Unexpected failures (not in baseline):
   ✗ json-schema-2020-12
 Unexpected failures detected: these are not in your expected-failures baseline.
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### PBT campaign (`.github/workflows/pbt-campaign.yml`)
+
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/50999033539 — dark (conclusion: `cancelled`), 2026-12-22 07:19 UTC
+- Dark since: 2026-12-22 07:19 UTC (first run of the current streak)
+- Job / step: `campaign` → `Hunt`
+- Likely cause: The job has exceeded the maximum execution time of 20m0s
+
+<details><summary>End of the job log</summary>
+
+```
+ + watchfiles==1.2.0
+ + wcwidth==0.8.2
+ + websockets==16.1.1
+##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=3436]
+Cache not found for input keys: pbt-db-50999033539-1, pbt-db-
+bringing up nodes...
+bringing up nodes...
+##[error]The operation was canceled.
 ```
 
 </details>

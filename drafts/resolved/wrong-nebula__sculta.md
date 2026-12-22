@@ -1,8 +1,8 @@
 <!-- dark-draft: wrong-nebula/sculta -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: wrong-nebula/sculta
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-22); nothing to file
 - **Would be filed at:** https://github.com/wrong-nebula/sculta/issues/new
 - **Stars:** 35466 · **Generated:** 2026-12-22T06:43:13.671Z
 - Nothing in this file has been sent anywhere.

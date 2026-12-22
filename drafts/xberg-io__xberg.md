@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9729 · **Generated:** 2026-12-22T06:43:13.671Z
+- **Stars:** 9732 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
@@ -20,117 +21,117 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50823779890 — dark (conclusion: `failure`), 2026-12-21 14:35 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51037726046 — dark (conclusion: `cancelled`), 2026-12-22 10:46 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (windows-latest, static-embeddings link)` → `Build xberg test harness (ocr + static-embeddings, real MSVC link)`
-- Likely cause: function 'reconstruct_table_with_columns_for_ledger' is never used (crates/xberg/src/table_core.rs:1310)
+- Job / step: `Rust tests (ubuntu-24.04-arm, lib-and-integration-0)` → `Run tests (lib,integration, shard 0/2)`
+- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling dotenvy v0.15.7
-   Compiling memmap2 v0.9.12
-   Compiling jotdown v0.10.0
-   Compiling xberg-child-test v0.0.0 (D:\a\xberg\xberg\crates\xberg\tests\support\child-process)
-   Compiling jpeg-encoder v0.7.1
-   Compiling hex v0.4.3
-error: function `cell_token_rows` is never used
-##[error]   --> crates\xberg\src\table_core.rs:833:4
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name issue_797_preset_embedding_regression --edition=2024 crates/xberg/tests/issue_797_preset_embedding_regressio…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name issue_odt_odf_extraction_defects --edition=2024 crates/xberg/tests/issue_odt_odf_extraction_defects.rs --err…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name jats_extractor_tests --edition=2024 crates/xberg/tests/jats_extractor_tests.rs --error-format=json --json=di…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name jats_history_date_type_multibyte --edition=2024 crates/xberg/tests/jats_history_date_type_multibyte.rs --err…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name jsonl_integration --edition=2024 crates/xberg/tests/jsonl_integration.rs --error-format=json --json=diagnost…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name kept_native_content --edition=2024 crates/xberg/tests/kept_native_content.rs --error-format=json --json=diag…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name late_interaction_preset_live --edition=2024 crates/xberg/tests/late_interaction_preset_live.rs --error-forma…
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50880704376 — dark (conclusion: `failure`), 2026-12-21 19:28 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51037725982 — dark (conclusion: `cancelled`), 2026-12-22 10:46 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Build FFI library`
-- Likely cause: associated function 'new' is never used (crates/xberg/src/paddle_ocr/backend.rs:245)
+- Job / step: `E2E (go)` → `Install system dependencies`
+- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-' CARGO_PKG_HOMEPAGE='https://github.com/rapidfuzz/strsim-rs' CARGO_PKG_LICENSE=MIT CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=strsim CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/rapidfuzz/strsim-rs…
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=xberg CARGO_MANIFEST_DIR=/home/runner/work/xberg/xberg/crates/xberg CARGO_MANIFEST_PATH=/home/runner/work/x…
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo CARGO_CFG_FEATURE=analysis,api,api-types,archives,auto-rotate,auto-rotate-types,captioning,chunking,chunking-tokenizers,clas…
-[xberg-ffi 2.0.0] cargo:rerun-if-changed=src
-[xberg-ffi 2.0.0] cargo:rerun-if-changed=cbindgen.toml
-[xberg-ffi 2.0.0] cargo:rerun-if-env-changed=ALEF_EXPORT_GENERATED_HEADERS
-error: associated function `new` is never used
-##[error]   --> crates/xberg/src/paddle_ocr/backend.rs:245:8
+[ 14%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/recogtraining.cpp.o
+[ 14%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/reject.cpp.o
+[ 15%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/resultiterator.cpp.o
+[ 15%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/superscript.cpp.o
+[ 15%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/tessbox.cpp.o
+[ 16%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/tessedit.cpp.o
+[ 16%] Building CXX object CMakeFiles/libtesseract.dir/src/ccmain/tesseractclass.cpp.o
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50823779993 — dark (conclusion: `failure`), 2026-12-21 14:35 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51037726054 — dark (conclusion: `cancelled`), 2026-12-22 10:46 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
-- Likely cause: associated function 'new' is never used (crates/xberg/src/paddle_ocr/backend.rs:245)
+- Job / step: `Build local integration bindings` → `Build Node package`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling minijinja v3.1.0
-   Compiling xberg-py v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-py)
+   Compiling ctor v1.0.14
    Compiling org v0.3.1
-   Compiling jotdown v0.10.0
    Compiling similar v3.2.1
-   Compiling pyo3-async-runtimes v0.30.0
-error: associated function `new` is never used
-##[error]   --> crates/xberg/src/paddle_ocr/backend.rs:245:8
+   Compiling nohash-hasher v0.2.0
+   Compiling minijinja v3.1.0
+   Compiling jotdown v0.10.0
+   Compiling napi-derive v3.8.0
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50880704268 — dark (conclusion: `failure`), 2026-12-21 19:28 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51037726059 — dark (conclusion: `failure`), 2026-12-22 10:46 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Word check of the changed formats` → `Build the release CLI`
-- Likely cause: associated function 'new' is never used (crates/xberg/src/paddle_ocr/backend.rs:245)
+- Job / step: `Shipped license graphs` → `Check the third-party notice bundle is current`
+- Likely cause: /home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling jotdown v0.10.0
-   Compiling xberg-cli v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-cli)
-   Compiling similar v3.2.1
-   Compiling minijinja v3.1.0
-   Compiling org v0.3.1
-   Compiling clap_complete v4.6.12
-error: associated function `new` is never used
-##[error]   --> crates/xberg/src/paddle_ocr/backend.rs:245:8
+ok   xberg-wasm (default): 0 errors, 45 warnings, 741 licenses accepted
+ok   xberg-swift (default): 0 errors, 26 warnings, 861 licenses accepted
+ok   xberg-dart (default): 0 errors, 28 warnings, 861 licenses accepted
+ok   xberg_nif (default): 0 errors, 33 warnings, 823 licenses accepted
+ok   xberg-rb (default): 0 errors, 30 warnings, 837 licenses accepted
+checked 12 graphs; 14 license exceptions, each matched by at least one graph
+[notices:check] $ python3 scripts/ci/generate-notices.py --check
+##[error]/home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50880704919 — dark (conclusion: `failure`), 2026-12-21 19:28 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51037726751 — dark (conclusion: `failure`), 2026-12-22 10:46 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `Docs snippets gate` → `Run docs snippets gate`
-- Likely cause: [docs:snippets:all] ERROR task failed
+- Job / step: `Alef-generated bindings freshness` → `Verify alef-generated bindings are current`
+- Likely cause: left behind trailing whitespace
 
 <details><summary>End of the job log</summary>
 
 ```
- WARN snippet audit: docs-site/src/content/docs/reference/api-rust.md:37905 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not …
- WARN snippet audit: docs-site/src/content/docs/reference/api-swift.md:9906 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not …
- WARN snippet audit: docs-site/src/content/docs/reference/api-typescript.md:10216 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it wil…
- WARN snippet audit: docs-site/src/content/docs/reference/api-wasm.md:9567 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not b…
- WARN snippet audit: docs-site/src/content/docs/reference/api-zig.md:10075 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not b…
- WARN snippet audit: docs-site/src/content/docs/reference/errors.md:56 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not be va…
-[docs:snippets:all] ERROR task failed
-##[error]Process completed with exit code 1.
+ WARN rustfmt failed, could not format /home/runner/work/xberg/xberg/crates/xberg-py/src/lib.rs: error[internal]: left behind trailing whitespace
+     --> <stdin>:52214:52214:1
+      |
+52214 |
+      | ^^^^^^^^
+      |
+error[internal]: left behind trailing whitespace
+##[error]     --> <stdin>:52299:52299:1
 ```
 
 </details>
 
 ### CI Scripts (`.github/workflows/ci-scripts.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50823779904 — dark (conclusion: `failure`), 2026-12-21 14:35 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51037726100 — dark (conclusion: `failure`), 2026-12-22 10:46 UTC
 - Dark since: 2026-12-18 21:31 UTC (first run of the current streak)
 - Job / step: `Bats on macos-26` → `Run the shell contract tests`
 - Likely cause: ok 856 WASM test runner should propagate the actual wasm-pack test failure

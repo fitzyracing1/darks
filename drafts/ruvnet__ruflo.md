@@ -4,21 +4,25 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ruvnet/ruflo/issues/new
-- **Stars:** 84904 · **Generated:** 2026-12-22T06:43:13.671Z
+- **Stars:** 84925 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- V3 CI/CD Pipeline (`.github/workflows/v3-ci.yml`): [issue #5468](https://github.com/ruvnet/ruflo/issues/5468) "verification HIGH: v3-ci.yml failing on main"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Clone Tracker (14-day rolling)", "CVE Audit Gate")
+CI: "Clone Tracker (14-day rolling)" workflow failing on main since 2026-12-14
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Clone Tracker (14-day rolling) (`.github/workflows/clone-tracker.yml`)
+Hi! The **Clone Tracker (14-day rolling)** workflow (`.github/workflows/clone-tracker.yml`) on `main` has been failing since 2026-12-14. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/49229883051 — dark (conclusion: `failure`), 2026-12-14 06:47 UTC
 - Dark since: 2026-12-14 06:47 UTC (first run of the current streak)
@@ -35,28 +39,6 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
   [error] failed to fetch clones for ruvnet/ruv-FANN: gh: Resource not accessible by integration (HTTP 403)
   ruvnet/ruv-FANN          count=       0  uniques=     0
 clone tracker: 5/5 repo(s) failed (ruvnet/ruflo, ruvnet/agentdb, ruvnet/agentic-flow, ruvnet/ruvector, ruvnet/ruv-FANN). Set the TRAFFIC_TOKEN secret (fine-grained PAT, Administration: read on these repos). No snapshot …
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### CVE Audit Gate (`.github/workflows/cve-audit.yml`)
-
-- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/50966278662 — dark (conclusion: `failure`), 2026-12-22 03:47 UTC
-- Dark since: 2026-12-17 03:48 UTC (first run of the current streak)
-- Job / step: `Audit root (critical-blocking)` → `npm audit — critical gate (must be 0)`
-- Likely cause: undici vulnerable to Denial of Service via unhandled exception in the decompress interceptor - https://github.com/advisories/GHSA-55wc-3pg8-jfw6
-
-<details><summary>End of the job log</summary>
-
-```
-  Depends on vulnerable versions of zod
-  node_modules/@claude-flow/plugin-gastown-bridge
-34 vulnerabilities (1 low, 16 moderate, 16 high, 1 critical)
-To address issues that do not require attention, run:
-  npm audit fix
-To address all issues (including breaking changes), run:
-  npm audit fix --force
 ##[error]Process completed with exit code 1.
 ```
 

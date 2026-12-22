@@ -1,45 +1,12 @@
 <!-- dark-draft: mksglu/context-mode -->
-<!-- draft-state: ready -->
+<!-- draft-state: duplicate -->
 # Upstream issue draft: mksglu/context-mode
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/mksglu/context-mode/issues/new
-- **Stars:** 43759 · **Generated:** 2026-12-22T06:43:13.671Z
+- **Stars:** 43833 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.
 
-## Suggested title
+## Skipped: upstream already tracking
 
-<!-- BEGIN TITLE -->
-CI: "weekly" workflow failing on main since 2026-11-09
-<!-- END TITLE -->
-
-## Body
-
-<!-- BEGIN BODY -->
-Hi! The **weekly** workflow (`.github/workflows/weekly.yml`) on `main` has been failing since 2026-11-09. Here is what I saw, in case it's useful:
-
-- Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/50725854481 — dark (conclusion: `failure`), 2026-12-21 04:08 UTC
-- Dark since: 2026-11-09 04:09 UTC (first run of the current streak)
-- Job / step: `weekly` → `Run node scripts/release/smoke.mjs --ref release --agent claude-code`
-- Likely cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@modelcontextprotocol/sdk' imported from /home/runner/work/context-mode/context-mode/scripts/release/smoke.mjs
-
-<details><summary>End of the job log</summary>
-
-```
-    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)
-    at #resolve (node:internal/modules/esm/loader:687:17)
-    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)
-    at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33) {
-  code: 'ERR_MODULE_NOT_FOUND'
-}
-Node.js v24.24.0
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-If this is already known or expected, feel free to close. Thanks for maintaining context-mode!
-
----
-<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
-<!-- END BODY -->
+- weekly (`.github/workflows/weekly.yml`): [issue #1630](https://github.com/mksglu/context-mode/issues/1630) "Weekly security audit audits zero packages: `npm audit --omit=dev` over a package.json with no runtime dependencies"

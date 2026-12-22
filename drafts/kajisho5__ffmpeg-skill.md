@@ -4,36 +4,61 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/kajisho5/ffmpeg-skill/issues/new
-- **Stars:** 18444 · **Generated:** 2026-12-22T06:43:13.671Z
+- **Stars:** 18485 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "pages" workflow getting cancelled on main since 2026-12-03
+CI: 2 workflows dark on main ("pages", "tests")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **pages** workflow (`.github/workflows/pages.yml`) on `main` has been getting cancelled since 2026-12-03. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/50499198891 — dark (conclusion: `cancelled`), 2026-12-19 14:30 UTC
+### pages (`.github/workflows/pages.yml`)
+
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/51011749967 — dark (conclusion: `cancelled`), 2026-12-22 08:33 UTC
 - Dark since: 2026-12-03 13:19 UTC (first run of the current streak)
-- Job / step: `build` → `Run actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9`
+- Job / step: `build` → `Run actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697`
 - Likely cause: Canceling since a higher priority waiting request for pages exists
 
 <details><summary>End of the job log</summary>
 
 ```
-##[end-action id=__actions_upload-pages-artifact.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
-##[start-action display=Upload artifact;id=__actions_upload-pages-artifact.upload-artifact]
-With the provided path, there will be 1 file uploaded
-Artifact name is valid!
-Root directory input is valid!
-Uploading artifact: github-pages.zip
-Beginning upload of artifact content to blob storage
+           Writing: /github/workspace/_site/readme.html
+           Writing: /github/workspace/_site/docs/roadmap.html
+           Writing: /github/workspace/_site/docs/use-cases/two-cameras.html
+           Writing: /github/workspace/_site/docs/use-cases/vertical-short.html
+           Writing: /github/workspace/_site/assets/css/style.css
+                    done in 2.91 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.
+##[error]The operation was canceled.
+```
+
+</details>
+
+### tests (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/51011749862 — dark (conclusion: `cancelled`), 2026-12-22 08:33 UTC
+- Dark since: 2026-12-22 08:33 UTC (first run of the current streak)
+- Job / step: `test (ubuntu-latest, py3.13, 3/3)` → `Run python tests/run_parallel.py --part 3/3 --first git:HEAD^1`
+- Likely cause: The run was canceled by @kajisho5.
+
+<details><summary>End of the job log</summary>
+
+```
+OK
+===== test_accel: OK in 49s () =====
+OK (skipped=6)
+===== test_picture[1/4]: OK in 627s () =====
+OK (skipped=6)
+===== test_picture[4/4]: OK in 609s () =====
+OK (skipped=2)
 ##[error]The operation was canceled.
 ```
 

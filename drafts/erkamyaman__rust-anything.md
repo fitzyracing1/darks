@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 17940 · **Generated:** 2026-12-22T06:43:13.671Z
+- **Stars:** 17976 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Published documentation agent checks")
+CI: 3 workflows dark on main ("CI", "Published documentation agent checks", "website")
 <!-- END TITLE -->
 
 ## Body
@@ -20,25 +21,9 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50917206338 — dark (conclusion: `failure`), 2026-12-21 22:42 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51013053923 — dark (conclusion: `cancelled`), 2026-12-22 08:40 UTC
 - Dark since: 2026-12-18 15:28 UTC (first run of the current streak)
-- Job / step: `macos` → `Run cargo test`
-- Likely cause: test result: FAILED. 6 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 35.03s
-
-<details><summary>End of the job log</summary>
-
-```
----- another_time_format_is_caught_when_the_original_reads_it_back stdout ----
-thread 'another_time_format_is_caught_when_the_original_reads_it_back' (375703) panicked at tests/app_handoff.rs:231:5:
-{"build":["python3","format.py"],"states":3,"writers_failed":["fail"],"readers":1,"pairs_found":3,"pairs":3,"build_pairs":3,"reads_tried":21,"reads_possible":21,"unstable":0,"rollback_pairs":3,"build_reads_original":[],…
-failures:
-    a_build_that_cannot_write_a_second_time_does_not_pass
-    another_time_format_is_caught_when_the_original_reads_it_back
-test result: FAILED. 6 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 35.03s
-##[error]Process completed with exit code 101.
-```
-
-</details>
+- Likely cause: run cancelled
 
 ### Published documentation agent checks (`.github/workflows/public-agent-checks.yml`)
 
@@ -57,6 +42,28 @@ test result: FAILED. 6 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; 
   diff: 'simple'
 }
 Node.js v24.24.0
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### website (`.github/workflows/website.yml`)
+
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51029657820 — dark (conclusion: `failure`), 2026-12-22 10:05 UTC
+- Dark since: 2026-12-22 10:05 UTC (first run of the current streak)
+- Job / step: `build` → `Run npm test`
+- Likely cause: 1 failed
+
+<details><summary>End of the job log</summary>
+
+```
+      641 |     }
+      642 |     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
+        at /home/runner/work/rust-anything/rust-anything/website/tests/website.spec.ts:639:107
+    Error Context: .void/test-results/website-mobile-prompt-acti-2ad5b-e-agent-and-confirm-copying/error-context.md
+  1 failed
+    tests/website.spec.ts:629:1 › mobile prompt actions show the agent and confirm copying ─────────
+  61 passed (52.7s)
 ##[error]Process completed with exit code 1.
 ```
 
