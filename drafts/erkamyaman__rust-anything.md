@@ -4,26 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 17976 · **Generated:** 2026-12-22T12:39:26.553Z
+- **Stars:** 18031 · **Generated:** 2026-12-22T18:36:40.640Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "Published documentation agent checks", "website")
+CI: 2 workflows dark on main ("Published documentation agent checks", "website")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51013053923 — dark (conclusion: `cancelled`), 2026-12-22 08:40 UTC
-- Dark since: 2026-12-18 15:28 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 ### Published documentation agent checks (`.github/workflows/public-agent-checks.yml`)
 

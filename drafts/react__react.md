@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 251568 · **Generated:** 2026-12-22T12:39:26.553Z
+- **Stars:** 251579 · **Generated:** 2026-12-22T18:36:40.640Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("(DevTools) Regression Tests", "(Runtime) Release From CI")
+CI: "(DevTools) Regression Tests" workflow failing on main since 2026-12-20
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### (DevTools) Regression Tests (`.github/workflows/devtools_regression_tests.yml`)
+Hi! The **(DevTools) Regression Tests** workflow (`.github/workflows/devtools_regression_tests.yml`) on `main` has been failing since 2026-12-20. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/react/react/actions/runs/50931102368 — dark (conclusion: `failure`), 2026-12-22 00:02 UTC
 - Dark since: 2026-12-20 00:02 UTC (first run of the current streak)
@@ -35,28 +33,6 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
   ]
 }
 Node.js v24.22.1
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### (Runtime) Release From CI (`.github/workflows/runtime_release_from_ci.yml`)
-
-- Latest run on `main`: https://github.com/react/react/actions/runs/50843571130 — dark (conclusion: `failure`), 2026-12-21 16:14 UTC
-- Dark since: 2026-12-21 16:14 UTC (first run of the current streak)
-- Job / step: `Publish release` → `Stage canary artifacts`
-- Likely cause: ChildProcessError:
-
-<details><summary>End of the job log</summary>
-
-```
-`gh attestation verify artifacts_combined.zip --repo=react/react` (exited with error code 1)
-ChildProcessError:
-    at callback (/home/runner/work/react/react/scripts/release/node_modules/child-process-promise/lib/index.js:33:27)
-    at ChildProcess.exithandler (node:child_process:429:5)
-    at ChildProcess.emit (node:events:514:28)
-    at maybeClose (node:internal/child_process:1172:16)
-    at ChildProcess._handle.onexit (node:internal/child_process:335:5)
 ##[error]Process completed with exit code 1.
 ```
 

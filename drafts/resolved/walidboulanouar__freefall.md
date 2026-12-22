@@ -1,8 +1,8 @@
 <!-- dark-draft: walidboulanouar/freefall -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: walidboulanouar/freefall
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-22); nothing to file
 - **Would be filed at:** https://github.com/walidboulanouar/freefall/issues/new
 - **Stars:** 39461 · **Generated:** 2026-12-22T12:39:26.553Z
 - Nothing in this file has been sent anywhere.

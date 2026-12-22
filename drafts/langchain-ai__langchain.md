@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 151085 · **Generated:** 2026-12-22T12:39:26.553Z
+- **Stars:** 151099 · **Generated:** 2026-12-22T18:36:40.640Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -19,22 +18,22 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/50806756867 — dark (conclusion: `failure`), 2026-12-21 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/51064489545 — dark (conclusion: `failure`), 2026-12-22 13:03 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.14: libs/partners/google-genai` → `🚀 Run Integration Tests`
-- Likely cause: The job has exceeded the maximum execution time of 30m0s
+- Job / step: `🐍 Python 3.11: libs/partners/xai` → `🚀 Run Integration Tests`
+- Likely cause: Event loop is closed
 
 <details><summary>End of the job log</summary>
 
 ```
-asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
-created: 4/4 workers
-4 workers [271 items]
-ss.RRRRFFFFRRRRFFFFRRRRFFFRRFRFFRRFFFRRRFFFRRRFFRFRRFRF.RFRFRFRFRFRFRFRF [ 14%]
-RFRFRFRFRFRFRFRFR.RFRFFRRFFRxxFRRFRFFRRFRFRFFRRFRFsssRFRFsFFRFRFR.FRFRFR [ 29%]
-FR.RFRFRFRFFRFRFFRFRFRFRFRRFRFRFRFRFRFRFRFRFRRFRRFRFRFRFsRFRFFFRFRRFRRFR [ 43%]
-FRFRFRFRF.RFRFRFRFRFRF..RFFRFRFRFFRFRFRFRFRRRF.FRFRRFFRFRRFFRFRRFFFRFRRR [ 57%]
-##[error]The operation was canceled.
+  File "/home/runner/work/_temp/uv-python-dir/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/asyncio/selector_events.py", line 825, in abort
+    self._force_close(None)
+  File "/home/runner/work/_temp/uv-python-dir/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/asyncio/selector_events.py", line 895, in _force_close
+    self._loop.call_soon(self._call_connection_lost, exc)
+  File "/home/runner/work/_temp/uv-python-dir/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 762, in call_soon
+    self._check_closed()
+  File "/home/runner/work/_temp/uv-python-dir/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 520, in _check_closed
+##[error]    raise RuntimeError('Event loop is closed')
 ```
 
 </details>

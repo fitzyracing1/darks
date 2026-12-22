@@ -4,9 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/firecrawl/firecrawl/issues/new
-- **Stars:** 222908 · **Generated:** 2026-12-22T12:39:26.553Z
+- **Stars:** 223026 · **Generated:** 2026-12-22T18:36:40.640Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- Audit NPM Packages (`.github/workflows/npm-audit.yml`): [issue #5739](https://github.com/firecrawl/firecrawl/issues/5739) "npm-audit-claude-remediation: an LLM agent with repo write scope receives unfiltered npm-registry text as its prompt"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
