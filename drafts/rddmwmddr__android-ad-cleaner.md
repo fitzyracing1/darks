@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rddmwmddr/android-ad-cleaner/issues/new
-- **Stars:** 9903 · **Generated:** 2026-12-21T18:37:09.029Z
+- **Stars:** 9903 · **Generated:** 2026-12-22T00:48:04.744Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "triage-audit" workflow failing on main since 2026-12-02
 <!-- BEGIN BODY -->
 Hi! The **triage-audit** workflow (`.github/workflows/triage-audit.yml`) on `main` has been failing since 2026-12-02. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/rddmwmddr/android-ad-cleaner/actions/runs/50686713484 — dark (conclusion: `failure`), 2026-12-20 22:10 UTC
+- Latest run on `main`: https://github.com/rddmwmddr/android-ad-cleaner/actions/runs/50910868890 — dark (conclusion: `failure`), 2026-12-21 22:08 UTC
 - Dark since: 2026-12-02 22:12 UTC (first run of the current streak)
 - Job / step: `triage-audit` → `审计标签集`
-- Likely cause: #1604  doc.triage.one-category-label  in-progress
+- Likely cause: #1614  doc.triage.one-category-label  新机型
 
 <details><summary>End of the job log</summary>
 
 ```
-6 条违规，涉及 6 张票。
-#1582  doc.triage.one-category-label  (无标签)
 #1595  doc.triage.one-category-label  新机型
 #1601  doc.triage.one-category-label  新机型
 #1602  doc.triage.one-category-label  (无标签)
 #1603  doc.triage.one-category-label  (无标签)
 #1604  doc.triage.one-category-label  in-progress
+#1613  doc.triage.one-category-label  (无标签)
+#1614  doc.triage.one-category-label  新机型
 ##[error]Process completed with exit code 1.
 ```
 

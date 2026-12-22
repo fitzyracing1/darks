@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85408 · **Generated:** 2026-12-21T18:37:09.029Z
+- **Stars:** 85422 · **Generated:** 2026-12-22T00:48:04.744Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("FreeBSD", "Perf (nightly)")
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "SonarCloud")
 <!-- END TITLE -->
 
 ## Body
@@ -59,6 +59,28 @@ warning: build failed, waiting for other jobs to finish...
    Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=600b52a40c0198f45567e3768eb359182aae7675#600b52a4)
    Compiling wat v1.263.0
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/50916918917 — dark (conclusion: `failure`), 2026-12-21 22:41 UTC
+- Dark since: 2026-12-21 21:30 UTC (first run of the current streak)
+- Job / step: `sonarcloud / Build instrumented test archive` → `Build instrumented test archive`
+- Likely cause: warning: build failed, waiting for other jobs to finish...
+
+<details><summary>End of the job log</summary>
+
+```
+  3 + use crate::color_picker_ui::hex;
+    |
+For more information about this error, try `rustc --explain E0425`.
+error: process didn't exit successfully: `/home/runner/.rustup/toolchains/1.100.0-x86_64-unknown-linux-gnu/bin/rustc --crate-name photocraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=di…
+error: could not compile `photocraft-ui-egui` (lib test) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: command `/home/runner/.rustup/toolchains/1.100.0-x86_64-unknown-linux-gnu/bin/cargo '--color=always' test --no-run '--message-format=json-render-diagnostics' --workspace` exited with code 101
+##[error]Process completed with exit code 101.
 ```
 
 </details>

@@ -4,39 +4,34 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66013 · **Generated:** 2026-12-21T18:37:09.029Z
+- **Stars:** 66013 · **Generated:** 2026-12-22T00:48:04.744Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Github Actions" workflow failing on main since 2026-12-21
+CI: 2 workflows dark on main ("Github Actions", "Benchmarks")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/50809353759 — dark (conclusion: `failure`), 2026-12-21 13:18 UTC
+### Github Actions (`.github/workflows/test.yml`)
+
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/50929807369 — dark (conclusion: `cancelled`), 2026-12-21 23:54 UTC
 - Dark since: 2026-12-21 13:18 UTC (first run of the current streak)
-- Job / step: `integration (windows-latest, 24.x)` → `Run yarn cover:integration --ci --cacheDirectory .jest-cache`
-- Likely cause: Snapshots:   1 failed, 3334 passed, 3335 total
+- Job / step: `validate-legacy-node`
+- Likely cause: The run was canceled by @alexander-akait.
 
-<details><summary>End of the job log</summary>
+### Benchmarks (`.github/workflows/benchmarks.yml`)
 
-```
-Snapshots:   1 failed, 3334 passed, 3335 total
-Time:        1123.888 s
-Ran all test suites.
-error Command failed with exit code 1.
-info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
-error Command failed with exit code 1.
-info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/50929807333 — dark (conclusion: `cancelled`), 2026-12-21 23:54 UTC
+- Dark since: 2026-12-21 23:15 UTC (first run of the current streak)
+- Job / step: `benchmark (4/8)`
+- Likely cause: The run was canceled by @alexander-akait.
 
 If this is already known or expected, feel free to close. Thanks for maintaining webpack!
 

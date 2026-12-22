@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9727 · **Generated:** 2026-12-21T18:37:09.029Z
+- **Stars:** 9728 · **Generated:** 2026-12-22T00:48:04.744Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
@@ -43,10 +42,25 @@ error: function `cell_token_rows` is never used
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50821930804 — dark (conclusion: `cancelled`), 2026-12-21 14:26 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50880704376 — dark (conclusion: `failure`), 2026-12-21 19:28 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (x86_64-unknown-linux-gnu)`
-- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
+- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Build FFI library`
+- Likely cause: associated function 'new' is never used (crates/xberg/src/paddle_ocr/backend.rs:245)
+
+<details><summary>End of the job log</summary>
+
+```
+' CARGO_PKG_HOMEPAGE='https://github.com/rapidfuzz/strsim-rs' CARGO_PKG_LICENSE=MIT CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=strsim CARGO_PKG_README=README.md CARGO_PKG_REPOSITORY='https://github.com/rapidfuzz/strsim-rs…
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=xberg CARGO_MANIFEST_DIR=/home/runner/work/xberg/xberg/crates/xberg CARGO_MANIFEST_PATH=/home/runner/work/x…
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo CARGO_CFG_FEATURE=analysis,api,api-types,archives,auto-rotate,auto-rotate-types,captioning,chunking,chunking-tokenizers,clas…
+[xberg-ffi 2.0.0] cargo:rerun-if-changed=src
+[xberg-ffi 2.0.0] cargo:rerun-if-changed=cbindgen.toml
+[xberg-ffi 2.0.0] cargo:rerun-if-env-changed=ALEF_EXPORT_GENERATED_HEADERS
+error: associated function `new` is never used
+##[error]   --> crates/xberg/src/paddle_ocr/backend.rs:245:8
+```
+
+</details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
@@ -72,29 +86,29 @@ error: associated function `new` is never used
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50823779910 — dark (conclusion: `failure`), 2026-12-21 14:35 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50880704268 — dark (conclusion: `failure`), 2026-12-21 19:28 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Shipped license graphs` → `Check every shipped graph against deny.toml`
-- Likely cause: [rust:check:licenses] ERROR task failed
+- Job / step: `Word check of the changed formats` → `Build the release CLI`
+- Likely cause: associated function 'new' is never used (crates/xberg/src/paddle_ocr/backend.rs:245)
 
 <details><summary>End of the job log</summary>
 
 ```
-[rust:check:licenses] $ bash scripts/ci/check-licenses.sh
-FAIL xberg-rb (default)
-2026-12-21 14:37:00 [ERROR] failed to fetch crates: error: cannot update the lock file /home/runner/work/xberg/xberg/packages/ruby/ext/xberg_rb/native/Cargo.lock because --locked was passed to prevent this
-help: to generate the lock file without accessing the network, remove the --locked flag and use --offline instead.
-2026-12-21 14:37:00 [ERROR] `cargo metadata` exited with an error: error: cannot update the lock file /home/runner/work/xberg/xberg/packages/ruby/ext/xberg_rb/native/Cargo.lock because --locked was passed to prevent this
-help: to generate the lock file without accessing the network, remove the --locked flag and use --offline instead.
-[rust:check:licenses] ERROR task failed
-##[error]Process completed with exit code 1.
+   Compiling jotdown v0.10.0
+   Compiling xberg-cli v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-cli)
+   Compiling similar v3.2.1
+   Compiling minijinja v3.1.0
+   Compiling org v0.3.1
+   Compiling clap_complete v4.6.12
+error: associated function `new` is never used
+##[error]   --> crates/xberg/src/paddle_ocr/backend.rs:245:8
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50823780611 — dark (conclusion: `failure`), 2026-12-21 14:35 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50880704919 — dark (conclusion: `failure`), 2026-12-21 19:28 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
 - Job / step: `Docs snippets gate` → `Run docs snippets gate`
 - Likely cause: [docs:snippets:all] ERROR task failed

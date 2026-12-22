@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50237 · **Generated:** 2026-12-21T18:37:09.029Z
+- **Stars:** 50242 · **Generated:** 2026-12-22T00:48:04.744Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Cache warm", "Nightly Soak")
+CI: 3 workflows dark on main ("Cache warm", "Nightly Soak", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -57,6 +57,28 @@ stat::average_exec_per_sec:     2630
 stat::new_units_added:          13829
 stat::slowest_unit_time_sec:    0
 stat::peak_rss_mb:              656
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Release (`.github/workflows/release.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50890643857 — dark (conclusion: `failure`), 2026-12-21 20:21 UTC
+- Dark since: 2026-12-21 20:21 UTC (first run of the current streak)
+- Job / step: `security / license-gate` → `License provenance audit (byte-identity vs upstream)`
+- Likely cause: PROVENANCE AUDIT FAILED: 1 unexplained verdict(s)
+
+<details><summary>End of the job log</summary>
+
+```
+=== everything that is NOT byte-identical ===
+  grammars/assembly: MANUAL-VERIFIED [RETAINED-MIT (upstream RubixDev/tree-sitter-assembly deleted from GitHub)]
+  grammars/dotenv: DIFFERS [pnx/tree-sitter-dotenv]
+  grammars/pine: MANUAL-VERIFIED [PROVENANCE-NOTICE (upstream kvarenzn/tree-sitter-pine declares ISC, ships no license file)]
+  vendored/sqlite3: FIRST-PARTY-NOTICE [own public-domain notice (sqlite has no upstream LICENSE)]
+full results: /tmp/audit_licenses_results.json
+PROVENANCE AUDIT FAILED: 1 unexplained verdict(s)
 ##[error]Process completed with exit code 1.
 ```
 

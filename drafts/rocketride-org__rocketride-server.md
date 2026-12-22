@@ -4,55 +4,39 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19822 · **Generated:** 2026-12-21T18:37:09.029Z
+- **Stars:** 19822 · **Generated:** 2026-12-22T00:48:04.744Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
-
-## Skipped: upstream already tracking
-
-- check-externals (`.github/workflows/check-externals.yml`): [issue #4699](https://github.com/rocketride-org/rocketride-server/issues/4699) "check-externals CI lane: the job token reaches the step that runs third-party packages, and a result row can start a line with ::", [issue #4523](https://github.com/rocketride-org/rocketride-server/issues/4523) "Nightly check-externals: the engine aborts on Linux importing matplotlib, so the run reports nothing", [issue #4534](https://github.com/rocketride-org/rocketride-server/issues/4534) "check-externals: read client-python's run-time dependencies from pyproject.toml, not a copied file", [issue #4553](https://github.com/rocketride-org/rocketride-server/issues/4553) "check-externals own-folder: a process of its own can install into the engine's packages when its compile succeeds"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on develop ("Sync LLM Models", "Docs")
+CI: "CI" workflow failing on develop since 2026-12-21
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `develop` have been dark recently. Details below, in case they're useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `develop` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
 
-### Sync LLM Models (`.github/workflows/sync-models.yml`)
-
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/50732189066 — dark (conclusion: `failure`), 2026-12-21 05:02 UTC
-- Dark since: 2026-12-21 05:02 UTC (first run of the current streak)
-- Job / step: `sync` → `Fail if a sync step reported findings`
-- Likely cause: A sync step exited non-zero — a provider failed to sync, or the catalogue gate found a profile sending its context window as max_tokens. See the step logs and the PR body.
+- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/50843095382 — dark (conclusion: `failure`), 2026-12-21 16:12 UTC
+- Dark since: 2026-12-21 16:11 UTC (first run of the current streak)
+- Job / step: `Build / Windows Server 2022` → `Run the test suites`
+- Likely cause: Message: Python error 1
 
 <details><summary>End of the job log</summary>
 
 ```
-- `llm_xai` — `grok-4.20-0309-non-reasoning` (1,000,000)
-- `llm_xai` — `grok-4.20-0309-reasoning` (1,000,000)
-- `llm_mistral` — `codestral-latest` (8,191)
-- `llm_mistral` — `magistral-medium-latest` (40,000)
-- `llm_mistral` — `magistral-small-latest` (40,000)
-- `llm_mistral` — `mistral-medium-latest` (131,072)
-- `llm_mistral` — `mistral-small-latest` (131,072)
+= 1 failed, 17391 passed, 299 skipped, 363 deselected, 43 warnings in 1328.26s (0:22:08) =
+[648MB] Exit: Python (ap:0x3c) init.cpp:690
+        Message: Python error 1
+    at ChildProcess.<anonymous> (D:\a\rocketride-server\rocketride-server\scripts\lib\exec.js:266:12)
+    at ChildProcess.emit (node:events:519:28)
+    at maybeClose (node:internal/child_process:1101:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
 ##[error]Process completed with exit code 1.
 ```
 
 </details>
-
-### Docs (`.github/workflows/docs.yml`)
-
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/50851153315 — dark (conclusion: `cancelled`), 2026-12-21 16:52 UTC
-- Dark since: 2026-12-21 16:09 UTC (first run of the current streak)
-- Job / step: `Build documentation`
-- Likely cause: Canceling since a higher priority waiting request for docs exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining rocketride-server!
 

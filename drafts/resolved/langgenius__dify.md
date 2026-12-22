@@ -1,8 +1,8 @@
 <!-- dark-draft: langgenius/dify -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: langgenius/dify
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-22); nothing to file
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
 - **Stars:** 163472 · **Generated:** 2026-12-21T18:37:09.029Z
 - Nothing in this file has been sent anywhere.

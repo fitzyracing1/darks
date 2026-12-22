@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 17853 · **Generated:** 2026-12-21T18:37:09.029Z
+- **Stars:** 17891 · **Generated:** 2026-12-22T00:48:04.744Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50818388000 — dark (conclusion: `cancelled`), 2026-12-21 14:07 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50917022765 — dark (conclusion: `cancelled`), 2026-12-21 22:41 UTC
 - Dark since: 2026-12-18 15:28 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
