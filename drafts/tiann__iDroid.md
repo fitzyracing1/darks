@@ -4,24 +4,25 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tiann/iDroid/issues/new
-- **Stars:** 19274 · **Generated:** 2026-12-23T06:44:08.805Z
+- **Stars:** 19539 · **Generated:** 2026-12-23T12:39:44.453Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "APK" workflow getting cancelled on main since 2026-12-23
+CI: "PR Review" workflow getting cancelled on main since 2026-12-23
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **APK** workflow (`.github/workflows/apk.yml`) on `main` has been getting cancelled since 2026-12-23. Here is what I saw, in case it's useful:
+Hi! The **PR Review** workflow (`.github/workflows/pr-review.yml`) on `main` has been getting cancelled since 2026-12-23. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/tiann/iDroid/actions/runs/51262227863 — dark (conclusion: `cancelled`), 2026-12-23 06:05 UTC
-- Dark since: 2026-12-23 06:03 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Latest run on `main`: https://github.com/tiann/iDroid/actions/runs/51310081439 — dark (conclusion: `cancelled`), 2026-12-23 10:31 UTC
+- Dark since: 2026-12-23 10:31 UTC (first run of the current streak)
+- Job / step: `pr-review (4526)`
+- Likely cause: Canceling since a higher priority waiting request for pr-review-4526 exists
 
 If this is already known or expected, feel free to close. Thanks for maintaining iDroid!
 

@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85628 · **Generated:** 2026-12-23T06:44:08.805Z
+- **Stars:** 85657 · **Generated:** 2026-12-23T12:39:44.453Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("FreeBSD", "Perf (nightly)")
+CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -62,6 +63,20 @@ warning: build failed, waiting for other jobs to finish...
 ```
 
 </details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51289463381 — dark (conclusion: `cancelled`), 2026-12-23 08:43 UTC
+- Dark since: 2026-12-23 03:23 UTC (first run of the current streak)
+- Job / step: `turn / main CI turn`
+- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
+
+### PhotoCraft unsigned nightly (`.github/workflows/nightly.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51252423634 — dark (conclusion: `failure`), 2026-12-23 05:02 UTC
+- Dark since: 2026-12-23 05:02 UTC (first run of the current streak)
+- Job / step: `unsigned / build-freebsd-packages / FreeBSD 15 x86_64 (build + test)`
+- Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
 
 If this is already known or expected, feel free to close. Thanks for maintaining photocraft!
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 14100 · **Generated:** 2026-12-23T06:44:08.805Z
+- **Stars:** 14156 · **Generated:** 2026-12-23T12:39:44.453Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,20 +20,20 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### macOS tests (`.github/workflows/macos-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51262544864 — dark (conclusion: `failure`), 2026-12-23 06:07 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51327961528 — dark (conclusion: `failure`), 2026-12-23 12:05 UTC
 - Dark since: 2026-12-15 18:49 UTC (first run of the current streak)
-- Job / step: `macOS — Shard 3 (kit-and-web-apps)` → `Run rune-kit, rune-headless, rune-mermaid, rune-www, kit-gallery, rune-fx, rune-knobs, rune-perf-monitor, rune-light, and rune-theme-opencode tests`
+- Job / step: `macOS — Shard 4 (tools-and-matrix)` → `Run CLI, updater, ref, i18n, and psychoscript tests`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   0.138s] (2889/4708) rune-kit-core markdown::table::window_tests::streaming_800_to_801_append_avoids_doc_clone_and_measures_o1
-        FAIL [   0.088s] (2972/4708) rune-kit-core markdown::wrap_diff_tests::cjk_inline_code_chains_wrap_between_spans_and_keep_find_copy_and_streaming_clean
-        FAIL [   0.128s] (2998/4708) rune-kit-core media_viewer::tests::mid_gesture_mutations_slot_scoped_erasing_and_escape_wipe_callback_stay_consistent
-        FAIL [   0.544s] (3401/4708) rune-kit-core scroll_bar::motion_tests::bars_that_keep_their_springs_draw_the_same_frames
-        FAIL [   0.048s] (3409/4708) rune-kit-core scroll_bar::tests::kept_prepend_projects_thumb_in_the_same_frame_without_retelling_observers
-        FAIL [   0.045s] (3715/4708) rune-kit-core sortable::focus_and_return_tests::focusable_sortable_slots_and_lifted_virtual_container_draw_inset_kit_focus_ring
+        PASS [   0.357s] (313/315) rune-cli::cli touch_bin_entries_advances_mtime_preserving_bytes_and_forces_cargo_relink_on_warm_target
+        PASS [   0.216s] (314/315) rune-cli::pins_sync fetch_manifest_at_reads_cargo_toml_through_a_blob_filtered_fetch
+        PASS [   3.051s] (315/315) rune-cli bundle::tests::macos_compiles_icon_composer_bundle_with_actool
+────────────
+     Summary [   3.127s] 315 tests run: 314 passed, 1 failed, 0 skipped
+        FAIL [   0.009s] ( 29/315) rune-cli bundle::linux_tests::appimage_config_precedence_and_path_resolution
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
@@ -42,20 +42,20 @@ error: test run failed
 
 ### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51244824135 — dark (conclusion: `failure`), 2026-12-23 04:12 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51306191415 — dark (conclusion: `failure`), 2026-12-23 10:11 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Job / step: `Linux — Shard 3 (kit-and-web-apps)` → `Run rune-kit, rune-headless, rune-mermaid, rune-www, kit-gallery, rune-fx, rune-knobs, rune-perf-monitor, rune-light, and rune-theme-opencode tests`
+- Job / step: `Linux — Shard 4 (tools-and-matrix)` → `Run CLI, updater, ref, i18n, and psychoscript tests`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   0.022s] (2692/4709) rune-kit-core markdown::render::code::overflow::tests::display_math_eof_ordinal_shift_does_not_reuse_overflow_slot
-        FAIL [   0.344s] (2892/4709) rune-kit-core markdown::table::window_tests::streaming_800_to_801_append_avoids_doc_clone_and_measures_o1
-        FAIL [   0.034s] (2993/4709) rune-kit-core media_viewer::tests::mid_gesture_mutations_slot_scoped_erasing_and_escape_wipe_callback_stay_consistent
-        FAIL [   1.370s] (3372/4709) rune-kit-core scroll_bar::motion_tests::bars_that_keep_their_springs_draw_the_same_frames
-        FAIL [   0.027s] (3409/4709) rune-kit-core scroll_bar::tests::kept_prepend_projects_thumb_in_the_same_frame_without_retelling_observers
-        FAIL [   0.023s] (3711/4709) rune-kit-core sortable::focus_and_return_tests::focusable_sortable_slots_and_lifted_virtual_container_draw_inset_kit_focus_ring
+        PASS [   0.288s] (283/283) rune-psychoscript watch::tests::watch_debounces_multi_file_ts_saves_into_single_reload
+────────────
+     Summary [   2.226s] 283 tests run: 280 passed, 3 failed, 0 skipped
+        FAIL [   0.013s] ( 69/283) rune-psychoscript signal::tests::host_signal_fire_skips_quiet_signals_and_tracks_connect_once_and_wait
+        FAIL [   0.011s] (100/283) rune-psychoscript transform::jsx::hoist_tests::jsx_numeric_text_children_match_js_string_verbatim
+        FAIL [   0.013s] (184/283) rune-psychoscript ui::props::tests::percentage_sizes_equal_columns_and_aspect_ratio_layout
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
@@ -64,7 +64,7 @@ error: test run failed
 
 ### www (`.github/workflows/www.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51264566459 — dark (conclusion: `failure`), 2026-12-23 06:19 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51329914773 — dark (conclusion: `failure`), 2026-12-23 12:16 UTC
 - Dark since: 2026-12-23 00:27 UTC (first run of the current streak)
 - Job / step: `deploy` → `Deploy`
 - Likely cause: ┌ Error

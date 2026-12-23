@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Comfy-Org/ComfyUI/issues/new
-- **Stars:** 152593 · **Generated:** 2026-12-23T06:44:08.805Z
+- **Stars:** 152647 · **Generated:** 2026-12-23T12:39:44.453Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

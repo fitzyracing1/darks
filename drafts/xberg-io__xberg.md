@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9735 · **Generated:** 2026-12-23T06:44:08.805Z
+- **Stars:** 9735 · **Generated:** 2026-12-23T12:39:44.453Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 10 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +7 more)
+CI: 7 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +4 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,28 +22,43 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51246381727 — dark (conclusion: `cancelled`), 2026-12-23 04:22 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325711242 — dark (conclusion: `cancelled`), 2026-12-23 11:53 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Narrow feature leg (no-ort-target)`
+- Job / step: `Rust (windows-latest, static-embeddings link)` → `Build xberg test harness (ocr + static-embeddings, real MSVC link)`
 - Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+   Compiling jotdown v0.10.0
+   Compiling hex v0.4.3
+   Compiling xberg-child-test v0.0.0 (D:\a\xberg\xberg\crates\xberg\tests\support\child-process)
+   Compiling dotenvy v0.15.7
+   Compiling memmap2 v0.9.12
+   Compiling jpeg-encoder v0.7.1
+error: function `cell_token_rows` is never used
+##[error]   --> crates\xberg\src\table_core.rs:833:4
+```
+
+</details>
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51246288083 — dark (conclusion: `cancelled`), 2026-12-23 04:22 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325711318 — dark (conclusion: `cancelled`), 2026-12-23 11:53 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Run actions/checkout@v7`
+- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build CLI`
 - Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-hint: 'development'. The just-created branch can be renamed via this command:
-hint:
-hint: 	git branch -m <name>
-hint:
-hint: Disable this message with "git config set advice.defaultBranchName false"
-Initialized empty Git repository in /home/runner/work/xberg/xberg/.git/
+   Compiling hyper-util v0.1.21
+   Compiling compression-codecs v0.4.49
+   Compiling const-random v0.1.20
+   Compiling itertools v0.14.0
+   Compiling chacha20 v0.10.2
+   Compiling jiff-core v1.1.1
+   Compiling static_assertions v1.1.0
 ##[error]The operation was canceled.
 ```
 
@@ -50,75 +66,75 @@ Initialized empty Git repository in /home/runner/work/xberg/xberg/.git/
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51246288047 — dark (conclusion: `failure`), 2026-12-23 04:22 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325711483 — dark (conclusion: `cancelled`), 2026-12-23 11:53 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Java (spring-ai)` → `Test spring-ai against the local Maven repository`
-- Likely cause: [integrations:ci:test:java] ERROR task failed
+- Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-[ERROR]
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR]
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-[integrations:ci:test:java] ERROR task failed
-##[error]Process completed with exit code 1.
+   Compiling lru v0.19.2
+   Compiling minijinja v3.1.0
+   Compiling org v0.3.1
+   Compiling xberg-py v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-py)
+   Compiling jotdown v0.10.0
+   Compiling similar v3.2.1
+   Compiling pyo3-async-runtimes v0.30.0
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51246656406 — dark (conclusion: `failure`), 2026-12-23 04:24 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325711326 — dark (conclusion: `cancelled`), 2026-12-23 11:53 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Shipped license graphs` → `Check the third-party notice bundle is current`
-- Likely cause: /home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
+- Job / step: `Focused pdf-regression-pages` → `Run exact regression tests`
+- Likely cause: run cancelled in job "Focused pdf-regression-pages"
 
 <details><summary>End of the job log</summary>
 
 ```
-ok   xberg-wasm (default): 0 errors, 45 warnings, 741 licenses accepted
-ok   xberg-swift (default): 0 errors, 26 warnings, 861 licenses accepted
-ok   xberg-dart (default): 0 errors, 28 warnings, 861 licenses accepted
-ok   xberg_nif (default): 0 errors, 33 warnings, 823 licenses accepted
-ok   xberg-rb (default): 0 errors, 30 warnings, 837 licenses accepted
-checked 12 graphs; 14 license exceptions, each matched by at least one graph
-[notices:check] $ python3 scripts/ci/generate-notices.py --check
-##[error]/home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+failures:
+    regression_pages_match_their_markdown_snapshots
+test result: FAILED. 27 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 58.98s
+Finished in 200.09s
+[rust:test:focused-pr] ERROR task failed
+error: test failed, to rerun pass `-p xberg --test pdf_regression_pages`
+##[error]Process completed with exit code 101.
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51246656974 — dark (conclusion: `failure`), 2026-12-23 04:24 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325712127 — dark (conclusion: `failure`), 2026-12-23 11:53 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `Plugin bundle freshness` → `Verify generated plugin bundles are current`
-- Likely cause: Error: generated plugin output is stale
+- Job / step: `validate / Validate (poly)` → `Format check`
+- Likely cause: ##[start-action display=Run set -euo pipefail;id=__polylint_polylint.__run_4]
 
 <details><summary>End of the job log</summary>
 
 ```
-  changed      plugin/.pi/prompts/xberg-ocr.md (xberg)
-  changed      plugin/.claude-plugin/marketplace.json (xberg)
-  changed      plugin/.cursor-plugin/marketplace.json (xberg)
-  changed      plugin/.github/plugin/marketplace.json (xberg)
-  changed      plugin/.ai-rulez-generated.json (xberg)
-Error: generated plugin output is stale
-Hint: Run ai-rulez generate --plugin and commit the regenerated output
-##[error]Process completed with exit code 2.
+  pass --verbose to list every skipped file, or --format json for the full set
+3 files will change.
+  5,319 files checked
+  1,800 files skipped: 1,799 hash-stamped generated file (pass --fix-generated to format)
+                       1 markup_fmt would rewrite template-literal content in a <script> block (https://github.com/g-plane/markup_fmt/issues/280)
+  81 files and 50 directories excluded by config
+  223 files of unrecognized type not checked
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Scripts (`.github/workflows/ci-scripts.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51240888082 — dark (conclusion: `failure`), 2026-12-23 03:47 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51324672343 — dark (conclusion: `failure`), 2026-12-23 11:48 UTC
 - Dark since: 2026-12-18 21:31 UTC (first run of the current streak)
-- Job / step: `Bats on macos-26` → `Run the shell contract tests`
+- Job / step: `Bats on ubuntu-latest` → `Run the shell contract tests`
 - Likely cause: ok 856 WASM test runner should propagate the actual wasm-pack test failure
 
 <details><summary>End of the job log</summary>
@@ -128,8 +144,8 @@ ok 855 WASM test runner should reject a failing executed POSIX probe rather than
 ok 856 WASM test runner should propagate the actual wasm-pack test failure
 The following warnings were encountered during tests:
 BW02: Using flags on `run` requires at least BATS_VERSION=1.5.0. Use `bats_require_minimum_version 1.5.0` to fix this message.
-      (from function `bats_warn_minimum_guaranteed_version' in file /Users/runner/work/_temp/bats/bats-core-1.14.0/lib/bats-core/warnings.bash, line 32,
-       from function `run' in file /Users/runner/work/_temp/bats/bats-core-1.14.0/lib/bats-core/test_functions.bash, line 359,
+      (from function `bats_warn_minimum_guaranteed_version' in file /home/runner/work/_temp/bats/bats-core-1.14.0/lib/bats-core/warnings.bash, line 32,
+       from function `run' in file /home/runner/work/_temp/bats/bats-core-1.14.0/lib/bats-core/test_functions.bash, line 359,
        in test file scripts/tests/bats/benchmark_liteparse.bats, line 26)
 ##[error]Process completed with exit code 1.
 ```
@@ -153,72 +169,6 @@ Reference: run 50575386348, commit ce2d287a808675f76ea884c7376da62c2fc81684
 documents on disk: 3903
 documents in the reference: 3777
 the reference reference was built by tokenizer unrecorded, this checker uses tokenizer 2; its words are not comparable. Run the workflow with `rebaseline` to replace the reference.
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### CI Pdfium Scheduled (`.github/workflows/ci-pdfium-scheduled.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50735699413 — dark (conclusion: `failure`), 2026-12-21 05:30 UTC
-- Dark since: 2026-12-21 05:30 UTC (first run of the current streak)
-- Job / step: `Pinned build (ubuntu-latest)` → `Test against the pinned build`
-- Likely cause: function 'normalize_page_content' is never used (crates/xberg/src/core/pipeline/features.rs:70)
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling pastey v0.2.3
-   Compiling hex v0.4.3
-   Compiling jotdown v0.10.0
-   Compiling jpeg-encoder v0.7.1
-   Compiling dotenvy v0.15.7
-   Compiling xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
-error: unused import: `super::*`
-##[error] --> crates/xberg/src/pdf/structure/pipeline/tests/table_model_parallelism.rs:1:5
-```
-
-</details>
-
-### CI Newest Dependencies (`.github/workflows/ci-newest-deps.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/50974601444 — dark (conclusion: `failure`), 2026-12-22 04:44 UTC
-- Dark since: 2026-12-22 04:44 UTC (first run of the current streak)
-- Job / step: `Newest compatible dependencies` → `Check the shipped feature closure`
-- Likely cause: this function has too many arguments (8/7) (crates/xberg/src/extractors/pdf/extraction.rs:466)
-
-<details><summary>End of the job log</summary>
-
-```
-    Checking wiremock v0.6.5
-    Checking tokio-test v0.4.6
-    Checking qrcode v0.15.0
-    Checking jpeg-encoder v0.7.1
-    Checking dotenvy v0.15.7
-    Checking xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
-error[E0308]: mismatched types
-##[error]   --> crates/xberg/src/extractors/pdf/ocr/read_reuse_tests.rs:565:73
-```
-
-</details>
-
-### AI-Rulez validation (`.github/workflows/ai-rulez-validation.yml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51246288512 — dark (conclusion: `failure`), 2026-12-23 04:22 UTC
-- Dark since: 2026-12-23 04:22 UTC (first run of the current streak)
-- Job / step: `validate / Validate AI-Rulez` → `Validate AI-Rulez`
-- Likely cause: Error: generated plugin output is stale
-
-<details><summary>End of the job log</summary>
-
-```
-  changed      plugin/.claude-plugin/marketplace.json (xberg)
-  changed      plugin/.cursor-plugin/marketplace.json (xberg)
-  changed      plugin/.github/plugin/marketplace.json (xberg)
-  changed      plugin/.ai-rulez-generated.json (xberg)
-Error: generated plugin output is stale
-Hint: Run ai-rulez generate --plugin and commit the regenerated output
-AI-Rulez validation failed: Command ('ai-rulez', '-C', '/home/runner/work/xberg/xberg/.ai-rulez', 'verify', '--plugin') returned non-zero exit status 2.
 ##[error]Process completed with exit code 1.
 ```
 

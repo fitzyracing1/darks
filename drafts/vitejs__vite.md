@@ -1,37 +1,37 @@
 <!-- dark-draft: vitejs/vite -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: vitejs/vite
 
-- **Status:** resolved — lit again (2026-12-08); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/vitejs/vite/issues/new
-- **Stars:** 84522 · **Generated:** 2026-12-08T00:53:55.442Z
+- **Stars:** 84928 · **Generated:** 2026-12-23T12:39:44.453Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow failing on main since 2026-12-07
+CI: "CI" workflow failing on main since 2026-12-23
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-07. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-23. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/vitejs/vite/actions/runs/47826628597 — dark (conclusion: `failure`), 2026-12-07 13:04 UTC
-- Dark since: 2026-12-07 11:25 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/vitejs/vite/actions/runs/51303001107 — dark (conclusion: `failure`), 2026-12-23 09:54 UTC
+- Dark since: 2026-12-23 09:54 UTC (first run of the current streak)
 - Job / step: `Build&Test: node-26, windows-latest` → `Test serve`
-- Likely cause: Tests  1 failed | 1315 passed | 199 skipped (1515)
+- Likely cause: Tests  1 failed | 1351 passed | 205 skipped (1557)
 
 <details><summary>End of the job log</summary>
 
 ```
- ❯ playground/hmr-ssr/__tests__/hmr-ssr.spec.ts:872:3
+ Test Files  1 failed | 98 passed | 20 skipped (119)
+    1106|         ),
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
- Test Files  1 failed | 96 passed | 19 skipped (116)
-      Tests  1 failed | 1315 passed | 199 skipped (1515)
-   Start at  13:06:40
-   Duration  51.58s (tests 95%, import 3%, setup 1%, transform 1%)
+      Tests  1 failed | 1351 passed | 205 skipped (1557)
+   Start at  09:57:55
+   Duration  53.69s (tests 97%, import 1%, transform 1%, setup 1%)
 [ELIFECYCLE] Command failed with exit code 1.
 ##[error]Process completed with exit code 1.
 ```

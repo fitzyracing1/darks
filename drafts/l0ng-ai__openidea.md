@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 16497 · **Generated:** 2026-12-23T06:44:08.805Z
+- **Stars:** 16652 · **Generated:** 2026-12-23T12:39:44.453Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Language smoke")
+CI: 3 workflows dark on main ("CI", "Language smoke", "Plugin index")
 <!-- END TITLE -->
 
 ## Body
@@ -21,14 +21,20 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51261093211 — dark (conclusion: `cancelled`), 2026-12-23 05:58 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51331742755 — dark (conclusion: `cancelled`), 2026-12-23 12:25 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51259121576 — dark (conclusion: `cancelled`), 2026-12-23 05:45 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51331742803 — dark (conclusion: `cancelled`), 2026-12-23 12:25 UTC
 - Dark since: 2026-12-22 02:50 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### Plugin index (`.github/workflows/plugins-index.yml`)
+
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51308566413 — dark (conclusion: `cancelled`), 2026-12-23 10:23 UTC
+- Dark since: 2026-12-23 10:23 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
