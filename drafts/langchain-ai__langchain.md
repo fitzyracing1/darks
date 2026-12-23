@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 151128 · **Generated:** 2026-12-23T12:39:44.453Z
+- **Stars:** 151141 · **Generated:** 2026-12-23T18:36:51.411Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/51064489545 — dark (conclusion: `failure`), 2026-12-22 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/51339068792 — dark (conclusion: `failure`), 2026-12-23 13:03 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/xai` → `🚀 Run Integration Tests`
-- Likely cause: Event loop is closed
+- Job / step: `🐍 Python 3.14: libs/partners/aws` → `🚀 Run Integration Tests`
+- Likely cause: = 248 failed, 265 passed, 267 skipped, 12 xfailed, 5 xpassed, 4 warnings in 174.18s (0:02:54) =
 
 <details><summary>End of the job log</summary>
 
 ```
-  File "/home/runner/work/_temp/uv-python-dir/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/asyncio/selector_events.py", line 825, in abort
-    self._force_close(None)
-  File "/home/runner/work/_temp/uv-python-dir/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/asyncio/selector_events.py", line 895, in _force_close
-    self._loop.call_soon(self._call_connection_lost, exc)
-  File "/home/runner/work/_temp/uv-python-dir/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 762, in call_soon
-    self._check_closed()
-  File "/home/runner/work/_temp/uv-python-dir/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 520, in _check_closed
-##[error]    raise RuntimeError('Event loop is closed')
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_reasoning_with_different_effort_levels - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gat…
+FAILED tests/integration_tests/middleware/test_prompt_caching.py::test_middleware_converse_nova_system_prompt - botocore.exceptions.ClientError: An error occurred (403) when calling the Converse operation: gateway guard…
+During task with name 'model' and id '05ffd6e7-25c2-0e4f-fe2b-81c2a1d558c4'
+FAILED tests/integration_tests/middleware/test_prompt_caching.py::test_middleware_converse_nova_system_prompt_and_tools - botocore.exceptions.ClientError: An error occurred (403) when calling the Converse operation: gat…
+During task with name 'model' and id 'd6723003-bc3e-f6e7-fb29-ed666adaf969'
+= 248 failed, 265 passed, 267 skipped, 12 xfailed, 5 xpassed, 4 warnings in 174.18s (0:02:54) =
+make: *** [Makefile:33: integration_tests] Error 1
+##[error]Process completed with exit code 2.
 ```
 
 </details>

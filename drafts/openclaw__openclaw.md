@@ -4,36 +4,53 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openclaw/openclaw/issues/new
-- **Stars:** 396656 · **Generated:** 2026-12-23T12:39:44.453Z
+- **Stars:** 396666 · **Generated:** 2026-12-23T18:36:51.411Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CodeQL Android Critical Security" workflow failing on main since 2026-12-23
+CI: 3 workflows dark on main ("Docs", "CI", "ClawSweeper Dispatch")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CodeQL Android Critical Security** workflow (`.github/workflows/codeql-android-critical-security.yml`) on `main` has been failing since 2026-12-23. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/51272914558 — dark (conclusion: `failure`), 2026-12-23 07:09 UTC
-- Dark since: 2026-12-23 07:09 UTC (first run of the current streak)
-- Job / step: `Critical Security (android)` → `Set up runner`
-- Likely cause: Boat could not create the sandbox: The organization's included time is used up and its wallet is empty. Ask the organization owner to add money to the wallet.
+### Docs (`.github/workflows/docs.yml`)
+
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/51407421279 — dark (conclusion: `skipped`), 2026-12-23 18:30 UTC
+- Dark since: 2026-12-23 18:28 UTC (first run of the current streak)
+- Likely cause: run skipped
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/51407181837 — dark (conclusion: `cancelled`), 2026-12-23 18:29 UTC
+- Dark since: 2026-12-23 18:28 UTC (first run of the current streak)
+- Likely cause: run cancelled
+
+### ClawSweeper Dispatch (`.github/workflows/clawsweeper-dispatch.yml`)
+
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/51407421773 — dark (conclusion: `cancelled`), 2026-12-23 18:30 UTC
+- Dark since: 2026-12-23 18:30 UTC (first run of the current streak)
+- Job / step: `dispatch` → `Debounce main push dispatch`
+- Likely cause: Canceling since a higher priority waiting request for clawsweeper-dispatch-openclaw/openclaw-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
+Cache mode: write
 Prepare workflow directory
 Prepare all required actions
 Getting action download info
-Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
-Download action repository 'github/codeql-action@24c54180a607b1449ed407dd24f251e4e9147c8d' (SHA:24c54180a607b1449ed407dd24f251e4e9147c8d)
-Complete job name: Critical Security (android)
-A job started hook has been configured by the self-hosted runner administrator
-##[error]Boat could not create the sandbox: The organization's included time is used up and its wallet is empty. Ask the organization owner to add money to the wallet.
+Download action repository 'actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510' (SHA:64ab729a6294000f5aa4a4bc0b73d1f32bc45510)
+Download action repository 'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+Complete job name: dispatch
+##[error]The operation was canceled.
 ```
 
 </details>

@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85657 · **Generated:** 2026-12-23T12:39:44.453Z
+- **Stars:** 85705 · **Generated:** 2026-12-23T18:36:51.411Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("FreeBSD", "Perf (nightly)", "CI", +1 more)
+CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "PhotoCraft unsigned nightly")
 <!-- END TITLE -->
 
 ## Body
@@ -63,13 +62,6 @@ warning: build failed, waiting for other jobs to finish...
 ```
 
 </details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51289463381 — dark (conclusion: `cancelled`), 2026-12-23 08:43 UTC
-- Dark since: 2026-12-23 03:23 UTC (first run of the current streak)
-- Job / step: `turn / main CI turn`
-- Likely cause: Canceling since a higher priority waiting request for main-ci-jobs-turn-CI-refs/heads/main- exists
 
 ### PhotoCraft unsigned nightly (`.github/workflows/nightly.yml`)
 

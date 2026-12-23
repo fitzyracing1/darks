@@ -4,20 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29093 · **Generated:** 2026-12-23T12:39:44.453Z
+- **Stars:** 29096 · **Generated:** 2026-12-23T18:36:51.411Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Upgrade checks (`.github/workflows/run-upgrade-checks.yml`): [issue #7394](https://github.com/PrefectHQ/fastmcp/issues/7394) "Upgrade checks failing on main branch"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign", "CI")
+CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign")
 <!-- END TITLE -->
 
 ## Body
@@ -65,28 +59,6 @@ Cache not found for input keys: pbt-db-51274914117-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/51286839414 — dark (conclusion: `failure`), 2026-12-23 08:28 UTC
-- Dark since: 2026-12-23 08:28 UTC (first run of the current streak)
-- Job / step: `Python / Tests: Python 3.13 on ubuntu-latest` → `Run unit tests`
-- Likely cause: = 1 failed, 13900 passed, 7 skipped, 3 xfailed, 144 warnings in 161.89s (0:02:41) =
-
-<details><summary>End of the job log</summary>
-
-```
-0.69s call     tests/server/test_stdio_stateless.py::test_call_without_initialize[False]
-0.69s call     tests/client/test_stdio.py::TestPartialConstruction::test_failed_subclass_construction_is_collectable
-0.69s setup    tests/server/providers/proxy/test_proxy_client.py::TestProxyClient::test_forward_sampling_tools_to_client_without_support
-0.69s call     tests/server/test_stdio_stateless.py::test_call_without_initialize[True]
-=========================== short test summary info ============================
-FAILED tests/client/client/test_timeout.py::TestTimeout::test_timeout_tool_call_overrides_client_timeout_even_if_lower - mcp.shared.exceptions.MCPError: Request 'tools/list' timed out
-= 1 failed, 13900 passed, 7 skipped, 3 xfailed, 144 warnings in 161.89s (0:02:41) =
-##[error]Process completed with exit code 1.
 ```
 
 </details>

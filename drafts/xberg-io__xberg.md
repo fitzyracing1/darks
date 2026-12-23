@@ -4,10 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9735 · **Generated:** 2026-12-23T12:39:44.453Z
+- **Stars:** 9735 · **Generated:** 2026-12-23T18:36:51.411Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -22,43 +21,43 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325711242 — dark (conclusion: `cancelled`), 2026-12-23 11:53 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51401440021 — dark (conclusion: `cancelled`), 2026-12-23 18:01 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (windows-latest, static-embeddings link)` → `Build xberg test harness (ocr + static-embeddings, real MSVC link)`
+- Job / step: `Rust tract-only (no-ORT)` → `Run ./.github/actions/qualify-ocr-orientation`
 - Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling jotdown v0.10.0
-   Compiling hex v0.4.3
-   Compiling xberg-child-test v0.0.0 (D:\a\xberg\xberg\crates\xberg\tests\support\child-process)
-   Compiling dotenvy v0.15.7
-   Compiling memmap2 v0.9.12
-   Compiling jpeg-encoder v0.7.1
-error: function `cell_token_rows` is never used
-##[error]   --> crates\xberg\src\table_core.rs:833:4
+##[start-action display=Qualify implicit cached orientation recovery;id=__self_4.__run]
+   Compiling xberg v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg)
+    Finished `test` profile [unoptimized] target(s) in 1m 27s
+     Running tests/ocr_auto_rotate.rs (target/debug/build/xberg/63c9277459aefdcd/out/ocr_auto_rotate-63c9277459aefdcd)
+    Finished `test` profile [unoptimized] target(s) in 0.33s
+     Running tests/ocr_auto_rotate.rs (target/debug/build/xberg/63c9277459aefdcd/out/ocr_auto_rotate-63c9277459aefdcd)
+running 8 tests
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325711318 — dark (conclusion: `cancelled`), 2026-12-23 11:53 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51401439970 — dark (conclusion: `cancelled`), 2026-12-23 18:01 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build CLI`
+- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Build FFI library`
 - Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling hyper-util v0.1.21
-   Compiling compression-codecs v0.4.49
-   Compiling const-random v0.1.20
-   Compiling itertools v0.14.0
-   Compiling chacha20 v0.10.2
-   Compiling jiff-core v1.1.1
-   Compiling static_assertions v1.1.0
+[xberg-tesseract 2.0.0] [100%] Building CXX object CMakeFiles/libtesseract.dir/src/wordrec/wordclass.cpp.o
+[xberg-tesseract 2.0.0] /usr/bin/g++ -DCMAKE_BUILD -DHAVE_AVX -DHAVE_AVX2 -DHAVE_AVX512F -DHAVE_CONFIG_H -DHAVE_FMA -DHAVE_SSE4_1 -DOPENMP_SIMD -D_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS=1 -I/home/runner/work/xberg/xbe…
+[xberg-tesseract 2.0.0] [100%] Building CXX object CMakeFiles/libtesseract.dir/src/wordrec/wordrec.cpp.o
+[xberg-tesseract 2.0.0] /usr/bin/g++ -DCMAKE_BUILD -DHAVE_AVX -DHAVE_AVX2 -DHAVE_AVX512F -DHAVE_CONFIG_H -DHAVE_FMA -DHAVE_SSE4_1 -DOPENMP_SIMD -D_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS=1 -I/home/runner/work/xberg/xbe…
+[xberg-tesseract 2.0.0] [100%] Linking CXX static library libtesseract.a
+[xberg-tesseract 2.0.0] /usr/local/bin/cmake -P CMakeFiles/libtesseract.dir/cmake_clean_target.cmake
+[xberg-tesseract 2.0.0] /usr/local/bin/cmake -E cmake_link_script CMakeFiles/libtesseract.dir/link.txt --verbose=1
 ##[error]The operation was canceled.
 ```
 
@@ -66,7 +65,7 @@ error: function `cell_token_rows` is never used
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325711483 — dark (conclusion: `cancelled`), 2026-12-23 11:53 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51401439944 — dark (conclusion: `cancelled`), 2026-12-23 18:01 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
 - Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
@@ -74,13 +73,13 @@ error: function `cell_token_rows` is never used
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling lru v0.19.2
-   Compiling minijinja v3.1.0
-   Compiling org v0.3.1
-   Compiling xberg-py v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-py)
-   Compiling jotdown v0.10.0
-   Compiling similar v3.2.1
-   Compiling pyo3-async-runtimes v0.30.0
+   Compiling rusqlite v0.44.0
+   Compiling mathemascii v0.4.0
+   Compiling calamine v0.40.0
+   Compiling crawlberg v2.1.1
+   Compiling biblatex v0.12.0
+   Compiling xberg-native-pdf v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-native-pdf)
+   Compiling moka v0.12.16
 ##[error]The operation was canceled.
 ```
 
@@ -88,43 +87,43 @@ error: function `cell_token_rows` is never used
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325711326 — dark (conclusion: `cancelled`), 2026-12-23 11:53 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51401440232 — dark (conclusion: `cancelled`), 2026-12-23 18:01 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Focused pdf-regression-pages` → `Run exact regression tests`
-- Likely cause: run cancelled in job "Focused pdf-regression-pages"
+- Job / step: `Word check of the changed formats` → `Run ./.github/actions/install-system-deps`
+- Likely cause: Canceling since a higher priority waiting request for ci-focused-pr-refs/heads/main-regressions exists
 
 <details><summary>End of the job log</summary>
 
 ```
-note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
-failures:
-    regression_pages_match_their_markdown_snapshots
-test result: FAILED. 27 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 58.98s
-Finished in 200.09s
-[rust:test:focused-pr] ERROR task failed
-error: test failed, to rerun pass `-p xberg --test pdf_regression_pages`
-##[error]Process completed with exit code 101.
+Get:24 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libattr1-dev amd64 1:2.5.2-4ubuntu0.1 [23.1 kB]
+Get:25 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libacl1-dev amd64 2.3.2-2 [78.6 kB]
+Get:26 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libbz2-dev amd64 1.0.8-6ubuntu0.1 [37.2 kB]
+Get:27 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libext2fs-dev amd64 1.47.2-3ubuntu4 [308 kB]
+Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 nettle-dev amd64 3.10.2-1 [1178 kB]
+Get:29 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libarchive-dev amd64 3.8.5-1ubuntu2.4 [610 kB]
+Get:30 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libboost1.90-dev amd64 1.90.0-6ubuntu1 [11.5 MB]
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51325712127 — dark (conclusion: `failure`), 2026-12-23 11:53 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51401440713 — dark (conclusion: `failure`), 2026-12-23 18:01 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `validate / Validate (poly)` → `Format check`
-- Likely cause: ##[start-action display=Run set -euo pipefail;id=__polylint_polylint.__run_4]
+- Job / step: `Hand-declared FFI surfaces match the emitted header` → `Verify FFI declaration checker and compare surfaces`
+- Likely cause: [ffi:verify:declarations] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-  pass --verbose to list every skipped file, or --format json for the full set
-3 files will change.
-  5,319 files checked
-  1,800 files skipped: 1,799 hash-stamped generated file (pass --fix-generated to format)
-                       1 markup_fmt would rewrite template-literal content in a <script> block (https://github.com/g-plane/markup_fmt/issues/280)
-  81 files and 50 directories excluded by config
-  223 files of unrecognized type not checked
+WAIVED  [java] xberg_ocr_backend_supports_language_for: return -- header `int32_t` vs java `JAVA_LONG`  [waived: GH#1597 -- int32_t return declared JAVA_LONG]
+WAIVED  [java] xberg_registry_is_empty: return -- header `int32_t` vs java `JAVA_LONG`  [waived: GH#1597 -- int32_t return declared JAVA_LONG]
+WAIVED  [java] xberg_registry_sample_bytes: return -- header `int32_t` vs java `JAVA_LONG`  [waived: GH#1595 -- bytes-returning fn rendered with the string template]
+WAIVED  [java] xberg_verify_excerpt: return -- header `int32_t` vs java `JAVA_LONG`  [waived: GH#1597 -- int32_t return declared JAVA_LONG]
+FATAL: 1 declaration/header disagreement(s):
+  [java] xberg_append_polygon_annotations: return -- header `int32_t` vs java `JAVA_LONG`
+[ffi:verify:declarations] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 
@@ -152,24 +151,24 @@ BW02: Using flags on `run` requires at least BATS_VERSION=1.5.0. Use `bats_requi
 
 </details>
 
-### CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`)
+### CI Mobile (`.github/workflows/ci-mobile.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51237348402 — dark (conclusion: `failure`), 2026-12-23 03:24 UTC
-- Dark since: 2026-12-21 03:26 UTC (first run of the current streak)
-- Job / step: `Check shard 0/2` → `Read the documents of shard 0/2 and compare them with the reference`
-- Likely cause: {"expected_inputs": 1, "actual_ocr_inputs": 1, "expected_tokens": 60, "actual_tokens": 60}
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51401440156 — dark (conclusion: `cancelled`), 2026-12-23 18:01 UTC
+- Dark since: 2026-12-23 17:55 UTC (first run of the current streak)
+- Job / step: `iOS cargo check (aarch64-apple-ios-sim)` → `cargo check xberg-swift`
+- Likely cause: Canceling since a higher priority waiting request for ci-mobile-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-	libpthread.so.0 => /usr/lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f309c7dc000)
-/home/runner/work/_temp/tessdata/eng.traineddata: OK
-/home/runner/work/_temp/tessdata/osd.traineddata: OK
-Reference: run 50575386348, commit ce2d287a808675f76ea884c7376da62c2fc81684
-documents on disk: 3903
-documents in the reference: 3777
-the reference reference was built by tokenizer unrecorded, this checker uses tokenizer 2; its words are not comparable. Run the workflow with `rebaseline` to replace the reference.
-##[error]Process completed with exit code 1.
+   Compiling swift-bridge-build v0.1.59
+    Checking xberg-model2vec v2.0.0 (/Users/runner/work/xberg/xberg/vendored/model2vec-rs)
+    Checking tower-http v0.7.1
+    Checking outlook-pst v1.2.0
+   Compiling xberg-swift v2.0.0 (/Users/runner/work/xberg/xberg/packages/swift/rust)
+   Compiling swift-bridge-macro v0.1.59
+    Checking swift-bridge v0.1.59
+##[error]The operation was canceled.
 ```
 
 </details>

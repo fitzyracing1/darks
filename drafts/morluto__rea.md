@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 508461 · **Generated:** 2026-12-23T12:39:44.453Z
+- **Stars:** 508748 · **Generated:** 2026-12-23T18:36:51.411Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,31 +21,15 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CodeQL production (`.github/workflows/codeql.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51333237815 — dark (conclusion: `cancelled`), 2026-12-23 12:33 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51404192430 — dark (conclusion: `cancelled`), 2026-12-23 18:15 UTC
 - Dark since: 2026-12-23 12:17 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51333647967 — dark (conclusion: `failure`), 2026-12-23 12:35 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51406286020 — dark (conclusion: `cancelled`), 2026-12-23 18:25 UTC
 - Dark since: 2026-12-23 12:26 UTC (first run of the current streak)
-- Job / step: `Update release proposal` → `Update release proposal`
-- Likely cause: Release proposal failed: Request failed due to following response errors:
-
-<details><summary>End of the job log</summary>
-
-```
-✔ Building strategies by path
-❯ .: node
-✔ Collecting release commit SHAs
-❯ release search depth: 400
-❯ Fetching releases with cursor undefined
-Release proposal failed: Request failed due to following response errors:
- - API rate limit already exceeded for site ID installation.
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rea!
 
