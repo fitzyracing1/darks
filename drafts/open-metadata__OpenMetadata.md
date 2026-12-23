@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16150 · **Generated:** 2026-12-22T18:36:40.640Z
+- **Stars:** 16154 · **Generated:** 2026-12-23T00:49:30.775Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "UI Browser Tests" workflow failing on main since 2026-12-22
 <!-- BEGIN BODY -->
 Hi! The **UI Browser Tests** workflow (`.github/workflows/ui-browser-tests.yml`) on `main` has been failing since 2026-12-22. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/51130441871 — dark (conclusion: `failure`), 2026-12-22 18:01 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/51203986246 — dark (conclusion: `failure`), 2026-12-23 00:03 UTC
 - Dark since: 2026-12-22 12:01 UTC (first run of the current streak)
-- Job / step: `browser tests + coverage (shard 4)` → `Fail if tests failed`
-- Likely cause: Tests  1 failed | 704 passed | 33 skipped (738)
+- Job / step: `browser tests + coverage (shard 2)` → `Fail if tests failed`
+- Likely cause: Tests  1 failed | 755 passed | 14 skipped (770)
 
 <details><summary>End of the job log</summary>
 
 ```
  % Coverage report from istanbul
 =============================== Coverage summary ===============================
-Statements   : 55.97% ( 57752/103167 )
-Branches     : 38.59% ( 25410/65837 )
-Functions    : 47.46% ( 14409/30357 )
-Lines        : 56.36% ( 56627/100459 )
+Statements   : 58.98% ( 61486/104236 )
+Branches     : 41.73% ( 27835/66699 )
+Functions    : 50.56% ( 15288/30233 )
+Lines        : 59.34% ( 60244/101523 )
 ================================================================================
 ##[error]Process completed with exit code 1.
 ```

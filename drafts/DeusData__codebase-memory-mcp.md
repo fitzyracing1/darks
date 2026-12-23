@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50267 · **Generated:** 2026-12-22T18:36:40.640Z
+- **Stars:** 50280 · **Generated:** 2026-12-23T00:49:30.775Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("Cache warm", "Nightly Soak", "Release", +1 more)
+CI: 3 workflows dark on main ("Cache warm", "Release", "test-impact-artifact")
 <!-- END TITLE -->
 
 ## Body
@@ -40,28 +40,6 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 
 </details>
 
-### Nightly Soak (`.github/workflows/nightly-soak.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50568224655 — dark (conclusion: `failure`), 2026-12-20 02:03 UTC
-- Dark since: 2026-12-20 02:03 UTC (first run of the current streak)
-- Job / step: `fuzz` → `Fuzz exploration (30 min per target)`
-- Likely cause: stat::peak_rss_mb:              656
-
-<details><summary>End of the job log</summary>
-
-```
-###### End of recommended dictionary. ######
-Done 4738215 runs in 1801 second(s)
-stat::number_of_executed_units: 4738215
-stat::average_exec_per_sec:     2630
-stat::new_units_added:          13829
-stat::slowest_unit_time_sec:    0
-stat::peak_rss_mb:              656
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
 ### Release (`.github/workflows/release.yml`)
 
 - Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50890643857 — dark (conclusion: `failure`), 2026-12-21 20:21 UTC
@@ -86,7 +64,7 @@ PROVENANCE AUDIT FAILED: 1 unexplained verdict(s)
 
 ### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51118208764 — dark (conclusion: `failure`), 2026-12-22 17:06 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51191365806 — dark (conclusion: `failure`), 2026-12-22 22:53 UTC
 - Dark since: 2026-12-22 17:06 UTC (first run of the current streak)
 - Job / step: `publish` → `Publish the bundle`
 - Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 217 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
@@ -94,12 +72,12 @@ PROVENANCE AUDIT FAILED: 1 unexplained verdict(s)
 <details><summary>End of the job log</summary>
 
 ```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 3.4 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.3 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 6.9 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 5.5 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.8 s
-map: 11543 tests, 337 incomplete, 31287 functions -> /tmp/tmp.PeggRzlaHH/coverage
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 3.3 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.2 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 6.5 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 5.2 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.7 s
+map: 11612 tests, 338 incomplete, 31467 functions -> /tmp/tmp.de7KPEsoXe/coverage
 test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 217 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 ##[error]Process completed with exit code 1.
 ```

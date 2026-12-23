@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9732 · **Generated:** 2026-12-22T18:36:40.640Z
+- **Stars:** 9734 · **Generated:** 2026-12-23T00:49:30.775Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 10 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +7 more)
+CI: 9 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -22,21 +21,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51130357778 — dark (conclusion: `cancelled`), 2026-12-22 18:01 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51159898097 — dark (conclusion: `cancelled`), 2026-12-22 20:18 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust tests (ubuntu-24.04-arm, lib-and-integration-0)` → `Run tests (lib,integration, shard 0/2)`
+- Job / step: `Rust tests (ubuntu-24.04, integration-1-and-workspace)` → `Run tests (integration,workspace, shard 1/2)`
 - Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling xet-client v1.8.2
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name xet_client --edition=2024 /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xet-client-1.8.2…
-     Running `/home/runner/work/xberg/xberg/target/debug/build/typst-utils/d59ef20776519b2a/out/build_script_build`
-     Running `/home/runner/work/xberg/xberg/target/debug/build/icu_segmenter_data/e5aa64a6d7bde8c5/out/build_script_build`
-     Running `/home/runner/work/xberg/xberg/target/debug/build/rust_decimal/83d97b1ffa8816a2/out/build_script_build`
-   Compiling tree-sitter-language-pack v2.2.0
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/rustc --crate-name build_script_build --edition=2024 /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sit…
+   Compiling jpeg-encoder v0.7.1
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/rustc --crate-name jpeg_encoder --edition=2024 /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jpeg-encoder-0.…
+   Compiling xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/rustc --crate-name xberg_child_test --edition=2024 crates/xberg/tests/support/child-process/src/lib.rs --error-format=json --jso…
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/rustc --crate-name xberg_tesseract --edition=2024 crates/xberg-tesseract/src/lib.rs --error-format=json --json=diagnostic-render…
+     Running `/home/runner/work/xberg/xberg/target/debug/build/xberg/3579edad3f86bb7e/out/build_script_build`
+     Running `sccache /home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/rustc --crate-name xberg --edition=2024 crates/xberg/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,fu…
 ##[error]The operation was canceled.
 ```
 
@@ -44,88 +43,88 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51130357645 — dark (conclusion: `cancelled`), 2026-12-22 18:01 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51163437035 — dark (conclusion: `failure`), 2026-12-22 20:35 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Build FFI library`
-- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
+- Job / step: `E2E (elixir)` → `Run e2e tests`
+- Likely cause: [elixir:e2e] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-[xberg-tesseract 2.0.0] [  1%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/intsimdmatrix.cpp.o
-[xberg-tesseract 2.0.0] /usr/bin/g++ -DCMAKE_BUILD -DHAVE_AVX -DHAVE_AVX2 -DHAVE_AVX512F -DHAVE_CONFIG_H -DHAVE_FMA -DHAVE_SSE4_1 -DOPENMP_SIMD -D_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS=1 -I/home/runner/work/xberg/xbe…
-[xberg-tesseract 2.0.0] [  2%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/dotproductavx.cpp.o
-[xberg-tesseract 2.0.0] /usr/bin/g++ -DCMAKE_BUILD -DHAVE_AVX -DHAVE_AVX2 -DHAVE_AVX512F -DHAVE_CONFIG_H -DHAVE_FMA -DHAVE_SSE4_1 -DOPENMP_SIMD -D_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS=1 -I/home/runner/work/xberg/xbe…
-[xberg-tesseract 2.0.0] [  2%] Building CXX object CMakeFiles/libtesseract.dir/src/arch/functionsavx2.cpp.o
-[xberg-tesseract 2.0.0] /usr/bin/g++ -DCMAKE_BUILD -DHAVE_AVX -DHAVE_AVX2 -DHAVE_AVX512F -DHAVE_CONFIG_H -DHAVE_FMA -DHAVE_SSE4_1 -DOPENMP_SIMD -D_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS=1 -I/home/runner/work/xberg/xbe…
-   Compiling hf-hub v1.0.0
-##[error]The operation was canceled.
+[elixir]
+[elixir] ..
+[elixir] Finished in 3.9 seconds (0.8s async, 3.0s sync)
+[elixir] 115 tests, 4 failures
+ERROR test failed: elixir — Command failed: cd e2e/elixir && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && XBERG_BUILD=1 mix test (env: LD_LIBRARY_PATH…
+ERROR Command failed: cd e2e/elixir && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && XBERG_BUILD=1 mix test (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIV…
+[elixir:e2e] ERROR task failed
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51130357601 — dark (conclusion: `cancelled`), 2026-12-22 18:01 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51163437069 — dark (conclusion: `failure`), 2026-12-22 20:35 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
-- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
+- Job / step: `Node` → `Test integrations against local Node binding`
+- Likely cause: [integrations:ci:test:node-all] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling strength_reduce v0.2.4
-   Compiling icu_segmenter_data v2.4.0
-   Compiling alloc-no-stdlib v2.0.4
-   Compiling entities v1.0.1
-   Compiling toml_write v0.1.2
-   Compiling typst-utils v0.15.1
-   Compiling notify v9.0.0
-##[error]The operation was canceled.
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+added 224 packages in 4s
+> @xberg-io/n8n-nodes-xberg@2.0.0 build
+> tsc && gulp build:icons
+nodes/Xberg/Xberg.node.ts(102,7): error TS2353: Object literal may only specify known properties, and 'maxCharacters' does not exist in type 'ChunkingConfig'.
+[integrations:ci:test:node-all] ERROR task failed
+##[error]Process completed with exit code 2.
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51130357519 — dark (conclusion: `cancelled`), 2026-12-22 18:01 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51163437068 — dark (conclusion: `failure`), 2026-12-22 20:35 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Shipped license graphs` → `Check the third-party notice bundle is current`
-- Likely cause: /home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
+- Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
+- Likely cause: the reference reference was built by tokenizer unrecorded, this checker uses tokenizer 2; its words are not comparable. Run the workflow with 'rebaseline' to replace the reference.
 
 <details><summary>End of the job log</summary>
 
 ```
-ok   xberg-wasm (default): 0 errors, 45 warnings, 741 licenses accepted
-ok   xberg-swift (default): 0 errors, 26 warnings, 861 licenses accepted
-ok   xberg-dart (default): 0 errors, 28 warnings, 861 licenses accepted
-ok   xberg_nif (default): 0 errors, 33 warnings, 823 licenses accepted
-ok   xberg-rb (default): 0 errors, 30 warnings, 837 licenses accepted
-checked 12 graphs; 14 license exceptions, each matched by at least one graph
-[notices:check] $ python3 scripts/ci/generate-notices.py --check
-##[error]/home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 829.0/829.0 kB 210.2 MB/s eta 0:00:00
+Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 216.6 MB/s eta 0:00:00
+Installing collected packages: wcwidth, regex, msgpack, locate, langcodes, ftfy, wordfreq
+Successfully installed ftfy-6.3.1 langcodes-3.5.2 locate-1.1.1 msgpack-1.2.4 regex-2026.12.19 wcwidth-0.9.6 wordfreq-3.1.1
+documents on disk: 3903
+the reference reference was built by tokenizer unrecorded, this checker uses tokenizer 2; its words are not comparable. Run the workflow with `rebaseline` to replace the reference.
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51130358201 — dark (conclusion: `cancelled`), 2026-12-22 18:01 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51163437206 — dark (conclusion: `failure`), 2026-12-22 20:35 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `Plugin bundle freshness` → `Verify generated plugin bundles are current`
-- Likely cause: run cancelled in job "Plugin bundle freshness"
+- Job / step: `Alef-generated bindings freshness` → `Verify alef-generated bindings are current`
+- Likely cause: left behind trailing whitespace
 
 <details><summary>End of the job log</summary>
 
 ```
-  changed      plugin/.pi/prompts/xberg-ocr.md (xberg)
-  changed      plugin/.claude-plugin/marketplace.json (xberg)
-  changed      plugin/.cursor-plugin/marketplace.json (xberg)
-  changed      plugin/.github/plugin/marketplace.json (xberg)
-  changed      plugin/.ai-rulez-generated.json (xberg)
-Error: generated plugin output is stale
-Hint: Run ai-rulez generate --plugin and commit the regenerated output
-##[error]Process completed with exit code 2.
+ WARN rustfmt failed, could not format /home/runner/work/xberg/xberg/crates/xberg-py/src/lib.rs: error[internal]: left behind trailing whitespace
+     --> <stdin>:52214:52214:1
+      |
+52214 |
+      | ^^^^^^^^
+      |
+error[internal]: left behind trailing whitespace
+##[error]     --> <stdin>:52299:52299:1
 ```
 
 </details>
@@ -214,28 +213,6 @@ error: unused import: `super::*`
     Checking xberg-child-test v0.0.0 (/home/runner/work/xberg/xberg/crates/xberg/tests/support/child-process)
 error[E0308]: mismatched types
 ##[error]   --> crates/xberg/src/extractors/pdf/ocr/read_reuse_tests.rs:565:73
-```
-
-</details>
-
-### CI Docker (`.github/workflows/ci-docker.yaml`)
-
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51056071517 — dark (conclusion: `failure`), 2026-12-22 12:21 UTC
-- Dark since: 2026-12-22 12:21 UTC (first run of the current streak)
-- Job / step: `Docker (full)` → `Build Docker image`
-- Likely cause: buildx failed with: failed to build: failed to solve: error writing layer blob: not_found
-
-<details><summary>End of the job log</summary>
-
-```
-#64 ERROR: error writing layer blob: not_found
-------
- > exporting to GitHub Actions Cache:
-------
-ERROR: failed to build: failed to solve: error writing layer blob: not_found
-builder-e04d3f90-670c-4243-9ed8-1d22a143ba6e/builder-e04d3f90-670c-4243-9ed8-1d22a143ba6e0/2ia7i72ozbo1jaibp48vbcrts
-Build summary supported!
-##[error]buildx failed with: failed to build: failed to solve: error writing layer blob: not_found
 ```
 
 </details>

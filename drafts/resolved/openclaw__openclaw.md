@@ -1,8 +1,8 @@
 <!-- dark-draft: openclaw/openclaw -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: openclaw/openclaw
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-23); nothing to file
 - **Would be filed at:** https://github.com/openclaw/openclaw/issues/new
 - **Stars:** 396620 · **Generated:** 2026-12-22T18:36:40.640Z
 - Nothing in this file has been sent anywhere.
