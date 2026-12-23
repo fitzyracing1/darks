@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157440 · **Generated:** 2026-12-23T00:49:30.775Z
+- **Stars:** 157442 · **Generated:** 2026-12-23T06:44:08.805Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "GP Download Translations" workflow failing on main since 2026-11-16
+CI: 2 workflows dark on main ("GP Download Translations", "A11y / IBM Equal Access Scans")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **GP Download Translations** workflow (`.github/workflows/gp-download.yml`) on `main` has been failing since 2026-11-16. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### GP Download Translations (`.github/workflows/gp-download.yml`)
 
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/51192657052 — dark (conclusion: `failure`), 2026-12-22 23:00 UTC
 - Dark since: 2026-11-16 23:01 UTC (first run of the current streak)
@@ -33,6 +35,28 @@ Downloading 'zh-Hans' translations...
 Downloading 'tr' translations...
   Error downloading 'tr': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
 FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/51225871336 — dark (conclusion: `failure`), 2026-12-23 02:13 UTC
+- Dark since: 2026-12-23 02:13 UTC (first run of the current streak)
+- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
+- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
+
+<details><summary>End of the job log</summary>
+
+```
+    )
+    ^
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/h4Ew8EjCNb-PGgQh/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
 ##[error]Process completed with exit code 1.
 ```
 

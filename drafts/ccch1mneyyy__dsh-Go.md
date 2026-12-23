@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ccch1mneyyy/dsh-Go/issues/new
-- **Stars:** 70396 · **Generated:** 2026-12-23T00:49:30.775Z
+- **Stars:** 70827 · **Generated:** 2026-12-23T06:44:08.805Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,10 +20,10 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### iOS compile (`.github/workflows/ios-compile.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/51107426547 — dark (conclusion: `failure`), 2026-12-22 16:18 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/51226175259 — dark (conclusion: `failure`), 2026-12-23 02:15 UTC
 - Dark since: 2026-12-17 03:32 UTC (first run of the current streak)
 - Job / step: `engine` → `Capture the native pet renderer in the simulator`
-- Likely cause: |     '- error: cannot find 'AppLocalizer' in scope
+- Likely cause: searchd EXC_CRASH SIGABRT  Abort trap: 6 | libsystem_kernel.dylib __pthread_kill+8 | libsystem_pthread.dylib pthread_kill+264 | libsystem_c.dylib abort+116 | libsystem_c.dylib abort_report_np+80 | SpotlightIndex __si_indexingWatchdogInit_bl
 
 <details><summary>End of the job log</summary>
 
@@ -42,10 +42,10 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/51107426589 — dark (conclusion: `failure`), 2026-12-22 16:18 UTC
+- Latest run on `main`: https://github.com/ccch1mneyyy/dsh-Go/actions/runs/51226175520 — dark (conclusion: `failure`), 2026-12-23 02:15 UTC
 - Dark since: 2026-12-21 15:29 UTC (first run of the current streak)
 - Job / step: `Flutter 8` → `Test this shard's files one by one`
-- Likely cause: 1841 tests passed, 1 failed, 232 skipped.
+- Likely cause: 1839 tests passed, 3 failed, 232 skipped.
 
 <details><summary>End of the job log</summary>
 
@@ -57,7 +57,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 ✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: narrow screen, large type packed result fits 360dp at 1.3×
 ✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: narrow screen, large type unknown result fits 360dp at 1.3×
 ✅ /home/runner/work/dsh-Go/dsh-Go/app/test/ui/workshop/workshop_publish_test.dart: theme source prefills description, tags, bilingual title, category, and allows recommended tag chips
-##[error]1841 tests passed, 1 failed, 232 skipped.
+##[error]1839 tests passed, 3 failed, 232 skipped.
 ```
 
 </details>

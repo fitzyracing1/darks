@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ReactiveX/rxjs/issues/new
-- **Stars:** 31759 · **Generated:** 2026-12-23T00:49:30.775Z
+- **Stars:** 31759 · **Generated:** 2026-12-23T06:44:08.805Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Extended property fuzzing" workflow failing on master since 2026-09-16
 <!-- BEGIN BODY -->
 Hi! The **Extended property fuzzing** workflow (`.github/workflows/fuzz.yml`) on `master` has been failing since 2026-09-16. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/49735461093 — dark (conclusion: `failure`), 2026-12-16 06:30 UTC
+- Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/51266841740 — dark (conclusion: `failure`), 2026-12-23 06:32 UTC
 - Dark since: 2026-09-16 06:45 UTC (first run of the current streak)
 - Job / step: `Observable and release-policy properties` → `Run extended properties; fast-check reports the reproduction seed on failure`
 - Likely cause: Could not find 'scripts/release/authorize-stage.test.mjs, scripts/release/install-pinned-npm.test.mjs, scripts/release/release-policy.test.mjs, scripts/release/release-candidate.test.mjs, scripts/release/stage-release.t…
@@ -27,12 +27,12 @@ Hi! The **Extended property fuzzing** workflow (`.github/workflows/fuzz.yml`) on
 <details><summary>End of the job log</summary>
 
 ```
- ✓ src/lifecycle.fuzz.spec.ts (1 test) 701ms
-     ✓ preserves sharing, ref-count, restart, terminal, abort, and teardown invariants  699ms
+ ✓ src/lifecycle.fuzz.spec.ts (1 test) 711ms
+     ✓ preserves sharing, ref-count, restart, terminal, abort, and teardown invariants  710ms
  Test Files  1 passed (1)
       Tests  1 passed (1)
-   Start at  06:31:13
-   Duration  880ms (transform 63ms, setup 0ms, import 84ms, tests 701ms, environment 0ms)
+   Start at  06:33:18
+   Duration  913ms (transform 71ms, setup 0ms, import 94ms, tests 711ms, environment 0ms)
 Could not find 'scripts/release/authorize-stage.test.mjs, scripts/release/install-pinned-npm.test.mjs, scripts/release/release-policy.test.mjs, scripts/release/release-candidate.test.mjs, scripts/release/stage-release.t…
 ##[error]Process completed with exit code 1.
 ```

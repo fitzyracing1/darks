@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
-- **Stars:** 26569 · **Generated:** 2026-12-23T00:49:30.775Z
+- **Stars:** 26621 · **Generated:** 2026-12-23T06:44:08.805Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -27,13 +27,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/51200746939 — dark (conclusion: `cancelled`), 2026-12-22 23:44 UTC
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/51255611703 — dark (conclusion: `cancelled`), 2026-12-23 05:22 UTC
 - Dark since: 2026-12-22 04:29 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### CodeQL (`.github/workflows/codeql.yml`)
 
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/51200746965 — dark (conclusion: `cancelled`), 2026-12-22 23:44 UTC
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/51258878128 — dark (conclusion: `cancelled`), 2026-12-23 05:43 UTC
 - Dark since: 2026-12-22 23:25 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

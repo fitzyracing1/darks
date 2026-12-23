@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 18063 · **Generated:** 2026-12-23T00:49:30.775Z
+- **Stars:** 18094 · **Generated:** 2026-12-23T06:44:08.805Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Published documentation agent checks (`.github/workflows/public-agent-checks.yml`)
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/50979735190 — dark (conclusion: `failure`), 2026-12-22 05:18 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51254905941 — dark (conclusion: `failure`), 2026-12-23 05:18 UTC
 - Dark since: 2026-12-21 05:19 UTC (first run of the current streak)
 - Job / step: `verify` → `Run node website/scripts/agents/check-a2a.mjs https://rustanything.ai`
 - Likely cause: expected: 200,

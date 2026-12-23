@@ -4,36 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9419 · **Generated:** 2026-12-23T00:49:30.775Z
+- **Stars:** 9436 · **Generated:** 2026-12-23T06:44:08.805Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Security Audit" workflow failing on main since 2026-12-22
+CI: "Security" workflow failing on main since 2026-12-23
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Security Audit** workflow (`.github/workflows/security-audit.yml`) on `main` has been failing since 2026-12-22. Here is what I saw, in case it's useful:
+Hi! The **Security** workflow (`.github/workflows/security.yml`) on `main` has been failing since 2026-12-23. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/51197081246 — dark (conclusion: `failure`), 2026-12-22 23:24 UTC
-- Dark since: 2026-12-22 22:12 UTC (first run of the current streak)
-- Job / step: `security-audit` → `Enforce staged policy`
-- Likely cause: High/critical dependency vulnerabilities found — see annotations above
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/51235355991 — dark (conclusion: `failure`), 2026-12-23 03:12 UTC
+- Dark since: 2026-12-23 03:12 UTC (first run of the current streak)
+- Job / step: `Trivy filesystem` → `Scan filesystem for fixable HIGH/CRITICAL`
+- Likely cause: └──────────┴─────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────────┘
 
 <details><summary>End of the job log</summary>
 
 ```
-devDependencies:
-+ @types/node 26.6.5
-+ prettier 3.10.2
-+ tsx 4.23.15
-+ turbo 2.11.13
-+ typescript 6.0.3
-Done in 14.2s
-##[error]pnpm high: GHSA-67qx-9g9r-35qr in domutils
+│          │                 │          │        │                   │               │ vulnerability ...                                        │
+│          │                 │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-145164              │
+│          ├─────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────┤
+│          │ CVE-2026-145165 │          │        │                   │               │ domutils 1.3.0 before 4.1.0 contains an inefficient      │
+│          │                 │          │        │                   │               │ algorithm in remov ...                                   │
+│          │                 │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-145165              │
+└──────────┴─────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────────┘
+##[error]Process completed with exit code 1.
 ```
 
 </details>

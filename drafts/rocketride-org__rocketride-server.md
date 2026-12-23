@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19810 · **Generated:** 2026-12-23T00:49:30.775Z
+- **Stars:** 19810 · **Generated:** 2026-12-23T06:44:08.805Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
@@ -17,30 +16,30 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow getting cancelled on develop since 2026-12-22
+CI: "CI" workflow failing on develop since 2026-12-22
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `develop` has been getting cancelled since 2026-12-22. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `develop` has been failing since 2026-12-22. Here is what I saw, in case it's useful:
 
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/51200137587 — dark (conclusion: `cancelled`), 2026-12-22 23:41 UTC
+- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/51237694346 — dark (conclusion: `failure`), 2026-12-23 03:27 UTC
 - Dark since: 2026-12-22 23:41 UTC (first run of the current streak)
 - Job / step: `Build / macOS (ARM64)` → `Run the test suites`
-- Likely cause: The operation was canceled.
+- Likely cause: Message: Python error 1
 
 <details><summary>End of the job log</summary>
 
 ```
-[OUTPUT] test/test_doors/test_rungs.py::test_state_counts_and_locked_writes_survive_the_call[sent]
-[OUTPUT] [gw1] [  1%] PASSED test/test_doors/test_rungs.py::test_state_counts_and_locked_writes_survive_the_call[sent]
-[OUTPUT] test/test_doors/test_rungs.py::test_state_counts_and_locked_writes_survive_the_call[me]
-[OUTPUT] [gw1] [  1%] PASSED test/test_doors/test_rungs.py::test_state_counts_and_locked_writes_survive_the_call[me]
-[OUTPUT] test/test_doors/test_rungs.py::test_state_counts_and_locked_writes_survive_the_call[team]
-[OUTPUT] [gw1] [  1%] PASSED test/test_doors/test_rungs.py::test_state_counts_and_locked_writes_survive_the_call[team]
-[OUTPUT] test/test_doors/test_rungs.py::test_state_counts_and_locked_writes_survive_the_call[org]
-##[error]The operation was canceled.
+= 2 failed, 19722 passed, 295 skipped, 363 deselected, 55 warnings in 2184.78s (0:36:24) =
+[1,342MB] Exit: Python (ap:0x3c) init.cpp:984
+          Message: Python error 1
+    at ChildProcess.<anonymous> (/Users/runner/work/rocketride-server/rocketride-server/scripts/lib/exec.js:266:12)
+    at ChildProcess.emit (node:events:514:28)
+    at maybeClose (node:internal/child_process:1172:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)
+##[error]Process completed with exit code 1.
 ```
 
 </details>

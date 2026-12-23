@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50280 · **Generated:** 2026-12-23T00:49:30.775Z
+- **Stars:** 50288 · **Generated:** 2026-12-23T06:44:08.805Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Cache warm", "Release", "test-impact-artifact")
+CI: 2 workflows dark on main ("Cache warm", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -20,10 +20,10 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Cache warm (`.github/workflows/cache-warm.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/50953437048 — dark (conclusion: `failure`), 2026-12-22 02:23 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51227407994 — dark (conclusion: `failure`), 2026-12-23 02:22 UTC
 - Dark since: 2026-12-12 02:27 UTC (first run of the current streak)
 - Job / step: `warm-unix (macos-15-intel, cc, c++)` → `ccache stats`
-- Likely cause: /Users/runner/work/_temp/2f25e554-0a8a-4edd-a1f8-6d231ce99746.sh: line 1: ccache: command not found
+- Likely cause: /Users/runner/work/_temp/ae921853-32ca-4f76-82ec-7b272a2cc711.sh: line 1: ccache: command not found
 
 <details><summary>End of the job log</summary>
 
@@ -33,8 +33,8 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 		build/c/t/tests/test_main.o build/c/t/tests/test_coverage_children.o build/c/t/tests/test_coverage_parent_failure.o build/c/t/tests/test_arena.o build/c/t/tests/test_hash_table.o build/c/t/tests/test_dyn_array.o build…
 		build/c/mimalloc.o build/c/sqlite3.o  build/c/grammar_ada.o build/c/grammar_agda.o build/c/grammar_apex.o build/c/grammar_arkts.o build/c/grammar_assembly.o build/c/grammar_astro.o build/c/grammar_awk.o build/c/gramma…
 		-lm -lstdc++ -lpthread -lz -fsanitize=address,undefined -fno-omit-frame-pointer
-/Users/runner/work/_temp/2f25e554-0a8a-4edd-a1f8-6d231ce99746.sh: line 1: ccache: command not found
-/Users/runner/work/_temp/2f25e554-0a8a-4edd-a1f8-6d231ce99746.sh: line 1: ccache: command not found
+/Users/runner/work/_temp/ae921853-32ca-4f76-82ec-7b272a2cc711.sh: line 1: ccache: command not found
+/Users/runner/work/_temp/ae921853-32ca-4f76-82ec-7b272a2cc711.sh: line 1: ccache: command not found
 ##[error]Process completed with exit code 127.
 ```
 
@@ -57,28 +57,6 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
   vendored/sqlite3: FIRST-PARTY-NOTICE [own public-domain notice (sqlite has no upstream LICENSE)]
 full results: /tmp/audit_licenses_results.json
 PROVENANCE AUDIT FAILED: 1 unexplained verdict(s)
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51191365806 — dark (conclusion: `failure`), 2026-12-22 22:53 UTC
-- Dark since: 2026-12-22 17:06 UTC (first run of the current streak)
-- Job / step: `publish` → `Publish the bundle`
-- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 217 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
-
-<details><summary>End of the job log</summary>
-
-```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 3.3 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.2 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 6.5 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 5.2 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 1.7 s
-map: 11612 tests, 338 incomplete, 31467 functions -> /tmp/tmp.de7KPEsoXe/coverage
-test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 217 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
 ##[error]Process completed with exit code 1.
 ```
 
