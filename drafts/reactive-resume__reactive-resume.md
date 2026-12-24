@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/reactive-resume/reactive-resume/issues/new
-- **Stars:** 46846 · **Generated:** 2026-12-24T00:50:04.555Z
+- **Stars:** 46856 · **Generated:** 2026-12-24T06:43:42.451Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

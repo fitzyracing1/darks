@@ -4,20 +4,22 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 235681 · **Generated:** 2026-12-24T00:50:04.555Z
+- **Stars:** 235755 · **Generated:** 2026-12-24T06:43:42.451Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "bot-nix-hashes" workflow getting cancelled on dev since 2026-12-23
+CI: 2 workflows dark on dev ("bot-nix-hashes", "check-test")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **bot-nix-hashes** workflow (`.github/workflows/bot-nix-hashes.yml`) on `dev` has been getting cancelled since 2026-12-23. Here is what I saw, in case it's useful:
+Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
+
+### bot-nix-hashes (`.github/workflows/bot-nix-hashes.yml`)
 
 - Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51453359234 — dark (conclusion: `cancelled`), 2026-12-23 22:28 UTC
 - Dark since: 2026-12-23 17:41 UTC (first run of the current streak)
@@ -35,6 +37,28 @@ copying path '/nix/store/pxkdrmcv58apapi0s5c9nkfff0bnqmp0-krb5-1.22.2-dev' from 
 copying path '/nix/store/h743c71ybic8af95jsd0kvch8k70ia31-curl-8.23.0-dev' from 'https://cache.nixos.org'...
 building '/nix/store/7rja6wbs8r6r7ba8yqdsf77cgbqk12aa-zig-x86_64-linux-0.17.0.tar.xz.drv'...
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### check-test (`.github/workflows/check-test.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51524492365 — dark (conclusion: `failure`), 2026-12-24 06:12 UTC
+- Dark since: 2026-12-24 06:12 UTC (first run of the current streak)
+- Job / step: `unit (windows)` → `Run unit tests`
+- Likely cause: @opencode/server#test: command (C:\runner\_work\opencode\opencode\packages\server) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+
+<details><summary>End of the job log</summary>
+
+```
+test\prompt-reference-autocomplete.test.tsx:
+                                   ▄
+  █▀▀█ █▀▀█ █▀▀█ █▀▀▄ █▀▀▀ █▀▀█ █▀▀█ █▀▀█
+  █  █ █  █ █▀▀▀ █  █ █    █  █ █  █ █▀▀▀
+  ▀▀▀▀ █▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀
+  Session   Reference completion
+  Continue  opencode -s ses_reference_completion
+##[error]@opencode/server#test: command (C:\runner\_work\opencode\opencode\packages\server) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 ```
 
 </details>

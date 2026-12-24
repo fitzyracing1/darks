@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 251484 · **Generated:** 2026-12-24T00:50:04.555Z
+- **Stars:** 251498 · **Generated:** 2026-12-24T06:43:42.451Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("(DevTools) Regression Tests", "(Runtime) Release From CI")
+CI: 3 workflows dark on main ("(DevTools) Regression Tests", "(Runtime) Release From CI", "(Runtime) Build and Test")
 <!-- END TITLE -->
 
 ## Body
@@ -57,6 +57,28 @@ c3efd96)
 ⠼ Downloading artifacts from GitHub for commit 8a1563f469e1ea5aeb42ff192b132a894
 c3efd96)
 Could not download build as its conclusion was: failure
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### (Runtime) Build and Test (`.github/workflows/runtime_build_and_test.yml`)
+
+- Latest run on `main`: https://github.com/react/react/actions/runs/51516586463 — dark (conclusion: `failure`), 2026-12-24 05:19 UTC
+- Dark since: 2026-12-24 05:17 UTC (first run of the current streak)
+- Job / step: `Runtime on Node 22.x (experimental, development)` → `Test the full runtime`
+- Likely cause: Tests:       2 failed, 35 skipped, 7387 passed, 7424 total
+
+<details><summary>End of the job log</summary>
+
+```
+Test Suites: 1 failed, 332 passed, 333 total
+Tests:       2 failed, 35 skipped, 7387 passed, 7424 total
+Snapshots:   302 passed, 302 total
+Time:        443.891 s
+Ran all test suites.
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
 ##[error]Process completed with exit code 1.
 ```
 

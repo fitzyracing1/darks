@@ -4,37 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
-- **Stars:** 19805 · **Generated:** 2026-12-24T00:50:04.555Z
+- **Stars:** 19804 · **Generated:** 2026-12-24T06:43:42.451Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Docs" workflow getting cancelled on develop since 2026-12-24
+CI: "CI" workflow failing on develop since 2026-12-24
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Docs** workflow (`.github/workflows/docs.yml`) on `develop` has been getting cancelled since 2026-12-24. Here is what I saw, in case it's useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `develop` has been failing since 2026-12-24. Here is what I saw, in case it's useful:
 
-- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/51475071183 — dark (conclusion: `cancelled`), 2026-12-24 00:39 UTC
-- Dark since: 2026-12-24 00:39 UTC (first run of the current streak)
-- Job / step: `Build documentation` → `Build docs`
-- Likely cause: Canceling since a higher priority waiting request for docs exists
+- Latest run on `develop`: https://github.com/rocketride-org/rocketride-server/actions/runs/51498469484 — dark (conclusion: `failure`), 2026-12-24 03:13 UTC
+- Dark since: 2026-12-24 03:13 UTC (first run of the current streak)
+- Job / step: `Build / macOS (ARM64)` → `Run the test suites`
+- Likely cause: Message: Python error 1
 
 <details><summary>End of the job log</summary>
 
 ```
-[STARTED] docs:compile
-[OUTPUT] [INFO] [en] Creating an optimized production build...
-[OUTPUT] Warn: `docsDir` doesn't exist: "/home/runner/work/rocketride-server/rocketride-server/docs/docusaurus/docs".
-[OUTPUT] Warn: `blogDir` doesn't exist: "/home/runner/work/rocketride-server/rocketride-server/docs/docusaurus/blog".
-[OUTPUT] [WARNING] Cannot infer the update date for some files, as they are not tracked by git.
-[OUTPUT] [info] [webpackbar] Compiling Client
-[OUTPUT] [info] [webpackbar] Compiling Server
-##[error]The operation was canceled.
+= 1 failed, 21245 passed, 329 skipped, 364 deselected, 57 warnings in 3272.86s (0:54:32) =
+[1,581MB] Exit: Python (ap:0x3c) init.cpp:984
+          Message: Python error 1
+    at ChildProcess.<anonymous> (/Users/runner/work/rocketride-server/rocketride-server/scripts/lib/exec.js:266:12)
+    at ChildProcess.emit (node:events:514:28)
+    at maybeClose (node:internal/child_process:1172:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:335:5)
+##[error]Process completed with exit code 1.
 ```
 
 </details>
