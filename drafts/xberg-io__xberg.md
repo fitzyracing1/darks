@@ -4,19 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9735 · **Generated:** 2026-12-24T06:43:42.451Z
+- **Stars:** 9736 · **Generated:** 2026-12-24T12:38:57.998Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- CI Focused PR (`.github/workflows/ci-focused-pr.yaml`): [issue #5006](https://github.com/xberg-io/xberg/issues/5006) "The NLI runtime tests do not build on main: 26 unused items in the ONNX session pool"
-
-These workflows are left out of the body below.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 6 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +3 more)
+CI: 7 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +4 more)
 <!-- END TITLE -->
 
 ## Body
@@ -26,87 +22,109 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51492510994 — dark (conclusion: `failure`), 2026-12-24 02:33 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51579824655 — dark (conclusion: `cancelled`), 2026-12-24 11:55 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust tests (ubuntu-24.04, lib-and-integration-0)` → `Run tests (lib,integration, shard 0/2)`
-- Likely cause: function 'table_paragraph_from_grpprl' is never used (crates/xberg/src/extraction/doc/papx.rs:159)
+- Job / step: `Rust tract-only (no-ORT)` → `Run ./.github/actions/qualify-ocr-orientation`
+- Likely cause: run cancelled in job "Rust tract-only (no-ORT)"
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling jpeg-encoder v0.7.1
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/rustc --crate-name jpeg_encoder --edition=2024 /home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jpeg-encoder-0.…
-     Running `/home/runner/work/xberg/xberg/target/debug/build/xberg/3579edad3f86bb7e/out/build_script_build`
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/rustc --crate-name xberg_tesseract --edition=2024 crates/xberg-tesseract/src/lib.rs --error-format=json --json=diagnostic-render…
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/rustc --crate-name xberg --edition=2024 crates/xberg/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,fu…
-     Running `sccache /home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/rustc --crate-name xberg --edition=2024 crates/xberg/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,fu…
-error: function `list_binding_from_grpprl` is never used
-##[error]   --> crates/xberg/src/extraction/doc/papx.rs:153:15
+    implicit_detached_pdf_ocr_scales_recovered_table_to_page
+    implicit_pdf_ocr_keeps_its_original_warning_when_no_orientation_model_is_available
+    implicit_pdf_ocr_recovers_a_low_confidence_rotated_page
+    implicit_pdf_ocr_recovers_the_complete_rotated_table
+    implicit_upright_pdf_ocr_preserves_text_confidence_and_geometry
+test result: FAILED. 3 passed; 5 failed; 0 ignored; 0 measured; 2 filtered out; finished in 91.79s
+error: test failed, to rerun pass `-p xberg --test ocr_auto_rotate`
+##[error]Process completed with exit code 101.
 ```
 
 </details>
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51492511172 — dark (conclusion: `failure`), 2026-12-24 02:33 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51579824687 — dark (conclusion: `cancelled`), 2026-12-24 11:55 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (aarch64-unknown-linux-gnu)` → `Build FFI library`
-- Likely cause: function 'table_paragraph_from_grpprl' is never used (crates/xberg/src/extraction/doc/papx.rs:159)
+- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Build FFI library`
+- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=jotdown CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jotdown-0.10.…
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=xberg CARGO_MANIFEST_DIR=/home/runner/work/xberg/xberg/crates/xberg CARGO_MANIFEST_PATH=/home/runner/work/…
-     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-aarch64-unknown-linux-gnu/bin/cargo CARGO_CFG_FEATURE=analysis,api,api-types,archives,auto-rotate,auto-rotate-types,captioning,chunking,chunking-tokenizers,cla…
-[xberg-ffi 2.0.0] cargo:rerun-if-changed=src
-[xberg-ffi 2.0.0] cargo:rerun-if-changed=cbindgen.toml
-[xberg-ffi 2.0.0] cargo:rerun-if-env-changed=ALEF_EXPORT_GENERATED_HEADERS
-error: function `list_binding_from_grpprl` is never used
-##[error]   --> crates/xberg/src/extraction/doc/papx.rs:153:15
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=memmap2 CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/memmap2-0.9.12…
+   Compiling minijinja v3.1.0
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=minijinja CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/minijinja-3.…
+   Compiling similar v3.2.1
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=similar CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/similar-3.2.1 …
+   Compiling jotdown v0.10.0
+     Running `CARGO=/home/runner/.rustup/toolchains/1.100.1-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=jotdown CARGO_MANIFEST_DIR=/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jotdown-0.10.0…
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51492511072 — dark (conclusion: `failure`), 2026-12-24 02:33 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51579824612 — dark (conclusion: `cancelled`), 2026-12-24 11:55 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
 - Job / step: `Build local integration bindings` → `Build abi3 Python wheel`
-- Likely cause: function 'table_paragraph_from_grpprl' is never used (crates/xberg/src/extraction/doc/papx.rs:159)
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling minijinja v3.1.0
-   Compiling org v0.3.1
+   Compiling lru v0.19.2
    Compiling xberg-py v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-py)
    Compiling jotdown v0.10.0
    Compiling similar v3.2.1
+   Compiling minijinja v3.1.0
+   Compiling org v0.3.1
    Compiling pyo3-async-runtimes v0.30.0
-error: function `list_binding_from_grpprl` is never used
-##[error]   --> crates/xberg/src/extraction/doc/papx.rs:153:15
+##[error]The operation was canceled.
+```
+
+</details>
+
+### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51579824515 — dark (conclusion: `cancelled`), 2026-12-24 11:55 UTC
+- Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
+- Job / step: `Focused pdf-direct-rgb-budget` → `Run exact regression tests`
+- Likely cause: run cancelled in job "Focused pdf-direct-rgb-budget"
+
+<details><summary>End of the job log</summary>
+
+```
+failures:
+    layout_raster_prefers_the_dpi_floor_to_omitting_an_image
+    ocr_does_not_read_a_layout_raster_that_omitted_the_page_image
+test result: FAILED. 7 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 30.38s
+error: test failed, to rerun pass `-p xberg --test pdf_direct_rgb_budget_recovery`
+Finished in 357.21s
+[rust:test:focused-pr] ERROR task failed
+##[error]Process completed with exit code 101.
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51517442297 — dark (conclusion: `failure`), 2026-12-24 05:24 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51579825250 — dark (conclusion: `failure`), 2026-12-24 11:55 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
-- Job / step: `Alef-generated bindings freshness` → `Verify alef-generated bindings are current`
-- Likely cause: [alef:verify] ERROR task failed
+- Job / step: `Docs snippets gate` → `Run docs snippets gate`
+- Likely cause: [docs:snippets:all] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-      of which 325 are excluded from the missing-file headings by `[crates.verify].ignore_ephemeral` (declared ephemeral and never committed; still counted in the 350 absent listed above)
-    18 declared user-owned by `[workspace.ownership] user_owned` in alef.toml: not written, stamped or content-checked. Remove the pattern to hand a path back to alef (-vv lists them)
-  tree walk: 11830 file(s) opened, 1036 never examined (name and extension outside the ownership walk's scan set, or not readable as text)
-Missing generated files detected:
-  /home/runner/work/xberg/xberg/e2e/zig/mock_server_launcher.zig
-  /home/runner/work/xberg/xberg/packages/kotlin-android/src/main/kotlin/io/xberg/XbergBridgeJson.kt
-[alef:verify] ERROR task failed
+ WARN snippet audit: docs-site/src/content/docs/reference/api-rust.md:37998 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not …
+ WARN snippet audit: docs-site/src/content/docs/reference/api-swift.md:9906 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not …
+ WARN snippet audit: docs-site/src/content/docs/reference/api-typescript.md:10216 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it wil…
+ WARN snippet audit: docs-site/src/content/docs/reference/api-wasm.md:9567 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not b…
+ WARN snippet audit: docs-site/src/content/docs/reference/api-zig.md:10075 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not b…
+ WARN snippet audit: docs-site/src/content/docs/reference/errors.md:56 (UnrecognizedFenceLanguage) fenced code language `compile_fail,E0004` names no binding target and is not a recognized display tag; it will not be va…
+[docs:snippets:all] ERROR task failed
 ##[error]Process completed with exit code 1.
 ```
 

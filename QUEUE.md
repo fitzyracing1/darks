@@ -15,53 +15,54 @@ Drafted after each crawl by `scripts/draft-upstream.mjs`, one per repo with dark
 
 - [ ] public-apis/public-apis — CI: 2 workflows dark on master ("Tests of push & pull", "Validate links") — drafts/public-apis__public-apis.md
 - [ ] openclaw/openclaw — CI: "Docs" workflow not completing (runs skipped) on main since 2026-12-23 — drafts/openclaw__openclaw.md — note: latest run was skipped, not failed — probably not worth filing
-- [ ] NousResearch/hermes-agent — CI: 2 workflows dark on main ("Desktop dependency cache warm", "Docs Search Monitor") — drafts/NousResearch__hermes-agent.md — note: cancelled by a concurrency group — likely noise
 - [ ] react/react — CI: 3 workflows dark on main ("(DevTools) Regression Tests", "(Runtime) Release From CI", "(Runtime) Build and Test") — drafts/react__react.md
 - [ ] anomalyco/opencode — CI: 2 workflows dark on dev ("bot-nix-hashes", "check-test") — drafts/anomalyco__opencode.md
-- [ ] n8n-io/n8n — CI: 3 workflows dark on master ("Security: Sync from Public", "Security: Sync Bundle Branches", "Test: Benchmark Nightly") — drafts/n8n-io__n8n.md
+- [ ] n8n-io/n8n — CI: 2 workflows dark on master ("Security: Sync from Public", "Build: Benchmark Image") — drafts/n8n-io__n8n.md
 - [ ] tensorflow/tensorflow — CI: "Creates a GitHub Issue when a PR Rolled back via Commit to Master" workflow not completing (runs skipped) on master since 2026-10-13 — drafts/tensorflow__tensorflow.md — note: latest run was skipped, not failed — probably not worth filing
 - [ ] f/prompts.chat — CI: "Update Contributors" workflow failing on main since 2026-12-01 — drafts/f__prompts.chat.md
-- [ ] huggingface/transformers — CI: 8 workflows dark on main ("PR CI", "Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", +5 more) — drafts/huggingface__transformers.md
+- [ ] huggingface/transformers — CI: 9 workflows dark on main ("PR CI", "Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", +6 more) — drafts/huggingface__transformers.md
 - [ ] nextlevelbuilder/ui-ux-pro-max-skill — CI: 2 workflows dark on main ("Release", "Refresh upstream catalogs") — drafts/nextlevelbuilder__ui-ux-pro-max-skill.md
 - [ ] open-webui/open-webui — CI: "Release to PyPI" workflow failing on main since 2026-12-19 — drafts/open-webui__open-webui.md
 - [ ] langflow-ai/langflow — CI: 2 workflows dark on main ("GP Download Translations", "A11y / IBM Equal Access Scans") — drafts/langflow-ai__langflow.md
-- [ ] Comfy-Org/ComfyUI — CI: "Generate Pydantic Stubs from api.comfy.org" workflow failing on master since 2026-12-21 — drafts/Comfy-Org__ComfyUI.md
 - [ ] langchain-ai/langchain — CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09 — drafts/langchain-ai__langchain.md
 - [ ] D4Vinci/Scrapling — CI: "Tests" workflow failing on main since 2026-12-17 — drafts/D4Vinci__Scrapling.md
-- [ ] google-gemini/gemini-cli — CI: 3 workflows dark on main ("📋 Gemini Scheduled Issue Triage", "🧠 Gemini CLI Bot: Brain", "Performance Tests: Nightly") — drafts/google-gemini__gemini-cli.md
+- [ ] google-gemini/gemini-cli — CI: 2 workflows dark on main ("📋 Gemini Scheduled Issue Triage", "Performance Tests: Nightly") — drafts/google-gemini__gemini-cli.md
 - [ ] tailwindlabs/tailwindcss — CI: "Integration Tests" workflow failing on main since 2026-12-09 — drafts/tailwindlabs__tailwindcss.md
-- [ ] koala73/worldmonitor — CI: "LLM Error Monitor" workflow failing on main since 2026-12-23 — drafts/koala73__worldmonitor.md
 - [ ] mvanhorn/last30days-skill — CI: "Reddit canary" workflow failing on main since 2026-12-20 — drafts/mvanhorn__last30days-skill.md
-- [ ] storytold/photocraft — CI: 3 workflows dark on main ("Perf (nightly)", "PhotoCraft unsigned nightly", "FreeBSD") — drafts/storytold__photocraft.md
+- [ ] storytold/photocraft — CI: 2 workflows dark on main ("Perf (nightly)", "FreeBSD") — drafts/storytold__photocraft.md
 - [ ] ruvnet/ruflo — CI: "Clone Tracker (14-day rolling)" workflow failing on main since 2026-12-14 — drafts/ruvnet__ruflo.md
 - [ ] vitejs/vite — CI: "CI" workflow failing on main since 2026-12-24 — drafts/vitejs__vite.md
 - [ ] headroomlabs-ai/headroom — CI: "PR Governance" workflow getting cancelled on main since 2026-12-21 — drafts/headroomlabs-ai__headroom.md — note: infra-class dark (runner/timeout/cancel) — lower value
-- [ ] ChromeDevTools/chrome-devtools-mcp — CI: "Compile and run tests" workflow failing on main since 2026-12-23 — drafts/ChromeDevTools__chrome-devtools-mcp.md
 - [ ] zylon-ai/private-gpt — CI: "update-claude-specs" workflow failing on main since 2026-09-14 — drafts/zylon-ai__private-gpt.md
-- [ ] DeusData/codebase-memory-mcp — CI: 2 workflows dark on main ("Cache warm", "Release") — drafts/DeusData__codebase-memory-mcp.md
+- [ ] DeusData/codebase-memory-mcp — CI: "Cache warm" workflow failing on main since 2026-12-12 — drafts/DeusData__codebase-memory-mcp.md
 - [ ] iamkun/dayjs — CI: "Lint & Unit Test" workflow failing on dev since 2026-12-09 — drafts/iamkun__dayjs.md
 - [ ] reactive-resume/reactive-resume — CI: "Mobile release" workflow failing on main since 2026-12-23 — drafts/reactive-resume__reactive-resume.md
 - [ ] mksglu/context-mode — CI: "weekly" workflow failing on main since 2026-11-09 — drafts/mksglu__context-mode.md
 - [ ] wrong-nebula/sculta — CI: "Release Static Linux Binaries & Sandbox Kit" workflow failing on main since 2026-12-23 — drafts/wrong-nebula__sculta.md
 - [ ] ReactiveX/rxjs — CI: "Extended property fuzzing" workflow failing on master since 2026-09-16 — drafts/ReactiveX__rxjs.md
 - [ ] sequelize/sequelize — CI: "auto-update PRs & label conflicts" workflow failing on main since 2026-10-31 — drafts/sequelize__sequelize.md
-- [ ] PrefectHQ/fastmcp — CI: "TypeScript MCP conformance nightly (main)" workflow failing on main since 2026-12-24 — drafts/PrefectHQ__fastmcp.md
+- [ ] PrefectHQ/fastmcp — CI: 2 workflows dark on main ("TypeScript MCP conformance nightly (main)", "PBT campaign") — drafts/PrefectHQ__fastmcp.md
 - [ ] xerj-org/xerj — CI: 5 workflows dark on main ("Release", "CI", "Fresh-agent field report", +2 more) — drafts/xerj-org__xerj.md
 - [ ] ItsNotRexed/Leonida — CI: 2 workflows dark on main ("CI", "No Game Data") — drafts/ItsNotRexed__Leonida.md
+- [ ] anefzaoui/misterdownloadmanager — CI: "CI" workflow getting cancelled on main since 2026-12-24 — drafts/anefzaoui__misterdownloadmanager.md — note: infra-class dark (runner/timeout/cancel) — lower value
 - [ ] rollup/rollup — CI: "CI" workflow failing on master since 2026-12-23 — drafts/rollup__rollup.md
 - [ ] activepieces/activepieces — CI: 3 workflows dark on main ("DAST (ZAP) — Staging", "Sync AI Model Catalog", "Release Self-Hosted") — drafts/activepieces__activepieces.md
 - [ ] czlonkowski/n8n-mcp — CI: "Test Suite" workflow getting cancelled on main since 2026-12-23 — drafts/czlonkowski__n8n-mcp.md — note: infra-class dark (runner/timeout/cancel) — lower value
+- [ ] gelenmedya/rustyfiles — CI: "Fuzz" workflow getting cancelled on main since 2026-12-24 — drafts/gelenmedya__rustyfiles.md — note: infra-class dark (runner/timeout/cancel) — lower value
 - [ ] rocketride-org/rocketride-server — CI: "CI" workflow failing on develop since 2026-12-24 — drafts/rocketride-org__rocketride-server.md
+- [ ] libracoder/kiri — CI: "UI tests" workflow getting cancelled on main since 2026-12-24 — drafts/libracoder__kiri.md — note: infra-class dark (runner/timeout/cancel) — lower value
 - [ ] kajisho5/ffmpeg-skill — CI: 2 workflows dark on main ("pages", "tests") — drafts/kajisho5__ffmpeg-skill.md — note: cancelled by a concurrency group — likely noise
-- [ ] erkamyaman/rust-anything — CI: "Published documentation agent checks" workflow failing on main since 2026-12-21 — drafts/erkamyaman__rust-anything.md
+- [ ] erkamyaman/rust-anything — CI: 2 workflows dark on main ("Published documentation agent checks", "CI") — drafts/erkamyaman__rust-anything.md
 - [ ] triggerdotdev/trigger.dev — CI: "🛡️ E2E Tests: Webapp Auth (full)" workflow failing on main since 2026-11-28 — drafts/triggerdotdev__trigger.dev.md
 - [ ] l0ng-ai/openidea — CI: 3 workflows dark on main ("CI", "Language smoke", "Plugin index") — drafts/l0ng-ai__openidea.md
-- [ ] open-metadata/OpenMetadata — CI: 3 workflows dark on main ("ci-nightly", "SSO Login Nightly", "UI Coverage Trend") — drafts/open-metadata__OpenMetadata.md
+- [ ] open-metadata/OpenMetadata — CI: "UI Browser Tests" workflow failing on main since 2026-12-24 — drafts/open-metadata__OpenMetadata.md
 - [ ] spree/spree — CI: "Backend (MySQL)" workflow failing on main since 2026-12-24 — drafts/spree__spree.md
 - [ ] uuidjs/uuid — CI: "Browser" workflow failing on main since 2026-12-08 — drafts/uuidjs__uuid.md
+- [ ] microsoft/FreeHand — CI: "CI" workflow failing on main since 2026-12-24 — drafts/microsoft__FreeHand.md
 - [ ] anomalyco/rune — CI: 3 workflows dark on dev ("macOS tests", "Linux and Windows tests", "www") — drafts/anomalyco__rune.md
+- [ ] Lee-xeo/Claude-Cage — CI: "Three-platform checks and test packages" workflow getting cancelled on main since 2026-12-24 — drafts/Lee-xeo__Claude-Cage.md — note: infra-class dark (runner/timeout/cancel) — lower value
 - [ ] rddmwmddr/android-ad-cleaner — CI: "triage-audit" workflow failing on main since 2026-12-02 — drafts/rddmwmddr__android-ad-cleaner.md
-- [ ] xberg-io/xberg — CI: 6 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +3 more) — drafts/xberg-io__xberg.md
+- [ ] xberg-io/xberg — CI: 7 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +4 more) — drafts/xberg-io__xberg.md
 - [ ] beenuar/AiSOC — CI: "Grading integrity" workflow failing on main since 2026-12-23 — drafts/beenuar__AiSOC.md
 - [ ] DeadInternetStudios/100x-engineer-skill — CI: "ci" workflow failing on main since 2026-12-23 — drafts/DeadInternetStudios__100x-engineer-skill.md
 - [ ] homarr-labs/dashboard-icons — CI: "Main CI" workflow failing on main since 2026-12-01 — drafts/homarr-labs__dashboard-icons.md
@@ -73,12 +74,13 @@ Drafted after each crawl by `scripts/draft-upstream.mjs`, one per repo with dark
 - jestjs/jest — drafts/jestjs__jest.md — open upstream: https://github.com/jestjs/jest/issues/16382
 - vercel-labs/ui — drafts/vercel-labs__ui.md — open upstream: https://github.com/vercel-labs/ui/issues/1982
 
-<details><summary>Resolved — lit again (126; drafts in drafts/resolved/, kept as history)</summary>
+<details><summary>Resolved — lit again (125; drafts in drafts/resolved/, kept as history)</summary>
 
 - ~~morluto/rea — CI: 2 workflows dark on main ("CodeQL production", "Release")~~ — drafts/resolved/morluto__rea.md — resolved 2026-12-24 (lit again)
 - ~~freeCodeCamp/freeCodeCamp — CI: "i18n - Build Validation" workflow failing on main since 2026-12-11~~ — drafts/resolved/freeCodeCamp__freeCodeCamp.md — resolved 2026-12-12 (lit again)
 - ~~vinta/awesome-python — CI: "Deploy Website" workflow failing on master since 2026-11-24~~ — drafts/resolved/vinta__awesome-python.md — resolved 2026-11-27 (lit again)
 - ~~affaan-m/ECC — CI: "CI" workflow failing on main since 2026-12-18~~ — drafts/resolved/affaan-m__ECC.md — resolved 2026-12-19 (lit again)
+- ~~NousResearch/hermes-agent — CI: 2 workflows dark on main ("Desktop dependency cache warm", "Docs Search Monitor")~~ — drafts/resolved/NousResearch__hermes-agent.md — resolved 2026-12-24 (lit again)
 - ~~TheAlgorithms/Python — CI: "hacktoberfest_prep" workflow failing on master since 2026-10-01~~ — drafts/resolved/TheAlgorithms__Python.md — resolved 2026-10-31 (lit again)
 - ~~yt-dlp/yt-dlp — CI: "Release (nightly)" workflow not completing (runs skipped) on master since 2026-12-14~~ — drafts/resolved/yt-dlp__yt-dlp.md — resolved 2026-12-16 (lit again)
 - ~~stablyai/orca — CI: "E2E" workflow failing on main since 2026-12-23~~ — drafts/resolved/stablyai__orca.md — resolved 2026-12-24 (lit again)
@@ -93,16 +95,19 @@ Drafted after each crawl by `scripts/draft-upstream.mjs`, one per repo with dark
 - ~~farion1231/cc-switch — CI: "CI" workflow failing on main since 2026-12-14~~ — drafts/resolved/farion1231__cc-switch.md — resolved 2026-12-15 (lit again)
 - ~~anthropics/claude-code — (all dark workflows already tracked upstream)~~ — drafts/resolved/anthropics__claude-code.md — resolved 2026-11-08 (lit again)
 - ~~Graphify-Labs/graphify — CI: "CI" workflow failing on v8 since 2026-11-23~~ — drafts/resolved/Graphify-Labs__graphify.md — resolved 2026-11-25 (lit again)
+- ~~Comfy-Org/ComfyUI — CI: "Generate Pydantic Stubs from api.comfy.org" workflow failing on master since 2026-12-21~~ — drafts/resolved/Comfy-Org__ComfyUI.md — resolved 2026-12-24 (lit again)
 - ~~github/spec-kit — CI: "Deploy Documentation to Pages" workflow failing on main since 2026-11-09~~ — drafts/resolved/github__spec-kit.md — resolved 2026-11-10 (lit again)
 - ~~iptv-org/iptv — CI: "update" workflow failing on master since 2026-11-30~~ — drafts/resolved/iptv-org__iptv.md — resolved 2026-12-01 (lit again)
 - ~~vercel/next.js — CI: 2 workflows dark on canary ("Rspack Next.js production integration tests", "Rspack Next.js development integration tests")~~ — drafts/resolved/vercel__next.js.md — resolved 2026-11-30 (lit again)
 - ~~microsoft/PowerToys — CI: "Publish Dev Docs Website" workflow failing on main since 2026-10-06~~ — drafts/resolved/microsoft__PowerToys.md — resolved 2026-12-15 (lit again)
 - ~~microsoft/TypeScript — CI: "CI" workflow failing on main since 2026-12-08~~ — drafts/resolved/microsoft__TypeScript.md — resolved 2026-12-09 (lit again)
+- ~~koala73/worldmonitor — CI: "LLM Error Monitor" workflow failing on main since 2026-12-23~~ — drafts/resolved/koala73__worldmonitor.md — resolved 2026-12-24 (lit again)
 - ~~sveltejs/svelte — CI: "CI" workflow failing on main since 2026-11-20~~ — drafts/resolved/sveltejs__svelte.md — resolved 2026-11-21 (lit again)
 - ~~Ebony-Vinyl/dsh-our-free-model — CI: "test" workflow failing on main since 2026-11-14~~ — drafts/resolved/Ebony-Vinyl__dsh-our-free-model.md — resolved 2026-11-18 (lit again)
 - ~~ccch1mneyyy/dsh-Go — CI: 2 workflows dark on main ("iOS compile", "CI")~~ — drafts/resolved/ccch1mneyyy__dsh-Go.md — resolved 2026-12-23 (lit again)
 - ~~upstash/context7 — CI: "Test" workflow failing on master since 2026-12-21~~ — drafts/resolved/upstash__context7.md — resolved 2026-12-22 (lit again)
 - ~~webpack/webpack — CI: "Github Actions" workflow failing on main since 2026-12-23~~ — drafts/resolved/webpack__webpack.md — resolved 2026-12-23 (lit again)
+- ~~ChromeDevTools/chrome-devtools-mcp — CI: "Compile and run tests" workflow failing on main since 2026-12-23~~ — drafts/resolved/ChromeDevTools__chrome-devtools-mcp.md — resolved 2026-12-24 (lit again)
 - ~~socketio/socket.io — CI: "CI (socket.io-client))" workflow failing on main since 2026-12-01~~ — drafts/resolved/socketio__socket.io.md — resolved 2026-12-03 (lit again)
 - ~~vuejs/core — CI: "ci" workflow failing on main since 2026-11-20~~ — drafts/resolved/vuejs__core.md — resolved 2026-11-20 (lit again)
 - ~~storytold/craft-anything — CI: "CI" workflow getting cancelled on main since 2026-12-22~~ — drafts/resolved/storytold__craft-anything.md — resolved 2026-12-22 (lit again)
@@ -120,7 +125,6 @@ Drafted after each crawl by `scripts/draft-upstream.mjs`, one per repo with dark
 - ~~KnifeLemon/Filee — CI: "CI" workflow getting cancelled on main since 2026-11-27~~ — drafts/resolved/KnifeLemon__Filee.md — resolved 2026-11-28 (lit again)
 - ~~eslint/eslint — CI: 2 workflows dark on main ("Test Ecosystem Plugins", "CI")~~ — drafts/resolved/eslint__eslint.md — resolved 2026-12-19 (lit again)
 - ~~Automattic/mongoose — CI: 2 workflows dark on master ("Encryption Tests", "Test")~~ — drafts/resolved/Automattic__mongoose.md — resolved 2026-10-21 (lit again)
-- ~~anefzaoui/misterdownloadmanager — CI: 2 workflows dark on main ("CI", "CodeQL")~~ — drafts/resolved/anefzaoui__misterdownloadmanager.md — resolved 2026-12-23 (lit again)
 - ~~pascalorg/editor — CI: "CI" workflow failing on main since 2026-12-18~~ — drafts/resolved/pascalorg__editor.md — resolved 2026-12-21 (lit again)
 - ~~zhouxiaoka/autoclip — CI: "Certified Setup Nightly Probe" workflow failing on main since 2026-12-21~~ — drafts/resolved/zhouxiaoka__autoclip.md — resolved 2026-12-23 (lit again)
 - ~~1Panel-dev/MaxKB — CI: "sync2gitee" workflow failing on v2 since 2026-09-14~~ — drafts/resolved/1Panel-dev__MaxKB.md — resolved 2026-12-07 (lit again)
@@ -134,10 +138,8 @@ Drafted after each crawl by `scripts/draft-upstream.mjs`, one per repo with dark
 - ~~storytold/filmcraft — CI: "Release" workflow failing on main since 2026-11-28~~ — drafts/resolved/storytold__filmcraft.md — resolved 2026-11-29 (lit again)
 - ~~storytold/wordcraft — CI: "CI" workflow failing on main since 2026-12-05~~ — drafts/resolved/storytold__wordcraft.md — resolved 2026-12-06 (lit again)
 - ~~nukeop/nuclear — CI: "CI" workflow failing on master since 2026-11-03~~ — drafts/resolved/nukeop__nuclear.md — resolved 2026-11-04 (lit again)
-- ~~gelenmedya/rustyfiles — CI: "Fuzz" workflow getting cancelled on main since 2026-12-22~~ — drafts/resolved/gelenmedya__rustyfiles.md — resolved 2026-12-22 (lit again)
 - ~~robbietilton/Compositor — CI: "Verify" workflow failing on main since 2026-10-24~~ — drafts/resolved/robbietilton__Compositor.md — resolved 2026-10-26 (lit again)
 - ~~microsoft/mcp-for-beginners — CI: "Sample validation" workflow failing on main since 2026-12-10~~ — drafts/resolved/microsoft__mcp-for-beginners.md — resolved 2026-12-13 (lit again)
-- ~~libracoder/kiri — CI: "CodeQL" workflow getting cancelled on main since 2026-12-12~~ — drafts/resolved/libracoder__kiri.md — resolved 2026-12-12 (lit again)
 - ~~seedds/nxnative — CI: 2 workflows dark on main ("tests", "lint-c")~~ — drafts/resolved/seedds__nxnative.md — resolved 2026-12-07 (lit again)
 - ~~xpzouying/xiaohongshu-mcp — CI: "Test" workflow failing on main since 2026-11-22~~ — drafts/resolved/xpzouying__xiaohongshu-mcp.md — resolved 2026-11-25 (lit again)
 - ~~MODSetter/SurfSense — CI: "Apple Notarization Credentials" workflow failing on main since 2026-11-16~~ — drafts/resolved/MODSetter__SurfSense.md — resolved 2026-11-30 (lit again)
@@ -148,7 +150,6 @@ Drafted after each crawl by `scripts/draft-upstream.mjs`, one per repo with dark
 - ~~rokartur/rscode — CI: "CI" workflow failing on main since 2026-12-21~~ — drafts/resolved/rokartur__rscode.md — resolved 2026-12-23 (lit again)
 - ~~tonhowtf/omniget — CI: "Fuzz" workflow failing on main since 2026-12-09~~ — drafts/resolved/tonhowtf__omniget.md — resolved 2026-12-23 (lit again)
 - ~~casdoor/casdoor — CI: "Build" workflow failing on master since 2026-12-02~~ — drafts/resolved/casdoor__casdoor.md — resolved 2026-12-02 (lit again)
-- ~~microsoft/FreeHand — CI: "CI" workflow failing on main since 2026-12-21~~ — drafts/resolved/microsoft__FreeHand.md — resolved 2026-12-24 (lit again)
 - ~~modelcontextprotocol/typescript-sdk — CI: "Release" workflow failing on main since 2026-10-22~~ — drafts/resolved/modelcontextprotocol__typescript-sdk.md — resolved 2026-10-23 (lit again)
 - ~~ccfos/nightingale — CI: "test" workflow failing on main since 2026-11-13~~ — drafts/resolved/ccfos__nightingale.md — resolved 2026-11-14 (lit again)
 - ~~OpenByteInc/QuantDinger — CI: "Backend CI" workflow failing on main since 2026-10-26~~ — drafts/resolved/OpenByteInc__QuantDinger.md — resolved 2026-10-27 (lit again)
@@ -157,7 +158,6 @@ Drafted after each crawl by `scripts/draft-upstream.mjs`, one per repo with dark
 - ~~shihabal3amri/DiPlay — CI: "Android checks" workflow failing on main since 2026-10-24~~ — drafts/resolved/shihabal3amri__DiPlay.md — resolved 2026-10-27 (lit again)
 - ~~storytold/vectorcraft — CI: 2 workflows dark on main ("SonarCloud", "Affinity 3 corpus")~~ — drafts/resolved/storytold__vectorcraft.md — resolved 2026-12-01 (lit again)
 - ~~RoutineMiku/apkstart — CI: "Release" workflow failing on main since 2026-11-13~~ — drafts/resolved/RoutineMiku__apkstart.md — resolved 2026-12-13 (lit again)
-- ~~Lee-xeo/Claude-Cage — CI: "Three-platform checks and test packages" workflow getting cancelled on main since 2026-12-19~~ — drafts/resolved/Lee-xeo__Claude-Cage.md — resolved 2026-12-20 (lit again)
 - ~~kingcharleslzy-ai/dsh-purge — CI: "Publish plugin market" workflow failing on master since 2026-11-23~~ — drafts/resolved/kingcharleslzy-ai__dsh-purge.md — resolved 2026-11-24 (lit again)
 - ~~BeehiveInnovations/pal-mcp-server — CI: "Semantic Release" workflow failing on main since 2026-11-23~~ — drafts/resolved/BeehiveInnovations__pal-mcp-server.md — resolved 2026-12-23 (lit again)
 - ~~horizon-rust/horizon — CI: "checks" workflow getting cancelled on main since 2026-11-18~~ — drafts/resolved/horizon-rust__horizon.md — resolved 2026-11-24 (lit again)

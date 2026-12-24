@@ -4,65 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16169 · **Generated:** 2026-12-24T06:43:42.451Z
+- **Stars:** 16174 · **Generated:** 2026-12-24T12:38:57.998Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("ci-nightly", "SSO Login Nightly", "UI Coverage Trend")
+CI: "UI Browser Tests" workflow failing on main since 2026-12-24
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **UI Browser Tests** workflow (`.github/workflows/ui-browser-tests.yml`) on `main` has been failing since 2026-12-24. Here is what I saw, in case it's useful:
 
-### ci-nightly (`.github/workflows/ci-nightly.yml`)
-
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/51479887285 — dark (conclusion: `failure`), 2026-12-24 01:10 UTC
-- Dark since: 2026-12-24 01:10 UTC (first run of the current streak)
-- Likely cause: no cause found in annotations
-
-### SSO Login Nightly (`.github/workflows/playwright-sso-login-nightly.yml`)
-
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/51496727229 — dark (conclusion: `failure`), 2026-12-24 03:02 UTC
-- Dark since: 2026-12-24 03:02 UTC (first run of the current streak)
-- Job / step: `sso-login (keycloak-oidc-public, KEYCLOAK_OIDC, --grep @keycloak-oidc-public, keycloak)` → `Run SSO Scenarios`
-- Likely cause: 1 failed
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/51580725488 — dark (conclusion: `failure`), 2026-12-24 12:01 UTC
+- Dark since: 2026-12-24 12:01 UTC (first run of the current streak)
+- Job / step: `browser tests + coverage (shard 5)` → `Fail if tests failed`
+- Likely cause: Tests  1 failed | 758 passed | 23 skipped (782)
 
 <details><summary>End of the job log</summary>
 
 ```
-    playwright/output/test-results/Auth-SsoScenarios-SSO-Keyc-338e7--one-silent-re-auth-no-loop-sso-auth/trace.zip
-    U***ge:
-        npx playwright show-trace playwright/output/test-results/Auth-SsoScenarios-SSO-Keyc-338e7--one-silent-re-auth-no-loop-sso-auth/trace.zip
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-  1 failed
-    [sso-auth] › playwright/e2e/Auth/SsoScenarios.spec.ts:862:9 › SSO / Keycloak OIDC (public) [keycloak-oidc-public] › dead IdP session signs out after one silent re-auth, no loop @keycloak-oidc-public @sso-matrix @sso
-  10 passed (1.2m)
-##[error]1 failed
-```
-
-</details>
-
-### UI Coverage Trend (`.github/workflows/ui-coverage-trend.yml`)
-
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/51506576219 — dark (conclusion: `failure`), 2026-12-24 04:09 UTC
-- Dark since: 2026-12-24 04:09 UTC (first run of the current streak)
-- Job / step: `UI coverage trend` → `Fail if Jest failed`
-- Likely cause: Jest failed on main; the coverage above includes the failing run.
-
-<details><summary>End of the job log</summary>
-
-```
-      153 |
-      154 |   it('still toasts other most active users failures', async () => {
-      at Object.toHaveBeenCalled (src/components/DataInsight/DataInsightSummary.test.tsx:151:32)
-Test Suites: 1 failed, 2364 passed, 2365 total
-Tests:       1 failed, 81405 passed, 81406 total
-Snapshots:   0 total
-Time:        871.645 s
+ % Coverage report from istanbul
+=============================== Coverage summary ===============================
+Statements   : 54.08% ( 58815/108742 )
+Branches     : 36.43% ( 25140/69000 )
+Functions    : 45.57% ( 14391/31575 )
+Lines        : 54.44% ( 57691/105961 )
+================================================================================
 ##[error]Process completed with exit code 1.
 ```
 

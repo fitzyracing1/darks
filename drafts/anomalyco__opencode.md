@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 235755 · **Generated:** 2026-12-24T06:43:42.451Z
+- **Stars:** 235840 · **Generated:** 2026-12-24T12:38:57.998Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -43,22 +43,22 @@ building '/nix/store/7rja6wbs8r6r7ba8yqdsf77cgbqk12aa-zig-x86_64-linux-0.17.0.ta
 
 ### check-test (`.github/workflows/check-test.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51524492365 — dark (conclusion: `failure`), 2026-12-24 06:12 UTC
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51583566694 — dark (conclusion: `failure`), 2026-12-24 12:19 UTC
 - Dark since: 2026-12-24 06:12 UTC (first run of the current streak)
-- Job / step: `unit (windows)` → `Run unit tests`
-- Likely cause: @opencode/server#test: command (C:\runner\_work\opencode\opencode\packages\server) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+- Job / step: `build web` → `Build Rune Web`
+- Likely cause: | cargo build failed (101)
 
 <details><summary>End of the job log</summary>
 
 ```
-test\prompt-reference-autocomplete.test.tsx:
-                                   ▄
-  █▀▀█ █▀▀█ █▀▀█ █▀▀▄ █▀▀▀ █▀▀█ █▀▀█ █▀▀█
-  █  █ █  █ █▀▀▀ █  █ █    █  █ █  █ █▀▀▀
-  ▀▀▀▀ █▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀
-  Session   Reference completion
-  Continue  opencode -s ses_reference_completion
-##[error]@opencode/server#test: command (C:\runner\_work\opencode\opencode\packages\server) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+warning: `opencode-desktop` (lib) generated 14 warnings
+error: could not compile `opencode-desktop` (lib) due to 2 previous errors; 14 warnings emitted
+Exception: /home/runner/_work/opencode/opencode/packages/desktop/scripts/web.ps1:498
+Line |
+ 498 |  … t:webCargoExit) { throw "cargo build failed ($script:webCargoExit)" }
+     |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | cargo build failed (101)
+##[error]Process completed with exit code 1.
 ```
 
 </details>

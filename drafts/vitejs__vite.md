@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/vitejs/vite/issues/new
-- **Stars:** 84995 · **Generated:** 2026-12-24T06:43:42.451Z
+- **Stars:** 85003 · **Generated:** 2026-12-24T12:38:57.998Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "CI" workflow failing on main since 2026-12-24
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-24. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/vitejs/vite/actions/runs/51514866965 — dark (conclusion: `failure`), 2026-12-24 05:07 UTC
+- Latest run on `main`: https://github.com/vitejs/vite/actions/runs/51571636374 — dark (conclusion: `failure`), 2026-12-24 11:04 UTC
 - Dark since: 2026-12-24 05:07 UTC (first run of the current streak)
-- Job / step: `Build&Test: node-26, windows-latest` → `Test serve`
-- Likely cause: 456|           'Timeout waiting for browser logs. Waiting for: ${nextTarget…
+- Job / step: `Build&Test: node-22, ubuntu-latest` → `Test serve`
+- Likely cause: Tests  1 failed | 1393 passed | 203 skipped (1597)
 
 <details><summary>End of the job log</summary>
 
 ```
-       |         ^
-   Start at  05:09:07
-    456|           `Timeout waiting for browser logs. Waiting for: ${nextTarget…
-   Duration  59.79s (tests 97%, import 1%, setup 1%, transform 1%)
-    457|         ),
+    132|     expect(await page.textContent('.bare')).toBe('source bare')
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+ Test Files  1 failed | 100 passed | 20 skipped (121)
+      Tests  1 failed | 1393 passed | 203 skipped (1597)
+   Start at  11:05:42
+   Duration  48.00s (tests 97%, setup 1%, transform 1%)
 [ELIFECYCLE] Command failed with exit code 1.
 ##[error]Process completed with exit code 1.
 ```

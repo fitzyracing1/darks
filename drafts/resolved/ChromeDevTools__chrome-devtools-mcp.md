@@ -1,8 +1,8 @@
 <!-- dark-draft: ChromeDevTools/chrome-devtools-mcp -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: ChromeDevTools/chrome-devtools-mcp
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-24); nothing to file
 - **Would be filed at:** https://github.com/ChromeDevTools/chrome-devtools-mcp/issues/new
 - **Stars:** 64377 · **Generated:** 2026-12-24T06:43:42.451Z
 - Nothing in this file has been sent anywhere.
