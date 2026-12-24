@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/kajisho5/ffmpeg-skill/issues/new
-- **Stars:** 18647 · **Generated:** 2026-12-24T12:38:57.998Z
+- **Stars:** 18669 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
@@ -44,21 +44,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### tests (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/51011749862 — dark (conclusion: `cancelled`), 2026-12-22 08:33 UTC
+- Latest run on `main`: https://github.com/kajisho5/ffmpeg-skill/actions/runs/51605131120 — dark (conclusion: `cancelled`), 2026-12-24 14:30 UTC
 - Dark since: 2026-12-22 08:33 UTC (first run of the current streak)
-- Job / step: `test (ubuntu-latest, py3.13, 3/3)` → `Run python tests/run_parallel.py --part 3/3 --first git:HEAD^1`
+- Job / step: `test (windows-latest, py3.10, 2/3)` → `Run python tests/run_parallel.py --part 2/3 --first git:HEAD^1`
 - Likely cause: The run was canceled by @kajisho5.
 
 <details><summary>End of the job log</summary>
 
 ```
+OK (skipped=6)
+===== test_delivery[1/2]: OK in 423s (OK) =====
+Ran 42 tests in 422.454s
 OK
-===== test_accel: OK in 49s () =====
-OK (skipped=6)
-===== test_picture[1/4]: OK in 627s () =====
-OK (skipped=6)
-===== test_picture[4/4]: OK in 609s () =====
-OK (skipped=2)
+===== test_audio[1/2]: OK in 441s (OK) =====
+Ran 83 tests in 440.990s
+OK
 ##[error]The operation was canceled.
 ```
 

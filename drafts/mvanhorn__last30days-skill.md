@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mvanhorn/last30days-skill/issues/new
-- **Stars:** 87251 · **Generated:** 2026-12-24T12:38:57.998Z
+- **Stars:** 87320 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Reddit canary" workflow failing on main since 2026-12-20
 <!-- BEGIN BODY -->
 Hi! The **Reddit canary** workflow (`.github/workflows/reddit-canary.yml`) on `main` has been failing since 2026-12-20. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/51343446727 — dark (conclusion: `failure`), 2026-12-23 13:25 UTC
+- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/51594415489 — dark (conclusion: `failure`), 2026-12-24 13:25 UTC
 - Dark since: 2026-12-20 13:29 UTC (first run of the current streak)
 - Job / step: `Reddit canary` → `Run canary`
 - Likely cause: FAIL
@@ -26,12 +26,12 @@ Hi! The **Reddit canary** workflow (`.github/workflows/reddit-canary.yml`) on `m
 <details><summary>End of the job log</summary>
 
 ```
-| startpage: Claude Code | challenged | 200 | 0 | 0 results, 0 reddit threads |
 | brave: Steam Deck | challenged | 429 | 0 | 0 results, 0 reddit threads |
 | ddg: Steam Deck | challenged | 202 | 0 | 0 results, 0 reddit threads |
 | startpage: Steam Deck | challenged | 200 | 0 | 0 results, 0 reddit threads |
-| arctic: known ids | ok | 200 | 4 | 4 of 4 known threads |
+| arctic: known ids | down | 301 | 0 | HTTP 301 |
 FAIL
+- arctic: known ids: Arctic hydration is down (HTTP 301)
 - no discovery rung served since 2026-11-16T07:39+00:00 (challenged two days running)
 ##[error]Process completed with exit code 1.
 ```

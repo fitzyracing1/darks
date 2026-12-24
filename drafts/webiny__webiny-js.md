@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8054 · **Generated:** 2026-12-24T12:38:57.998Z
+- **Stars:** 8054 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,9 +42,9 @@ Waiting 14 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/51490272410 — dark (conclusion: `failure`), 2026-12-24 02:18 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/51601497680 — dark (conclusion: `failure`), 2026-12-24 14:09 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
-- Job / step: `[PG,SQL] workflows (2/4)` → `Run tests`
+- Job / step: `[SQL] workflows (2/4)` → `Run tests`
 - Likely cause: TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name "General, 2 errors" (v6/packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.chrome.test.tsx:281)
 
 <details><summary>End of the job log</summary>
@@ -53,10 +53,10 @@ Waiting 14 seconds before trying again
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/12]⎯
  Test Files  1 failed | 100 passed (101)
       Tests  12 failed | 1410 passed (1422)
-   Start at  02:26:40
-   Duration  398.48s (setup 73%, tests 10%, transform 7%, environment 5%, import 5%)
-    Isolate  101 workers spawned · ~262ms startup each (spawn + environment, per file)
-             at least ~26.22s faster with isolate: false — reuses workers across files instead of one per file
+   Start at  14:16:59
+   Duration  343.62s (setup 66%, transform 11%, environment 9%, import 8%, tests 6%)
+    Isolate  101 workers spawned · ~398ms startup each (spawn + environment, per file)
+             at least ~39.75s faster with isolate: false — reuses workers across files instead of one per file
 ##[error]TestingLibraryElementError: Unable to find an accessible element with the role "tab"
 ```
 

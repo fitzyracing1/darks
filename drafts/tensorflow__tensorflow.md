@@ -4,24 +4,48 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tensorflow/tensorflow/issues/new
-- **Stars:** 200237 · **Generated:** 2026-12-24T12:38:57.998Z
+- **Stars:** 200242 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Creates a GitHub Issue when a PR Rolled back via Commit to Master" workflow not completing (runs skipped) on master since 2026-10-13
+CI: 2 workflows dark on master ("Creates a GitHub Issue when a PR Rolled back via Commit to Master", "Scorecards supply-chain security")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Creates a GitHub Issue when a PR Rolled back via Commit to Master** workflow (`.github/workflows/issue-on-pr-rollback.yml`) on `master` has been not completing (runs skipped) since 2026-10-13. Here is what I saw, in case it's useful:
+Hi! A few workflows on `master` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `master`: https://github.com/tensorflow/tensorflow/actions/runs/51571644320 — dark (conclusion: `skipped`), 2026-12-24 11:05 UTC
+### Creates a GitHub Issue when a PR Rolled back via Commit to Master (`.github/workflows/issue-on-pr-rollback.yml`)
+
+- Latest run on `master`: https://github.com/tensorflow/tensorflow/actions/runs/51628861247 — dark (conclusion: `skipped`), 2026-12-24 16:52 UTC
 - Dark since: 2026-10-13 00:19 UTC (first run of the current streak)
 - Likely cause: run skipped
+
+### Scorecards supply-chain security (`.github/workflows/scorecards-analysis.yml`)
+
+- Latest run on `master`: https://github.com/tensorflow/tensorflow/actions/runs/51628861506 — dark (conclusion: `failure`), 2026-12-24 16:52 UTC
+- Dark since: 2026-12-24 16:52 UTC (first run of the current streak)
+- Job / step: `Scorecards analysis` → `Run analysis`
+- Likely cause: 2026/12/24 16:54:57 error processing signature: error sending scorecard results to webapp: http response 500, status: 500 Internal Server Error, error: {"code":500,"message":"something went wrong and we are looking into…
+
+<details><summary>End of the job log</summary>
+
+```
+Wrote bundle to file /tmp/bundle1426060909
+2026/12/24 16:54:40 error sending scorecard results to webapp: http response 500, status: 500 Internal Server Error, error: {"code":500,"message":"something went wrong and we are looking into it."}
+2026/12/24 16:54:40 retrying in 1s...
+2026/12/24 16:54:42 error sending scorecard results to webapp: http response 500, status: 500 Internal Server Error, error: {"code":500,"message":"something went wrong and we are looking into it."}
+2026/12/24 16:54:42 retrying in 3s...
+2026/12/24 16:54:47 error sending scorecard results to webapp: http response 500, status: 500 Internal Server Error, error: {"code":500,"message":"something went wrong and we are looking into it."}
+2026/12/24 16:54:47 retrying in 10s...
+2026/12/24 16:54:57 error processing signature: error sending scorecard results to webapp: http response 500, status: 500 Internal Server Error, error: {"code":500,"message":"something went wrong and we are looking into…
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining tensorflow!
 

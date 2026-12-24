@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 16975 · **Generated:** 2026-12-24T12:38:57.998Z
+- **Stars:** 17001 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("CI", "Language smoke", "Plugin index")
+CI: 2 workflows dark on main ("CI", "Language smoke")
 <!-- END TITLE -->
 
 ## Body
@@ -21,21 +21,31 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51583099975 — dark (conclusion: `cancelled`), 2026-12-24 12:16 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51640153078 — dark (conclusion: `cancelled`), 2026-12-24 18:04 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51583018630 — dark (conclusion: `cancelled`), 2026-12-24 12:15 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51636977635 — dark (conclusion: `failure`), 2026-12-24 17:43 UTC
 - Dark since: 2026-12-22 02:50 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Language smoke (jvm)` → `Code intelligence and project smoke`
+- Likely cause: test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 29.68s
 
-### Plugin index (`.github/workflows/plugins-index.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51574425356 — dark (conclusion: `cancelled`), 2026-12-24 11:21 UTC
-- Dark since: 2026-12-23 10:23 UTC (first run of the current streak)
-- Likely cause: run cancelled
+```
+failures:
+    kotlin
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 18 filtered out; finished in 420.36s
+running 2 tests
+test gradle_sync ... ok
+test android_gradle_sync ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 29.68s
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

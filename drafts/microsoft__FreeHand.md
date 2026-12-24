@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/microsoft/FreeHand/issues/new
-- **Stars:** 14486 · **Generated:** 2026-12-24T12:38:57.998Z
+- **Stars:** 14520 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "CI" workflow failing on main since 2026-12-24
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-24. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/microsoft/FreeHand/actions/runs/51535315136 — dark (conclusion: `failure`), 2026-12-24 07:23 UTC
+- Latest run on `main`: https://github.com/microsoft/FreeHand/actions/runs/51616711991 — dark (conclusion: `failure`), 2026-12-24 15:39 UTC
 - Dark since: 2026-12-24 07:22 UTC (first run of the current streak)
 - Job / step: `Browser (macos-latest, shard 3/3)` → `Browser interactions and journeys`
-- Likely cause: 1 failed, 152 passed, 3003 deselected in 557.35s (0:09:17)
+- Likely cause: 1 failed, 152 passed, 3006 deselected in 430.65s (0:07:10)
 
 <details><summary>End of the job log</summary>
 
 ```
-3.50s call     tests/test_web_branch_picker.py::test_all_branches_can_be_searched_and_main_selected[new-worktree]
-3.33s call     tests/test_web_toasts.py::test_default_notice_has_three_seconds_to_read_and_follows_theme
-3.23s setup    tests/test_web_feel.py::test_making_a_connection_the_default_moves_its_badge_and_says_so
-3.09s setup    tests/test_web_feel.py::test_archiving_and_deleting_can_be_undone_from_the_toast
-=========================== short test summary info ============================
-FAILED tests/test_web_feel.py::test_a_menu_grows_from_its_control_and_a_dialog_comes_forward - AssertionError: timed out waiting for: document.querySelector('.toast.out') !== null (notice, focus: ['', 'input']; JS error…
-1 failed, 152 passed, 3003 deselected in 557.35s (0:09:17)
+  -  b'\x9b\xe4\xbb\xa3\xe7\xa0\x81\xe4\xbf\x9d\xe7\x95\x99\xe6\xba\x90'
+  -  b'\xe7\xa0\x81\xe3\x80\x82</p>\n<button>\xe6\xb5\x8b\xe8\xaf\x95\xe9\xa1\xb5'
+  -  b'\xe9\x9d\xa2\xe4\xba\xa4\xe4\xba\x92</button><div id="status">\xe6'
+  -  b'\xad\xa3\xe5\x9c\xa8\xe5\x8a\xa0\xe8\xbd\xbd\xe6\x9c\xac\xe5\x9c'
+  -  b'\xb0\xe8\xb5\x84\xe6\xba\x90\xe2\x80\xa6</div></article>\n<script type="mod'
+  -  b'ule" src="assets/app.mjs"></script></html>')
+1 failed, 152 passed, 3006 deselected in 430.65s (0:07:10)
 ##[error]Process completed with exit code 1.
 ```
 

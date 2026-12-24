@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 235840 · **Generated:** 2026-12-24T12:38:57.998Z
+- **Stars:** 235955 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("bot-nix-hashes", "check-test")
+CI: 3 workflows dark on dev ("bot-nix-hashes", "check-test", "release")
 <!-- END TITLE -->
 
 ## Body
@@ -43,9 +43,31 @@ building '/nix/store/7rja6wbs8r6r7ba8yqdsf77cgbqk12aa-zig-x86_64-linux-0.17.0.ta
 
 ### check-test (`.github/workflows/check-test.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51583566694 — dark (conclusion: `failure`), 2026-12-24 12:19 UTC
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51629187143 — dark (conclusion: `failure`), 2026-12-24 16:54 UTC
 - Dark since: 2026-12-24 06:12 UTC (first run of the current streak)
-- Job / step: `build web` → `Build Rune Web`
+- Job / step: `unit (windows)` → `Run unit tests`
+- Likely cause: @opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+
+<details><summary>End of the job log</summary>
+
+```
+  migration: "20260811161259_execution_claim_attempts",
+}
+[16:57:32.880] INFO (#84416): database migration completed {
+  migration: "20260811161259_execution_claim_attempts",
+  durationMs: 0,
+}
+[16:57:32.880] INFO (#84416): database migration started {
+##[error]@opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+```
+
+</details>
+
+### release (`.github/workflows/release.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51584582927 — dark (conclusion: `failure`), 2026-12-24 12:25 UTC
+- Dark since: 2026-12-24 12:25 UTC (first run of the current streak)
+- Job / step: `build-web` → `Build Rune Web`
 - Likely cause: | cargo build failed (101)
 
 <details><summary>End of the job log</summary>

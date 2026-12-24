@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 251519 · **Generated:** 2026-12-24T12:38:57.998Z
+- **Stars:** 251528 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Node.js v26.15.1
 
 ### (Runtime) Release From CI (`.github/workflows/runtime_release_from_ci.yml`)
 
-- Latest run on `main`: https://github.com/react/react/actions/runs/51379147871 — dark (conclusion: `failure`), 2026-12-23 16:15 UTC
+- Latest run on `main`: https://github.com/react/react/actions/runs/51622655948 — dark (conclusion: `failure`), 2026-12-24 16:15 UTC
 - Dark since: 2026-12-23 16:15 UTC (first run of the current streak)
 - Job / step: `Publish release` → `Stage canary artifacts`
 - Likely cause: Could not download build as its conclusion was: failure
@@ -50,12 +50,12 @@ Node.js v26.15.1
 <details><summary>End of the job log</summary>
 
 ```
-⠹ Downloading artifacts from GitHub for commit 8a1563f469e1ea5aeb42ff192b132a894
-c3efd96)
-⠸ Downloading artifacts from GitHub for commit 8a1563f469e1ea5aeb42ff192b132a894
-c3efd96)
-⠼ Downloading artifacts from GitHub for commit 8a1563f469e1ea5aeb42ff192b132a894
-c3efd96)
+⠼ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
+0284397)
+⠴ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
+0284397)
+⠦ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
+0284397)
 Could not download build as its conclusion was: failure
 ##[error]Process completed with exit code 1.
 ```

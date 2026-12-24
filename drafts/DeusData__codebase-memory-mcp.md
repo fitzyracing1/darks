@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50342 · **Generated:** 2026-12-24T12:38:57.998Z
+- **Stars:** 50346 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Cache warm" workflow failing on main since 2026-12-12
+CI: 2 workflows dark on main ("Cache warm", "test-impact-artifact")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Cache warm** workflow (`.github/workflows/cache-warm.yml`) on `main` has been failing since 2026-12-12. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+
+### Cache warm (`.github/workflows/cache-warm.yml`)
 
 - Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51490864864 — dark (conclusion: `failure`), 2026-12-24 02:22 UTC
 - Dark since: 2026-12-12 02:27 UTC (first run of the current streak)
@@ -34,6 +36,28 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 /Users/runner/work/_temp/24a13ce7-faac-485a-a35b-f0202bf8859b.sh: line 1: ccache: command not found
 /Users/runner/work/_temp/24a13ce7-faac-485a-a35b-f0202bf8859b.sh: line 1: ccache: command not found
 ##[error]Process completed with exit code 127.
+```
+
+</details>
+
+### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51627064081 — dark (conclusion: `failure`), 2026-12-24 16:41 UTC
+- Dark since: 2026-12-24 16:41 UTC (first run of the current streak)
+- Job / step: `publish` → `Publish the bundle`
+- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 218 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+
+<details><summary>End of the job log</summary>
+
+```
+grammar_probe_d: 75 tests, 0 incomplete, exit 0, 5.3 s
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 3.7 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 13.7 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 8.5 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 3.0 s
+map: 11891 tests, 340 incomplete, 32197 functions -> /tmp/tmp.1v669jrDj9/coverage
+test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 218 file error(s): graph-ui/src/architecture/architecture-scenes.test.tsx 9-9
+##[error]Process completed with exit code 1.
 ```
 
 </details>
