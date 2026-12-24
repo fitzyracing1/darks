@@ -4,22 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 18160 · **Generated:** 2026-12-23T18:36:51.411Z
+- **Stars:** 18181 · **Generated:** 2026-12-24T00:50:04.555Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Published documentation agent checks", "CI")
+CI: "Published documentation agent checks" workflow failing on main since 2026-12-21
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Published documentation agent checks (`.github/workflows/public-agent-checks.yml`)
+Hi! The **Published documentation agent checks** workflow (`.github/workflows/public-agent-checks.yml`) on `main` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51254905941 — dark (conclusion: `failure`), 2026-12-23 05:18 UTC
 - Dark since: 2026-12-21 05:19 UTC (first run of the current streak)
@@ -40,12 +37,6 @@ Node.js v24.24.0
 ```
 
 </details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51405283906 — dark (conclusion: `cancelled`), 2026-12-23 18:20 UTC
-- Dark since: 2026-12-23 10:37 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rust-anything!
 

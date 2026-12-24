@@ -1,14 +1,30 @@
 <!-- dark-draft: NousResearch/hermes-agent -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: ready -->
 # Upstream issue draft: NousResearch/hermes-agent
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/NousResearch/hermes-agent/issues/new
-- **Stars:** 275708 · **Generated:** 2026-12-23T18:36:51.411Z
+- **Stars:** 275742 · **Generated:** 2026-12-24T00:50:04.555Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
-## Skipped: upstream already tracking
+## Suggested title
 
-- Docker Build, Test, and Publish (`.github/workflows/docker.yml`): [issue #155129](https://github.com/NousResearch/hermes-agent/issues/155129) "Docker Build, Test, and Publish on main stuck since Nov 5 — run 42066863849 holds the concurrency group (publish jobs waiting on never-evaluated container-publish deployments)"
-- CI (`.github/workflows/ci.yaml`): [issue #152690](https://github.com/NousResearch/hermes-agent/issues/152690) "CI: a growing share of ci.yaml runs end at creation with zero jobs ("workflow file issue"), including pushes to main"
-- Nix flake check (`.github/workflows/nix.yml`): [issue #141750](https://github.com/NousResearch/hermes-agent/issues/141750) "nix flake check --no-build fails: uv2nix reads the filtered Python source at eval time"
+<!-- BEGIN TITLE -->
+CI: "Language pack catalog update" workflow not completing (runs skipped) on main since 2026-12-24
+<!-- END TITLE -->
+
+## Body
+
+<!-- BEGIN BODY -->
+Hi! The **Language pack catalog update** workflow (`.github/workflows/language-packs-pin.yml`) on `main` has been not completing (runs skipped) since 2026-12-24. Here is what I saw, in case it's useful:
+
+- Latest run on `main`: https://github.com/NousResearch/hermes-agent/actions/runs/51474404334 — dark (conclusion: `skipped`), 2026-12-24 00:35 UTC
+- Dark since: 2026-12-24 00:35 UTC (first run of the current streak)
+- Likely cause: run skipped
+
+If this is already known or expected, feel free to close. Thanks for maintaining hermes-agent!
+
+---
+<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
+<!-- END BODY -->

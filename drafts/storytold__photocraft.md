@@ -4,42 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85705 · **Generated:** 2026-12-23T18:36:51.411Z
+- **Stars:** 85725 · **Generated:** 2026-12-24T00:50:04.555Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("FreeBSD", "Perf (nightly)", "PhotoCraft unsigned nightly")
+CI: 2 workflows dark on main ("Perf (nightly)", "PhotoCraft unsigned nightly")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### FreeBSD (`.github/workflows/freebsd.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51227934789 — dark (conclusion: `failure`), 2026-12-23 02:25 UTC
-- Dark since: 2026-12-05 02:26 UTC (first run of the current streak)
-- Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
-- Likely cause: The action has timed out.
-
-<details><summary>End of the job log</summary>
-
-```
-   Compiling photocraft-web v0.24.6 (/home/runner/work/photocraft/photocraft/apps/photocraft-web)
-   Compiling photocraft-oil-round-proof v0.24.6 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
-   Compiling photocraft-web-boot v0.24.6 (/home/runner/work/photocraft/photocraft/apps/photocraft-web-boot)
-error: could not compile `photocraft-ui-egui` (lib test)
-Caused by:
-  process didn't exit successfully: `/root/.rustup/toolchains/1.100.0-x86_64-unknown-freebsd/bin/rustc --crate-name photocraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=diagnostic-rende…
-warning: build failed, waiting for other jobs to finish...
-##[error]Process completed with exit code 101.
-```
-
-</details>
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 

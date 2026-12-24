@@ -1,8 +1,8 @@
 <!-- dark-draft: jonathanmuller/NoModem -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: jonathanmuller/NoModem
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-24); nothing to file
 - **Would be filed at:** https://github.com/jonathanmuller/NoModem/issues/new
 - **Stars:** 10957 · **Generated:** 2026-12-23T18:36:51.411Z
 - Nothing in this file has been sent anywhere.
