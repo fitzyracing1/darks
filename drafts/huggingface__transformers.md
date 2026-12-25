@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170274 · **Generated:** 2026-12-25T12:39:41.964Z
+- **Stars:** 170282 · **Generated:** 2026-12-25T18:36:20.961Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 10 workflows dark on main ("PR CI", "Slow tests on important models (on Push - A10)", "Build docker images (scheduled)", +7 more)
+CI: 11 workflows dark on main ("PR CI", "Slow tests on important models (on Push - A10)", "Build docker images (scheduled)", +8 more)
 <!-- END TITLE -->
 
 ## Body
@@ -72,7 +72,7 @@ Build summary supported!
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51708608069 — dark (conclusion: `startup_failure`), 2026-12-25 02:21 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51798373322 — dark (conclusion: `startup_failure`), 2026-12-25 14:17 UTC
 - Dark since: 2026-12-25 02:21 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
@@ -113,6 +113,28 @@ FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroSho
 Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
 ===== 95 failed, 205 passed, 12 skipped, 32 warnings in 850.27s (0:14:10) ======
 ##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/9bc1f7c0-000a-11f2-a582-038485764264.sh], exit code 1
+```
+
+</details>
+
+### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51709223419 — dark (conclusion: `failure`), 2026-12-25 02:26 UTC
+- Dark since: 2026-12-25 02:26 UTC (first run of the current streak)
+- Job / step: `Pipeline CI / PyTorch pipelines (single-gpu) / Tests (single-gpu, 0)` → `Run the tests (single-gpu)`
+- Likely cause: [03:39:19] done in 4069 s
+
+<details><summary>End of the job log</summary>
+
+```
+overlay              587G   28G  560G   5% /
+10.61.112.146:/vol1  984G  864G   70G  93% /mnt/cache
+tmpfs                 16G     0   16G   0% /dev/shm
+Hub cache on the local disk (560 GB free)
+[02:31:30] single-gpu: 1 folders, 4 worker(s)
+[03:39:19] worker 0: pipelines took 4069 s, exit code 1, 0 left
+[03:39:19] done in 4069 s
+##[error]Process completed with exit code 1.
 ```
 
 </details>

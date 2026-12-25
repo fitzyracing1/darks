@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9739 · **Generated:** 2026-12-25T12:39:41.964Z
+- **Stars:** 9740 · **Generated:** 2026-12-25T18:36:20.961Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
@@ -27,43 +28,43 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786622 — dark (conclusion: `cancelled`), 2026-12-25 08:55 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51811630470 — dark (conclusion: `cancelled`), 2026-12-25 16:04 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust tests (ubuntu-24.04-arm, lib-and-integration-0)` → `Run tests (lib,integration, shard 0/2)`
-- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
+- Job / step: `Rust tract-only (no-ORT)` → `Run ./.github/actions/qualify-ocr-orientation`
+- Likely cause: run cancelled in job "Rust tract-only (no-ORT)"
 
 <details><summary>End of the job log</summary>
 
 ```
-test a_wrong_mapped_layer_drawn_over_a_full_page_picture_is_still_read_by_ocr has been running for over 60 seconds
-test a_wrong_mapped_layer_drawn_over_a_full_page_picture_is_still_read_by_ocr ... ok
-test result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 64.95s
-     Running `/home/runner/work/xberg/xberg/target/debug/build/xberg/46d3e62047e5fdc6/out/picture_labels_4502-46d3e62047e5fdc6`
-running 3 tests
-test helpers::tests::test_get_test_documents_dir ... ok
-test helpers::tests::test_test_documents_available ... ok
-##[error]The operation was canceled.
+test extractors::pdf::ocr::orientation_retry::tests::first_use::a_cached_model_is_ready_with_no_hub_request ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10995 filtered out; finished in 0.51s
+    Finished `test` profile [unoptimized] target(s) in 0.30s
+     Running unittests src/lib.rs (target/debug/build/xberg/52b9c41702ce3c11/out/xberg-52b9c41702ce3c11)
+running 1 test
+test extractors::pdf::ocr::orientation_retry::tests::first_use::only_a_turned_page_is_recognized_a_second_time ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10995 filtered out; finished in 14.37s
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786637 — dark (conclusion: `cancelled`), 2026-12-25 08:55 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51811630481 — dark (conclusion: `cancelled`), 2026-12-25 16:04 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `E2E (ruby)` → `Run e2e tests`
+- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Post Setup Rust`
 - Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling xet-data v1.8.2
-   Compiling hf-xet v1.8.2
-   Compiling hf-hub v1.0.0
-   Compiling xberg-candle-ocr v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-candle-ocr)
-   Compiling sceptre v0.11.0
-   Compiling xberg v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg)
-   Compiling xberg-rb v2.0.0 (/home/runner/work/xberg/xberg/packages/ruby/ext/xberg_rb/native)
+##[end-action id=__52337866-b4ec-42ff-8f71-f26050b0114e.cache-tesseract-linux;outcome=success;conclusion=success;duration_ms=326]
+##[start-action display=Set up mise;id=__92febdd9-70f3-4951-9595-24d340e39849.__xberg-io_actions]
+##[start-action display=Install mise and tools;id=__92febdd9-70f3-4951-9595-24d340e39849.__xberg-io_actions.__jdx_mise-action]
+##[end-action id=__92febdd9-70f3-4951-9595-24d340e39849.__xberg-io_actions.__jdx_mise-action;outcome=success;conclusion=success;duration_ms=171]
+##[end-action id=__92febdd9-70f3-4951-9595-24d340e39849.__xberg-io_actions;outcome=success;conclusion=success;duration_ms=179]
+##[start-action display=Cache Rust build artifacts;id=__92febdd9-70f3-4951-9595-24d340e39849.cache-rust]
+[command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/xberg/xberg --files-from manifest.txt --use-compress-program zstdmt
 ##[error]The operation was canceled.
 ```
 
@@ -71,29 +72,29 @@ test helpers::tests::test_test_documents_available ... ok
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786538 — dark (conclusion: `failure`), 2026-12-25 08:55 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51811630456 — dark (conclusion: `cancelled`), 2026-12-25 16:04 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Node` → `Test integrations against local Node binding`
-- Likely cause: [integrations:ci:test:node-all] ERROR task failed
+- Job / step: `Build local integration bindings` → `Build Node package`
+- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-npm warn install-scripts   isolated-vm@6.1.2 (install: node-gyp-build || node-gyp rebuild --release -j max)
-npm warn install-scripts
-npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
-> @xberg-io/n8n-nodes-xberg@2.0.0 build
-> tsc && gulp build:icons
-nodes/Xberg/Xberg.node.ts(102,7): error TS2353: Object literal may only specify known properties, and 'maxCharacters' does not exist in type 'ChunkingConfig'.
-[integrations:ci:test:node-all] ERROR task failed
-##[error]Process completed with exit code 2.
+   Compiling scrypt v0.12.0
+   Compiling crawlberg v2.1.1
+   Compiling moka v0.12.16
+   Compiling biblatex v0.12.0
+   Compiling mathemascii v0.4.0
+   Compiling serde_toon_format v0.3.0
+   Compiling xberg-native-pdf v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-native-pdf)
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786548 — dark (conclusion: `failure`), 2026-12-25 08:55 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51816012445 — dark (conclusion: `cancelled`), 2026-12-25 16:39 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
 - Job / step: `Shipped license graphs` → `Check the third-party notice bundle is current`
 - Likely cause: /home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
@@ -115,7 +116,7 @@ checked 12 graphs; 14 license exceptions, each matched by at least one graph
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786928 — dark (conclusion: `failure`), 2026-12-25 08:55 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51820681140 — dark (conclusion: `failure`), 2026-12-25 17:17 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
 - Job / step: `validate / Validate (poly)` → `Lint`
 - Likely cause: INFO 3 errors

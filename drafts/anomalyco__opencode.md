@@ -4,44 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 236181 · **Generated:** 2026-12-25T12:39:41.964Z
+- **Stars:** 236270 · **Generated:** 2026-12-25T18:36:20.961Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("check-test", "Process daemon")
+CI: "Process daemon" workflow getting cancelled on dev since 2026-12-25
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
-
-### check-test (`.github/workflows/check-test.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51783986089 — dark (conclusion: `failure`), 2026-12-25 12:19 UTC
-- Dark since: 2026-12-24 06:12 UTC (first run of the current streak)
-- Job / step: `unit (windows)` → `Run unit tests`
-- Likely cause: @opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
-
-<details><summary>End of the job log</summary>
-
-```
-  migrations: 80,
-  durationMs: 7,
-}
-[12:21:38.116] INFO (#89172): database migration started {
-  migration: "20261007190000_azure_cli_external_credential",
-}
-[12:21:38.117] INFO (#89172): database migration completed {
-##[error]@opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
-```
-
-</details>
-
-### Process daemon (`.github/workflows/check-process-daemon.yml`)
+Hi! The **Process daemon** workflow (`.github/workflows/check-process-daemon.yml`) on `dev` has been getting cancelled since 2026-12-25. Here is what I saw, in case it's useful:
 
 - Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51774797498 — dark (conclusion: `cancelled`), 2026-12-25 11:03 UTC
 - Dark since: 2026-12-25 11:03 UTC (first run of the current streak)

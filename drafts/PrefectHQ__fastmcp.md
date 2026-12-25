@@ -1,18 +1,12 @@
 <!-- dark-draft: PrefectHQ/fastmcp -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: PrefectHQ/fastmcp
 
-- **Status:** resolved — lit again (2026-12-25); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29109 · **Generated:** 2026-12-24T18:36:16.920Z
+- **Stars:** 29119 · **Generated:** 2026-12-25T18:36:20.961Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Upgrade checks (`.github/workflows/run-upgrade-checks.yml`): [issue #7394](https://github.com/PrefectHQ/fastmcp/issues/7394) "Upgrade checks failing on main branch"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -27,8 +21,8 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### TypeScript MCP conformance nightly (main) (`.github/workflows/ts-conformance-nightly.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/51526509424 — dark (conclusion: `failure`), 2026-12-24 06:26 UTC
-- Dark since: 2026-12-24 06:26 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/51739469754 — dark (conclusion: `failure`), 2026-12-25 06:26 UTC
+- Dark since: 2026-12-25 06:26 UTC (first run of the current streak)
 - Job / step: `TS MCP conformance vs main (server)` → `Run conformance (server, suite=all)`
 - Likely cause: Unexpected failures detected: these are not in your expected-failures baseline.
 
@@ -49,8 +43,8 @@ Unexpected failures detected: these are not in your expected-failures baseline.
 
 ### PBT campaign (`.github/workflows/pbt-campaign.yml`)
 
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/51534772628 — dark (conclusion: `cancelled`), 2026-12-24 07:19 UTC
-- Dark since: 2026-12-24 07:19 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/51746454745 — dark (conclusion: `cancelled`), 2026-12-25 07:20 UTC
+- Dark since: 2026-12-25 07:20 UTC (first run of the current streak)
 - Job / step: `campaign` → `Hunt`
 - Likely cause: The job has exceeded the maximum execution time of 20m0s
 
@@ -60,8 +54,8 @@ Unexpected failures detected: these are not in your expected-failures baseline.
  + watchfiles==1.2.0
  + wcwidth==0.8.2
  + websockets==16.1.1
-##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4341]
-Cache not found for input keys: pbt-db-51534772628-1, pbt-db-
+##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=4338]
+Cache not found for input keys: pbt-db-51746454745-1, pbt-db-
 bringing up nodes...
 bringing up nodes...
 ##[error]The operation was canceled.
