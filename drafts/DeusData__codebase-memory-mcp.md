@@ -4,13 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50363 · **Generated:** 2026-12-25T06:43:14.180Z
+- **Stars:** 50371 · **Generated:** 2026-12-25T12:39:41.964Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Cache warm", "test-impact-artifact", "Release")
+CI: 3 workflows dark on main ("Cache warm", "Release", "CodeQL SAST")
 <!-- END TITLE -->
 
 ## Body
@@ -40,28 +41,6 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 
 </details>
 
-### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51718600151 — dark (conclusion: `failure`), 2026-12-25 03:39 UTC
-- Dark since: 2026-12-24 16:41 UTC (first run of the current streak)
-- Job / step: `publish` → `Publish the bundle`
-- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 202 file error(s): internal/cbm/ac.c 255-255,256-256
-
-<details><summary>End of the job log</summary>
-
-```
-grammar_probe_d: 75 tests, 0 incomplete, exit 0, 4.1 s
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 2.7 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 8.1 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 6.3 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.1 s
-map: 12031 tests, 340 incomplete, 32556 functions -> /tmp/tmp.0R2q9eWxC3/coverage
-test-impact publish: status 1: the graph of HEAD could not be built: frozen status 11, evidence 25, 202 file error(s): internal/cbm/ac.c 255-255,256-256
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
 ### Release (`.github/workflows/release.yml`)
 
 - Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51660708245 — dark (conclusion: `failure`), 2026-12-24 20:21 UTC
@@ -80,6 +59,28 @@ test-impact publish: status 1: the graph of HEAD could not be built: frozen stat
 failing-suite logs kept in build/c/test-logs/failed (1 suite log(s) + results.txt)
 make: *** [Makefile.cbm:1327: test-par] Error 1
 ##[error]Process completed with exit code 2.
+```
+
+</details>
+
+### CodeQL SAST (`.github/workflows/codeql.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51777170770 — dark (conclusion: `cancelled`), 2026-12-25 11:22 UTC
+- Dark since: 2026-12-25 11:22 UTC (first run of the current streak)
+- Job / step: `analyze (c-cpp, manual, codeql-cpp)` → `Perform CodeQL Analysis`
+- Likely cause: Canceling since a higher priority waiting request for codeql-c-cpp-refs/heads/main exists
+
+<details><summary>End of the job log</summary>
+
+```
+Cleaning up existing TRAP files after import...
+TRAP files cleaned up (3ms).
+Cleaning up scratch directory...
+Scratch directory cleaned up (0ms).
+[command]/opt/hostedtoolcache/CodeQL/2.27.7/x64/codeql/codeql database bundle /home/runner/work/_temp/codeql_databases/cpp --output=/home/runner/work/_temp/codeql_databases/cpp.zip --name=cpp
+Creating bundle metadata for /home/runner/work/_temp/codeql_databases/cpp...
+Creating zip file at /home/runner/work/_temp/codeql_databases/cpp.zip.
+##[error]The operation was canceled.
 ```
 
 </details>

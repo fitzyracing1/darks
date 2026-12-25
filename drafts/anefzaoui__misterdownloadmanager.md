@@ -4,51 +4,45 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
-- **Stars:** 27057 · **Generated:** 2026-12-25T06:43:14.180Z
+- **Stars:** 27103 · **Generated:** 2026-12-25T12:39:41.964Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
 - Android (`.github/workflows/android.yml`): [issue #2736](https://github.com/anefzaoui/misterdownloadmanager/issues/2736) "🐞 Bugs: Android", [issue #2743](https://github.com/anefzaoui/misterdownloadmanager/issues/2743) "💡 Ideas: Android"
-- Website (`.github/workflows/pages.yml`): [issue #3154](https://github.com/anefzaoui/misterdownloadmanager/issues/3154) "Website: every setting and feature explained with pictures, and guides for the questions people search"
 
 These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CI", "CodeQL", "Docs", +1 more)
+CI: "CI" workflow failing on main since 2026-12-25
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-25. Here is what I saw, in case it's useful:
 
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/51738718244 — dark (conclusion: `cancelled`), 2026-12-25 06:20 UTC
+- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/51773085592 — dark (conclusion: `failure`), 2026-12-25 10:49 UTC
 - Dark since: 2026-12-25 04:46 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `windows-7-x86` → `Tests`
+- Likely cause: error: test failed, to rerun pass '-p mdm-engine --test new_address'
 
-### CodeQL (`.github/workflows/codeql.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/51738718214 — dark (conclusion: `cancelled`), 2026-12-25 06:20 UTC
-- Dark since: 2026-12-25 06:08 UTC (first run of the current streak)
-- Likely cause: run cancelled
+```
+    "Failed: the download link has expired (refresh the download address)",
+]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+failures:
+    a_comparison_goes_on_over_links_that_end
+test result: FAILED. 18 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 22.73s
+error: test failed, to rerun pass `-p mdm-engine --test new_address`
+##[error]Process completed with exit code 1.
+```
 
-### Docs (`.github/workflows/docs.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/51738718223 — dark (conclusion: `cancelled`), 2026-12-25 06:20 UTC
-- Dark since: 2026-12-25 06:10 UTC (first run of the current streak)
-- Likely cause: run cancelled
-
-### Supply chain (`.github/workflows/supply-chain.yml`)
-
-- Latest run on `main`: https://github.com/anefzaoui/misterdownloadmanager/actions/runs/51738718241 — dark (conclusion: `cancelled`), 2026-12-25 06:20 UTC
-- Dark since: 2026-12-25 06:10 UTC (first run of the current streak)
-- Likely cause: run cancelled
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining misterdownloadmanager!
 

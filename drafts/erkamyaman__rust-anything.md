@@ -4,21 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 18313 · **Generated:** 2026-12-25T06:43:14.180Z
+- **Stars:** 18340 · **Generated:** 2026-12-25T12:39:41.964Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Published documentation agent checks", "CI", "contributor cards")
+CI: "Published documentation agent checks" workflow failing on main since 2026-12-21
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Published documentation agent checks (`.github/workflows/public-agent-checks.yml`)
+Hi! The **Published documentation agent checks** workflow (`.github/workflows/public-agent-checks.yml`) on `main` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51730823788 — dark (conclusion: `failure`), 2026-12-25 05:18 UTC
 - Dark since: 2026-12-21 05:19 UTC (first run of the current streak)
@@ -35,50 +33,6 @@ SyntaxError: Unexpected token '<', "<!doctype "... is not valid JSON
     at readAllBytes (node:internal/deps/undici/undici:6051:13)
     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
 Node.js v24.24.0
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51665096676 — dark (conclusion: `failure`), 2026-12-24 20:52 UTC
-- Dark since: 2026-12-24 10:09 UTC (first run of the current streak)
-- Job / step: `macos` → `Run actions/setup-java@v6`
-- Likely cause: <!doctype html>
-
-<details><summary>End of the job log</summary>
-
-```
-  /Users/runner/hostedtoolcache/Ruby/3.4.13/arm64/bin
-[command]/Users/runner/hostedtoolcache/Ruby/3.4.13/arm64/bin/ruby --version
-ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [arm64-darwin24]
-Took   0.07 seconds
-Using Bundler shipped with ruby-3.4.13
-Took   0.00 seconds
-Trying to resolve the latest version from remote
-##[error]HTTP 403: Permission denied or access restricted.
-```
-
-</details>
-
-### contributor cards (`.github/workflows/contributor-cards.yml`)
-
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51665096715 — dark (conclusion: `failure`), 2026-12-24 20:52 UTC
-- Dark since: 2026-12-24 20:52 UTC (first run of the current streak)
-- Job / step: `cards` → `Refresh cards`
-- Likely cause: warning: no permission to edit https://github.com/erkamyaman/rust-anything/discussions/1508#discussioncomment-20141906, left as is
-
-<details><summary>End of the job log</summary>
-
-```
-warning: no permission to edit https://github.com/erkamyaman/rust-anything/discussions/1508#discussioncomment-20141970, left as is
-warning: no permission to edit https://github.com/erkamyaman/rust-anything/discussions/1508#discussioncomment-20141971, left as is
-warning: no permission to edit https://github.com/erkamyaman/rust-anything/discussions/1508#discussioncomment-20160750, left as is
-warning: no permission to edit https://github.com/erkamyaman/rust-anything/discussions/1508#discussioncomment-20259655, left as is
-warning: no permission to edit https://github.com/erkamyaman/rust-anything/discussions/1508#discussioncomment-20141976, left as is
-warning: no permission to edit https://github.com/erkamyaman/rust-anything/discussions/1508#discussioncomment-20141987, left as is
-warning: no permission to edit https://github.com/erkamyaman/rust-anything/discussions/1508#discussioncomment-20141906, left as is
 ##[error]Process completed with exit code 1.
 ```
 

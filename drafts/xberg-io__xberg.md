@@ -4,13 +4,12 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9739 · **Generated:** 2026-12-25T06:43:14.180Z
+- **Stars:** 9739 · **Generated:** 2026-12-25T12:39:41.964Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Skipped: upstream already tracking
 
-- CI Integrations (`.github/workflows/ci-integrations.yaml`): [issue #5124](https://github.com/xberg-io/xberg/issues/5124) "fix(integrations): the n8n integration does not compile after the chunk size setting was renamed", [issue #5125](https://github.com/xberg-io/xberg/issues/5125) "fix(integrations): table metadata in Spring AI no longer holds the Markdown text"
 - CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`): [issue #5028](https://github.com/xberg-io/xberg/issues/5028) "bug(pdf): 11 PDF documents lose words", [issue #5097](https://github.com/xberg-io/xberg/issues/5097) "bug(pdf): 18 PDF documents lose words"
 
 These workflows are left out of the body below.
@@ -18,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("CI Rust", "CI E2E", "CI Focused PR", +1 more)
+CI: 5 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +2 more)
 <!-- END TITLE -->
 
 ## Body
@@ -28,51 +27,73 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51696899720 — dark (conclusion: `cancelled`), 2026-12-25 00:49 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786622 — dark (conclusion: `cancelled`), 2026-12-25 08:55 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust (macos-26)` → `Clippy no-ORT tract engine`
-- Likely cause: methods 'encoded' and 'held_bytes' are never used (crates/xberg/src/extractors/ocr_page.rs:42)
+- Job / step: `Rust tests (ubuntu-24.04-arm, lib-and-integration-0)` → `Run tests (lib,integration, shard 0/2)`
+- Likely cause: Canceling since a higher priority waiting request for ci-rust-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-    Checking safetensors v0.8.0
-    Checking tract-nnef v0.23.12
-    Checking tract-hir v0.23.12
-    Checking tract-extra v0.23.12
-    Checking tract-onnx-opl v0.23.12
-    Checking tract-onnx v0.23.12
-error: function `extract_bytes` is never used
-##[error]  --> crates/xberg/src/core/extractor/bytes.rs:73:21
+test a_wrong_mapped_layer_drawn_over_a_full_page_picture_is_still_read_by_ocr has been running for over 60 seconds
+test a_wrong_mapped_layer_drawn_over_a_full_page_picture_is_still_read_by_ocr ... ok
+test result: ok. 15 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 64.95s
+     Running `/home/runner/work/xberg/xberg/target/debug/build/xberg/46d3e62047e5fdc6/out/picture_labels_4502-46d3e62047e5fdc6`
+running 3 tests
+test helpers::tests::test_get_test_documents_dir ... ok
+test helpers::tests::test_test_documents_available ... ok
+##[error]The operation was canceled.
 ```
 
 </details>
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51696899578 — dark (conclusion: `failure`), 2026-12-25 00:49 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786637 — dark (conclusion: `cancelled`), 2026-12-25 08:55 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `E2E (elixir)` → `Run e2e tests`
-- Likely cause: [elixir:e2e] ERROR task failed
+- Job / step: `E2E (ruby)` → `Run e2e tests`
+- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-[elixir]
-[elixir] ...................
-[elixir] Finished in 3.8 seconds (0.9s async, 2.8s sync)
-[elixir] 115 tests, 4 failures
-ERROR test failed: elixir — Command failed: cd e2e/elixir && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && XBERG_BUILD=1 mix test (env: LD_LIBRARY_PATH…
-ERROR Command failed: cd e2e/elixir && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && XBERG_BUILD=1 mix test (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIV…
-[elixir:e2e] ERROR task failed
-##[error]Process completed with exit code 1.
+   Compiling xet-data v1.8.2
+   Compiling hf-xet v1.8.2
+   Compiling hf-hub v1.0.0
+   Compiling xberg-candle-ocr v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-candle-ocr)
+   Compiling sceptre v0.11.0
+   Compiling xberg v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg)
+   Compiling xberg-rb v2.0.0 (/home/runner/work/xberg/xberg/packages/ruby/ext/xberg_rb/native)
+##[error]The operation was canceled.
+```
+
+</details>
+
+### CI Integrations (`.github/workflows/ci-integrations.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786538 — dark (conclusion: `failure`), 2026-12-25 08:55 UTC
+- Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
+- Job / step: `Node` → `Test integrations against local Node binding`
+- Likely cause: [integrations:ci:test:node-all] ERROR task failed
+
+<details><summary>End of the job log</summary>
+
+```
+npm warn install-scripts   isolated-vm@6.1.2 (install: node-gyp-build || node-gyp rebuild --release -j max)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+> @xberg-io/n8n-nodes-xberg@2.0.0 build
+> tsc && gulp build:icons
+nodes/Xberg/Xberg.node.ts(102,7): error TS2353: Object literal may only specify known properties, and 'maxCharacters' does not exist in type 'ChunkingConfig'.
+[integrations:ci:test:node-all] ERROR task failed
+##[error]Process completed with exit code 2.
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51696899607 — dark (conclusion: `failure`), 2026-12-25 00:49 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786548 — dark (conclusion: `failure`), 2026-12-25 08:55 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
 - Job / step: `Shipped license graphs` → `Check the third-party notice bundle is current`
 - Likely cause: /home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
@@ -94,7 +115,7 @@ checked 12 graphs; 14 license exceptions, each matched by at least one graph
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51722768116 — dark (conclusion: `failure`), 2026-12-25 04:13 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51758786928 — dark (conclusion: `failure`), 2026-12-25 08:55 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
 - Job / step: `validate / Validate (poly)` → `Lint`
 - Likely cause: INFO 3 errors
