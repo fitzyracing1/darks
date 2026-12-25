@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85838 · **Generated:** 2026-12-25T00:48:58.062Z
+- **Stars:** 85877 · **Generated:** 2026-12-25T06:43:14.180Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51500698005 — dark (conclusion: `cancelled`), 2026-12-24 03:28 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51717305470 — dark (conclusion: `cancelled`), 2026-12-25 03:29 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -29,12 +29,12 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling photocraft-engine v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine)
-   Compiling kittest v0.5.0
-   Compiling memory-stats v1.2.0
-   Compiling open v5.4.5
-   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=3825167ffcd80f99c1c72993f084d7cd86c50ba9#3825167f)
+   Compiling craft-haptics v0.1.0 (https://github.com/storytold/craft-libs?rev=1e872cb47ad5b32bf2d2e3c5aa30e2b9eec913f3#1e872cb4)
    Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
+   Compiling photocraft-engine-paint v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-paint)
+   Compiling photocraft-engine-vector v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
+   Compiling photocraft-engine v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine)
+   Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=3825167ffcd80f99c1c72993f084d7cd86c50ba9#3825167f)
    Compiling wat v1.263.0
 ##[error]The operation was canceled.
 ```
@@ -43,7 +43,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51491251654 — dark (conclusion: `failure`), 2026-12-24 02:25 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51709168928 — dark (conclusion: `failure`), 2026-12-25 02:25 UTC
 - Dark since: 2026-12-24 02:25 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: The action has timed out.

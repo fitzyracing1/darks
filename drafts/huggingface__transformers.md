@@ -4,14 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170246 · **Generated:** 2026-12-25T00:48:58.062Z
+- **Stars:** 170262 · **Generated:** 2026-12-25T06:43:14.180Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
+- **Note for Joshua:** workflow failed to start (config/permissions on their side)
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("PR CI", "Slow tests on important models (on Push - A10)")
+CI: 9 workflows dark on main ("PR CI", "Slow tests on important models (on Push - A10)", "Build docker images (scheduled)", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -43,6 +44,97 @@ drwxr-xr-x.  1 root root       67 Dec 24 00:38 src
 drwxr-xr-x.  1 root root      154 Dec 24 17:00 tests
 drwxr-xr-x.  1 root root       25 Dec 24 00:38 utils
 ##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/913c2040-ffbb-11f1-a91f-85d493602092.sh], exit code 1
+```
+
+</details>
+
+### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51695126832 — dark (conclusion: `failure`), 2026-12-25 00:36 UTC
+- Dark since: 2026-12-25 00:36 UTC (first run of the current streak)
+- Job / step: `Doc builder` → `Build and push`
+- Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
+
+<details><summary>End of the job log</summary>
+
+```
+  24 | >>> RUN doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean
+  25 |     RUN rm -rf doc-build-dev
+  26 |
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
+builder-9b303e96-a375-4442-a1fd-6322d43c1522/builder-9b303e96-a375-4442-a1fd-6322d43c15220/vpx7vq6fdn1kla9cww9xwn77s
+Build summary supported!
+##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
+```
+
+</details>
+
+### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51708608069 — dark (conclusion: `startup_failure`), 2026-12-25 02:21 UTC
+- Dark since: 2026-12-25 02:21 UTC (first run of the current streak)
+- Likely cause: run startup_failure
+
+### Self-hosted runner (Intel Gaudi3 scheduled CI caller) (`.github/workflows/self-scheduled-intel-gaudi3-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51708624034 — dark (conclusion: `failure`), 2026-12-25 02:21 UTC
+- Dark since: 2026-12-25 02:21 UTC (first run of the current streak)
+- Job / step: `Pipeline CI / Pipelines (2gaudi)`
+- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-2gaudi' not found
+
+### Doctests (`.github/workflows/doctests.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51708801567 — dark (conclusion: `failure`), 2026-12-25 02:22 UTC
+- Dark since: 2026-12-25 02:22 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
+
+### Nvidia CI - Flash Attn (`.github/workflows/self-scheduled-flash-attn-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51708965938 — dark (conclusion: `failure`), 2026-12-25 02:24 UTC
+- Dark since: 2026-12-25 02:24 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
+
+### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51714675075 — dark (conclusion: `failure`), 2026-12-25 03:09 UTC
+- Dark since: 2026-12-25 03:09 UTC (first run of the current streak)
+- Job / step: `Test vLLM multimodal processing (shard 3 / 4)` → `Test: multimodal processing (shard 3 / 4)`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+  /opt/venv312/lib/python3.12/site-packages/torch/backends/mkldnn/__init__.py:96: UserWarning: TF32 acceleration on top of oneDNN is available for Intel GPUs. The current Torch version does not have Intel GPU Support. (…
+    torch._C._set_onednn_allow_tf32(_allow_tf32)
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/models/multimodal/processing/test_glm5next.py::test_rust_engine_encoder_profile_builds_dummies[video] - AssertionError: assert 45 == 1
+ +  where 45 = len([('video', {'pixel_values_videos': MultiModalFieldElem(data=tensor([[0., 0., 0.,  ..., 0., 0., 0.],\n        [0., 0., 0.,  ..., 0., 0., 0.],\n        [0., 0., 0.,  ..., 0., 0., 0.],\n        ...,\n   …
+===== 1 failed, 637 passed, 25 skipped, 83 warnings in 2629.48s (0:43:49) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/3a3ac200-0011-11f2-8e7b-6589a3f5b8f7.sh], exit code 1
+```
+
+</details>
+
+### SGLang Integration Tests (`.github/workflows/sglang-ci-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51715019354 — dark (conclusion: `failure`), 2026-12-25 03:11 UTC
+- Dark since: 2026-12-25 03:11 UTC (first run of the current streak)
+- Job / step: `SGLang integration (processors-and-mappings)` → `Run canonical SGLang integration tests`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+---- generated xml file: /__w/transformers/transformers/reports/results.xml ----
+=========================== short test summary info ============================
+FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_dict_without_rope_type - Exception: retry() exceed maximum number of retries.
+FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_non_dict_rope_scaling - Exception: retry() exceed maximum number of retries.
+FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle::test_tied_embedding_plan_normalizes - Exception: retry() exceed maximum number of retries.
+======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 9.25s =========
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/92858400-001a-11f2-9a32-c56d71683b3e.sh], exit code 1
 ```
 
 </details>

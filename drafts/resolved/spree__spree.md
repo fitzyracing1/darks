@@ -1,8 +1,8 @@
 <!-- dark-draft: spree/spree -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: spree/spree
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-25); nothing to file
 - **Would be filed at:** https://github.com/spree/spree/issues/new
 - **Stars:** 15903 · **Generated:** 2026-12-25T00:48:58.062Z
 - Nothing in this file has been sent anywhere.

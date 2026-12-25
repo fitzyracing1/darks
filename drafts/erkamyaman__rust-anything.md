@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 18282 · **Generated:** 2026-12-25T00:48:58.062Z
+- **Stars:** 18313 · **Generated:** 2026-12-25T06:43:14.180Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Published documentation agent checks (`.github/workflows/public-agent-checks.yml`)
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51516399749 — dark (conclusion: `failure`), 2026-12-24 05:17 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51730823788 — dark (conclusion: `failure`), 2026-12-25 05:18 UTC
 - Dark since: 2026-12-21 05:19 UTC (first run of the current streak)
 - Job / step: `verify` → `Run node website/scripts/agents/check.mjs https://rustanything.ai`
 - Likely cause: SyntaxError: Unexpected token '<', "<!doctype "... is not valid JSON

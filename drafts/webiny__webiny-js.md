@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8054 · **Generated:** 2026-12-25T00:48:58.062Z
+- **Stars:** 8054 · **Generated:** 2026-12-25T06:43:14.180Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on next ("Rebuild Global Cache ("dev" branch)", "Push", "Record E2E replay steps")
+CI: 2 workflows dark on next ("Rebuild Global Cache ("dev" branch)", "Push")
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `next` have been dark recently. Details below, in case th
 
 ### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/51505480469 — dark (conclusion: `failure`), 2026-12-24 04:01 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/51721289266 — dark (conclusion: `failure`), 2026-12-25 04:02 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -32,9 +32,9 @@ hint:
 hint: Disable this message with "git config set advice.defaultBranchName false"
 Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.git/
 The process '/usr/bin/git' failed with exit code 1
-Waiting 12 seconds before trying again
+Waiting 17 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
-Waiting 14 seconds before trying again
+Waiting 10 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
 ```
 
@@ -42,9 +42,9 @@ Waiting 14 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/51601497680 — dark (conclusion: `failure`), 2026-12-24 14:09 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/51708309141 — dark (conclusion: `failure`), 2026-12-25 02:18 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
-- Job / step: `[SQL] workflows (2/4)` → `Run tests`
+- Job / step: `[PG,SQL] workflows (2/4)` → `Run tests`
 - Likely cause: TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name "General, 2 errors" (v6/packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.chrome.test.tsx:281)
 
 <details><summary>End of the job log</summary>
@@ -53,33 +53,11 @@ Waiting 14 seconds before trying again
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/12]⎯
  Test Files  1 failed | 100 passed (101)
       Tests  12 failed | 1410 passed (1422)
-   Start at  14:16:59
-   Duration  343.62s (setup 66%, transform 11%, environment 9%, import 8%, tests 6%)
-    Isolate  101 workers spawned · ~398ms startup each (spawn + environment, per file)
-             at least ~39.75s faster with isolate: false — reuses workers across files instead of one per file
+   Start at  02:26:12
+   Duration  584.14s (setup 74%, tests 9%, transform 6%, environment 5%, import 5%)
+    Isolate  101 workers spawned · ~399ms startup each (spawn + environment, per file)
+             at least ~39.89s faster with isolate: false — reuses workers across files instead of one per file
 ##[error]TestingLibraryElementError: Unable to find an accessible element with the role "tab"
-```
-
-</details>
-
-### Record E2E replay steps (`.github/workflows/recordReplayCache.yml`)
-
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/51487584133 — dark (conclusion: `failure`), 2026-12-24 02:01 UTC
-- Dark since: 2026-12-24 02:01 UTC (first run of the current streak)
-- Job / step: `Record - Standalone (Postgres, WCP)` → `AI E2E - run tests`
-- Likely cause: ASSERTION_FAILED: expected [["title","text"],["priceprice","number"]] to equal [["title","text"],["price","number"]]
-
-<details><summary>End of the job log</summary>
-
-```
-   Duration  301.79s (5m 2s)
-     Traces  .e2e/results/ (9 pages, trace.md in each test's directory)
-      JUnit  .e2e/junit.xml
-   Markdown  .e2e/summary.md
-     Failed  ×  admin  tests/cms/models/modelLifecycle.e2e.ts:199 > a content model is created, edited and deleted > the saved model keeps its fields after a reload
-               ASSERTION_FAILED: expected [["title","text"],["priceprice","number"]] to equal [["title","text"],["price","number"]]
-               trace .e2e/results/modellifecycle-a-content-model-is-created-6f74b8933cd27e1a/trace.md
-##[error]Process completed with exit code 1.
 ```
 
 </details>

@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157477 · **Generated:** 2026-12-25T00:48:58.062Z
+- **Stars:** 157484 · **Generated:** 2026-12-25T06:43:14.180Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("GP Download Translations", "A11y / IBM Equal Access Scans")
+CI: 2 workflows dark on main ("GP Download Translations", "Nightly Build")
 <!-- END TITLE -->
 
 ## Body
@@ -40,24 +40,24 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 </details>
 
-### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
+### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/51489420468 — dark (conclusion: `failure`), 2026-12-24 02:13 UTC
-- Dark since: 2026-12-23 02:13 UTC (first run of the current streak)
-- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
-- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/51692951272 — dark (conclusion: `failure`), 2026-12-25 00:19 UTC
+- Dark since: 2026-12-25 00:19 UTC (first run of the current streak)
+- Job / step: `Run Backend Unit Tests / build / Unit Tests - Python 3.11 - Group 2` → `Run unit tests`
+- Likely cause: test_cancelled_callers_join_the_active_flush (src/backend/tests/unit/services/jobs/test_jobs_event_batching.py:228)
 
 <details><summary>End of the job log</summary>
 
 ```
-    )
-    ^
-  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/Np3TOBQrdoLvyWLI/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
-##[error]Process completed with exit code 1.
+[gw0] [ 69%] PASSED src/backend/tests/unit/services/data_subjects/test_retained_legacy_copies_erase.py::test_should_tell_an_owners_legacy_directory_from_internal_storage[SQLite/00000000-0000-0000-0000-000000000001-False]
+src/backend/tests/unit/services/data_subjects/test_upgrade_backup_erase.py::test_should_report_no_backup_without_local_knowledge_storage
+[gw0] [ 69%] PASSED src/backend/tests/unit/services/data_subjects/test_upgrade_backup_erase.py::test_should_report_no_backup_without_local_knowledge_storage
+src/backend/tests/unit/services/data_subjects/test_upgrade_reports.py::test_ambiguous_reused_owner_name_holds_account_erasure_for_manual_review[missing-owner-id]
+[gw0] [ 69%] PASSED src/backend/tests/unit/services/data_subjects/test_upgrade_reports.py::test_ambiguous_reused_owner_name_holds_account_erasure_for_manual_review[missing-owner-id]
+src/backend/tests/unit/services/data_subjects/test_upgrade_reports.py::test_erasing_maintenance_setter_preserves_the_active_freeze
+[gw0] [ 69%] PASSED src/backend/tests/unit/services/data_subjects/test_upgrade_reports.py::test_erasing_maintenance_setter_preserves_the_active_freeze
+##[error]test_cancelled_callers_join_the_active_flush
 ```
 
 </details>
