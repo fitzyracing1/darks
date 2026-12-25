@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170218 · **Generated:** 2026-12-24T18:36:16.920Z
+- **Stars:** 170246 · **Generated:** 2026-12-25T00:48:58.062Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("PR CI", "Self-hosted runner (nightly-past-ci-caller)", "Slow tests on important models (on Push - A10)")
+CI: 2 workflows dark on main ("PR CI", "Slow tests on important models (on Push - A10)")
 <!-- END TITLE -->
 
 ## Body
@@ -25,12 +24,6 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 - Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51629587442 — dark (conclusion: `failure`), 2026-12-24 16:57 UTC
 - Dark since: 2026-12-23 01:08 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
-
-### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51602899145 — dark (conclusion: `startup_failure`), 2026-12-24 14:17 UTC
-- Dark since: 2026-12-24 02:21 UTC (first run of the current streak)
-- Likely cause: run startup_failure
 
 ### Slow tests on important models (on Push - A10) (`.github/workflows/push-important-models.yml`)
 

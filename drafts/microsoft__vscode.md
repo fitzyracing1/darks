@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/microsoft/vscode/issues/new
-- **Stars:** 194606 · **Generated:** 2026-12-24T18:36:16.920Z
+- **Stars:** 194626 · **Generated:** 2026-12-25T00:48:58.062Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

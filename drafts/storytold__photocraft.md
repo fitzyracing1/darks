@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 85827 · **Generated:** 2026-12-24T18:36:16.920Z
+- **Stars:** 85838 · **Generated:** 2026-12-25T00:48:58.062Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Perf (nightly)", "FreeBSD", "CI")
+CI: 2 workflows dark on main ("Perf (nightly)", "FreeBSD")
 <!-- END TITLE -->
 
 ## Body
@@ -59,28 +59,6 @@ Caused by:
   process didn't exit successfully: `/root/.rustup/toolchains/1.100.0-x86_64-unknown-freebsd/bin/rustc --crate-name photocraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=diagnostic-rende…
 warning: build failed, waiting for other jobs to finish...
 ##[error]Process completed with exit code 101.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51601644419 — dark (conclusion: `failure`), 2026-12-24 14:10 UTC
-- Dark since: 2026-12-24 12:50 UTC (first run of the current streak)
-- Job / step: `gate / test 4/4 (artcraft-k8s-main)` → `Gate`
-- Likely cause: skip  panic_hunt
-
-<details><summary>End of the job log</summary>
-
-```
-  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
-    test(=gpu::explicit_flags_override_environment) |
-    test(=gpu::convert_and_run_honor_gpu_flag_and_preserve_stdout_protocol) |
-    test(=gpu::batch_recovers_renderer_after_failed_item_and_preserves_gpu_policy) |
-    test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
-  ))) & (not (binary_id(=photocraft-ui-egui)) | (binary_id(=photocraft-ui-egui) & (test(/^artboard_add_mode_tests::/) | test(/^artboard_from_group_tool_tests::/) | test(/^artboards_overlap_dialog_tests::/) | test(/^auto…
-  skip  panic_hunt
-##[error]Process completed with exit code 1.
 ```
 
 </details>

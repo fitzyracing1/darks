@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 251528 · **Generated:** 2026-12-24T18:36:16.920Z
+- **Stars:** 251551 · **Generated:** 2026-12-25T00:48:58.062Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,21 +20,21 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### (DevTools) Regression Tests (`.github/workflows/devtools_regression_tests.yml`)
 
-- Latest run on `main`: https://github.com/react/react/actions/runs/51469186903 — dark (conclusion: `failure`), 2026-12-24 00:02 UTC
+- Latest run on `main`: https://github.com/react/react/actions/runs/51690732767 — dark (conclusion: `failure`), 2026-12-25 00:02 UTC
 - Dark since: 2026-12-20 00:02 UTC (first run of the current streak)
-- Job / step: `Run DevTools e2e tests for versions (17.0)` → `Run ./scripts/ci/download_devtools_regression_build.js 17.0`
-- Likely cause: Error: Cannot find module 'child-process-promise'
+- Job / step: `Download base build` → `Download react-devtools artifacts for base revision`
+- Likely cause: Could not download build as its conclusion was: failure
 
 <details><summary>End of the job log</summary>
 
 ```
-    at Module._compile (node:internal/modules/cjs/loader:1968:14) {
-  code: 'MODULE_NOT_FOUND',
-  requireStack: [
-    '/home/runner/work/react/react/scripts/ci/download_devtools_regression_build.js'
-  ]
-}
-Node.js v26.15.1
+⠸ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
+0284397)
+⠼ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
+0284397)
+⠴ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
+0284397)
+Could not download build as its conclusion was: failure
 ##[error]Process completed with exit code 1.
 ```
 

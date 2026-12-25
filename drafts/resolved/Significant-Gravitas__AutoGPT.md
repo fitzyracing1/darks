@@ -1,8 +1,8 @@
 <!-- dark-draft: Significant-Gravitas/AutoGPT -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: Significant-Gravitas/AutoGPT
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-25); nothing to file
 - **Would be filed at:** https://github.com/Significant-Gravitas/AutoGPT/issues/new
 - **Stars:** 188712 · **Generated:** 2026-12-24T18:36:16.920Z
 - Nothing in this file has been sent anywhere.

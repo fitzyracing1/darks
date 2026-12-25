@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 17001 · **Generated:** 2026-12-24T18:36:16.920Z
+- **Stars:** 17009 · **Generated:** 2026-12-25T00:48:58.062Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,31 +21,15 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51640153078 — dark (conclusion: `cancelled`), 2026-12-24 18:04 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51694493998 — dark (conclusion: `cancelled`), 2026-12-25 00:31 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Language smoke (`.github/workflows/language-smoke.yml`)
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51636977635 — dark (conclusion: `failure`), 2026-12-24 17:43 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/51694494035 — dark (conclusion: `cancelled`), 2026-12-25 00:31 UTC
 - Dark since: 2026-12-22 02:50 UTC (first run of the current streak)
-- Job / step: `Language smoke (jvm)` → `Code intelligence and project smoke`
-- Likely cause: test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 29.68s
-
-<details><summary>End of the job log</summary>
-
-```
-failures:
-    kotlin
-test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 18 filtered out; finished in 420.36s
-running 2 tests
-test gradle_sync ... ok
-test android_gradle_sync ... ok
-test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 29.68s
-##[error]Process completed with exit code 1.
-```
-
-</details>
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 

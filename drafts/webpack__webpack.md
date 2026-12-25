@@ -1,33 +1,33 @@
 <!-- dark-draft: webpack/webpack -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: webpack/webpack
 
-- **Status:** resolved — lit again (2026-12-23); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66040 · **Generated:** 2026-12-23T12:39:44.453Z
+- **Stars:** 66020 · **Generated:** 2026-12-25T00:48:58.062Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Github Actions" workflow failing on main since 2026-12-23
+CI: "Github Actions" workflow failing on main since 2026-12-24
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-23. Here is what I saw, in case it's useful:
+Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-24. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/51244336827 — dark (conclusion: `failure`), 2026-12-23 04:09 UTC
-- Dark since: 2026-12-23 04:09 UTC (first run of the current streak)
-- Job / step: `integration (windows-latest, 22.x)` → `Run yarn test:integration --ci --cacheDirectory .jest-cache`
-- Likely cause: Tests:       4 failed, 409 skipped, 99093 passed, 99506 total
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/51660252106 — dark (conclusion: `failure`), 2026-12-24 20:18 UTC
+- Dark since: 2026-12-24 14:33 UTC (first run of the current streak)
+- Job / step: `integration (macos-latest, 22.x)` → `Run yarn test:integration --ci --cacheDirectory .jest-cache`
+- Likely cause: Tests:       1 failed, 385 skipped, 100634 passed, 101020 total
 
 <details><summary>End of the job log</summary>
 
 ```
 Snapshots:   3334 passed, 3334 total
-Time:        1260.793 s
+Time:        1401.647 s
 Ran all test suites.
 error Command failed with exit code 1.
 info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

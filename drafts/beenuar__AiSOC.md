@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9520 · **Generated:** 2026-12-24T18:36:16.920Z
+- **Stars:** 9535 · **Generated:** 2026-12-25T00:48:58.062Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Grading integrity" workflow failing on main since 2026-12-23
 <!-- BEGIN BODY -->
 Hi! The **Grading integrity** workflow (`.github/workflows/grading-integrity.yml`) on `main` has been failing since 2026-12-23. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/51599320018 — dark (conclusion: `failure`), 2026-12-24 13:56 UTC
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/51634857620 — dark (conclusion: `failure`), 2026-12-24 17:30 UTC
 - Dark since: 2026-12-23 23:01 UTC (first run of the current streak)
 - Job / step: `No run on main ended cancelled` → `Ask the Actions API what actually ran`
 - Likely cause: the cancellation is correct, record it in that gate's EXCEPTIONS with the
