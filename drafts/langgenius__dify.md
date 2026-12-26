@@ -4,22 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 163725 · **Generated:** 2026-12-26T06:41:59.733Z
+- **Stars:** 163733 · **Generated:** 2026-12-26T12:37:02.128Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("DB Compatibility Matrix", "CodeQL")
+CI: "DB Compatibility Matrix" workflow failing on main since 2026-12-26
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### DB Compatibility Matrix (`.github/workflows/db-compatibility-matrix.yml`)
+Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibility-matrix.yml`) on `main` has been failing since 2026-12-26. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/langgenius/dify/actions/runs/51882120374 — dark (conclusion: `failure`), 2026-12-26 02:10 UTC
 - Dark since: 2026-12-26 02:10 UTC (first run of the current streak)
@@ -40,12 +37,6 @@ ERROR api/tests/e2e_tests/containers/repositories/test_agent_call_repository.py:
 ```
 
 </details>
-
-### CodeQL (`.github/workflows/codeql.yml`)
-
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/51910059542 — dark (conclusion: `cancelled`), 2026-12-26 06:35 UTC
-- Dark since: 2026-12-26 06:26 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining dify!
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/reactive-resume/reactive-resume/issues/new
-- **Stars:** 46969 · **Generated:** 2026-12-26T06:41:59.733Z
+- **Stars:** 46973 · **Generated:** 2026-12-26T12:37:02.128Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "Mobile release" workflow failing on main since 2026-12-23
 <!-- BEGIN BODY -->
 Hi! The **Mobile release** workflow (`.github/workflows/mobile-release.yml`) on `main` has been failing since 2026-12-23. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/reactive-resume/reactive-resume/actions/runs/51902597233 — dark (conclusion: `failure`), 2026-12-26 05:24 UTC
+- Latest run on `main`: https://github.com/reactive-resume/reactive-resume/actions/runs/51941987396 — dark (conclusion: `failure`), 2026-12-26 11:35 UTC
 - Dark since: 2026-12-23 13:01 UTC (first run of the current streak)
 - Job / step: `Upload to TestFlight` → `Upload signed binary`
-- Likely cause: [22:26:55]: fastlane finished with errors
+- Likely cause: [04:29:43]: fastlane finished with errors
 
 <details><summary>End of the job log</summary>
 
 ```
 +------+---------------------------+-------------+
 [!] Error uploading ipa file:
- [Application Loader Error Output]: [ContentDelivery.Uploader.7A8CC6DC00]
-[Application Loader Error Output]: [altool.7A8CC6DC00] Invalid Pre-Release Train. The train version '1.0.3' is closed for new build submissions (90186) n/a (ID: KALPPOROH75MPRPW3K7TVOREME)
+ [Application Loader Error Output]: [ContentDelivery.Uploader.7B01075C00]
+[Application Loader Error Output]: [altool.7B01075C00] Invalid Pre-Release Train. The train version '1.0.3' is closed for new build submissions (90186) n/a (ID: GBRUE6ALWAAY7V2JAJO26JNNNY)
 [Application Loader Error Output]: [altool.main] ExitFailure (31)
 [Application Loader Error Output]: The call to the altool completed with a non-zero exit status: 1. This indicates a failure.
-[22:26:55]: fastlane finished with errors
+[04:29:43]: fastlane finished with errors
 ##[error]Process completed with exit code 1.
 ```
 

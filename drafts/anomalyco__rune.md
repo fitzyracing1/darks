@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 14721 · **Generated:** 2026-12-26T06:41:59.733Z
+- **Stars:** 14767 · **Generated:** 2026-12-26T12:37:02.128Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,20 +20,20 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### macOS tests (`.github/workflows/macos-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51906956984 — dark (conclusion: `failure`), 2026-12-26 06:06 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51945156697 — dark (conclusion: `failure`), 2026-12-26 12:05 UTC
 - Dark since: 2026-12-15 18:49 UTC (first run of the current streak)
-- Job / step: `macOS — Shard 4 (tools-and-matrix)` → `Run CLI, updater, ref, i18n, and psychoscript tests`
+- Job / step: `macOS — Shard 1 (foundation)` → `Run foundation crate tests`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   0.479s] (313/315) rune-cli::cli touch_bin_entries_advances_mtime_preserving_bytes_and_forces_cargo_relink_on_warm_target
-        PASS [   0.294s] (314/315) rune-cli::pins_sync fetch_manifest_at_reads_cargo_toml_through_a_blob_filtered_fetch
-        PASS [   3.853s] (315/315) rune-cli bundle::tests::macos_compiles_icon_composer_bundle_with_actool
 ────────────
-     Summary [   3.951s] 315 tests run: 314 passed, 1 failed, 0 skipped
-        FAIL [   0.010s] ( 29/315) rune-cli bundle::linux_tests::appimage_config_precedence_and_path_resolution
+     Summary [  97.846s] 9264 tests run: 9260 passed, 4 failed, 16 skipped
+        FAIL [   0.006s] (2182/9264) rune-gpu builtin_spv::tests::flat_uber_and_effects_archives_are_word_aligned_sorted_and_valid_spirv
+        FAIL [   0.009s] (2598/9264) rune-image codec_feature_tests::web_browser_feature_gates_manifest_deps_and_js_snippets
+        FAIL [   0.025s] (5306/9264) rune-text layout::box_decos::tests::span_box_decorations_linear_visits_and_bit_exact_parity_across_ltr_rtl_and_bidi
+        FAIL [   0.008s] (6649/9264) rune-text::shaper_hit_alloc mixed_script_variable_font_rtl_hit_performs_zero_per_run_allocations
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
@@ -42,29 +42,29 @@ error: test run failed
 
 ### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51895104564 — dark (conclusion: `failure`), 2026-12-26 04:12 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51932726315 — dark (conclusion: `failure`), 2026-12-26 10:10 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Job / step: `Windows — Shard 1 (foundation)` → `Run foundation crate tests (WARP)`
+- Job / step: `Linux — Shard 4 (tools-and-matrix)` → `Run CLI, updater, ref, i18n, and psychoscript tests`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-       ABORT [   0.336s] (6618/9396) rune-render-fx layers::tiles::tests::over_budget_tiled_layer_auto_inlines_during_resize_flight_and_promotes_back
-           - with code 0xc0000005: Invalid access to memory location. (os error 998)
-        FAIL [   0.044s] (7467/9396) rune-text layout::box_decos::tests::span_box_decorations_linear_visits_and_bit_exact_parity_across_ltr_rtl_and_bidi
-        FAIL [   0.041s] (7567/9396) rune-text layout::cache::tests::rest_releases_direct_write_faces_and_sources_and_reloads_lazily
-        FAIL [   0.092s] (8080/9396) rune-text paragraphs::keying::same_rev_diff_tests::same_rev_pending_direct_edits_reuse_and_match_cold
-        FAIL [   0.019s] (8597/9396) rune-text::shaper_hit_alloc mixed_script_variable_font_rtl_hit_performs_zero_per_run_allocations
+        PASS [   0.290s] (283/283) rune-psychoscript watch::tests::watch_debounces_multi_file_ts_saves_into_single_reload
+────────────
+     Summary [   2.101s] 283 tests run: 280 passed, 3 failed, 0 skipped
+        FAIL [   0.014s] ( 69/283) rune-psychoscript signal::tests::host_signal_fire_skips_quiet_signals_and_tracks_connect_once_and_wait
+        FAIL [   0.012s] (100/283) rune-psychoscript transform::jsx::hoist_tests::jsx_numeric_text_children_match_js_string_verbatim
+        FAIL [   0.017s] (185/283) rune-psychoscript ui::props::tests::percentage_sizes_equal_columns_and_aspect_ratio_layout
 error: test run failed
-##[error]Process completed with exit code 1.
+##[error]Process completed with exit code 100.
 ```
 
 </details>
 
 ### www (`.github/workflows/www.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51908104349 — dark (conclusion: `failure`), 2026-12-26 06:17 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51946161727 — dark (conclusion: `failure`), 2026-12-26 12:14 UTC
 - Dark since: 2026-12-24 00:27 UTC (first run of the current streak)
 - Job / step: `deploy` → `Deploy`
 - Likely cause: ┌ Error
