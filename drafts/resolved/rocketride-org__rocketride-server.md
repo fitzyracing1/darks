@@ -1,8 +1,8 @@
 <!-- dark-draft: rocketride-org/rocketride-server -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: rocketride-org/rocketride-server
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** resolved — lit again (2026-12-26); nothing to file
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
 - **Stars:** 19801 · **Generated:** 2026-12-26T00:48:44.983Z
 - Nothing in this file has been sent anywhere.

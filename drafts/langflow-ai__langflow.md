@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157502 · **Generated:** 2026-12-26T00:48:44.983Z
+- **Stars:** 157508 · **Generated:** 2026-12-26T06:41:59.733Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("GP Download Translations", "Nightly Build")
+CI: 3 workflows dark on main ("GP Download Translations", "Nightly Build", "A11y / IBM Equal Access Scans")
 <!-- END TITLE -->
 
 ## Body
@@ -42,22 +42,44 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/51692951272 — dark (conclusion: `failure`), 2026-12-25 00:19 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/51869887677 — dark (conclusion: `failure`), 2026-12-26 00:19 UTC
 - Dark since: 2026-12-25 00:19 UTC (first run of the current streak)
-- Job / step: `Run Backend Unit Tests / build / Unit Tests - Python 3.11 - Group 2` → `Run unit tests`
-- Likely cause: test_cancelled_callers_join_the_active_flush (src/backend/tests/unit/services/jobs/test_jobs_event_batching.py:228)
+- Job / step: `Run Backend Unit Tests (Python 3.15) / unit-tests / Experimental / Unit Tests - Python 3.15 - Group 4` → `Run unit tests`
+- Likely cause: TestSplitTextComponent.test_component_versions[1.1.0] (src/backend/tests/base.py:252)
 
 <details><summary>End of the job log</summary>
 
 ```
-[gw0] [ 69%] PASSED src/backend/tests/unit/services/data_subjects/test_retained_legacy_copies_erase.py::test_should_tell_an_owners_legacy_directory_from_internal_storage[SQLite/00000000-0000-0000-0000-000000000001-False]
-src/backend/tests/unit/services/data_subjects/test_upgrade_backup_erase.py::test_should_report_no_backup_without_local_knowledge_storage
-[gw0] [ 69%] PASSED src/backend/tests/unit/services/data_subjects/test_upgrade_backup_erase.py::test_should_report_no_backup_without_local_knowledge_storage
-src/backend/tests/unit/services/data_subjects/test_upgrade_reports.py::test_ambiguous_reused_owner_name_holds_account_erasure_for_manual_review[missing-owner-id]
-[gw0] [ 69%] PASSED src/backend/tests/unit/services/data_subjects/test_upgrade_reports.py::test_ambiguous_reused_owner_name_holds_account_erasure_for_manual_review[missing-owner-id]
-src/backend/tests/unit/services/data_subjects/test_upgrade_reports.py::test_erasing_maintenance_setter_preserves_the_active_freeze
-[gw0] [ 69%] PASSED src/backend/tests/unit/services/data_subjects/test_upgrade_reports.py::test_erasing_maintenance_setter_preserves_the_active_freeze
-##[error]test_cancelled_callers_join_the_active_flush
+[gw1] [ 38%] PASSED src/backend/tests/unit/components/data_source/test_table_loader_component.py::TestTableSchemaDemoComponent::test_load_table_data_empty
+src/backend/tests/unit/components/data_source/test_table_schema_demo_component.py::TestTableSchemaDemoIntegration::test_column_schema_with_load_from_db_false
+[gw1] [ 38%] PASSED src/backend/tests/unit/components/data_source/test_table_schema_demo_component.py::TestTableSchemaDemoIntegration::test_column_schema_with_load_from_db_false
+[gw0] [ 38%] PASSED src/backend/tests/unit/api/v2/test_workflow_facade.py::TestStatusDurableResultError::test_completed_background_run_status_returns_completed
+src/backend/tests/unit/api/v2/test_workflow_facade.py::TestIdempotentSubmit::test_repeated_idempotency_key_returns_same_job
+src/backend/tests/unit/components/data_source/test_table_schema_demo_component.py::TestTableSchemaDemoIntegration::test_table_component_schema_serialization
+[gw1] [ 38%] PASSED src/backend/tests/unit/components/data_source/test_table_schema_demo_component.py::TestTableSchemaDemoIntegration::test_table_component_schema_serialization
+##[error]TestURLComponent.test_component_versions[1.1.1]
+```
+
+</details>
+
+### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/51882283578 — dark (conclusion: `failure`), 2026-12-26 02:12 UTC
+- Dark since: 2026-12-26 02:12 UTC (first run of the current streak)
+- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
+- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
+
+<details><summary>End of the job log</summary>
+
+```
+    )
+    ^
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/oMhmYj4VNTWCHrBj/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
+##[error]Process completed with exit code 1.
 ```
 
 </details>

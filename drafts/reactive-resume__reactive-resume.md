@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/reactive-resume/reactive-resume/issues/new
-- **Stars:** 46964 · **Generated:** 2026-12-26T00:48:44.983Z
+- **Stars:** 46969 · **Generated:** 2026-12-26T06:41:59.733Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "Mobile release" workflow failing on main since 2026-12-23
 <!-- BEGIN BODY -->
 Hi! The **Mobile release** workflow (`.github/workflows/mobile-release.yml`) on `main` has been failing since 2026-12-23. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/reactive-resume/reactive-resume/actions/runs/51535754354 — dark (conclusion: `failure`), 2026-12-24 07:25 UTC
+- Latest run on `main`: https://github.com/reactive-resume/reactive-resume/actions/runs/51902597233 — dark (conclusion: `failure`), 2026-12-26 05:24 UTC
 - Dark since: 2026-12-23 13:01 UTC (first run of the current streak)
 - Job / step: `Upload to TestFlight` → `Upload signed binary`
-- Likely cause: [Application Loader Error Output]: The call to the altool completed with a non-zero exit status: 1. This indicates a failure.
+- Likely cause: [22:26:55]: fastlane finished with errors
 
 <details><summary>End of the job log</summary>
 
 ```
 +------+---------------------------+-------------+
-[23:35:37]: fastlane finished with errors
 [!] Error uploading ipa file:
- [Application Loader Error Output]: [ContentDelivery.Uploader.7BF4CD1C00]
-[Application Loader Error Output]: [altool.7BF4CD1C00] Invalid Pre-Release Train. The train version '1.0.3' is closed for new build submissions (90186) n/a (ID: AR5BLA4QPIQRHM4VGU3OCCG4ZM)
+ [Application Loader Error Output]: [ContentDelivery.Uploader.7A8CC6DC00]
+[Application Loader Error Output]: [altool.7A8CC6DC00] Invalid Pre-Release Train. The train version '1.0.3' is closed for new build submissions (90186) n/a (ID: KALPPOROH75MPRPW3K7TVOREME)
 [Application Loader Error Output]: [altool.main] ExitFailure (31)
 [Application Loader Error Output]: The call to the altool completed with a non-zero exit status: 1. This indicates a failure.
+[22:26:55]: fastlane finished with errors
 ##[error]Process completed with exit code 1.
 ```
 

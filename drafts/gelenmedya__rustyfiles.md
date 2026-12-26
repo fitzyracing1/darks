@@ -1,38 +1,38 @@
 <!-- dark-draft: gelenmedya/rustyfiles -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: gelenmedya/rustyfiles
 
-- **Status:** resolved — lit again (2026-12-25); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/gelenmedya/rustyfiles/issues/new
-- **Stars:** 21159 · **Generated:** 2026-12-25T06:43:14.180Z
+- **Stars:** 22279 · **Generated:** 2026-12-26T06:41:59.733Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Fuzz" workflow getting cancelled on main since 2026-12-25
+CI: "Fuzz" workflow getting cancelled on main since 2026-12-26
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Fuzz** workflow (`.github/workflows/fuzz.yml`) on `main` has been getting cancelled since 2026-12-25. Here is what I saw, in case it's useful:
+Hi! The **Fuzz** workflow (`.github/workflows/fuzz.yml`) on `main` has been getting cancelled since 2026-12-26. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/gelenmedya/rustyfiles/actions/runs/51715153174 — dark (conclusion: `cancelled`), 2026-12-25 03:12 UTC
-- Dark since: 2026-12-25 03:12 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/gelenmedya/rustyfiles/actions/runs/51888719298 — dark (conclusion: `cancelled`), 2026-12-26 03:12 UTC
+- Dark since: 2026-12-26 03:12 UTC (first run of the current streak)
 - Job / step: `kani` → `Kani`
 - Likely cause: The job has exceeded the maximum execution time of 30m0s
 
 <details><summary>End of the job log</summary>
 
 ```
-Runtime Post-process: 1.2338e-05s
+Runtime Post-process: 5.541e-06s
 Solving with CaDiCaL 3.0.0
 21313 variables, 112668 clauses
 SAT checker: instance is SATISFIABLE
-Runtime Solver: 0.106309s
-Runtime decision procedure: 0.129798s
+Runtime Solver: 0.0876926s
+Runtime decision procedure: 0.110287s
 Running propositional reduction
 ##[error]The operation was canceled.
 ```

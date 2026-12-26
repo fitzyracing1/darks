@@ -4,21 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9741 · **Generated:** 2026-12-26T00:48:44.983Z
+- **Stars:** 9740 · **Generated:** 2026-12-26T06:41:59.733Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
-
-## Skipped: upstream already tracking
-
-- CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`): [issue #5028](https://github.com/xberg-io/xberg/issues/5028) "bug(pdf): 11 PDF documents lose words", [issue #5097](https://github.com/xberg-io/xberg/issues/5097) "bug(pdf): 18 PDF documents lose words"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 5 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +2 more)
+CI: 6 workflows dark on main ("CI Rust", "CI E2E", "CI Integrations", +3 more)
 <!-- END TITLE -->
 
 ## Body
@@ -28,73 +21,73 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51820680852 — dark (conclusion: `cancelled`), 2026-12-25 17:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51877401339 — dark (conclusion: `cancelled`), 2026-12-26 01:26 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Chunking scaling guard` → `Chunking pipeline tests (release)`
-- Likely cause: run cancelled in job "Chunking scaling guard"
+- Job / step: `Rust (ubuntu-24.04)` → `Clippy no-ORT tract engine`
+- Likely cause: methods 'encoded' and 'held_bytes' are never used (crates/xberg/src/extractors/ocr_page.rs:42)
 
 <details><summary>End of the job log</summary>
 
 ```
-  golden mixed_markdown semantic 1000 200 gapped 8304de6e694bc1fa
-stack backtrace:
-note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
-failures:
-    golden::generated_corpus_output_matches_pre_optimization_golden
-test result: FAILED. 20 passed; 1 failed; 4 ignored; 0 measured; 0 filtered out; finished in 16.58s
-error: test failed, to rerun pass `-p xberg --test chunking_pipeline`
-##[error]Process completed with exit code 101.
+    Checking wiremock v0.6.5
+    Checking jsonschema v0.66.1
+    Checking serial_test v4.0.1
+    Checking tokio-test v0.4.6
+    Checking qrcode v0.15.0
+    Checking safetensors v0.8.0
+error: function `extract_bytes` is never used
+##[error]  --> crates/xberg/src/core/extractor/bytes.rs:73:21
 ```
 
 </details>
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51829986752 — dark (conclusion: `cancelled`), 2026-12-25 18:34 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51877401328 — dark (conclusion: `failure`), 2026-12-26 01:26 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `E2E (csharp)` → `Run e2e tests`
-- Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
+- Job / step: `E2E (elixir)` → `Run e2e tests`
+- Likely cause: [elixir:e2e] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling arrayvec v0.7.9
-   Compiling unicase v2.10.0
-   Compiling rustls-native-certs v0.8.5
-   Compiling brotli v9.1.6
-   Compiling want v0.3.2
-   Compiling h2 v0.4.21
-   Compiling const-random-macro v0.1.18
-##[error]The operation was canceled.
+[elixir]
+[elixir] ..................
+[elixir] Finished in 4.3 seconds (1.0s async, 3.2s sync)
+[elixir] 115 tests, 4 failures
+ERROR test failed: elixir — Command failed: cd e2e/elixir && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && XBERG_BUILD=1 mix test (env: LD_LIBRARY_PATH…
+ERROR Command failed: cd e2e/elixir && for dir in docx html json pdf text xlsx images; do test -L $dir || ln -sf ../../test_documents/$dir $dir; done && XBERG_BUILD=1 mix test (env: LD_LIBRARY_PATH, CRAWLBERG_ALLOW_PRIV…
+[elixir:e2e] ERROR task failed
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51843604908 — dark (conclusion: `failure`), 2026-12-25 20:28 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51877401400 — dark (conclusion: `failure`), 2026-12-26 01:26 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
-- Likely cause: [integrations:ci:test:python-all] ERROR task failed
+- Job / step: `Node` → `Test integrations against local Node binding`
+- Likely cause: [integrations:ci:test:node-all] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-Using CPython 3.11.18 interpreter at: /home/runner/.local/share/mise/installs/python/3.11.18/bin/python3
-Creating virtual environment at: .venv
-Resolving despite existing lockfile due to change in pre-release mode: `if-necessary` vs. `allow`
-error: No solution found when resolving dependencies for split (markers: python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32')
-  cause: your project depends on xberg<2 and xberg>=2.0.0, which are incompatible
-hint: While the active Python version is 3.11, the resolution failed for other Python versions supported by your project. Consider limiting your project's supported Python versions using `requires-python`.
-[integrations:ci:test:python-all] ERROR task failed
-##[error]Process completed with exit code 1.
+npm warn install-scripts   isolated-vm@6.1.2 (install: node-gyp-build || node-gyp rebuild --release -j max)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+> @xberg-io/n8n-nodes-xberg@2.0.0 build
+> tsc && gulp build:icons
+nodes/Xberg/Xberg.node.ts(102,7): error TS2353: Object literal may only specify known properties, and 'maxCharacters' does not exist in type 'ChunkingConfig'.
+[integrations:ci:test:node-all] ERROR task failed
+##[error]Process completed with exit code 2.
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51843604705 — dark (conclusion: `failure`), 2026-12-25 20:28 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51877401307 — dark (conclusion: `failure`), 2026-12-26 01:26 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
 - Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
 - Likely cause: LOST pdf/total_order_panic_1198_text_path.pdf 老丁 x1
@@ -116,7 +109,7 @@ CHECKED 3788 documents, 0 noisy, 312 findings, lists in /home/runner/work/_temp/
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51843604990 — dark (conclusion: `failure`), 2026-12-25 20:28 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51877401778 — dark (conclusion: `failure`), 2026-12-26 01:26 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
 - Job / step: `validate / Validate (poly)` → `Lint`
 - Likely cause: INFO 3 errors
@@ -131,6 +124,28 @@ CHECKED 3788 documents, 0 noisy, 312 findings, lists in /home/runner/work/_temp/
       6628 |         bytes=(None if value.bytes is None else _alef_to_bytes(value.bytes)),
            |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
        INFO 3 errors
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### CI Corpus Baseline (`.github/workflows/ci-corpus-baseline.yaml`)
+
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51890018151 — dark (conclusion: `failure`), 2026-12-26 03:24 UTC
+- Dark since: 2026-12-24 03:25 UTC (first run of the current streak)
+- Job / step: `Check shard 1/2` → `Read the documents of shard 1/2 and compare them with the reference`
+- Likely cause: CHECKED 1894 documents, 0 noisy, 59 findings, lists in /home/runner/work/_temp/words
+
+<details><summary>End of the job log</summary>
+
+```
+LOST vendored/pdfplumber/pdf/issue-982-example.pdf experi x1
+LOST vendored/pdfplumber/pdf/issue-982-example.pdf numlike x1
+LOST vendored/pdfplumber/pdfs/issue-982-example.pdf bers x1
+LOST vendored/pdfplumber/pdfs/issue-982-example.pdf ence x1
+LOST vendored/pdfplumber/pdfs/issue-982-example.pdf experi x1
+LOST vendored/pdfplumber/pdfs/issue-982-example.pdf numlike x1
+CHECKED 1894 documents, 0 noisy, 59 findings, lists in /home/runner/work/_temp/words
 ##[error]Process completed with exit code 1.
 ```
 

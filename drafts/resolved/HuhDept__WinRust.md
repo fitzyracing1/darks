@@ -1,8 +1,8 @@
 <!-- dark-draft: HuhDept/WinRust -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: HuhDept/WinRust
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-26); nothing to file
 - **Would be filed at:** https://github.com/HuhDept/WinRust/issues/new
 - **Stars:** 14848 · **Generated:** 2026-12-26T00:48:44.983Z
 - Nothing in this file has been sent anywhere.

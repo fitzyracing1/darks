@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 18381 · **Generated:** 2026-12-26T00:48:44.983Z
+- **Stars:** 18392 · **Generated:** 2026-12-26T06:41:59.733Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "Published documentation agent checks" workflow failing on main since 2026-1
 <!-- BEGIN BODY -->
 Hi! The **Published documentation agent checks** workflow (`.github/workflows/public-agent-checks.yml`) on `main` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51730823788 — dark (conclusion: `failure`), 2026-12-25 05:18 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/51901967983 — dark (conclusion: `failure`), 2026-12-26 05:18 UTC
 - Dark since: 2026-12-21 05:19 UTC (first run of the current streak)
 - Job / step: `verify` → `Run node website/scripts/agents/check.mjs https://rustanything.ai`
-- Likely cause: SyntaxError: Unexpected token '<', "<!doctype "... is not valid JSON
+- Likely cause: expected: 200,
 
 <details><summary>End of the job log</summary>
 
 ```
-SyntaxError: Unexpected token '<', "<!doctype "... is not valid JSON
-    at JSON.parse (<anonymous>)
-    at parseJSONFromBytes (node:internal/deps/undici/undici:4479:19)
-    at successSteps (node:internal/deps/undici/undici:7134:27)
-    at readAllBytes (node:internal/deps/undici/undici:6051:13)
-    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+  code: 'ERR_ASSERTION',
+  actual: 429,
+  expected: 200,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
 Node.js v24.24.0
 ##[error]Process completed with exit code 1.
 ```

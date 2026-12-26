@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/koala73/worldmonitor/issues/new
-- **Stars:** 96198 · **Generated:** 2026-12-26T00:48:44.983Z
+- **Stars:** 96210 · **Generated:** 2026-12-26T06:41:59.733Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,22 +20,22 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### LLM Error Monitor (`.github/workflows/llm-error-monitor.yml`)
 
-- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/51872418098 — dark (conclusion: `failure`), 2026-12-26 00:41 UTC
+- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/51896816300 — dark (conclusion: `failure`), 2026-12-26 04:28 UTC
 - Dark since: 2026-12-25 12:32 UTC (first run of the current streak)
 - Job / step: `monitor` → `Check LLM error rates in Axiom`
-- Likely cause: llm-error-monitor: openrouter | google/gemini-3.5-flash | stage=critical_signals: 4/4 (100.0% >= 10.0% threshold) [length:4] (2026-12-25T20:42:20.739Z..2026-12-26T00:42:20.739Z)
+- Likely cause: llm-error-monitor: openrouter | deepseek/deepseek-v4-flash | stage=country-intel-brief: 2/3 (66.7% >= 10.0% threshold) (2026-12-26T00:29:10.543Z..2026-12-26T04:29:10.543Z)
 
 <details><summary>End of the job log</summary>
 
 ```
-Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
 7a28fd43219557d476c368ea00bfda32999b90ad
 Found in cache @ /opt/hostedtoolcache/node/24.24.0/x64
 node: v24.24.0
 npm: 11.21.3
 yarn: 1.22.22
-##[error]llm-error-monitor: openrouter | google/gemini-3.5-flash | stage=critical_signals: 4/4 (100.0% >= 10.0% threshold) [length:4] (2026-12-25T20:42:20.739Z..2026-12-26T00:42:20.739Z)
+llm-error-monitor: 8/566 (1.41%) errors across 17 buckets in 2026-12-26T00:29:10.543Z..2026-12-26T04:29:10.543Z (threshold 10.0%)
+##[error]llm-error-monitor: openrouter | google/gemini-3.5-flash | stage=critical_signals: 4/4 (100.0% >= 10.0% threshold) [length:4] (2026-12-26T00:29:10.543Z..2026-12-26T04:29:10.543Z)
 ```
 
 </details>
