@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 151197 · **Generated:** 2026-12-26T12:37:02.128Z
+- **Stars:** 151212 · **Generated:** 2026-12-26T18:33:59.039Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/51789357079 — dark (conclusion: `failure`), 2026-12-25 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/51951590472 — dark (conclusion: `failure`), 2026-12-26 13:03 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/xai` → `🚀 Run Integration Tests`
-- Likely cause: ============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 25.43s =============
+- Job / step: `🐍 Python 3.11: libs/partners/openai` → `🚀 Run Integration Tests`
+- Likely cause: = 1 failed, 449 passed, 138 skipped, 2 xpassed, 24 warnings, 2 retried in 265.28s (0:04:25) =
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_message_with_name - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model1] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 25.43s =============
-make: *** [Makefile:22: integration_tests] Error 1
+ +  where 0 = <built-in method get of dict object at 0x7f3841ced280>('flex_reasoning', 0)
+ +    where <built-in method get of dict object at 0x7f3841ced280> = {'audio': 0, 'flex_reasoning': 0, 'flex': 12}.get
+ +      where {'audio': 0, 'flex_reasoning': 0, 'flex': 12} = <built-in method get of dict object at 0x7f384170a200>('output_token_details', {})
+ +        where <built-in method get of dict object at 0x7f384170a200> = {'input_tokens': 7, 'output_tokens': 12, 'total_tokens': 19, 'input_token_details': {'audio': 0, 'flex_cache_read': 0, 'flex_cache_creation': 0, '…
+ +          where {'input_tokens': 7, 'output_tokens': 12, 'total_tokens': 19, 'input_token_details': {'audio': 0, 'flex_cache_read': 0, 'flex_cache_creation': 0, 'flex': 7}, ...} = AIMessageChunk(content='Hello! How ca…
+= 1 failed, 449 passed, 138 skipped, 2 xpassed, 24 warnings, 2 retried in 265.28s (0:04:25) =
+make: *** [Makefile:38: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```
 

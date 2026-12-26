@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 163733 · **Generated:** 2026-12-26T12:37:02.128Z
+- **Stars:** 163755 · **Generated:** 2026-12-26T18:33:59.039Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/public-apis/public-apis/issues/new
-- **Stars:** 506410 · **Generated:** 2026-12-26T12:37:02.128Z
+- **Stars:** 506449 · **Generated:** 2026-12-26T18:33:59.039Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

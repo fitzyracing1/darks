@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 86064 · **Generated:** 2026-12-26T12:37:02.128Z
+- **Stars:** 86123 · **Generated:** 2026-12-26T18:33:59.039Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("Perf (nightly)", "FreeBSD", "PhotoCraft unsigned nightly", +1 more)
+CI: 3 workflows dark on main ("Perf (nightly)", "FreeBSD", "PhotoCraft unsigned nightly")
 <!-- END TITLE -->
 
 ## Body
@@ -75,28 +75,6 @@ Caused by:
 - Dark since: 2026-12-26 05:02 UTC (first run of the current streak)
 - Job / step: `unsigned / WebAssembly nightly ZIP`
 - Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/51935422277 — dark (conclusion: `failure`), 2026-12-26 10:34 UTC
-- Dark since: 2026-12-26 10:34 UTC (first run of the current streak)
-- Job / step: `gate / test 2/4 (artcraft-k8s-main)` → `Gate`
-- Likely cause: skip  panic_hunt
-
-<details><summary>End of the job log</summary>
-
-```
-  FAIL  test: cargo nextest run --profile ci --binaries-metadata /home/runner/_work/photocraft/photocraft/target/nextest-archive/target/nextest/binaries-metadata.json --cargo-metadata /home/runner/_work/photocraft/photo…
-    test(=gpu::explicit_flags_override_environment) |
-    test(=gpu::convert_and_run_honor_gpu_flag_and_preserve_stdout_protocol) |
-    test(=gpu::batch_recovers_renderer_after_failed_item_and_preserves_gpu_policy) |
-    test(=gpu::serve_gpu_preserves_clean_protocol_stdout_and_drains_diagnostics_to_stderr)
-  ))) & (not (binary_id(=photocraft-ui-egui)) | (binary_id(=photocraft-ui-egui) & (test(/^adjustment_icon_define_tests::/) | test(/^agent_panel::/) | test(/^app::/) | test(/^artboard_add_mode_tests::/) | test(/^artboard…
-  skip  panic_hunt
-##[error]Process completed with exit code 1.
-```
-
-</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining photocraft!
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170323 · **Generated:** 2026-12-26T12:37:02.128Z
+- **Stars:** 170342 · **Generated:** 2026-12-26T18:33:59.039Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -44,7 +44,7 @@ Build summary supported!
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51883088835 — dark (conclusion: `startup_failure`), 2026-12-26 02:19 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51959950870 — dark (conclusion: `startup_failure`), 2026-12-26 14:17 UTC
 - Dark since: 2026-12-25 02:21 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
