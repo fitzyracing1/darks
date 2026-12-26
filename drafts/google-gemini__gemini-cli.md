@@ -4,19 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/google-gemini/gemini-cli/issues/new
-- **Stars:** 110262 · **Generated:** 2026-12-25T18:36:20.961Z
+- **Stars:** 110269 · **Generated:** 2026-12-26T00:48:44.983Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- Memory Tests: Nightly (`.github/workflows/memory-nightly.yml`): [issue #30084](https://github.com/google-gemini/gemini-cli/issues/30084) "CI: memory-nightly failing: 4 memory regressions over 10% (idle-session-startup +54.2%: 107.6MB vs 69.8MB)"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("📋 Gemini Scheduled Issue Triage", "Performance Tests: Nightly")
+CI: 2 workflows dark on main ("📋 Gemini Scheduled Issue Triage", "🧠 Gemini CLI Bot: Brain")
 <!-- END TITLE -->
 
 ## Body
@@ -26,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### 📋 Gemini Scheduled Issue Triage (`.github/workflows/gemini-scheduled-issue-triage.yml`)
 
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/51826692389 — dark (conclusion: `failure`), 2026-12-25 18:07 UTC
+- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/51869699604 — dark (conclusion: `failure`), 2026-12-26 00:17 UTC
 - Dark since: 2026-11-11 14:07 UTC (first run of the current streak)
 - Job / step: `triage-issues` → `Run Standard Triage Analysis`
 - Likely cause: google-github-actions/auth failed with: failed to generate Google Cloud federated token: operation=token_exchange, endpoint_class=sts.googleapis.com, status=400, error_class=non_retryable_http_response, attempt=1/4, response_message=The tar
@@ -35,34 +29,34 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ```
 ##[start-action display=Configure Gemini CLI;id=gemini_standard_issue_analysis.__run]
-##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=12]
+##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=13]
 ##[start-action display=Install Custom Commands;id=gemini_standard_issue_analysis.__run_2]
 ##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=13]
 ##[start-action display=Authenticate to Google Cloud;id=gemini_standard_issue_analysis.auth]
-Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-1b97f79adedfc9f6.json"
+Created credentials file at "/home/runner/work/gemini-cli/gemini-cli/gha-creds-a5e7e5b17fd8ba43.json"
 ##[warning]WorkloadIdentityFederationClient.getToken: [redacted] request failed: operation=token_exchange, endpoint_class=sts.googleapis.com, status=400, error_class=non_retryable_http_response, attempt=1/4
 ##[error]google-github-actions/auth failed with: failed to generate Google Cloud federated token: [redacted] endpoint_class=sts.googleapis.com, status=400, error_class=non_retryable_http_response, attempt…
 ```
 
 </details>
 
-### Performance Tests: Nightly (`.github/workflows/perf-nightly.yml`)
+### 🧠 Gemini CLI Bot: Brain (`.github/workflows/gemini-cli-bot-brain.yml`)
 
-- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/51715033842 — dark (conclusion: `failure`), 2026-12-25 03:11 UTC
-- Dark since: 2026-12-25 03:11 UTC (first run of the current streak)
-- Job / step: `Run Performance Usage Tests` → `Run Performance Tests`
-- Likely cause: 29|     throw new Error('Failed to download ripgrep binary');
+- Latest run on `main`: https://github.com/google-gemini/gemini-cli/actions/runs/51870454852 — dark (conclusion: `failure`), 2026-12-26 00:24 UTC
+- Dark since: 2026-12-26 00:24 UTC (first run of the current streak)
+- Job / step: `Brain (Reasoning Layer)` → `Run Brain Phases`
+- Likely cause: An unexpected critical error occurred: API key not valid. Please pass a valid API key. (Status: 400)
 
 <details><summary>End of the job log</summary>
 
 ```
- ❯ Vitest.initializeGlobalSetup ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:9724:35
- ❯ ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:9636:5
- ❯ Vitest.runFiles ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:9666:10
- ❯ Vitest.start ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:9554:18
- ❯ startVitest ../node_modules/vitest/dist/chunks/cli-api.BkDphVBG.js:10510:8
- ❯ start ../node_modules/vitest/dist/chunks/cac.Cb-PYCCB.js:1412:15
- ❯ CAC.run ../node_modules/vitest/dist/chunks/cac.Cb-PYCCB.js:1391:2
+    at async retryWithBackoff (file:///home/runner/work/gemini-cli/gemini-cli/bundle/chunk-3X2X5B6W.js:333237:22)
+    at async GeminiChat.makeApiCallAndProcessStream (file:///home/runner/work/gemini-cli/gemini-cli/bundle/chunk-3X2X5B6W.js:357406:28)
+    at async GeminiChat.streamWithRetries (file:///home/runner/work/gemini-cli/gemini-cli/bundle/chunk-3X2X5B6W.js:356966:28)
+    at async Turn.run (file:///home/runner/work/gemini-cli/gemini-cli/bundle/chunk-3X2X5B6W.js:358311:24) {
+  status: 400
+}
+An unexpected critical error occurred: API key not valid. Please pass a valid API key. (Status: 400)
 ##[error]Process completed with exit code 1.
 ```
 

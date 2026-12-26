@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 251587 · **Generated:** 2026-12-25T18:36:20.961Z
+- **Stars:** 251596 · **Generated:** 2026-12-26T00:48:44.983Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### (DevTools) Regression Tests (`.github/workflows/devtools_regression_tests.yml`)
 
-- Latest run on `main`: https://github.com/react/react/actions/runs/51690732767 — dark (conclusion: `failure`), 2026-12-25 00:02 UTC
+- Latest run on `main`: https://github.com/react/react/actions/runs/51868050390 — dark (conclusion: `failure`), 2026-12-26 00:02 UTC
 - Dark since: 2026-12-20 00:02 UTC (first run of the current streak)
 - Job / step: `Download base build` → `Download react-devtools artifacts for base revision`
 - Likely cause: Could not download build as its conclusion was: failure
@@ -28,11 +28,11 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
+⠙ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
+0284397)
+⠹ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
+0284397)
 ⠸ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
-0284397)
-⠼ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
-0284397)
-⠴ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
 0284397)
 Could not download build as its conclusion was: failure
 ##[error]Process completed with exit code 1.

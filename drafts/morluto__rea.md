@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/morluto/rea/issues/new
-- **Stars:** 510666 · **Generated:** 2026-12-25T18:36:20.961Z
+- **Stars:** 510830 · **Generated:** 2026-12-26T00:48:44.983Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,25 +21,25 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CodeQL production (`.github/workflows/codeql.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51828770079 — dark (conclusion: `cancelled`), 2026-12-25 18:24 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51871649715 — dark (conclusion: `cancelled`), 2026-12-26 00:35 UTC
 - Dark since: 2026-12-25 05:36 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51828770305 — dark (conclusion: `cancelled`), 2026-12-25 18:24 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51871528104 — dark (conclusion: `cancelled`), 2026-12-26 00:33 UTC
 - Dark since: 2026-12-25 05:51 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Scorecard analysis (`.github/workflows/scorecard.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51828759738 — dark (conclusion: `cancelled`), 2026-12-25 18:24 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51871649462 — dark (conclusion: `cancelled`), 2026-12-26 00:35 UTC
 - Dark since: 2026-12-25 06:23 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51828770362 — dark (conclusion: `cancelled`), 2026-12-25 18:24 UTC
+- Latest run on `main`: https://github.com/morluto/rea/actions/runs/51871650221 — dark (conclusion: `cancelled`), 2026-12-26 00:35 UTC
 - Dark since: 2026-12-25 06:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

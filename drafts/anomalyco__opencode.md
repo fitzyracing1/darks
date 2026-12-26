@@ -4,20 +4,22 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 236270 · **Generated:** 2026-12-25T18:36:20.961Z
+- **Stars:** 236343 · **Generated:** 2026-12-26T00:48:44.983Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Process daemon" workflow getting cancelled on dev since 2026-12-25
+CI: 2 workflows dark on dev ("Process daemon", "check-test")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Process daemon** workflow (`.github/workflows/check-process-daemon.yml`) on `dev` has been getting cancelled since 2026-12-25. Here is what I saw, in case it's useful:
+Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
+
+### Process daemon (`.github/workflows/check-process-daemon.yml`)
 
 - Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51774797498 — dark (conclusion: `cancelled`), 2026-12-25 11:03 UTC
 - Dark since: 2026-12-25 11:03 UTC (first run of the current streak)
@@ -35,6 +37,28 @@ Restored from cache key "v0-rust-windows-aarch64-pc-windows-msvc-zig-0.16.0-wind
     Updating crates.io index
    Compiling opencode-pty v0.6.1 (D:\a\opencode\opencode\packages\process-daemon)
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### check-test (`.github/workflows/check-test.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/51870295243 — dark (conclusion: `failure`), 2026-12-26 00:22 UTC
+- Dark since: 2026-12-26 00:22 UTC (first run of the current streak)
+- Job / step: `unit (windows)` → `Run unit tests`
+- Likely cause: @opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
+
+<details><summary>End of the job log</summary>
+
+```
+  durationMs: 0,
+}
+[00:27:00.498] INFO (#670080): database migration started {
+  migration: "deferred-dangling",
+}
+[00:27:00.498] ERROR (#670080): database migration failed {
+  migration: "deferred-dangling",
+##[error]@opencode/core#test: command (C:\runner\_work\opencode\opencode\packages\core) C:\Users\runneradmin\.bun\bin\bun.exe run test exited (1)
 ```
 
 </details>

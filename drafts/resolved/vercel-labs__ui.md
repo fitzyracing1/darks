@@ -1,8 +1,8 @@
 <!-- dark-draft: vercel-labs/ui -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: vercel-labs/ui
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** resolved — lit again (2026-12-26); nothing to file
 - **Would be filed at:** https://github.com/vercel-labs/ui/issues/new
 - **Stars:** 9272 · **Generated:** 2026-12-25T18:36:20.961Z
 - Nothing in this file has been sent anywhere.

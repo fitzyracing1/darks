@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/xberg-io/xberg/issues/new
-- **Stars:** 9740 · **Generated:** 2026-12-25T18:36:20.961Z
+- **Stars:** 9741 · **Generated:** 2026-12-26T00:48:44.983Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 - **Note for Joshua:** cancelled by a concurrency group — likely noise
@@ -28,43 +28,43 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI Rust (`.github/workflows/ci-rust.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51811630470 — dark (conclusion: `cancelled`), 2026-12-25 16:04 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51820680852 — dark (conclusion: `cancelled`), 2026-12-25 17:17 UTC
 - Dark since: 2026-11-20 07:25 UTC (first run of the current streak)
-- Job / step: `Rust tract-only (no-ORT)` → `Run ./.github/actions/qualify-ocr-orientation`
-- Likely cause: run cancelled in job "Rust tract-only (no-ORT)"
+- Job / step: `Chunking scaling guard` → `Chunking pipeline tests (release)`
+- Likely cause: run cancelled in job "Chunking scaling guard"
 
 <details><summary>End of the job log</summary>
 
 ```
-test extractors::pdf::ocr::orientation_retry::tests::first_use::a_cached_model_is_ready_with_no_hub_request ... ok
-test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10995 filtered out; finished in 0.51s
-    Finished `test` profile [unoptimized] target(s) in 0.30s
-     Running unittests src/lib.rs (target/debug/build/xberg/52b9c41702ce3c11/out/xberg-52b9c41702ce3c11)
-running 1 test
-test extractors::pdf::ocr::orientation_retry::tests::first_use::only_a_turned_page_is_recognized_a_second_time ... ok
-test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10995 filtered out; finished in 14.37s
-##[error]Process completed with exit code 1.
+  golden mixed_markdown semantic 1000 200 gapped 8304de6e694bc1fa
+stack backtrace:
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+failures:
+    golden::generated_corpus_output_matches_pre_optimization_golden
+test result: FAILED. 20 passed; 1 failed; 4 ignored; 0 measured; 0 filtered out; finished in 16.58s
+error: test failed, to rerun pass `-p xberg --test chunking_pipeline`
+##[error]Process completed with exit code 101.
 ```
 
 </details>
 
 ### CI E2E (`.github/workflows/ci-e2e.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51811630481 — dark (conclusion: `cancelled`), 2026-12-25 16:04 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51829986752 — dark (conclusion: `cancelled`), 2026-12-25 18:34 UTC
 - Dark since: 2026-12-04 07:58 UTC (first run of the current streak)
-- Job / step: `Build FFI (x86_64-unknown-linux-gnu)` → `Post Setup Rust`
+- Job / step: `E2E (csharp)` → `Run e2e tests`
 - Likely cause: Canceling since a higher priority waiting request for ci-e2e-refs/heads/main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-##[end-action id=__52337866-b4ec-42ff-8f71-f26050b0114e.cache-tesseract-linux;outcome=success;conclusion=success;duration_ms=326]
-##[start-action display=Set up mise;id=__92febdd9-70f3-4951-9595-24d340e39849.__xberg-io_actions]
-##[start-action display=Install mise and tools;id=__92febdd9-70f3-4951-9595-24d340e39849.__xberg-io_actions.__jdx_mise-action]
-##[end-action id=__92febdd9-70f3-4951-9595-24d340e39849.__xberg-io_actions.__jdx_mise-action;outcome=success;conclusion=success;duration_ms=171]
-##[end-action id=__92febdd9-70f3-4951-9595-24d340e39849.__xberg-io_actions;outcome=success;conclusion=success;duration_ms=179]
-##[start-action display=Cache Rust build artifacts;id=__92febdd9-70f3-4951-9595-24d340e39849.cache-rust]
-[command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/xberg/xberg --files-from manifest.txt --use-compress-program zstdmt
+   Compiling arrayvec v0.7.9
+   Compiling unicase v2.10.0
+   Compiling rustls-native-certs v0.8.5
+   Compiling brotli v9.1.6
+   Compiling want v0.3.2
+   Compiling h2 v0.4.21
+   Compiling const-random-macro v0.1.18
 ##[error]The operation was canceled.
 ```
 
@@ -72,51 +72,51 @@ test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10995 filtered out; 
 
 ### CI Integrations (`.github/workflows/ci-integrations.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51811630456 — dark (conclusion: `cancelled`), 2026-12-25 16:04 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51843604908 — dark (conclusion: `failure`), 2026-12-25 20:28 UTC
 - Dark since: 2026-12-09 03:39 UTC (first run of the current streak)
-- Job / step: `Build local integration bindings` → `Build Node package`
-- Likely cause: Canceling since a higher priority waiting request for ci-integrations-refs/heads/main exists
+- Job / step: `Python (py3.11.18)` → `Test integrations against local Xberg wheel`
+- Likely cause: [integrations:ci:test:python-all] ERROR task failed
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling scrypt v0.12.0
-   Compiling crawlberg v2.1.1
-   Compiling moka v0.12.16
-   Compiling biblatex v0.12.0
-   Compiling mathemascii v0.4.0
-   Compiling serde_toon_format v0.3.0
-   Compiling xberg-native-pdf v2.0.0 (/home/runner/work/xberg/xberg/crates/xberg-native-pdf)
-##[error]The operation was canceled.
+Using CPython 3.11.18 interpreter at: /home/runner/.local/share/mise/installs/python/3.11.18/bin/python3
+Creating virtual environment at: .venv
+Resolving despite existing lockfile due to change in pre-release mode: `if-necessary` vs. `allow`
+error: No solution found when resolving dependencies for split (markers: python_full_version >= '3.15' and platform_python_implementation != 'PyPy' and sys_platform == 'win32')
+  cause: your project depends on xberg<2 and xberg>=2.0.0, which are incompatible
+hint: While the active Python version is 3.11, the resolution failed for other Python versions supported by your project. Consider limiting your project's supported Python versions using `requires-python`.
+[integrations:ci:test:python-all] ERROR task failed
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Focused PR (`.github/workflows/ci-focused-pr.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51816012445 — dark (conclusion: `cancelled`), 2026-12-25 16:39 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51843604705 — dark (conclusion: `failure`), 2026-12-25 20:28 UTC
 - Dark since: 2026-12-16 01:17 UTC (first run of the current streak)
-- Job / step: `Shipped license graphs` → `Check the third-party notice bundle is current`
-- Likely cause: /home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
+- Job / step: `Word check of the changed formats` → `Read the documents and compare them with the reference`
+- Likely cause: LOST pdf/total_order_panic_1198_text_path.pdf 老丁 x1
 
 <details><summary>End of the job log</summary>
 
 ```
-ok   xberg-wasm (default): 0 errors, 46 warnings, 743 licenses accepted
-ok   xberg-swift (default): 0 errors, 27 warnings, 863 licenses accepted
-ok   xberg-dart (default): 0 errors, 29 warnings, 863 licenses accepted
-ok   xberg_nif (default): 0 errors, 34 warnings, 827 licenses accepted
-ok   xberg-rb (default): 0 errors, 31 warnings, 841 licenses accepted
-checked 12 graphs; 14 license exceptions, each matched by at least one graph
-[notices:check] $ python3 scripts/ci/generate-notices.py --check
-##[error]/home/runner/work/xberg/xberg/THIRD_PARTY_LICENSES.md is stale at line 14:
+LOST vendored/pdfplumber/pdf/issue-982-example.pdf experi x1
+LOST vendored/pdfplumber/pdf/issue-982-example.pdf numlike x1
+LOST vendored/pdfplumber/pdfs/issue-982-example.pdf bers x1
+LOST vendored/pdfplumber/pdfs/issue-982-example.pdf ence x1
+LOST vendored/pdfplumber/pdfs/issue-982-example.pdf experi x1
+LOST vendored/pdfplumber/pdfs/issue-982-example.pdf numlike x1
+CHECKED 3788 documents, 0 noisy, 312 findings, lists in /home/runner/work/_temp/words
+##[error]Process completed with exit code 1.
 ```
 
 </details>
 
 ### CI Lint (`.github/workflows/ci-lint.yaml`)
 
-- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51820681140 — dark (conclusion: `failure`), 2026-12-25 17:17 UTC
+- Latest run on `main`: https://github.com/xberg-io/xberg/actions/runs/51843604990 — dark (conclusion: `failure`), 2026-12-25 20:28 UTC
 - Dark since: 2026-12-16 22:35 UTC (first run of the current streak)
 - Job / step: `validate / Validate (poly)` → `Lint`
 - Likely cause: INFO 3 errors

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 14625 · **Generated:** 2026-12-25T18:36:20.961Z
+- **Stars:** 14679 · **Generated:** 2026-12-26T00:48:44.983Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### macOS tests (`.github/workflows/macos-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51826373705 — dark (conclusion: `failure`), 2026-12-25 18:04 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51868876899 — dark (conclusion: `failure`), 2026-12-26 00:10 UTC
 - Dark since: 2026-12-15 18:49 UTC (first run of the current streak)
 - Job / step: `macOS — Shard 2 (rune-core-suite)` → `Run unified rune unit, integration, motion stability, and macos_harness tests`
 - Likely cause: error: test run failed
@@ -28,12 +28,12 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   0.069s] (13898/15726) rune::render_suites render::test_suites::layers_suite::scan_mod::tests::late_out_of_order_cached_submit_invalidates_reused_uncached_target
-        FAIL [   0.073s] (14052/15726) rune::render_suites render::test_suites::upload_suite::atlas_tests::a_page_zero_growth_resends_that_page_only
-        FAIL [   0.065s] (14146/15726) rune::render_suites render::test_suites::upload_suite::windfoil_rebind_tests::page_zero_growth_only_rebinds_once_for_classic_and_windfoil
-        FAIL [   0.013s] (15246/15726) rune::window_host_surface window::host::draw::tests::cursor_moved_skips_redraw_within_same_hovered_row_and_keeps_quiet_timer_and_loop_frames
-        FAIL [   0.011s] (15294/15726) rune::window_host_surface window::host::events::window::pointer_tests::wayland_button_target_recovers_stationary_press_after_blur_without_reviving_release_hover
-        FAIL [   0.007s] (15521/15726) rune::window_host_surface window::surface::damage::occlude_tests::collect_suffix_occluders_skips_prefix_scan_when_disjoint_from_dirty_bbox
+        FAIL [   0.077s] (13898/15726) rune::render_suites render::test_suites::layers_suite::scan_mod::tests::late_out_of_order_cached_submit_invalidates_reused_uncached_target
+        FAIL [   0.074s] (14052/15726) rune::render_suites render::test_suites::upload_suite::atlas_tests::a_page_zero_growth_resends_that_page_only
+        FAIL [   0.068s] (14146/15726) rune::render_suites render::test_suites::upload_suite::windfoil_rebind_tests::page_zero_growth_only_rebinds_once_for_classic_and_windfoil
+        FAIL [   0.018s] (15246/15726) rune::window_host_surface window::host::draw::tests::cursor_moved_skips_redraw_within_same_hovered_row_and_keeps_quiet_timer_and_loop_frames
+        FAIL [   0.017s] (15294/15726) rune::window_host_surface window::host::events::window::pointer_tests::wayland_button_target_recovers_stationary_press_after_blur_without_reviving_release_hover
+        FAIL [   0.009s] (15521/15726) rune::window_host_surface window::surface::damage::occlude_tests::collect_suffix_occluders_skips_prefix_scan_when_disjoint_from_dirty_bbox
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
@@ -42,20 +42,20 @@ error: test run failed
 
 ### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51812529639 — dark (conclusion: `failure`), 2026-12-25 16:11 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51855378505 — dark (conclusion: `failure`), 2026-12-25 22:09 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Job / step: `Linux — Shard 2a (rune-core-suite)` → `Run Shard 2a rune integration and stability tests (lavapipe)`
+- Job / step: `Linux — Shard 3 (kit-and-web-apps)` → `Run rune-kit, rune-headless, rune-mermaid, rune-www, kit-gallery, rune-fx, rune-knobs, rune-perf-monitor, rune-light, and rune-theme-opencode tests`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   0.172s] (4664/7701) rune::runtime_tests runtime::tests::thought_sticky::nested_thought_follows_one_spring
-        FAIL [   4.114s] (4685/7701) rune::runtime_tests runtime::tests::thought_sticky::nested_thought_sticky_motion
-        FAIL [   0.015s] (6848/7701) rune::window_core window::spec::options::tests::apply_unix_app_id_sets_winit_name_with_window_precedence_and_process_fallback
-        FAIL [   0.041s] (7228/7701) rune::window_host_surface window::host::draw::tests::cursor_moved_skips_redraw_within_same_hovered_row_and_keeps_quiet_timer_and_loop_frames
-        FAIL [   0.021s] (7273/7701) rune::window_host_surface window::host::events::window::pointer_tests::wayland_button_target_recovers_stationary_press_after_blur_without_reviving_release_hover
-        FAIL [   0.009s] (7500/7701) rune::window_host_surface window::surface::damage::occlude_tests::collect_suffix_occluders_skips_prefix_scan_when_disjoint_from_dirty_bbox
+        FAIL [   0.025s] (2692/4713) rune-kit-core markdown::render::code::overflow::tests::display_math_eof_ordinal_shift_does_not_reuse_overflow_slot
+        FAIL [   0.306s] (2891/4713) rune-kit-core markdown::table::window_tests::streaming_800_to_801_append_avoids_doc_clone_and_measures_o1
+        FAIL [   0.034s] (2995/4713) rune-kit-core media_viewer::tests::mid_gesture_mutations_slot_scoped_erasing_and_escape_wipe_callback_stay_consistent
+        FAIL [   1.618s] (3395/4713) rune-kit-core scroll_bar::motion_tests::bars_that_keep_their_springs_draw_the_same_frames
+        FAIL [   0.027s] (3412/4713) rune-kit-core scroll_bar::tests::kept_prepend_projects_thumb_in_the_same_frame_without_retelling_observers
+        FAIL [   0.024s] (3715/4713) rune-kit-core sortable::focus_and_return_tests::focusable_sortable_slots_and_lifted_virtual_container_draw_inset_kit_focus_ring
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
@@ -64,7 +64,7 @@ error: test run failed
 
 ### www (`.github/workflows/www.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51827341353 — dark (conclusion: `failure`), 2026-12-25 18:12 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/51870864041 — dark (conclusion: `failure`), 2026-12-26 00:28 UTC
 - Dark since: 2026-12-24 00:27 UTC (first run of the current streak)
 - Job / step: `deploy` → `Deploy`
 - Likely cause: ┌ Error
