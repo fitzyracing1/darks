@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/github/github-mcp-server/issues/new
-- **Stars:** 35587 · **Generated:** 2026-12-27T12:38:10.107Z
+- **Stars:** 35591 · **Generated:** 2026-12-27T18:35:37.214Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

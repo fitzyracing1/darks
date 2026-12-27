@@ -1,25 +1,25 @@
 <!-- dark-draft: microsoft/vscode -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: microsoft/vscode
 
-- **Status:** resolved — lit again (2026-12-25); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/microsoft/vscode/issues/new
-- **Stars:** 194626 · **Generated:** 2026-12-25T00:48:58.062Z
+- **Stars:** 194774 · **Generated:** 2026-12-27T18:35:37.214Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CSS Cascade-Order Scan" workflow failing on main since 2026-12-24
+CI: "CSS Cascade-Order Scan" workflow failing on main since 2026-12-27
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CSS Cascade-Order Scan** workflow (`.github/workflows/css-order-scan.yml`) on `main` has been failing since 2026-12-24. Here is what I saw, in case it's useful:
+Hi! The **CSS Cascade-Order Scan** workflow (`.github/workflows/css-order-scan.yml`) on `main` has been failing since 2026-12-27. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/microsoft/vscode/actions/runs/51516565917 — dark (conclusion: `failure`), 2026-12-24 05:18 UTC
-- Dark since: 2026-12-24 05:18 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/microsoft/vscode/actions/runs/52061907812 — dark (conclusion: `failure`), 2026-12-27 05:18 UTC
+- Dark since: 2026-12-27 05:18 UTC (first run of the current streak)
 - Job / step: `Scan CSS cascade-order dependencies` → `Run CSS order scan`
 - Likely cause: at wrappedFn (node:internal/errors:540:14)
 

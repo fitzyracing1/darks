@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/homarr-labs/dashboard-icons/issues/new
-- **Stars:** 9337 · **Generated:** 2026-12-27T12:38:10.107Z
+- **Stars:** 9345 · **Generated:** 2026-12-27T18:35:37.214Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Main CI" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **Main CI** workflow (`.github/workflows/docker.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/homarr-labs/dashboard-icons/actions/runs/50625503236 — dark (conclusion: `failure`), 2026-12-20 12:31 UTC
+- Latest run on `main`: https://github.com/homarr-labs/dashboard-icons/actions/runs/52115958385 — dark (conclusion: `failure`), 2026-12-27 13:31 UTC
 - Dark since: 2026-12-01 19:45 UTC (first run of the current streak)
 - Job / step: `build-and-push` → `Back up PocketBase before updating its image or schema`
 - Likely cause: Deployment incomplete. Check backend startup/schema verification before retrying the frontend rollout.

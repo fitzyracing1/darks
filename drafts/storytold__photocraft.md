@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 86244 · **Generated:** 2026-12-27T12:38:10.107Z
+- **Stars:** 86298 · **Generated:** 2026-12-27T18:35:37.214Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Perf (nightly)", "FreeBSD", "PhotoCraft unsigned nightly")
+CI: 4 workflows dark on main ("Perf (nightly)", "FreeBSD", "PhotoCraft unsigned nightly", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -75,6 +75,28 @@ warning: build failed, waiting for other jobs to finish...
 - Dark since: 2026-12-26 05:02 UTC (first run of the current streak)
 - Job / step: `unsigned / WebAssembly nightly ZIP`
 - Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52146736867 — dark (conclusion: `failure`), 2026-12-27 17:41 UTC
+- Dark since: 2026-12-27 17:41 UTC (first run of the current streak)
+- Job / step: `windows / build (windows-latest)` → `Cross-compile Windows test archive`
+- Likely cause: Compiling photocraft-oil-round-proof v0.24.6 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
+
+<details><summary>End of the job log</summary>
+
+```
+   Compiling cbc v0.1.2
+   Compiling clap_complete v4.6.11
+   Compiling rangemap v1.8.0
+   Compiling lopdf v0.38.0
+   Compiling craft-ipp v0.1.0 (https://github.com/storytold/craft-libs?rev=bcdf58ee96581c293c18e0da728cfcbaa2a36072#bcdf58ee)
+   Compiling photocraft-ipp v0.24.6 (/home/runner/work/photocraft/photocraft/crates/ipp)
+   Compiling photocraft-oil-round-proof v0.24.6 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
+##[error]Process completed with exit code 143.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining photocraft!
 

@@ -4,8 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 151242 · **Generated:** 2026-12-27T12:38:10.107Z
+- **Stars:** 151249 · **Generated:** 2026-12-27T18:35:37.214Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -18,22 +19,22 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/51951590472 — dark (conclusion: `failure`), 2026-12-26 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/52112635444 — dark (conclusion: `failure`), 2026-12-27 13:03 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/openai` → `🚀 Run Integration Tests`
-- Likely cause: = 1 failed, 449 passed, 138 skipped, 2 xpassed, 24 warnings, 2 retried in 265.28s (0:04:25) =
+- Job / step: `🐍 Python 3.11: libs/partners/google-genai` → `🚀 Run Integration Tests`
+- Likely cause: The job has exceeded the maximum execution time of 30m0s
 
 <details><summary>End of the job log</summary>
 
 ```
- +  where 0 = <built-in method get of dict object at 0x7f3841ced280>('flex_reasoning', 0)
- +    where <built-in method get of dict object at 0x7f3841ced280> = {'audio': 0, 'flex_reasoning': 0, 'flex': 12}.get
- +      where {'audio': 0, 'flex_reasoning': 0, 'flex': 12} = <built-in method get of dict object at 0x7f384170a200>('output_token_details', {})
- +        where <built-in method get of dict object at 0x7f384170a200> = {'input_tokens': 7, 'output_tokens': 12, 'total_tokens': 19, 'input_token_details': {'audio': 0, 'flex_cache_read': 0, 'flex_cache_creation': 0, '…
- +          where {'input_tokens': 7, 'output_tokens': 12, 'total_tokens': 19, 'input_token_details': {'audio': 0, 'flex_cache_read': 0, 'flex_cache_creation': 0, 'flex': 7}, ...} = AIMessageChunk(content='Hello! How ca…
-= 1 failed, 449 passed, 138 skipped, 2 xpassed, 24 warnings, 2 retried in 265.28s (0:04:25) =
-make: *** [Makefile:38: integration_tests] Error 1
-##[error]Process completed with exit code 2.
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+created: 4/4 workers
+4 workers [271 items]
+ss.RRRRFFFFRRRRFFFFRRRRFFFRRFRFFRRFFFRRRFFFRRRFFFRRR.FFFRRRFFRFRRFFRRFRF [ 14%]
+FRRFRFFRR.FRRFFRRFxxRFFRRFFRRFFRRFFRFRRFFRRFFRRFFsssFRRRFRFsFFRFRFRFR.FR [ 29%]
+FRFRFR.RFFRFFRFRFRFRRFRFRFRFRFRFRFRFRRFRFRFRFRRFFRRFFRRFsFRRFFFFRRRRFFRR [ 43%]
+FFRRFFRRF.RFRFRFRFRFRF..RFFRFRFRFRFRFRFFFRRRRFF.FRRRFFFRRRFFFRRRFFFFRRRR [ 57%]
+##[error]The operation was canceled.
 ```
 
 </details>

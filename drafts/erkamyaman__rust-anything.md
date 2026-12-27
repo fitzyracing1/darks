@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 18520 · **Generated:** 2026-12-27T12:38:10.107Z
+- **Stars:** 18538 · **Generated:** 2026-12-27T18:35:37.214Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -43,7 +43,7 @@ Node.js v24.24.0
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/52107287876 — dark (conclusion: `cancelled`), 2026-12-27 12:17 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/52147974177 — dark (conclusion: `cancelled`), 2026-12-27 17:51 UTC
 - Dark since: 2026-12-26 23:11 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

@@ -4,43 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/PrefectHQ/fastmcp/issues/new
-- **Stars:** 29142 · **Generated:** 2026-12-27T12:38:10.107Z
+- **Stars:** 29144 · **Generated:** 2026-12-27T18:35:37.214Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Downstream smoke")
+CI: "Downstream smoke" workflow failing on main since 2026-12-27
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/51985773527 — dark (conclusion: `failure`), 2026-12-26 17:54 UTC
-- Dark since: 2026-12-26 17:54 UTC (first run of the current streak)
-- Job / step: `Python / Tests: Python 3.14 on ubuntu-latest` → `Run unit tests`
-- Likely cause: = 1 failed, 14166 passed, 7 skipped, 3 xfailed, 145 warnings in 173.38s (0:02:53) =
-
-<details><summary>End of the job log</summary>
-
-```
-0.80s call     tests/test_mcp_config.py::test_single_server_config_include_tags_filtering
-0.77s call     tests/events/test_webhooks.py::test_subscriptions_per_client_are_limited
-0.72s call     tests/test_mcp_config.py::test_stdio_config_scalar_env_values_reach_subprocess
-=========================== short test summary info ============================
-FAILED tests/server/providers/openapi/test_performance_comparison.py::TestPerformance::test_provider_initialization_performance - AssertionError: Provider should initialize in under 200ms, got 0.2289s
-assert 0.2289060115814209 < 0.2
-= 1 failed, 14166 passed, 7 skipped, 3 xfailed, 145 warnings in 173.38s (0:02:53) =
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Downstream smoke (`.github/workflows/run-downstream-smoke.yml`)
+Hi! The **Downstream smoke** workflow (`.github/workflows/run-downstream-smoke.yml`) on `main` has been failing since 2026-12-27. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/PrefectHQ/fastmcp/actions/runs/52044817025 — dark (conclusion: `failure`), 2026-12-27 02:31 UTC
 - Dark since: 2026-12-27 02:31 UTC (first run of the current streak)
