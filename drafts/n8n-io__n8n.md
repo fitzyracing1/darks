@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 215637 · **Generated:** 2026-12-26T18:33:59.039Z
+- **Stars:** 215671 · **Generated:** 2026-12-27T00:52:20.466Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
@@ -22,7 +22,7 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/51987746094 — dark (conclusion: `skipped`), 2026-12-26 18:10 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52031596347 — dark (conclusion: `skipped`), 2026-12-27 00:28 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 

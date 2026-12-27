@@ -4,35 +4,35 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16180 · **Generated:** 2026-12-26T18:33:59.039Z
+- **Stars:** 16181 · **Generated:** 2026-12-27T00:52:20.466Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "UI Bundle Budget Nightly" workflow failing on main since 2026-12-26
+CI: "UI Browser Tests" workflow failing on main since 2026-12-27
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **UI Bundle Budget Nightly** workflow (`.github/workflows/ui-bundle-budget-nightly.yml`) on `main` has been failing since 2026-12-26. Here is what I saw, in case it's useful:
+Hi! The **UI Browser Tests** workflow (`.github/workflows/ui-browser-tests.yml`) on `main` has been failing since 2026-12-27. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/51883391200 — dark (conclusion: `failure`), 2026-12-26 02:22 UTC
-- Dark since: 2026-12-26 02:22 UTC (first run of the current streak)
-- Job / step: `Bundle budget` → `Check bundle budgets`
-- Likely cause: Error: Bundle budget exceeded: route src/components/discovery/entity/EntityDetailPage.tsx loads 445497 bytes beyond startup (maximum 440320); its largest chunks:
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/52028802502 — dark (conclusion: `failure`), 2026-12-27 00:03 UTC
+- Dark since: 2026-12-27 00:03 UTC (first run of the current streak)
+- Job / step: `browser tests + coverage (shard 4)` → `Fail if tests failed`
+- Likely cause: Tests  1 failed | 765 passed | 33 skipped (799)
 
 <details><summary>End of the job log</summary>
 
 ```
-    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
-    at node:internal/modules/esm/loader:383:11
-    at TracingChannel.traceSync (node:diagnostics_channel:557:14)
-    at ModuleLoader.importForEntryPoint (node:internal/modules/esm/loader:372:21)
-    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
-    at node:internal/main/run_main_module:33:47
-Node.js v26.15.1
+ % Coverage report from istanbul
+=============================== Coverage summary ===============================
+Statements   : 55.55% ( 61795/111224 )
+Branches     : 38.32% ( 27238/71070 )
+Functions    : 47.15% ( 15461/32785 )
+Lines        : 55.9% ( 60501/108216 )
+================================================================================
 ##[error]Process completed with exit code 1.
 ```
 
