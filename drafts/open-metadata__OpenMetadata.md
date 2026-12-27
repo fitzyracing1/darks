@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16181 · **Generated:** 2026-12-27T06:41:00.095Z
+- **Stars:** 16181 · **Generated:** 2026-12-27T12:38:10.107Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,20 +20,20 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### UI Browser Tests (`.github/workflows/ui-browser-tests.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/52066157114 — dark (conclusion: `failure`), 2026-12-27 06:01 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/52105423389 — dark (conclusion: `failure`), 2026-12-27 12:01 UTC
 - Dark since: 2026-12-27 00:03 UTC (first run of the current streak)
-- Job / step: `browser tests + coverage (shard 2)` → `Fail if tests failed`
-- Likely cause: Tests  1 failed | 809 passed | 13 skipped (823)
+- Job / step: `browser tests + coverage (shard 5)` → `Fail if tests failed`
+- Likely cause: Tests  1 failed | 850 passed | 29 skipped (880)
 
 <details><summary>End of the job log</summary>
 
 ```
  % Coverage report from istanbul
 =============================== Coverage summary ===============================
-Statements   : 59.1% ( 65200/110312 )
-Branches     : 41.88% ( 29507/70447 )
-Functions    : 50.7% ( 16293/32134 )
-Lines        : 59.44% ( 63796/107320 )
+Statements   : 53.68% ( 62568/116546 )
+Branches     : 36.37% ( 26756/73547 )
+Functions    : 45.38% ( 15383/33897 )
+Lines        : 54.01% ( 61270/113431 )
 ================================================================================
 ##[error]Process completed with exit code 1.
 ```

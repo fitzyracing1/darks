@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170379 · **Generated:** 2026-12-27T06:41:00.095Z
+- **Stars:** 170394 · **Generated:** 2026-12-27T12:38:10.107Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -22,7 +22,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51871773166 — dark (conclusion: `failure`), 2026-12-26 00:36 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52032699867 — dark (conclusion: `failure`), 2026-12-27 00:38 UTC
 - Dark since: 2026-12-25 00:36 UTC (first run of the current streak)
 - Job / step: `Doc builder` → `Build and push`
 - Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
@@ -35,7 +35,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
   26 |
 --------------------
 ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
-builder-cdc3f001-d2a3-4d3c-9ca3-eb31983bdd26/builder-cdc3f001-d2a3-4d3c-9ca3-eb31983bdd260/mq0d4arzk43d46e8alg9em3u2
+builder-bcdd7404-1391-4d08-838e-f790d832143c/builder-bcdd7404-1391-4d08-838e-f790d832143c0/pupg8dws6677ip3twsdvrn6m9
 Build summary supported!
 ##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
 ```
@@ -69,22 +69,22 @@ Build summary supported!
 
 ### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51883449502 — dark (conclusion: `failure`), 2026-12-26 02:23 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52044027777 — dark (conclusion: `failure`), 2026-12-27 02:24 UTC
 - Dark since: 2026-12-25 02:24 UTC (first run of the current streak)
-- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-4xlarge-cache)` → `Run all pipeline tests on GPU`
+- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-12xlarge-cache)` → `Run all pipeline tests on GPU`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
-Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
 FAILED tests/pipelines/test_pipelines_keypoint_matching.py::KeypointMatchingPipelineTests::test_single_pair - torch.AcceleratorError: CUDA error: unknown error
 Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_large_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
-FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - RuntimeError: CUDA error: CUBLAS_STATUS_INTERNAL_ERROR when calling `cublasGe…
-===== 95 failed, 205 passed, 12 skipped, 32 warnings in 831.89s (0:13:51) ======
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/7b542c00-00d3-11f2-b44f-51a73e891040.sh], exit code 1
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+===== 142 failed, 159 passed, 11 skipped, 41 warnings in 813.42s (0:13:33) =====
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/58d4a1d0-019d-11f2-b181-9f93634a8089.sh], exit code 1
 ```
 
 </details>

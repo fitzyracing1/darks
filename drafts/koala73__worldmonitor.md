@@ -4,37 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/koala73/worldmonitor/issues/new
-- **Stars:** 96254 · **Generated:** 2026-12-27T06:41:00.095Z
+- **Stars:** 96266 · **Generated:** 2026-12-27T12:38:10.107Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Test" workflow getting cancelled on main since 2026-12-27
+CI: "LLM Error Monitor" workflow failing on main since 2026-12-27
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been getting cancelled since 2026-12-27. Here is what I saw, in case it's useful:
+Hi! The **LLM Error Monitor** workflow (`.github/workflows/llm-error-monitor.yml`) on `main` has been failing since 2026-12-27. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/52068820101 — dark (conclusion: `cancelled`), 2026-12-27 06:27 UTC
-- Dark since: 2026-12-27 06:24 UTC (first run of the current streak)
-- Job / step: `sidecar`
-- Likely cause: Canceling since a higher priority waiting request for test-main exists
+- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/52108976546 — dark (conclusion: `failure`), 2026-12-27 12:31 UTC
+- Dark since: 2026-12-27 12:31 UTC (first run of the current streak)
+- Job / step: `monitor` → `Check LLM error rates in Axiom`
+- Likely cause: llm-error-monitor: openrouter | google/gemini-3.5-flash | stage=critical_signals: 3/4 (75.0% >= 10.0% threshold) [length:1] (2026-12-27T08:32:36.994Z..2026-12-27T12:32:36.994Z)
 
 <details><summary>End of the job log</summary>
 
 ```
-# suites 12
-# pass 703
-# fail 0
-# cancelled 0
-# skipped 0
-# todo 0
-# duration_ms 26982.098659
-shipped sidecar routes: 0 failed of 70 (1 exempt as cloud-only) on Node v22.23.5
+Switched to a new branch 'main'
+branch 'main' set up to track 'origin/main'.
+79343018cc071e7dfc536ee0f2a932532e852f11
+Found in cache @ /opt/hostedtoolcache/node/24.24.0/x64
+node: v24.24.0
+npm: 11.21.3
+yarn: 1.22.22
+##[error]llm-error-monitor: openrouter | google/gemini-3.5-flash | stage=critical_signals: 3/4 (75.0% >= 10.0% threshold) [length:1] (2026-12-27T08:32:36.994Z..2026-12-27T12:32:36.994Z)
 ```
 
 </details>

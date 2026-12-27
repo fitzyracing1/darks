@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8054 · **Generated:** 2026-12-27T06:41:00.095Z
+- **Stars:** 8054 · **Generated:** 2026-12-27T12:38:10.107Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,22 +42,22 @@ Waiting 18 seconds before trying again
 
 ### Push (`.github/workflows/push.yml`)
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/51708309141 — dark (conclusion: `failure`), 2026-12-25 02:18 UTC
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/52086730858 — dark (conclusion: `failure`), 2026-12-27 09:15 UTC
 - Dark since: 2026-12-11 20:27 UTC (first run of the current streak)
-- Job / step: `[PG,SQL] workflows (2/4)` → `Run tests`
-- Likely cause: TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name "General, 2 errors" (v6/packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.chrome.test.tsx:281)
+- Job / step: `[PG,SQL] workflows (4/4)` → `Run tests`
+- Likely cause: TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name '/Test routing/' (v6/packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.people.test.tsx:166)
 
 <details><summary>End of the job log</summary>
 
 ```
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/12]⎯
- Test Files  1 failed | 100 passed (101)
-      Tests  12 failed | 1410 passed (1422)
-   Start at  02:26:12
-   Duration  584.14s (setup 74%, tests 9%, transform 6%, environment 5%, import 5%)
-    Isolate  101 workers spawned · ~399ms startup each (spawn + environment, per file)
-             at least ~39.89s faster with isolate: false — reuses workers across files instead of one per file
-##[error]TestingLibraryElementError: Unable to find an accessible element with the role "tab"
+ ❯ Proxy.<anonymous> node_modules/@testing-library/react/dist/act-compat.js:46:25
+ ❯ activateTab packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.people.test.tsx:165:5
+ ❯ packages/workflows/src/admin/editor/presentation/stepDrawer/StepDrawer.people.test.tsx:268:9
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯
+   Duration  428.80s (setup 71%, tests 13%, transform 7%, environment 4%, import 4%)
+    Isolate  100 workers spawned · ~262ms startup each (spawn + environment, per file)
+             at least ~25.95s faster with isolate: false — reuses workers across files instead of one per file
+##[error]TestingLibraryElementError: Unable to find an accessible element with the role "tab" and name `/General/`
 ```
 
 </details>
