@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170364 · **Generated:** 2026-12-27T00:52:20.466Z
+- **Stars:** 170379 · **Generated:** 2026-12-27T06:41:00.095Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 9 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +6 more)
+CI: 10 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +7 more)
 <!-- END TITLE -->
 
 ## Body
@@ -44,26 +44,26 @@ Build summary supported!
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51959950870 — dark (conclusion: `startup_failure`), 2026-12-26 14:17 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52043679998 — dark (conclusion: `startup_failure`), 2026-12-27 02:21 UTC
 - Dark since: 2026-12-25 02:21 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
 ### Self-hosted runner (Intel Gaudi3 scheduled CI caller) (`.github/workflows/self-scheduled-intel-gaudi3-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51883125444 — dark (conclusion: `failure`), 2026-12-26 02:20 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52043689336 — dark (conclusion: `failure`), 2026-12-27 02:21 UTC
 - Dark since: 2026-12-25 02:21 UTC (first run of the current streak)
-- Job / step: `Pipeline CI / Pipelines (1gaudi)`
-- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-1gaudi' not found
+- Job / step: `DeepSpeed CI / Intel Gaudi deepspeed tests (2gaudi)`
+- Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-2gaudi' not found
 
 ### Doctests (`.github/workflows/doctests.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51883280124 — dark (conclusion: `failure`), 2026-12-26 02:21 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52043848450 — dark (conclusion: `failure`), 2026-12-27 02:22 UTC
 - Dark since: 2026-12-25 02:22 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### Nvidia CI - Flash Attn (`.github/workflows/self-scheduled-flash-attn-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51883408192 — dark (conclusion: `failure`), 2026-12-26 02:22 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52043978875 — dark (conclusion: `failure`), 2026-12-27 02:23 UTC
 - Dark since: 2026-12-25 02:24 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
@@ -91,29 +91,29 @@ FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroSho
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51888318703 — dark (conclusion: `failure`), 2026-12-26 03:08 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52048729631 — dark (conclusion: `failure`), 2026-12-27 03:09 UTC
 - Dark since: 2026-12-25 03:09 UTC (first run of the current streak)
-- Job / step: `Test vLLM tokenizers, chat templates and configs` → `Test: configs`
+- Job / step: `Test vLLM multimodal processing (shard 3 / 4)` → `Test: multimodal processing (shard 3 / 4)`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
-tests/config/test_model_arch_config.py::test_base_model_arch_config[nvidia/Llama-3_3-Nemotron-Super-49B-v1]
-  /__w/transformers/transformers/transformers/src/transformers/configuration_utils.py:743: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_t…
-    warnings.warn(
+  /opt/venv312/lib/python3.12/site-packages/torch/backends/mkldnn/__init__.py:96: UserWarning: TF32 acceleration on top of oneDNN is available for Intel GPUs. The current Torch version does not have Intel GPU Support. (…
+    torch._C._set_onednn_allow_tf32(_allow_tf32)
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 =========================== short test summary info ============================
-FAILED tests/config/test_model_arch_config.py::test_shared_class_architecture[sarvam_mla-SarvamMLAForCausalLM] - TypeError: 'NoneType' object is not subscriptable
-====== 1 failed, 279 passed, 1 deselected, 1 warning in 559.86s (0:09:19) ======
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/8f66ad30-00dd-11f2-b5c2-d317b37f1617.sh], exit code 1
+FAILED tests/models/multimodal/processing/test_glm5next.py::test_rust_engine_encoder_profile_builds_dummies[video] - AssertionError: assert 45 == 1
+ +  where 45 = len([('video', {'pixel_values_videos': MultiModalFieldElem(data=tensor([[0., 0., 0.,  ..., 0., 0., 0.],\n        [0., 0., 0.,  ..., 0., 0., 0.],\n        [0., 0., 0.,  ..., 0., 0., 0.],\n        ...,\n   …
+===== 1 failed, 643 passed, 25 skipped, 83 warnings in 2565.43s (0:42:45) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/ae0cacf0-01a3-11f2-9010-09641737bda2.sh], exit code 1
 ```
 
 </details>
 
 ### SGLang Integration Tests (`.github/workflows/sglang-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/51888558826 — dark (conclusion: `failure`), 2026-12-26 03:10 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52048997452 — dark (conclusion: `failure`), 2026-12-27 03:12 UTC
 - Dark since: 2026-12-25 03:11 UTC (first run of the current streak)
 - Job / step: `SGLang integration (processors-and-mappings)` → `Run canonical SGLang integration tests`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
@@ -127,8 +127,8 @@ FAILED tests/config/test_model_arch_config.py::test_shared_class_architecture[sa
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_dict_without_rope_type - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_non_dict_rope_scaling - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle::test_tied_embedding_plan_normalizes - Exception: retry() exceed maximum number of retries.
-======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 9.55s =========
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/60299220-00e3-11f2-b160-0915ea8eb59c.sh], exit code 1
+======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 9.18s =========
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/4c108360-01ac-11f2-af6a-dd104a92e880.sh], exit code 1
 ```
 
 </details>
@@ -151,6 +151,28 @@ Hub cache on the local disk (560 GB free)
 [03:30:44] worker 0: pipelines took 3637 s, exit code 1, 0 left
 [03:30:44] done in 3637 s
 ##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### vLLM Integration Tests (GPU) (`.github/workflows/vllm-ci-gpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52048505612 — dark (conclusion: `failure`), 2026-12-27 03:07 UTC
+- Dark since: 2026-12-27 03:07 UTC (first run of the current streak)
+- Job / step: `Test vLLM tokenizers, chat templates and configs` → `Test: configs`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+tests/config/test_model_arch_config.py::test_base_model_arch_config[nvidia/Llama-3_3-Nemotron-Super-49B-v1]
+  /__w/transformers/transformers/transformers/src/transformers/configuration_utils.py:743: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_t…
+    warnings.warn(
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/config/test_model_arch_config.py::test_shared_class_architecture[sarvam_mla-SarvamMLAForCausalLM] - TypeError: 'NoneType' object is not subscriptable
+===== 1 failed, 280 passed, 1 deselected, 19 warnings in 556.54s (0:09:16) =====
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/4cadee20-01a7-11f2-9690-a3c0314ecd48.sh], exit code 1
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
-- **Stars:** 27367 · **Generated:** 2026-12-27T00:52:20.466Z
+- **Stars:** 27407 · **Generated:** 2026-12-27T06:41:00.095Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking

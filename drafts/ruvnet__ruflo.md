@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ruvnet/ruflo/issues/new
-- **Stars:** 85348 · **Generated:** 2026-12-27T00:52:20.466Z
+- **Stars:** 85368 · **Generated:** 2026-12-27T06:41:00.095Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -25,7 +25,7 @@ CI: "Clone Tracker (14-day rolling)" workflow failing on main since 2026-12-14
 <!-- BEGIN BODY -->
 Hi! The **Clone Tracker (14-day rolling)** workflow (`.github/workflows/clone-tracker.yml`) on `main` has been failing since 2026-12-14. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/49229883051 — dark (conclusion: `failure`), 2026-12-14 06:47 UTC
+- Latest run on `main`: https://github.com/ruvnet/ruflo/actions/runs/52068787347 — dark (conclusion: `failure`), 2026-12-27 06:26 UTC
 - Dark since: 2026-12-14 06:47 UTC (first run of the current streak)
 - Job / step: `Snapshot clones for ruflo ecosystem` → `Run clone tracker`
 - Likely cause: clone tracker: 5/5 repo(s) failed (ruvnet/ruflo, ruvnet/agentdb, ruvnet/agentic-flow, ruvnet/ruvector, ruvnet/ruv-FANN). Set the TRAFFIC_TOKEN secret (fine-grained PAT, Administration: read on these repos). No snapshot …

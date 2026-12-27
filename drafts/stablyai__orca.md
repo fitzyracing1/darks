@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
-- **Stars:** 215256 · **Generated:** 2026-12-27T00:52:20.466Z
+- **Stars:** 215686 · **Generated:** 2026-12-27T06:41:00.095Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "Sweep idle branch caches" workflow failing on main since 2026-12-25
 <!-- BEGIN BODY -->
 Hi! The **Sweep idle branch caches** workflow (`.github/workflows/ci-branch-cache-sweep.yml`) on `main` has been failing since 2026-12-25. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/52033191357 — dark (conclusion: `failure`), 2026-12-27 00:43 UTC
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/52069362071 — dark (conclusion: `failure`), 2026-12-27 06:32 UTC
 - Dark since: 2026-12-25 06:34 UTC (first run of the current streak)
 - Job / step: `sweep` → `Run actions/github-script@v8`
-- Likely cause: Actions cache usage 8.12 GB exceeds the 7 GB budget
+- Likely cause: Actions cache usage 7.58 GB exceeds the 7 GB budget
 
 <details><summary>End of the job log</summary>
 
 ```
-Deleting closed PR #84928 pnpm-lockfile-verified-macOS-arm64-d60d424b285a429701565208dad30146bcdb0af7cb5c16fdb20dfe44d6677498 (632 B)
-Deleting closed PR #84928 pnpm-lockfile-verified-Windows-x64-560c464c6439b32fd7279ce91482d3720674faf5bd79f41b7a13fcf92c4a4bba (618 B)
-Deleting closed PR #81645 pnpm-lockfile-verified-Linux-arm64-69a2b58aa708e197634802112d0d79bc89d5574f85dbde1760290eb302385c50 (802 B)
-Removed 120 closed PR caches (0.00 GB)
-##[warning]19 live main caches (0.30 GB) share family bun-check-v1-Linux-ARM64-4
-##[warning]13 live main caches (0.57 GB) share family unit-transforms
-Cache usage after sweep: 8.12 GB
-##[error]Actions cache usage 8.12 GB exceeds the 7 GB budget
+Deleting closed PR #81398 pnpm-lockfile-verified-Linux-arm64-6abaa0ddcedc4b614a441d2035929bcfe963e551ad0655d65e7327e8133f6a58 (722 B)
+Deleting closed PR #81398 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.24.0-pnpm12.18.0-233faa39b36a20ed62d1f3ef577b2b2218783a745f9070241b245c4be04fc9c2-b469c369922fdb77e5852c16c58db4fecdd59e17697ba107fac03c4c3e…
+Deleting closed PR #81398 pnpm-lockfile-verified-Linux-x64-6abaa0ddcedc4b614a441d2035929bcfe963e551ad0655d65e7327e8133f6a58 (629 B)
+Removed 25 closed PR caches (0.00 GB)
+##[warning]7 live main caches (0.31 GB) share family unit-transforms
+##[warning]10 live main caches (0.16 GB) share family bun-check-v1-Linux-ARM64-4
+Cache usage after sweep: 7.58 GB
+##[error]Actions cache usage 7.58 GB exceeds the 7 GB budget
 ```
 
 </details>

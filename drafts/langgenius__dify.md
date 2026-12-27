@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 163770 · **Generated:** 2026-12-27T00:52:20.466Z
+- **Stars:** 163782 · **Generated:** 2026-12-27T06:41:00.095Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,10 +18,10 @@ CI: "DB Compatibility Matrix" workflow failing on main since 2026-12-26
 <!-- BEGIN BODY -->
 Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibility-matrix.yml`) on `main` has been failing since 2026-12-26. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/51882120374 — dark (conclusion: `failure`), 2026-12-26 02:10 UTC
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/52042658179 — dark (conclusion: `failure`), 2026-12-27 02:11 UTC
 - Dark since: 2026-12-26 02:10 UTC (first run of the current streak)
-- Job / step: `MySQL 8.0 Integration` → `Run MySQL Container Integration Tests`
-- Likely cause: ===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 133.34s (0:02:13) =====
+- Job / step: `MySQL 8.4 Integration` → `Run MySQL Container Integration Tests`
+- Likely cause: ===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 124.81s (0:02:04) =====
 
 <details><summary>End of the job log</summary>
 
@@ -32,7 +32,7 @@ ERROR api/tests/e2e_tests/containers/repositories/test_agent_call_repository.py:
 ERROR api/tests/e2e_tests/containers/repositories/test_agent_call_repository.py::test_external_continuation_preserves_invocation_on_postgres[workflow] - AssertionError: assert 'mysql' == 'postgresql'
   - postgresql
   + mysql
-===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 133.34s (0:02:13) =====
+===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 124.81s (0:02:04) =====
 ##[error]Process completed with exit code 1.
 ```
 

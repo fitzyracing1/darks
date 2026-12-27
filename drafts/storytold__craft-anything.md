@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/craft-anything/issues/new
-- **Stars:** 56185 · **Generated:** 2026-12-27T00:52:20.466Z
+- **Stars:** 56242 · **Generated:** 2026-12-27T06:41:00.095Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "FreeBSD" workflow failing on main since 2026-12-25
 <!-- BEGIN BODY -->
 Hi! The **FreeBSD** workflow (`.github/workflows/freebsd.yml`) on `main` has been failing since 2026-12-25. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/storytold/craft-anything/actions/runs/51883641187 — dark (conclusion: `failure`), 2026-12-26 02:24 UTC
+- Latest run on `main`: https://github.com/storytold/craft-anything/actions/runs/52044183947 — dark (conclusion: `failure`), 2026-12-27 02:25 UTC
 - Dark since: 2026-12-25 02:25 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: error: test run failed
@@ -26,12 +26,12 @@ Hi! The **FreeBSD** workflow (`.github/workflows/freebsd.yml`) on `main` has bee
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   2.022s] ( 755/6523) craft-anything-ai rebuild::tests::a_busy_stop_lock_never_fails_a_request
-        PASS [   4.045s] ( 756/6523) craft-anything-ai rebuild::tests::a_build_says_when_it_waits_for_an_analysis_started_earlier
+        PASS [   2.013s] ( 756/6559) craft-anything-ai rebuild::tests::a_busy_stop_lock_never_fails_a_request
+        PASS [   4.042s] ( 757/6559) craft-anything-ai rebuild::tests::a_build_says_when_it_waits_for_an_analysis_started_earlier
 ────────────
-     Summary [  15.139s] 756/6523 tests run: 755 passed, 1 failed, 40 skipped
-        FAIL [   0.020s] ( 753/6523) craft-anything-ai rebuild::tests::a_ghidra_that_cannot_decompile_here_is_not_promised_to_the_builder
-warning: 5767/6523 tests were not run due to test failure (run with --no-fail-fast to run all tests, or run with --max-fail)
+     Summary [  14.181s] 757/6559 tests run: 756 passed, 1 failed, 40 skipped
+        FAIL [   0.012s] ( 754/6559) craft-anything-ai rebuild::tests::a_ghidra_that_cannot_decompile_here_is_not_promised_to_the_builder
+warning: 5802/6559 tests were not run due to test failure (run with --no-fail-fast to run all tests, or run with --max-fail)
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```

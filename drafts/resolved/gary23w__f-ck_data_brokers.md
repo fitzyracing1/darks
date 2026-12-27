@@ -1,8 +1,8 @@
 <!-- dark-draft: gary23w/f-ck_data_brokers -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: gary23w/f-ck_data_brokers
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-27); nothing to file
 - **Would be filed at:** https://github.com/gary23w/f-ck_data_brokers/issues/new
 - **Stars:** 12085 · **Generated:** 2026-12-27T00:52:20.466Z
 - Nothing in this file has been sent anywhere.

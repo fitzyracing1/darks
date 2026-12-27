@@ -4,32 +4,40 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 17263 · **Generated:** 2026-12-27T00:52:20.466Z
+- **Stars:** 17277 · **Generated:** 2026-12-27T06:41:00.095Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Language smoke")
+CI: "CI" workflow getting cancelled on main since 2026-12-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-01. Here is what I saw, in case it's useful:
 
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/52032313979 — dark (conclusion: `cancelled`), 2026-12-27 00:35 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/52050893622 — dark (conclusion: `cancelled`), 2026-12-27 03:30 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Rust (macos-latest)` → `Run cargo nextest run --workspace --no-fail-fast`
+- Likely cause: The job has exceeded the maximum execution time of 1h15m0s
 
-### Language smoke (`.github/workflows/language-smoke.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/52032313885 — dark (conclusion: `cancelled`), 2026-12-27 00:35 UTC
-- Dark since: 2026-12-22 02:50 UTC (first run of the current streak)
-- Likely cause: run cancelled
+```
+warning: `ide-host` (test "remote_env") generated 1 warning (1 duplicate)
+warning: `ide-host` (test "language_smoke") generated 1 warning (1 duplicate)
+warning: `ide-host` (test "android_env_overhead") generated 1 warning (1 duplicate)
+warning: `ide-host` (test "terminal_activation") generated 1 warning (1 duplicate)
+warning: `ide-host` (test "mobile_pairing") generated 1 warning (1 duplicate)
+warning: `ide-host` (test "direnv") generated 1 warning (1 duplicate)
+warning: `ide-host` (test "vcs_p4") generated 1 warning (1 duplicate)
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining openidea!
 
