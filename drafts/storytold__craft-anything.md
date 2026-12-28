@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/craft-anything/issues/new
-- **Stars:** 56404 · **Generated:** 2026-12-28T00:53:19.638Z
+- **Stars:** 56485 · **Generated:** 2026-12-28T06:52:34.343Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "FreeBSD" workflow failing on main since 2026-12-25
 <!-- BEGIN BODY -->
 Hi! The **FreeBSD** workflow (`.github/workflows/freebsd.yml`) on `main` has been failing since 2026-12-25. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/storytold/craft-anything/actions/runs/52044183947 — dark (conclusion: `failure`), 2026-12-27 02:25 UTC
+- Latest run on `main`: https://github.com/storytold/craft-anything/actions/runs/52209546404 — dark (conclusion: `failure`), 2026-12-28 02:26 UTC
 - Dark since: 2026-12-25 02:25 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: error: test run failed
@@ -26,12 +26,12 @@ Hi! The **FreeBSD** workflow (`.github/workflows/freebsd.yml`) on `main` has bee
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   2.013s] ( 756/6559) craft-anything-ai rebuild::tests::a_busy_stop_lock_never_fails_a_request
-        PASS [   4.042s] ( 757/6559) craft-anything-ai rebuild::tests::a_build_says_when_it_waits_for_an_analysis_started_earlier
+        PASS [   2.084s] (2341/6563) craft-anything-engine tools::build_tools::tests::a_projects_own_command_limit_is_its_builders_ceiling
+        PASS [  16.932s] (2342/6563) craft-anything-engine pins::tests::a_websites_pin_refuses_links_that_multiply_its_files_but_copies_a_few
 ────────────
-     Summary [  14.181s] 757/6559 tests run: 756 passed, 1 failed, 40 skipped
-        FAIL [   0.012s] ( 754/6559) craft-anything-ai rebuild::tests::a_ghidra_that_cannot_decompile_here_is_not_promised_to_the_builder
-warning: 5802/6559 tests were not run due to test failure (run with --no-fail-fast to run all tests, or run with --max-fail)
+     Summary [  64.937s] 2342/6563 tests run: 2341 passed, 1 failed, 40 skipped
+        FAIL [   0.032s] (2339/6563) craft-anything-engine tools::deep::tests::a_ghidra_without_a_decompiler_says_so_until_it_is_built
+warning: 4221/6563 tests were not run due to test failure (run with --no-fail-fast to run all tests, or run with --max-fail)
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```

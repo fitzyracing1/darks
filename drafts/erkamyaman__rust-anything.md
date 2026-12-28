@@ -4,44 +4,20 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 18559 · **Generated:** 2026-12-28T00:53:19.638Z
+- **Stars:** 18587 · **Generated:** 2026-12-28T06:52:34.343Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Published documentation agent checks", "CI")
+CI: "CI" workflow getting cancelled on main since 2026-12-26
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Published documentation agent checks (`.github/workflows/public-agent-checks.yml`)
-
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/52061828314 — dark (conclusion: `failure`), 2026-12-27 05:18 UTC
-- Dark since: 2026-12-21 05:19 UTC (first run of the current streak)
-- Job / step: `verify` → `Run node website/scripts/agents/check.mjs https://rustanything.ai`
-- Likely cause: SyntaxError: Unexpected token '<', "<!doctype "... is not valid JSON
-
-<details><summary>End of the job log</summary>
-
-```
-SyntaxError: Unexpected token '<', "<!doctype "... is not valid JSON
-    at JSON.parse (<anonymous>)
-    at parseJSONFromBytes (node:internal/deps/undici/undici:4479:19)
-    at successSteps (node:internal/deps/undici/undici:7134:27)
-    at readAllBytes (node:internal/deps/undici/undici:6051:13)
-    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
-Node.js v24.24.0
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### CI (`.github/workflows/ci.yml`)
+Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-26. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/52161642035 — dark (conclusion: `cancelled`), 2026-12-27 19:43 UTC
 - Dark since: 2026-12-26 23:11 UTC (first run of the current streak)

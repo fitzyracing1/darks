@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/zylon-ai/private-gpt/issues/new
-- **Stars:** 57701 · **Generated:** 2026-12-28T00:53:19.638Z
+- **Stars:** 57700 · **Generated:** 2026-12-28T06:52:34.343Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "update-claude-specs" workflow failing on main since 2026-09-14
 <!-- BEGIN BODY -->
 Hi! The **update-claude-specs** workflow (`.github/workflows/update-claude-specs.yml`) on `main` has been failing since 2026-09-14. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/zylon-ai/private-gpt/actions/runs/50719394558 — dark (conclusion: `failure`), 2026-12-21 03:11 UTC
+- Latest run on `main`: https://github.com/zylon-ai/private-gpt/actions/runs/52214985100 — dark (conclusion: `failure`), 2026-12-28 03:11 UTC
 - Dark since: 2026-09-14 03:19 UTC (first run of the current streak)
 - Job / step: `update` → `Update Claude specs and lock file`
 - Likely cause: RuntimeError: openapi_spec_url not found in https://raw.githubusercontent.com/anthropics/anthropic-sdk-typescript/main/.stats.yml

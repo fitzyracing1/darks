@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 163834 · **Generated:** 2026-12-28T00:53:19.638Z
+- **Stars:** 163852 · **Generated:** 2026-12-28T06:52:34.343Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("DB Compatibility Matrix", "CodeQL")
+CI: 2 workflows dark on main ("DB Compatibility Matrix", "Run Full VDB Tests")
 <!-- END TITLE -->
 
 ## Body
@@ -21,10 +20,10 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### DB Compatibility Matrix (`.github/workflows/db-compatibility-matrix.yml`)
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/52042658179 — dark (conclusion: `failure`), 2026-12-27 02:11 UTC
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/52207761633 — dark (conclusion: `failure`), 2026-12-28 02:12 UTC
 - Dark since: 2026-12-26 02:10 UTC (first run of the current streak)
-- Job / step: `MySQL 8.4 Integration` → `Run MySQL Container Integration Tests`
-- Likely cause: ===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 124.81s (0:02:04) =====
+- Job / step: `MySQL 8.0 Integration` → `Run MySQL Container Integration Tests`
+- Likely cause: ===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 130.23s (0:02:10) =====
 
 <details><summary>End of the job log</summary>
 
@@ -35,17 +34,33 @@ ERROR api/tests/e2e_tests/containers/repositories/test_agent_call_repository.py:
 ERROR api/tests/e2e_tests/containers/repositories/test_agent_call_repository.py::test_external_continuation_preserves_invocation_on_postgres[workflow] - AssertionError: assert 'mysql' == 'postgresql'
   - postgresql
   + mysql
-===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 124.81s (0:02:04) =====
+===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 130.23s (0:02:10) =====
 ##[error]Process completed with exit code 1.
 ```
 
 </details>
 
-### CodeQL (`.github/workflows/codeql.yml`)
+### Run Full VDB Tests (`.github/workflows/vdb-tests-full.yml`)
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/52196896279 — dark (conclusion: `cancelled`), 2026-12-28 00:42 UTC
-- Dark since: 2026-12-28 00:24 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/52213645045 — dark (conclusion: `failure`), 2026-12-28 03:00 UTC
+- Dark since: 2026-12-28 03:00 UTC (first run of the current streak)
+- Job / step: `Full VDB Tests (3.13)` → `Test Vector Stores`
+- Likely cause: E   ModuleNotFoundError: No module named 'openai'
+
+<details><summary>End of the job log</summary>
+
+```
+api/providers/vdb/vdb-tencent/tests/e2e_tests/conftest.py:14: in <module>
+    from xinference_client.types import Embedding
+api/.venv/lib/python3.13/site-packages/xinference_client/types.py:19: in <module>
+    from ._compat import (
+api/.venv/lib/python3.13/site-packages/xinference_client/_compat.py:56: in <module>
+    from openai.types.chat.chat_completion_named_tool_choice_param import (
+E   ModuleNotFoundError: No module named 'openai'
+##[error]Process completed with exit code 4.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining dify!
 

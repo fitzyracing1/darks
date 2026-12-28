@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 86329 · **Generated:** 2026-12-28T00:53:19.638Z
+- **Stars:** 86381 · **Generated:** 2026-12-28T06:52:34.343Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("Perf (nightly)", "FreeBSD", "PhotoCraft unsigned nightly", +1 more)
+CI: 3 workflows dark on main ("Perf (nightly)", "FreeBSD", "PhotoCraft unsigned nightly")
 <!-- END TITLE -->
 
 ## Body
@@ -27,7 +27,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52050844091 — dark (conclusion: `cancelled`), 2026-12-27 03:29 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52217581446 — dark (conclusion: `cancelled`), 2026-12-28 03:32 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -35,12 +35,12 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling craft-haptics v0.1.0 (https://github.com/storytold/craft-libs?rev=bcdf58ee96581c293c18e0da728cfcbaa2a36072#bcdf58ee)
-   Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
-   Compiling photocraft-engine-paint v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-paint)
-   Compiling photocraft-engine-vector v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
-   Compiling photocraft-engine v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/engine)
+   Compiling kittest v0.5.0
+   Compiling memory-stats v1.2.0
+   Compiling open v5.4.5
+   Compiling craft-haptics v0.1.0 (https://github.com/storytold/craft-libs?rev=a7a019e1a4b923a2cd3d75f367214e3d56f92c6f#a7a019e1)
    Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=3825167ffcd80f99c1c72993f084d7cd86c50ba9#3825167f)
+   Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
    Compiling wat v1.263.0
 ##[error]The operation was canceled.
 ```
@@ -49,7 +49,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52044170715 — dark (conclusion: `failure`), 2026-12-27 02:25 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52209535760 — dark (conclusion: `failure`), 2026-12-28 02:26 UTC
 - Dark since: 2026-12-24 02:25 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: The action has timed out.
@@ -57,7 +57,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling cap v0.1.2
+   Compiling craft-nightly v0.1.0 (https://github.com/storytold/craft-libs?rev=8f3fc7dd9ffcd3c845f9d0374ac551fc5fd3c354#8f3fc7dd)
    Compiling photocraft-web v0.24.6 (/home/runner/work/photocraft/photocraft/apps/photocraft-web)
    Compiling photocraft-oil-round-proof v0.24.6 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
 error: could not compile `photocraft-ui-egui` (lib test)
@@ -75,28 +75,6 @@ warning: build failed, waiting for other jobs to finish...
 - Dark since: 2026-12-26 05:02 UTC (first run of the current streak)
 - Job / step: `unsigned / WebAssembly nightly ZIP`
 - Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
-
-### SonarCloud (`.github/workflows/sonarcloud.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52185103799 — dark (conclusion: `failure`), 2026-12-27 23:01 UTC
-- Dark since: 2026-12-27 23:01 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `SonarCloud Scan`
-- Likely cause: Action failed: The process '/opt/hostedtoolcache/sonar-scanner-cli/8.1.0-build.6389/linux-x64/bin/sonar-scanner' failed with exit code 3
-
-<details><summary>End of the job log</summary>
-
-```
-	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(Unknown Source)
-	at org.sonar.scanner.http.transport.JdkHttpClient.send(JdkHttpClient.java:242)
-	at org.sonar.scanner.http.transport.JdkHttpClient.followRedirects(JdkHttpClient.java:176)
-	at org.sonar.scanner.http.transport.JdkHttpClient.execute(JdkHttpClient.java:148)
-	... 19 common frames omitted
-00:42:49.384 INFO  EXECUTION FAILURE
-00:42:49.385 INFO  Total time: 13:13.431s
-##[error]Action failed: The process '/opt/hostedtoolcache/sonar-scanner-cli/8.1.0-build.6389/linux-x64/bin/sonar-scanner' failed with exit code 3
-```
-
-</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining photocraft!
 
