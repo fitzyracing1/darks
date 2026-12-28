@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ChromeDevTools/chrome-devtools-mcp/issues/new
-- **Stars:** 64891 · **Generated:** 2026-12-28T12:40:59.302Z
+- **Stars:** 64905 · **Generated:** 2026-12-28T18:38:22.469Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,17 +18,17 @@ CI: "Compile and run tests" workflow failing on main since 2026-12-28
 <!-- BEGIN BODY -->
 Hi! The **Compile and run tests** workflow (`.github/workflows/run-tests.yml`) on `main` has been failing since 2026-12-28. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/ChromeDevTools/chrome-devtools-mcp/actions/runs/52274476075 — dark (conclusion: `failure`), 2026-12-28 10:19 UTC
+- Latest run on `main`: https://github.com/ChromeDevTools/chrome-devtools-mcp/actions/runs/52321888214 — dark (conclusion: `failure`), 2026-12-28 15:05 UTC
 - Dark since: 2026-12-28 10:19 UTC (first run of the current streak)
-- Job / step: `Tests on ubuntu-latest with node 24` → `Run tests`
+- Job / step: `Tests on macos-latest with node 26` → `Run tests`
 - Likely cause: expected: true,
 
 <details><summary>End of the job log</summary>
 
 ```
-    generatedMessage: true,
+    generatedMessage: false,
     code: 'ERR_ASSERTION',
-    actual: undefined,
+    actual: false,
     expected: true,
     operator: '==',
     diff: 'simple'

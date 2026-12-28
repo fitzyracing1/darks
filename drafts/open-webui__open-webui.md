@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-webui/open-webui/issues/new
-- **Stars:** 162318 · **Generated:** 2026-12-28T12:40:59.302Z
+- **Stars:** 162348 · **Generated:** 2026-12-28T18:38:22.469Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

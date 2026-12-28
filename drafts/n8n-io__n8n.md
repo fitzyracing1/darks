@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 215816 · **Generated:** 2026-12-28T12:40:59.302Z
+- **Stars:** 215840 · **Generated:** 2026-12-28T18:38:22.469Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -21,13 +21,13 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52292782214 — dark (conclusion: `skipped`), 2026-12-28 12:14 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52355285520 — dark (conclusion: `skipped`), 2026-12-28 18:11 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 
 ### Build: Benchmark Image (`.github/workflows/build-benchmark-image.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52286476756 — dark (conclusion: `failure`), 2026-12-28 11:34 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52329153591 — dark (conclusion: `failure`), 2026-12-28 15:45 UTC
 - Dark since: 2026-12-28 11:29 UTC (first run of the current streak)
 - Job / step: `build` → `Build`
 - Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c pnpm install --frozen-lockfile" did not complete successfully: exit code: 1
@@ -40,7 +40,7 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
   47 |     # TS config files
 --------------------
 ERROR: failed to build: failed to solve: process "/bin/sh -c pnpm install --frozen-lockfile" did not complete successfully: exit code: 1
-builder-3a41170f-929b-4ec3-8860-89ca5bd9b58e/builder-3a41170f-929b-4ec3-8860-89ca5bd9b58e0/cwiq7675u1cmme1ojwmgdngkq
+builder-64e1bbdc-4114-4f36-a600-79f5183463e5/builder-64e1bbdc-4114-4f36-a600-79f5183463e50/qk7d0bxeuhl7gnyhd1ior0woc
 Build summary disabled
 ##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c pnpm install --frozen-lockfile" did not complete successfully: exit code: 1
 ```

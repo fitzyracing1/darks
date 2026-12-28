@@ -4,33 +4,24 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rokartur/rscode/issues/new
-- **Stars:** 16646 · **Generated:** 2026-12-28T12:40:59.302Z
+- **Stars:** 16699 · **Generated:** 2026-12-28T18:38:22.469Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Publish Extensions", "CI")
+CI: "Publish Extensions" workflow not completing (runs skipped) on main since 2026-12-28
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### Publish Extensions (`.github/workflows/publish-extensions.yml`)
+Hi! The **Publish Extensions** workflow (`.github/workflows/publish-extensions.yml`) on `main` has been not completing (runs skipped) since 2026-12-28. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/rokartur/rscode/actions/runs/52216465032 — dark (conclusion: `skipped`), 2026-12-28 03:23 UTC
 - Dark since: 2026-12-28 03:23 UTC (first run of the current streak)
 - Likely cause: run skipped
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/rokartur/rscode/actions/runs/52292020045 — dark (conclusion: `cancelled`), 2026-12-28 12:10 UTC
-- Dark since: 2026-12-28 07:42 UTC (first run of the current streak)
-- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining rscode!
 

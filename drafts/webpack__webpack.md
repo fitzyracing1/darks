@@ -4,14 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66024 · **Generated:** 2026-12-28T12:40:59.302Z
+- **Stars:** 66025 · **Generated:** 2026-12-28T18:38:22.469Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- Fuzz (`.github/workflows/fuzz.yml`): [issue #24629](https://github.com/webpack/webpack/issues/24629) "Fuzz: syntax invariants"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -24,22 +18,22 @@ CI: "Github Actions" workflow failing on main since 2026-12-28
 <!-- BEGIN BODY -->
 Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-28. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/52243607491 — dark (conclusion: `failure`), 2026-12-28 06:56 UTC
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/52340158777 — dark (conclusion: `failure`), 2026-12-28 16:46 UTC
 - Dark since: 2026-12-28 06:35 UTC (first run of the current streak)
-- Job / step: `runtimes (bun)` → `Run yarn test:bun  --ci --cacheDirectory .jest-cache`
-- Likely cause: at runSweepJob (/home/runner/work/webpack/webpack/tooling/compare-js-tools.js:1571:34) (tooling/compare-js-tools.js:1571)
+- Job / step: `lint` → `Run yarn lint`
+- Likely cause: Expected { after 'if' condition (lib/output/ManifestPlugin.js:302)
 
 <details><summary>End of the job log</summary>
 
 ```
-1569 | 	};
-1570 | 	if (relation === "prints") answer.counts = sweepPrints(corpus, add);
-1571 | 	else answer.said = WHOLE_SWEEPS[relation](corpus, add);
-                                        ^
-TypeError: WHOLE_SWEEPS[relation] is not a function. (In 'WHOLE_SWEEPS[relation](corpus, add)', 'WHOLE_SWEEPS[relation]' is undefined)
-      at runSweepJob (/home/runner/work/webpack/webpack/tooling/compare-js-tools.js:1571:34)
-      at <anonymous> (/home/runner/work/webpack/webpack/tooling/compare-js-tools.js:1685:18)
-##[error]
+lib/javascript/data.js is up to date
+lib/javascript/syntax-printer-data.js is up to date
+lib/javascript/parse-error-codes.js is up to date
+lib/javascript/field-goals.js is up to date
+43 of 43 schemas derive from their sources, 43 byte for byte.
+$ yarn lint:code
+/home/runner/work/webpack/webpack/lib/output/ManifestPlugin.js
+##[error]  302:9  error  Expected { after 'if' condition  curly
 ```
 
 </details>

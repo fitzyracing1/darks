@@ -4,12 +4,12 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/blood/issues/new
-- **Stars:** 18377 · **Generated:** 2026-12-28T12:40:59.302Z
+- **Stars:** 19328 · **Generated:** 2026-12-28T18:38:22.469Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
 
-- Windows Native CI (`.github/workflows/windows.yml`): [issue #354](https://github.com/anomalyco/blood/issues/354) "compiler --emit staticlib for Windows and Intel Macs"
+- Windows Native CI (`.github/workflows/windows.yml`): [issue #354](https://github.com/anomalyco/blood/issues/354) "compiler --emit staticlib for Windows and Intel Macs", [issue #10745](https://github.com/anomalyco/blood/issues/10745) "Windows ARM64: add native self-hosting and C ABI checks to nightly CI"
 
 These workflows are left out of the body below.
 

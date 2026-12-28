@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mvanhorn/last30days-skill/issues/new
-- **Stars:** 88298 · **Generated:** 2026-12-28T12:40:59.302Z
+- **Stars:** 88407 · **Generated:** 2026-12-28T18:38:22.469Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Reddit canary" workflow failing on main since 2026-12-20
 <!-- BEGIN BODY -->
 Hi! The **Reddit canary** workflow (`.github/workflows/reddit-canary.yml`) on `main` has been failing since 2026-12-20. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/52115317939 — dark (conclusion: `failure`), 2026-12-27 13:25 UTC
+- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/52304780780 — dark (conclusion: `failure`), 2026-12-28 13:27 UTC
 - Dark since: 2026-12-20 13:29 UTC (first run of the current streak)
 - Job / step: `Reddit canary` → `Run canary`
 - Likely cause: FAIL

@@ -4,9 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 151287 · **Generated:** 2026-12-28T12:40:59.302Z
+- **Stars:** 151295 · **Generated:** 2026-12-28T18:38:22.469Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
@@ -19,22 +18,22 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/52112635444 — dark (conclusion: `failure`), 2026-12-27 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/52300807887 — dark (conclusion: `failure`), 2026-12-28 13:04 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/google-genai` → `🚀 Run Integration Tests`
-- Likely cause: The job has exceeded the maximum execution time of 30m0s
+- Job / step: `🐍 Python 3.14: libs/partners/xai` → `🚀 Run Integration Tests`
+- Likely cause: ============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 26.33s =============
 
 <details><summary>End of the job log</summary>
 
 ```
-asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
-created: 4/4 workers
-4 workers [271 items]
-ss.RRRRFFFFRRRRFFFFRRRRFFFRRFRFFRRFFFRRRFFFRRRFFFRRR.FFFRRRFFRFRRFFRRFRF [ 14%]
-FRRFRFFRR.FRRFFRRFxxRFFRRFFRRFFRRFFRFRRFFRRFFRRFFsssFRRRFRFsFFRFRFRFR.FR [ 29%]
-FRFRFR.RFFRFFRFRFRFRRFRFRFRFRFRFRFRFRRFRFRFRFRRFFRRFFRRFsFRRFFFFRRRRFFRR [ 43%]
-FFRRFFRRF.RFRFRFRFRFRF..RFFRFRFRFRFRFRFFFRRRRFF.FRRRFFFRRRFFFRRRFFFFRRRR [ 57%]
-##[error]The operation was canceled.
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_message_with_name - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model1] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
+FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
+============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 26.33s =============
+make: *** [Makefile:22: integration_tests] Error 1
+##[error]Process completed with exit code 2.
 ```
 
 </details>
