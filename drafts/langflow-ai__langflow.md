@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157559 · **Generated:** 2026-12-28T06:52:34.343Z
+- **Stars:** 157564 · **Generated:** 2026-12-28T12:40:59.302Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("GP Download Translations", "A11y / IBM Equal Access Scans", "Nightly Build")
+CI: 4 workflows dark on main ("GP Download Translations", "A11y / IBM Equal Access Scans", "Nightly Build", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -67,6 +67,28 @@ Call log:
 - Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/52194317889 — dark (conclusion: `failure`), 2026-12-28 00:21 UTC
 - Dark since: 2026-12-28 00:21 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
+
+### Store pytest durations (`.github/workflows/store_pytest_durations.yml`)
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/52242192118 — dark (conclusion: `failure`), 2026-12-28 06:46 UTC
+- Dark since: 2026-12-28 06:46 UTC (first run of the current streak)
+- Job / step: `measure (release-1.15.0) / Unit Tests - Python 3.14 - Group 10` → `Run unit tests`
+- Likely cause: test_cancel_in_flight_job (src/backend/tests/unit/services/background_execution/test_executor.py:63)
+
+<details><summary>End of the job log</summary>
+
+```
+[gw1] [ 58%] PASSED src/backend/tests/unit/services/authorization/test_visibility_scope_prefilter.py::test_scope_predicate_unions_owner_explicit_workspace_and_project_grants
+src/backend/tests/unit/services/authorization/test_visibility_scope_prefilter.py::test_excluded_resource_ids_wins_over_global_wildcard_but_not_ownership
+[gw1] [ 58%] PASSED src/backend/tests/unit/services/authorization/test_visibility_scope_prefilter.py::test_excluded_resource_ids_wins_over_global_wildcard_but_not_ownership
+src/backend/tests/unit/services/authorization/test_visibility_scope_prefilter.py::test_personal_project_exclusion_preserves_additive_grants_and_pagination[global-project]
+[gw1] [ 58%] PASSED src/backend/tests/unit/services/authorization/test_visibility_scope_prefilter.py::test_personal_project_exclusion_preserves_additive_grants_and_pagination[global-project]
+src/backend/tests/unit/services/authorization/test_visibility_scope_prefilter.py::test_personal_project_exclusion_preserves_additive_grants_and_pagination[workspace-flow]
+[gw1] [ 58%] PASSED src/backend/tests/unit/services/authorization/test_visibility_scope_prefilter.py::test_personal_project_exclusion_preserves_additive_grants_and_pagination[workspace-flow]
+##[error]test_respects_max_concurrency
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining langflow!
 

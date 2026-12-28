@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170435 · **Generated:** 2026-12-28T06:52:34.343Z
+- **Stars:** 170449 · **Generated:** 2026-12-28T12:40:59.302Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 11 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +8 more)
+CI: 9 workflows dark on main ("Build docker images (scheduled)", "Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -69,22 +69,22 @@ Build summary supported!
 
 ### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52044027777 — dark (conclusion: `failure`), 2026-12-27 02:24 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52209401691 — dark (conclusion: `failure`), 2026-12-28 02:25 UTC
 - Dark since: 2026-12-25 02:24 UTC (first run of the current streak)
-- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-12xlarge-cache)` → `Run all pipeline tests on GPU`
+- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-4xlarge-cache)` → `Run all pipeline tests on GPU`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
 FAILED tests/pipelines/test_pipelines_keypoint_matching.py::KeypointMatchingPipelineTests::test_single_pair - torch.AcceleratorError: CUDA error: unknown error
 Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_large_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
-FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - torch.AcceleratorError: CUDA error: unknown error
-Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
-===== 142 failed, 159 passed, 11 skipped, 41 warnings in 813.42s (0:13:33) =====
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/58d4a1d0-019d-11f2-b181-9f93634a8089.sh], exit code 1
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - RuntimeError: CUDA error: CUBLAS_STATUS_INTERNAL_ERROR when calling `cublasGe…
+===== 95 failed, 205 passed, 12 skipped, 32 warnings in 856.95s (0:14:16) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/2f5499e0-0266-11f2-a1da-df4d9b94e9f2.sh], exit code 1
 ```
 
 </details>
@@ -133,68 +133,24 @@ FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle:
 
 </details>
 
-### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52044208839 — dark (conclusion: `failure`), 2026-12-27 02:25 UTC
-- Dark since: 2026-12-27 02:25 UTC (first run of the current streak)
-- Job / step: `Pipeline CI / PyTorch pipelines (multi-gpu) / Tests (multi-gpu, 0)` → `Run the tests (multi-gpu)`
-- Likely cause: [03:38:28] done in 4019 s
-
-<details><summary>End of the job log</summary>
-
-```
-overlay              587G   28G  560G   5% /
-10.61.112.146:/vol1  984G  868G   66G  93% /mnt/cache
-tmpfs                 16G     0   16G   0% /dev/shm
-Hub cache on the local disk (560 GB free)
-[02:31:29] multi-gpu: 1 folders, 1 worker(s)
-[03:38:28] worker 0: pipelines took 4019 s, exit code 1, 0 left
-[03:38:28] done in 4019 s
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### vLLM Integration Tests (GPU) (`.github/workflows/vllm-ci-gpu-caller.yml`)
-
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52048505612 — dark (conclusion: `failure`), 2026-12-27 03:07 UTC
-- Dark since: 2026-12-27 03:07 UTC (first run of the current streak)
-- Job / step: `Test vLLM tokenizers, chat templates and configs` → `Test: configs`
-- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
-
-<details><summary>End of the job log</summary>
-
-```
-tests/config/test_model_arch_config.py::test_base_model_arch_config[nvidia/Llama-3_3-Nemotron-Super-49B-v1]
-  /__w/transformers/transformers/transformers/src/transformers/configuration_utils.py:743: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_t…
-    warnings.warn(
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-=========================== short test summary info ============================
-FAILED tests/config/test_model_arch_config.py::test_shared_class_architecture[sarvam_mla-SarvamMLAForCausalLM] - TypeError: 'NoneType' object is not subscriptable
-===== 1 failed, 280 passed, 1 deselected, 19 warnings in 556.54s (0:09:16) =====
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/4cadee20-01a7-11f2-9690-a3c0314ecd48.sh], exit code 1
-```
-
-</details>
-
 ### PR CI (`.github/workflows/pr-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52211713876 — dark (conclusion: `failure`), 2026-12-28 02:44 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52292721190 — dark (conclusion: `failure`), 2026-12-28 12:14 UTC
 - Dark since: 2026-12-28 02:44 UTC (first run of the current streak)
-- Job / step: `pr-ci / tests_tokenization / tests_tokenization [shard 5/8]` → `Run tests`
+- Job / step: `pr-ci / tests_non_model / tests_non_model [shard 0/8]` → `Run tests`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
 
 <details><summary>End of the job log</summary>
 
 ```
-SKIPPED [1] tests/models/pegasus/test_tokenization_pegasus.py:53: Test expects BigBird-Pegasus-specific vocabulary
-SKIPPED [1] tests/models/parakeet/test_tokenization_parakeet.py:37: This test does not apply to ParakeetTokenizer. More details in the test docstring itself.
-SKIPPED [1] tests/models/parakeet/test_tokenization_parakeet.py:49: ParakeetTokenizer doesn't have tokenizer_file in its signature.
-SKIPPED [1] tests/models/parakeet/test_tokenization_parakeet.py:45: This needs a slow tokenizer. Parakeet does not have one!
-FAILED tests/models/plbart/test_tokenization_plbart.py::PLBartPythonEnIntegrationTest::test_python_en_tokenizer_truncation - AssertionError: 50003 != 50002
-============ 1 failed, 627 passed, 75 skipped in 232.10s (0:03:52) =============
-OTEL TRACE END trace_id=981819faa22ee595c4f59c9f540cafd0 service=pytest-observability job=tests_tokenization exporter_version=0.1.0+g4d8499d exit_code=1
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/1e3d6b70-0269-11f2-a19e-918c2b650639.sh], exit code 1
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py", line 757, in _create_gloo_process_group
+    backend_class = ProcessGroupGloo(
+                    ^^^^^^^^^^^^^^^^^
+RuntimeError: Wait timeout
+= 1 failed, 345 passed, 418 skipped, 14 warnings, 3 rerun in 404.87s (0:06:44) =
+OTEL TRACE END trace_id=a98d3d26dde1a5d5fd41b83b5edd2636 service=pytest-observability job=tests_non_model exporter_version=0.1.0+g4d8499d exit_code=1
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/b458c060-02b8-11f2-98fb-2f2caba3b7f0.sh], exit code 1
 ```
 
 </details>

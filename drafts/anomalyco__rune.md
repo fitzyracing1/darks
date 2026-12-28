@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 15127 · **Generated:** 2026-12-28T06:52:34.343Z
+- **Stars:** 15159 · **Generated:** 2026-12-28T12:40:59.302Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,20 +20,20 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### macOS tests (`.github/workflows/macos-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52237144567 — dark (conclusion: `failure`), 2026-12-28 06:09 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52291350652 — dark (conclusion: `failure`), 2026-12-28 12:06 UTC
 - Dark since: 2026-12-15 18:49 UTC (first run of the current streak)
-- Job / step: `macOS — Shard 2 (rune-core-suite)` → `Run unified rune unit, integration, motion stability, and macos_harness tests`
+- Job / step: `macOS — Shard 3 (kit-and-web-apps)` → `Run rune-kit, rune-headless, rune-mermaid, rune-www, kit-gallery, rune-fx, rune-knobs, rune-perf-monitor, rune-light, and rune-theme-opencode tests`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   0.101s] (14301/16149) rune::render_suites render::test_suites::layers_suite::scan_mod::tests::late_out_of_order_cached_submit_invalidates_reused_uncached_target
-        FAIL [   0.101s] (14455/16149) rune::render_suites render::test_suites::upload_suite::atlas_tests::a_page_zero_growth_resends_that_page_only
-        FAIL [   0.102s] (14549/16149) rune::render_suites render::test_suites::upload_suite::windfoil_rebind_tests::page_zero_growth_only_rebinds_once_for_classic_and_windfoil
-        FAIL [   0.022s] (15665/16149) rune::window_host_surface window::host::draw::tests::cursor_moved_skips_redraw_within_same_hovered_row_and_keeps_quiet_timer_and_loop_frames
-        FAIL [   0.014s] (15716/16149) rune::window_host_surface window::host::events::window::pointer_tests::wayland_button_target_recovers_stationary_press_after_blur_without_reviving_release_hover
-        FAIL [   0.012s] (15943/16149) rune::window_host_surface window::surface::damage::occlude_tests::collect_suffix_occluders_skips_prefix_scan_when_disjoint_from_dirty_bbox
+        FAIL [   0.038s] (2777/4849) rune-kit-core markdown::render::code::overflow::tests::display_math_eof_ordinal_shift_does_not_reuse_overflow_slot
+        FAIL [   0.113s] (2989/4849) rune-kit-core markdown::table::window_tests::streaming_800_to_801_append_avoids_doc_clone_and_measures_o1
+        FAIL [   0.077s] (3081/4849) rune-kit-core markdown::wrap_diff_tests::cjk_inline_code_chains_wrap_between_spans_and_keep_find_copy_and_streaming_clean
+        FAIL [   0.406s] (3511/4849) rune-kit-core scroll_bar::motion_tests::bars_that_keep_their_springs_draw_the_same_frames
+        FAIL [   0.040s] (3524/4849) rune-kit-core scroll_bar::tests::kept_prepend_projects_thumb_in_the_same_frame_without_retelling_observers
+        FAIL [   0.034s] (3832/4849) rune-kit-core sortable::focus_and_return_tests::focusable_sortable_slots_and_lifted_virtual_container_draw_inset_kit_focus_ring
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
@@ -42,20 +42,20 @@ error: test run failed
 
 ### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52222715325 — dark (conclusion: `failure`), 2026-12-28 04:14 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52273249617 — dark (conclusion: `failure`), 2026-12-28 10:11 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Job / step: `Linux — Shard 4 (tools-and-matrix)` → `Run CLI, updater, ref, i18n, and psychoscript tests`
+- Job / step: `Linux — Shard 3 (kit-and-web-apps)` → `Run rune-kit, rune-headless, rune-mermaid, rune-www, kit-gallery, rune-fx, rune-knobs, rune-perf-monitor, rune-light, and rune-theme-opencode tests`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   0.407s] (307/308) rune-psychoscript ui::view::tests::version_hash_shared_list_budget_strings_and_getter_errors
-        PASS [   0.289s] (308/308) rune-psychoscript watch::tests::watch_debounces_multi_file_ts_saves_into_single_reload
-────────────
-     Summary [   2.660s] 308 tests run: 306 passed, 2 failed, 0 skipped
-        FAIL [   0.015s] ( 77/308) rune-psychoscript signal::tests::host_signal_fire_skips_quiet_signals_and_tracks_connect_once_and_wait
-        FAIL [   0.012s] (119/308) rune-psychoscript transform::jsx::hoist_tests::jsx_numeric_text_children_match_js_string_verbatim
+        FAIL [   0.590s] (2992/4850) rune-kit-core markdown::table::window_tests::streaming_800_to_801_append_avoids_doc_clone_and_measures_o1
+        FAIL [   1.503s] (3487/4850) rune-kit-core scroll_bar::motion_tests::bars_that_keep_their_springs_draw_the_same_frames
+        FAIL [   0.031s] (3524/4850) rune-kit-core scroll_bar::tests::kept_prepend_projects_thumb_in_the_same_frame_without_retelling_observers
+        FAIL [   0.037s] (3829/4850) rune-kit-core sortable::focus_and_return_tests::focusable_sortable_slots_and_lifted_virtual_container_draw_inset_kit_focus_ring
+        FAIL [   0.282s] (3946/4850) rune-kit-core swipe_row::tests::touch_partial_swipe_reveals_actions_and_switches_single_open_row
+        FAIL [   0.262s] (4309/4850) rune-light::render targets::without_gi_nothing_gi_is_allocated_or_recorded
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
@@ -64,7 +64,7 @@ error: test run failed
 
 ### wasm size (`.github/workflows/wasm-size.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52197388503 — dark (conclusion: `failure`), 2026-12-28 00:46 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52242336186 — dark (conclusion: `failure`), 2026-12-28 06:47 UTC
 - Dark since: 2026-12-28 00:46 UTC (first run of the current streak)
 - Job / step: `kit-gallery wasm size ratchet` → `Check per-crate and per-module wasm size ratchet`
 - Likely cause: Wasm size ratchet: FAIL (baseline: perf/wasm-size-baseline.json, threshold: max(2%, 16,384 B))
@@ -72,12 +72,12 @@ error: test run failed
 <details><summary>End of the job log</summary>
 
 ```
-    Finished `release` profile [optimized] target(s) in 2.47s
-Built release in 421 s. Static folder: /home/runner/work/_temp/kit-gallery-web
-Wasm size ratchet: FAIL (baseline: perf/wasm-size-baseline.json, threshold: max(2%, 16,384 B))
-Regressions (2):
-  crate:rune_runtime_paint: 836,895 -> 876,590 B (+39,695 B / +38.8 KiB, +4.7%; limit ±16,737 B)
-  crate:rune_paint: 117,492 -> 135,802 B (+18,310 B / +17.9 KiB, +15.6%; limit ±16,384 B)
+  crate:rune_runtime_paint: 836,895 -> 887,307 B (+50,412 B / +49.2 KiB, +6.0%; limit ±16,737 B)
+  crate:rune_paint: 117,492 -> 162,696 B (+45,204 B / +44.1 KiB, +38.5%; limit ±16,384 B)
+  crate:rune_text: 1,280,179 -> 1,306,997 B (+26,818 B / +26.2 KiB, +2.1%; limit ±25,603 B)
+  crate:hashbrown: 942,413 -> 961,464 B (+19,051 B / +18.6 KiB, +2.0%; limit ±18,848 B)
+  crate:rune_render_fx: 231,949 -> 250,423 B (+18,474 B / +18.0 KiB, +8.0%; limit ±16,384 B)
+  crate:rune_text_raster: 348,762 -> 365,656 B (+16,894 B / +16.5 KiB, +4.8%; limit ±16,384 B)
 If this growth is intentional, refresh perf/wasm-size-baseline.json with --update in the same PR.
 ##[error]Process completed with exit code 1.
 ```

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 86381 · **Generated:** 2026-12-28T06:52:34.343Z
+- **Stars:** 86440 · **Generated:** 2026-12-28T12:40:59.302Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -17,7 +17,7 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Perf (nightly)", "FreeBSD", "PhotoCraft unsigned nightly")
+CI: 2 workflows dark on main ("Perf (nightly)", "FreeBSD")
 <!-- END TITLE -->
 
 ## Body
@@ -68,13 +68,6 @@ warning: build failed, waiting for other jobs to finish...
 ```
 
 </details>
-
-### PhotoCraft unsigned nightly (`.github/workflows/nightly.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52060144700 — dark (conclusion: `failure`), 2026-12-27 05:01 UTC
-- Dark since: 2026-12-26 05:02 UTC (first run of the current streak)
-- Job / step: `unsigned / WebAssembly nightly ZIP`
-- Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
 
 If this is already known or expected, feel free to close. Thanks for maintaining photocraft!
 
