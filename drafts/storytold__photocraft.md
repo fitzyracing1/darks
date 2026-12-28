@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 86298 · **Generated:** 2026-12-27T18:35:37.214Z
+- **Stars:** 86329 · **Generated:** 2026-12-28T00:53:19.638Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -76,24 +76,24 @@ warning: build failed, waiting for other jobs to finish...
 - Job / step: `unsigned / WebAssembly nightly ZIP`
 - Likely cause: The hosted runner lost communication with the server. Anything in your workflow that terminates the runner process, starves it for CPU/Memory, or blocks its network access can cause this error.
 
-### CI (`.github/workflows/ci.yml`)
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52146736867 — dark (conclusion: `failure`), 2026-12-27 17:41 UTC
-- Dark since: 2026-12-27 17:41 UTC (first run of the current streak)
-- Job / step: `windows / build (windows-latest)` → `Cross-compile Windows test archive`
-- Likely cause: Compiling photocraft-oil-round-proof v0.24.6 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52185103799 — dark (conclusion: `failure`), 2026-12-27 23:01 UTC
+- Dark since: 2026-12-27 23:01 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `SonarCloud Scan`
+- Likely cause: Action failed: The process '/opt/hostedtoolcache/sonar-scanner-cli/8.1.0-build.6389/linux-x64/bin/sonar-scanner' failed with exit code 3
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling cbc v0.1.2
-   Compiling clap_complete v4.6.11
-   Compiling rangemap v1.8.0
-   Compiling lopdf v0.38.0
-   Compiling craft-ipp v0.1.0 (https://github.com/storytold/craft-libs?rev=bcdf58ee96581c293c18e0da728cfcbaa2a36072#bcdf58ee)
-   Compiling photocraft-ipp v0.24.6 (/home/runner/work/photocraft/photocraft/crates/ipp)
-   Compiling photocraft-oil-round-proof v0.24.6 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
-##[error]Process completed with exit code 143.
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(Unknown Source)
+	at org.sonar.scanner.http.transport.JdkHttpClient.send(JdkHttpClient.java:242)
+	at org.sonar.scanner.http.transport.JdkHttpClient.followRedirects(JdkHttpClient.java:176)
+	at org.sonar.scanner.http.transport.JdkHttpClient.execute(JdkHttpClient.java:148)
+	... 19 common frames omitted
+00:42:49.384 INFO  EXECUTION FAILURE
+00:42:49.385 INFO  Total time: 13:13.431s
+##[error]Action failed: The process '/opt/hostedtoolcache/sonar-scanner-cli/8.1.0-build.6389/linux-x64/bin/sonar-scanner' failed with exit code 3
 ```
 
 </details>

@@ -4,60 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/stablyai/orca/issues/new
-- **Stars:** 216787 · **Generated:** 2026-12-27T18:35:37.214Z
+- **Stars:** 217082 · **Generated:** 2026-12-28T00:53:19.638Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("E2E", "Sweep idle branch caches")
+CI: "Sweep idle branch caches" workflow failing on main since 2026-12-27
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Sweep idle branch caches** workflow (`.github/workflows/ci-branch-cache-sweep.yml`) on `main` has been failing since 2026-12-27. Here is what I saw, in case it's useful:
 
-### E2E (`.github/workflows/e2e.yml`)
-
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/52142564416 — dark (conclusion: `failure`), 2026-12-27 17:07 UTC
-- Dark since: 2026-12-27 17:07 UTC (first run of the current streak)
-- Job / step: `e2e` → `Run E2E tests`
-- Likely cause: 1 failed
-
-<details><summary>End of the job log</summary>
-
-```
-  Slow test file: [electron-headless] › tests/e2e/golden-journeys/golden-chat-image-notes.spec.ts (6.2m)
-  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
-  1 failed
-    [electron-headless] › tests/e2e/golden-journeys/golden-chat-image-notes.spec.ts:605:1 › @golden the notes list is never in a frame read from a chat video
-  4 skipped
-  61 passed (36.6m)
-[ELIFECYCLE] Command failed with exit code 1.
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### Sweep idle branch caches (`.github/workflows/ci-branch-cache-sweep.yml`)
-
-- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/52152314429 — dark (conclusion: `failure`), 2026-12-27 18:26 UTC
+- Latest run on `main`: https://github.com/stablyai/orca/actions/runs/52197062124 — dark (conclusion: `failure`), 2026-12-28 00:44 UTC
 - Dark since: 2026-12-27 18:26 UTC (first run of the current streak)
 - Job / step: `sweep` → `Run actions/github-script@v8`
-- Likely cause: Actions cache usage 7.49 GB exceeds the 7 GB budget
+- Likely cause: Actions cache usage 7.53 GB exceeds the 7 GB budget
 
 <details><summary>End of the job log</summary>
 
 ```
-Deleting closed PR #86876 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.24.0-pnpm12.18.0-233faa39b36a20ed62d1f3ef577b2b2218783a745f9070241b245c4be04fc9c2-b469c369922fdb77e5852c16c58db4fecdd59e17697ba107fac03c4c3e…
-Deleting closed PR #86895 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.24.0-pnpm12.18.0-233faa39b36a20ed62d1f3ef577b2b2218783a745f9070241b245c4be04fc9c2-b469c369922fdb77e5852c16c58db4fecdd59e17697ba107fac03c4c3e…
-Deleting closed PR #86355 pnpm-lockfile-verified-Linux-arm64-31680c2335b1e95e17bd30062e149a4df896f2600b0f51f9f638b23bd36c9565 (648 B)
-Deleting closed PR #86355 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.24.0-pnpm12.18.0-233faa39b36a20ed62d1f3ef577b2b2218783a745f9070241b245c4be04fc9c2-b469c369922fdb77e5852c16c58db4fecdd59e17697ba107fac03c4c3e…
-Removed 58 closed PR caches (0.00 GB)
+Deleting closed PR #83528 pnpm-lockfile-verified-Linux-arm64-0eed97147c97433cfc91c4d7acb5b23872f6d2043d2b0d2fdb605b9eeb77448d (622 B)
+Deleting closed PR #83528 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.24.0-pnpm12.18.0-93d95b2a02be046044557d9d966f13c0b9cc0cff6dfff158763022aba9eed752-f51a1d44fa63281a0d1e638287bb301aace7bd6836ca06b567fb1f034b…
+Deleting closed PR #86432 pnpm-lockfile-verified-Linux-x64-31680c2335b1e95e17bd30062e149a4df896f2600b0f51f9f638b23bd36c9565 (649 B)
+Removed 30 closed PR caches (0.00 GB)
 ##[warning]8 live main caches (0.13 GB) share family bun-check-v1-Linux-ARM64-4
-Cache usage after sweep: 7.49 GB
-##[error]Actions cache usage 7.49 GB exceeds the 7 GB budget
+##[warning]9 live main caches (0.44 GB) share family orcad-qualified-template-v2-node-github-hosted
+Cache usage after sweep: 7.53 GB
+##[error]Actions cache usage 7.53 GB exceeds the 7 GB budget
 ```
 
 </details>

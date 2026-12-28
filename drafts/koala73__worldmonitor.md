@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/koala73/worldmonitor/issues/new
-- **Stars:** 96276 · **Generated:** 2026-12-27T18:35:37.214Z
+- **Stars:** 96285 · **Generated:** 2026-12-28T00:53:19.638Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "LLM Error Monitor" workflow failing on main since 2026-12-27
 <!-- BEGIN BODY -->
 Hi! The **LLM Error Monitor** workflow (`.github/workflows/llm-error-monitor.yml`) on `main` has been failing since 2026-12-27. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/52137637531 — dark (conclusion: `failure`), 2026-12-27 16:27 UTC
+- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/52197264249 — dark (conclusion: `failure`), 2026-12-28 00:45 UTC
 - Dark since: 2026-12-27 12:31 UTC (first run of the current streak)
 - Job / step: `monitor` → `Check LLM error rates in Axiom`
-- Likely cause: llm-error-monitor: openrouter | google/gemini-3.5-flash | stage=critical_signals: 2/4 (50.0% >= 10.0% threshold) [length:1] (2026-12-27T12:28:18.066Z..2026-12-27T16:28:18.066Z)
+- Likely cause: llm-error-monitor: openrouter | google/gemini-3.5-flash | stage=critical_signals: 4/4 (100.0% >= 10.0% threshold) [length:4] (2026-12-27T20:46:24.613Z..2026-12-28T00:46:24.613Z)
 
 <details><summary>End of the job log</summary>
 
 ```
-Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-1a3c5105f7cda06325fc56fb52f9a2d9553c492e
+a9ba2214d72ff0a288953ae9177cdc298ffb736f
 Found in cache @ /opt/hostedtoolcache/node/24.24.0/x64
 node: v24.24.0
 npm: 11.21.3
 yarn: 1.22.22
-##[error]llm-error-monitor: openrouter | google/gemini-3.5-flash | stage=critical_signals: 2/4 (50.0% >= 10.0% threshold) [length:1] (2026-12-27T12:28:18.066Z..2026-12-27T16:28:18.066Z)
+llm-error-monitor: 6/1061 (0.57%) errors across 13 buckets in 2026-12-27T20:46:24.613Z..2026-12-28T00:46:24.613Z (threshold 10.0%)
+##[error]llm-error-monitor: openrouter | google/gemini-3.5-flash | stage=critical_signals: 4/4 (100.0% >= 10.0% threshold) [length:4] (2026-12-27T20:46:24.613Z..2026-12-28T00:46:24.613Z)
 ```
 
 </details>

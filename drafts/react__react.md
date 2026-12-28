@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 251672 · **Generated:** 2026-12-27T18:35:37.214Z
+- **Stars:** 251674 · **Generated:** 2026-12-28T00:53:19.638Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("(DevTools) Regression Tests", "(Runtime) Release From CI", "(Runtime) Build and Test")
+CI: 2 workflows dark on main ("(DevTools) Regression Tests", "(Runtime) Release From CI")
 <!-- END TITLE -->
 
 ## Body
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### (DevTools) Regression Tests (`.github/workflows/devtools_regression_tests.yml`)
 
-- Latest run on `main`: https://github.com/react/react/actions/runs/52028765329 — dark (conclusion: `failure`), 2026-12-27 00:02 UTC
+- Latest run on `main`: https://github.com/react/react/actions/runs/52192018239 — dark (conclusion: `failure`), 2026-12-28 00:02 UTC
 - Dark since: 2026-12-20 00:02 UTC (first run of the current streak)
 - Job / step: `Download base build` → `Download react-devtools artifacts for base revision`
 - Likely cause: Could not download build as its conclusion was: failure
@@ -57,28 +57,6 @@ Could not download build as its conclusion was: failure
 ⠸ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
 0284397)
 Could not download build as its conclusion was: failure
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### (Runtime) Build and Test (`.github/workflows/runtime_build_and_test.yml`)
-
-- Latest run on `main`: https://github.com/react/react/actions/runs/51516586463 — dark (conclusion: `failure`), 2026-12-24 05:19 UTC
-- Dark since: 2026-12-24 05:17 UTC (first run of the current streak)
-- Job / step: `Runtime on Node 22.x (experimental, development)` → `Test the full runtime`
-- Likely cause: Tests:       2 failed, 35 skipped, 7387 passed, 7424 total
-
-<details><summary>End of the job log</summary>
-
-```
-Test Suites: 1 failed, 332 passed, 333 total
-Tests:       2 failed, 35 skipped, 7387 passed, 7424 total
-Snapshots:   302 passed, 302 total
-Time:        443.891 s
-Ran all test suites.
-error Command failed with exit code 1.
-info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
 ##[error]Process completed with exit code 1.
 ```
 

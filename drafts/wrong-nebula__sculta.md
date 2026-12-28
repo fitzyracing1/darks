@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/wrong-nebula/sculta/issues/new
-- **Stars:** 40217 · **Generated:** 2026-12-27T18:35:37.214Z
+- **Stars:** 40391 · **Generated:** 2026-12-28T00:53:19.638Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

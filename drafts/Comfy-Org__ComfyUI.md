@@ -1,25 +1,25 @@
 <!-- dark-draft: Comfy-Org/ComfyUI -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: Comfy-Org/ComfyUI
 
-- **Status:** resolved — lit again (2026-12-24); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Comfy-Org/ComfyUI/issues/new
-- **Stars:** 152758 · **Generated:** 2026-12-24T06:43:42.451Z
+- **Stars:** 153438 · **Generated:** 2026-12-28T00:53:19.638Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Generate Pydantic Stubs from api.comfy.org" workflow failing on master since 2026-12-21
+CI: "Generate Pydantic Stubs from api.comfy.org" workflow failing on master since 2026-12-28
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Generate Pydantic Stubs from api.comfy.org** workflow (`.github/workflows/update-api-stubs.yml`) on `master` has been failing since 2026-12-21. Here is what I saw, in case it's useful:
+Hi! The **Generate Pydantic Stubs from api.comfy.org** workflow (`.github/workflows/update-api-stubs.yml`) on `master` has been failing since 2026-12-28. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/Comfy-Org/ComfyUI/actions/runs/50698909370 — dark (conclusion: `failure`), 2026-12-21 00:09 UTC
-- Dark since: 2026-12-21 00:09 UTC (first run of the current streak)
+- Latest run on `master`: https://github.com/Comfy-Org/ComfyUI/actions/runs/52192847090 — dark (conclusion: `failure`), 2026-12-28 00:09 UTC
+- Dark since: 2026-12-28 00:09 UTC (first run of the current streak)
 - Job / step: `generate-models` → `Filter OpenAPI spec with Redocly`
 - Likely cause: Successfully installed MarkupSafe-3.0.4 annotated-types-0.8.0 anyio-4.16.0 argcomplete-3.9.3 black-26.10.1 certifi-2026.11.20 click-8.5.1 datamodel-code-generator-0.92.0 exceptiongroup-1.3.2 genson-1.4.0 h11-0.16.0 http…
 
@@ -29,9 +29,9 @@ Hi! The **Generate Pydantic Stubs from api.comfy.org** workflow (`.github/workfl
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
   0      0   0      0   0      0      0      0                              0
-100  2.18M   0  2.18M   0      0  6.86M      0                              0
-100  2.18M   0  2.18M   0      0  6.86M      0                              0
-100  2.18M   0  2.18M   0      0  6.86M      0                              0
+100  2.25M   0  2.25M   0      0 10.82M      0                              0
+100  2.25M   0  2.25M   0      0 10.81M      0                              0
+100  2.25M   0  2.25M   0      0 10.81M      0                              0
 Provide a valid path to the configuration file.
 ##[error]Process completed with exit code 2.
 ```
