@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DEEIX-AI/Winc/issues/new
-- **Stars:** 8093 · **Generated:** 2026-12-29T06:46:10.302Z
+- **Stars:** 8337 · **Generated:** 2026-12-29T12:42:13.188Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "CI" workflow failing on dev since 2026-12-29
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `dev` has been failing since 2026-12-29. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/DEEIX-AI/Winc/actions/runs/52463625765 — dark (conclusion: `failure`), 2026-12-29 06:21 UTC
+- Latest run on `dev`: https://github.com/DEEIX-AI/Winc/actions/runs/52517578429 — dark (conclusion: `failure`), 2026-12-29 12:10 UTC
 - Dark since: 2026-12-29 06:21 UTC (first run of the current streak)
 - Job / step: `test (macOS)`
 - Likely cause: The job was not acquired by Runner of type hosted even after multiple attempts

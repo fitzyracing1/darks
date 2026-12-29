@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 251686 · **Generated:** 2026-12-29T06:46:10.302Z
+- **Stars:** 251693 · **Generated:** 2026-12-29T12:42:13.188Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

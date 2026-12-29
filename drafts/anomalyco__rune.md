@@ -4,13 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 15256 · **Generated:** 2026-12-29T06:46:10.302Z
+- **Stars:** 15281 · **Generated:** 2026-12-29T12:42:13.188Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- macOS tests (`.github/workflows/macos-tests.yml`): [issue #13501](https://github.com/anomalyco/rune/issues/13501) "macOS tests: 143 failures on dev, 48 traced to three changes and most others dated"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("macOS tests", "Linux and Windows tests")
+CI: 2 workflows dark on dev ("Linux and Windows tests", "wasm size")
 <!-- END TITLE -->
 
 ## Body
@@ -18,46 +24,46 @@ CI: 2 workflows dark on dev ("macOS tests", "Linux and Windows tests")
 <!-- BEGIN BODY -->
 Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
 
-### macOS tests (`.github/workflows/macos-tests.yml`)
+### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52461685599 — dark (conclusion: `failure`), 2026-12-29 06:07 UTC
-- Dark since: 2026-12-15 18:49 UTC (first run of the current streak)
-- Job / step: `macOS — Shard 1 (foundation)` → `Run foundation crate tests`
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52498217706 — dark (conclusion: `failure`), 2026-12-29 10:10 UTC
+- Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
+- Job / step: `Linux — Shard 2b (rune-core-suite)` → `Run Shard 2b rune unit and integration tests (lavapipe)`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   0.061s] (9888/9888) rune-staging tests::write_texture_rect_writes_unaligned_subrects_without_clobbering_neighbors
-────────────
-     Summary [ 119.506s] 9888 tests run: 9885 passed, 3 failed, 16 skipped
-        FAIL [   0.030s] (5544/9888) rune-text layout::box_decos::tests::span_box_decorations_linear_visits_and_bit_exact_parity_across_ltr_rtl_and_bidi
-        FAIL [   0.017s] (5991/9888) rune-text layout::shape::append::tests::streamed_append_extends_trailing_span_and_handles_unclosed_lri
-        FAIL [   0.013s] (6986/9888) rune-text::shaper_hit_alloc mixed_script_variable_font_rtl_hit_performs_zero_per_run_allocations
+        FAIL [   0.214s] (7623/7635) rune::stationary_fold_paint_stability bottom_pinned_nested_growth_fold_text_stays_invariant_at_fractional_scales
+        FAIL [   0.193s] (7624/7635) rune::stationary_fold_paint_stability bottom_pinned_reversing_fold_and_empty_body_keep_zero_subpixel_drift
+        FAIL [   0.020s] (7625/7635) rune::stationary_fold_paint_stability detached_keep_on_screen_sticky_header_glyphs_stay_invariant_through_settle_and_reopen
+        FAIL [   0.190s] (7627/7635) rune::stationary_fold_paint_stability bottom_pinned_vertical_fold_inline_image_keeps_horizontal_and_vertical_snap
+        FAIL [   0.016s] (7628/7635) rune::stationary_fold_paint_stability horizontal_scroll_inline_image_glides_subpixel_on_x_and_keeps_y_snapped
+        FAIL [   0.168s] (7629/7635) rune::stationary_fold_paint_stability rounded_and_feathered_folds_preserve_interior_without_bleeding_shared_edge
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
 
 </details>
 
-### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
+### wasm size (`.github/workflows/wasm-size.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52448092499 — dark (conclusion: `failure`), 2026-12-29 04:21 UTC
-- Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Job / step: `Linux — Shard 4 (tools-and-matrix)` → `Run CLI, updater, ref, i18n, and psychoscript tests`
-- Likely cause: error: test run failed
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52466112274 — dark (conclusion: `failure`), 2026-12-29 06:39 UTC
+- Dark since: 2026-12-29 06:39 UTC (first run of the current streak)
+- Job / step: `kit-gallery wasm size ratchet` → `Check per-crate and per-module wasm size ratchet`
+- Likely cause: Wasm size ratchet: FAIL (baseline: perf/wasm-size-baseline.json, threshold: max(2%, 16,384 B))
 
 <details><summary>End of the job log</summary>
 
 ```
-        PASS [   0.410s] (307/308) rune-psychoscript ui::view::tests::version_hash_shared_list_budget_strings_and_getter_errors
-        PASS [   0.286s] (308/308) rune-psychoscript watch::tests::watch_debounces_multi_file_ts_saves_into_single_reload
-────────────
-     Summary [   2.518s] 308 tests run: 306 passed, 2 failed, 0 skipped
-        FAIL [   0.014s] ( 77/308) rune-psychoscript signal::tests::host_signal_fire_skips_quiet_signals_and_tracks_connect_once_and_wait
-        FAIL [   0.012s] (119/308) rune-psychoscript transform::jsx::hoist_tests::jsx_numeric_text_children_match_js_string_verbatim
-error: test run failed
-##[error]Process completed with exit code 100.
+   Compiling spell-wasm v0.1.0 (/home/runner/work/rune/rune/tools/spell-wasm)
+    Finished `release` profile [optimized] target(s) in 2.90s
+Built release in 493 s. Static folder: /home/runner/work/_temp/kit-gallery-web
+Wasm size ratchet: FAIL (baseline: perf/wasm-size-baseline.json, threshold: max(2%, 16,384 B))
+Regressions (1):
+  crate:rune_media_av: 15,647 -> 109,352 B (+93,705 B / +91.5 KiB, +598.9%; limit ±16,384 B)
+If this growth is intentional, refresh perf/wasm-size-baseline.json with --update in the same PR.
+##[error]Process completed with exit code 1.
 ```
 
 </details>

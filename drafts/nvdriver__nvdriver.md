@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/nvdriver/nvdriver/issues/new
-- **Stars:** 10685 · **Generated:** 2026-12-29T06:46:10.302Z
+- **Stars:** 10706 · **Generated:** 2026-12-29T12:42:13.188Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -25,7 +25,7 @@ CI: "Future-generation documentation" workflow getting cancelled on master since
 <!-- BEGIN BODY -->
 Hi! The **Future-generation documentation** workflow (`.github/workflows/generation-documentation.yml`) on `master` has been getting cancelled since 2026-12-28. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/nvdriver/nvdriver/actions/runs/52454607133 — dark (conclusion: `cancelled`), 2026-12-29 05:12 UTC
+- Latest run on `master`: https://github.com/nvdriver/nvdriver/actions/runs/52521336902 — dark (conclusion: `cancelled`), 2026-12-29 12:32 UTC
 - Dark since: 2026-12-28 11:58 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
