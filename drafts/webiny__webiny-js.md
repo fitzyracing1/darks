@@ -4,21 +4,23 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8055 · **Generated:** 2026-12-29T01:00:23.114Z
+- **Stars:** 8055 · **Generated:** 2026-12-29T06:46:10.302Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Rebuild Global Cache ("dev" branch)" workflow failing on next since 2026-10-10
+CI: 2 workflows dark on next ("Rebuild Global Cache ("dev" branch)", "Push")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Rebuild Global Cache ("dev" branch)** workflow (`.github/workflows/rebuildGlobalCacheDev.yml`) on `next` has been failing since 2026-10-10. Here is what I saw, in case it's useful:
+Hi! A few workflows on `next` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/52221152088 — dark (conclusion: `failure`), 2026-12-28 04:02 UTC
+### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
+
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/52446278214 — dark (conclusion: `failure`), 2026-12-29 04:07 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
 - Job / step: `Cache dependencies and packages` → `Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09`
 - Likely cause: The process '/usr/bin/git' failed with exit code 1
@@ -30,13 +32,19 @@ hint:
 hint: Disable this message with "git config set advice.defaultBranchName false"
 Initialized empty Git repository in /home/runner/work/webiny-js/webiny-js/dev/.git/
 The process '/usr/bin/git' failed with exit code 1
-Waiting 13 seconds before trying again
+Waiting 14 seconds before trying again
 The process '/usr/bin/git' failed with exit code 1
-Waiting 19 seconds before trying again
+Waiting 13 seconds before trying again
 ##[error]The process '/usr/bin/git' failed with exit code 1
 ```
 
 </details>
+
+### Push (`.github/workflows/push.yml`)
+
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/52431742215 — dark (conclusion: `failure`), 2026-12-29 02:16 UTC
+- Dark since: 2026-12-29 02:16 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
 
 If this is already known or expected, feel free to close. Thanks for maintaining webiny-js!
 

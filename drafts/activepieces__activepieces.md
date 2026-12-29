@@ -4,23 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 26362 · **Generated:** 2026-12-29T01:00:23.114Z
+- **Stars:** 26366 · **Generated:** 2026-12-29T06:46:10.302Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("DAST (ZAP) — Staging", "Release Self-Hosted")
+CI: "DAST (ZAP) — Staging" workflow failing on main since 2026-12-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **DAST (ZAP) — Staging** workflow (`.github/workflows/dast.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-### DAST (ZAP) — Staging (`.github/workflows/dast.yml`)
-
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/52214543635 — dark (conclusion: `failure`), 2026-12-28 03:08 UTC
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/52438621625 — dark (conclusion: `failure`), 2026-12-29 03:08 UTC
 - Dark since: 2026-12-01 03:11 UTC (first run of the current streak)
 - Job / step: `zap-dast` → `Acquire staging JWT`
 - Likely cause: Sign-in to staging failed (no token returned).
@@ -28,36 +26,14 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  98% (38680/39469)
-Updating files:  99% (39075/39469)
-Updating files: 100% (39469/39469)
-Updating files: 100% (39469/39469), done.
+Updating files:  98% (38769/39560)
+Updating files:  99% (39165/39560)
+Updating files: 100% (39560/39560)
+Updating files: 100% (39560/39560), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-3110ad21309bc4293b60fc7c438f7fd378cfd524
+1cfb4061638128c0506699d56637c7f77a4c685f
 ##[error]Sign-in to staging failed (no token returned).
-```
-
-</details>
-
-### Release Self-Hosted (`.github/workflows/release-self-hosted.yml`)
-
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/50987560576 — dark (conclusion: `failure`), 2026-12-22 06:09 UTC
-- Dark since: 2026-12-22 06:09 UTC (first run of the current streak)
-- Job / step: `cut` → `Fail if the tag already exists`
-- Likely cause: 0.95.0 is already released. A Cloud image carries the version of main when staging built it: merge the open sync PR that bumps main, or name a newer image.
-
-<details><summary>End of the job log</summary>
-
-```
- * [new ref]         c2a3d38e941483bbf8c26681023165d977f9ca06 -> origin/main
-Switched to a new branch 'main'
-branch 'main' set up to track 'origin/main'.
-c2a3d38e941483bbf8c26681023165d977f9ca06
-Prepare all required actions
-##[start-action display=Run TAG_RE='[0-9%5D+\.[0-9%5D+\.[0-9%5D+\.[a-f0-9%5D{40}\.(beta|pick)';id=history.pick]
-##[end-action id=history.pick;outcome=success;conclusion=success;duration_ms=98368]
-##[error]0.95.0 is already released. A Cloud image carries the version of main when staging built it: merge the open sync PR that bumps main, or name a newer image.
 ```
 
 </details>

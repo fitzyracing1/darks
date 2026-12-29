@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157572 · **Generated:** 2026-12-29T01:00:23.114Z
+- **Stars:** 157574 · **Generated:** 2026-12-29T06:46:10.302Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,21 +42,21 @@ FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
 
 ### A11y / IBM Equal Access Scans (`.github/workflows/a11y-scan.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/52207981975 — dark (conclusion: `failure`), 2026-12-28 02:14 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/52432363891 — dark (conclusion: `failure`), 2026-12-29 02:21 UTC
 - Dark since: 2026-12-26 02:12 UTC (first run of the current streak)
-- Job / step: `Python route scan (real backend, nightly)` → `Run Python Route Scan`
-- Likely cause: No files were found with the provided path: python-route-scan. No artifacts will be uploaded.
+- Job / step: `Playwright scan runner (shard 1)` → `Run IBM Equal Access Scans`
+- Likely cause: [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-admin-login-error-toast (dark) @release @workspace
 
 <details><summary>End of the job log</summary>
 
 ```
-    )
-    ^
-  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/upW-AjRuReTunZha/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 563, in wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 45000ms exceeded.
-Call log:
-  - navigating to "http://localhost:3000/flows", waiting until "domcontentloaded"
+    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-admin-login-empty (light) @release @workspace
+    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-login-empty (dark) @release @workspace
+    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-signup-empty (dark) @release @workspace
+    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-signup-mismatch (dark) @release @workspace
+    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-admin-login-empty (dark) @release @workspace
+    [chromium] › tests/a11y/auth-pages.a11y.spec.ts:241:11 › auth page accessibility › scans auth-admin-login-error-toast (dark) @release @workspace
+  20 passed (15.8m)
 ##[error]Process completed with exit code 1.
 ```
 
@@ -64,7 +64,7 @@ Call log:
 
 ### Nightly Build (`.github/workflows/nightly_build.yml`)
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/52194317889 — dark (conclusion: `failure`), 2026-12-28 00:21 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/52416510027 — dark (conclusion: `failure`), 2026-12-29 00:24 UTC
 - Dark since: 2026-12-28 00:21 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 

@@ -4,15 +4,9 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 86536 · **Generated:** 2026-12-29T01:00:23.114Z
+- **Stars:** 86616 · **Generated:** 2026-12-29T06:46:10.302Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Docker web image (`.github/workflows/docker-web.yml`): [issue #26418](https://github.com/storytold/photocraft/issues/26418) "docker-web.yml fails on the bot's grouped action-update PRs, which get no repository secrets"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -27,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52217581446 — dark (conclusion: `cancelled`), 2026-12-28 03:32 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52442290962 — dark (conclusion: `cancelled`), 2026-12-29 03:36 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -35,12 +29,12 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling kittest v0.5.0
-   Compiling memory-stats v1.2.0
-   Compiling open v5.4.5
    Compiling craft-haptics v0.1.0 (https://github.com/storytold/craft-libs?rev=a7a019e1a4b923a2cd3d75f367214e3d56f92c6f#a7a019e1)
    Compiling egui_kittest v0.37.0 (https://github.com/storytold/egui.git?rev=3825167ffcd80f99c1c72993f084d7cd86c50ba9#3825167f)
-   Compiling photocraft-testkit v0.24.6 (/Users/runner/work/photocraft/photocraft/crates/testkit)
+   Compiling photocraft-engine-vector v0.26.0 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
+   Compiling photocraft-engine-paint v0.26.0 (/Users/runner/work/photocraft/photocraft/crates/engine-paint)
+   Compiling photocraft-engine v0.26.0 (/Users/runner/work/photocraft/photocraft/crates/engine)
+   Compiling photocraft-testkit v0.26.0 (/Users/runner/work/photocraft/photocraft/crates/testkit)
    Compiling wat v1.263.0
 ##[error]The operation was canceled.
 ```
@@ -49,17 +43,17 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52209535760 — dark (conclusion: `failure`), 2026-12-28 02:26 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52434749437 — dark (conclusion: `failure`), 2026-12-29 02:39 UTC
 - Dark since: 2026-12-24 02:25 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
-- Likely cause: The action has timed out.
+- Likely cause: warning: build failed, waiting for other jobs to finish...
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling craft-nightly v0.1.0 (https://github.com/storytold/craft-libs?rev=8f3fc7dd9ffcd3c845f9d0374ac551fc5fd3c354#8f3fc7dd)
-   Compiling photocraft-web v0.24.6 (/home/runner/work/photocraft/photocraft/apps/photocraft-web)
-   Compiling photocraft-oil-round-proof v0.24.6 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
+   Compiling cap v0.1.2
+   Compiling photocraft-web v0.26.0 (/home/runner/work/photocraft/photocraft/apps/photocraft-web)
+   Compiling photocraft-oil-round-proof v0.26.0 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
 error: could not compile `photocraft-ui-egui` (lib test)
 Caused by:
   process didn't exit successfully: `/root/.rustup/toolchains/1.100.0-x86_64-unknown-freebsd/bin/rustc --crate-name photocraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=diagnostic-rende…
