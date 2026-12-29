@@ -4,36 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66025 · **Generated:** 2026-12-28T18:38:22.469Z
+- **Stars:** 66026 · **Generated:** 2026-12-29T01:00:23.114Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Github Actions" workflow failing on main since 2026-12-28
+CI: "Release" workflow failing on main since 2026-12-29
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-28. Here is what I saw, in case it's useful:
+Hi! The **Release** workflow (`.github/workflows/release.yml`) on `main` has been failing since 2026-12-29. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/52340158777 — dark (conclusion: `failure`), 2026-12-28 16:46 UTC
-- Dark since: 2026-12-28 06:35 UTC (first run of the current streak)
-- Job / step: `lint` → `Run yarn lint`
-- Likely cause: Expected { after 'if' condition (lib/output/ManifestPlugin.js:302)
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/52419027820 — dark (conclusion: `failure`), 2026-12-29 00:42 UTC
+- Dark since: 2026-12-29 00:42 UTC (first run of the current streak)
+- Job / step: `trigger-documentation-update` → `Dispatch workflow`
+- Likely cause: Unhandled error: HttpError: Resource not accessible by integration - https://docs.github.com/rest/actions/workflows#create-a-workflow-dispatch-event
 
 <details><summary>End of the job log</summary>
 
 ```
-lib/javascript/data.js is up to date
-lib/javascript/syntax-printer-data.js is up to date
-lib/javascript/parse-error-codes.js is up to date
-lib/javascript/field-goals.js is up to date
-43 of 43 schemas derive from their sources, 43 byte for byte.
-$ yarn lint:code
-/home/runner/work/webpack/webpack/lib/output/ManifestPlugin.js
-##[error]  302:9  error  Expected { after 'if' condition  curly
+Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+Complete job name: trigger-documentation-update
+##[warning]Input 'app-id' has been deprecated with message: Use 'client-id' instead.
+Inputs 'owner' and 'repositories' are not set. Creating token for this repository (webpack/webpack).
+[@octokit/request] "POST https://api.github.com/repos/webpack/webpack-doc-kit/actions/workflows/release.yml/dispatches" is deprecated. It is scheduled to be removed on Fri, 10 Mar 2028 00:00:00 GMT. See https://docs.git…
+POST /repos/webpack/webpack-doc-kit/actions/workflows/release.yml/dispatches - 403 with id 3801:63E09:3B9F86:AD3593:6B330229 in 243ms
+RequestError [HttpError]: Resource not accessible by integration - https://docs.github.com/rest/actions/workflows#create-a-workflow-dispatch-event
+##[error]Unhandled error: HttpError: Resource not accessible by integration - https://docs.github.com/rest/actions/workflows#create-a-workflow-dispatch-event
 ```
 
 </details>

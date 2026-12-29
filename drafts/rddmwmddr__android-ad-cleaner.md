@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rddmwmddr/android-ad-cleaner/issues/new
-- **Stars:** 10009 · **Generated:** 2026-12-28T18:38:22.469Z
+- **Stars:** 10010 · **Generated:** 2026-12-29T01:00:23.114Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### triage-audit (`.github/workflows/triage-audit.yml`)
 
-- Latest run on `main`: https://github.com/rddmwmddr/android-ad-cleaner/actions/runs/52178793862 — dark (conclusion: `failure`), 2026-12-27 22:07 UTC
+- Latest run on `main`: https://github.com/rddmwmddr/android-ad-cleaner/actions/runs/52396030500 — dark (conclusion: `failure`), 2026-12-28 22:08 UTC
 - Dark since: 2026-12-02 22:12 UTC (first run of the current streak)
 - Job / step: `triage-audit` → `审计标签集`
 - Likely cause: #1616  doc.triage.one-category-label  (无标签)

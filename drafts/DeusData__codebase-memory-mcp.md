@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50437 · **Generated:** 2026-12-28T18:38:22.469Z
+- **Stars:** 50441 · **Generated:** 2026-12-29T01:00:23.114Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -43,18 +43,18 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/51660708245 — dark (conclusion: `failure`), 2026-12-24 20:21 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/52378001788 — dark (conclusion: `failure`), 2026-12-28 20:21 UTC
 - Dark since: 2026-12-24 20:21 UTC (first run of the current streak)
-- Job / step: `test / test-windows (windows-11-arm, CLANGARM64, aarch64, 2/4)` → `Test`
+- Job / step: `test / test-unix (ubuntu-22.04-arm, gcc, g++, 1/2)` → `Test`
 - Likely cause: failing-suite logs kept in build/c/test-logs/failed (1 suite log(s) + results.txt)
 
 <details><summary>End of the job log</summary>
 
 ```
-  37 passed, 1 failed, 25 skipped
+    #10 0xaae3717a9fec in _start (/home/runner/work/codebase-memory-mcp/codebase-memory-mcp/build/c/test-runner+0x7f29fec)
+==129423==ABORTING
 ────────────────────────────────────────────
-────────────────────────────────────────────
-  2518 passed, 1 failed, 37 skipped  (220 suites, 4 jobs)
+  5604 passed, 0 failed, 5 skipped  (222 suites, 4 jobs)
 ────────────────────────────────────────────
 failing-suite logs kept in build/c/test-logs/failed (1 suite log(s) + results.txt)
 make: *** [Makefile.cbm:1327: test-par] Error 1

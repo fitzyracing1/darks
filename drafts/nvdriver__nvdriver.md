@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/nvdriver/nvdriver/issues/new
-- **Stars:** 10651 · **Generated:** 2026-12-28T18:38:22.469Z
+- **Stars:** 10671 · **Generated:** 2026-12-29T01:00:23.114Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Skipped: upstream already tracking
 
-- Build gate (`.github/workflows/build.yml`): [issue #3866](https://github.com/nvdriver/nvdriver/issues/3866) "Build gate failed on master: ERROR: test_hmm_adapter_full_enabled (test_hmm_adapter.HmmAdapterHostTests.test_hmm_adapte", [issue #3848](https://github.com/nvdriver/nvdriver/issues/3848) "Build gate failed on master: ERROR: test_pci_driver_probe_sriov_remove_shutdown_and_aer (test_pci_driver_host.PciDriver"
+- Build gate (`.github/workflows/build.yml`): [issue #4365](https://github.com/nvdriver/nvdriver/issues/4365) "CI queue backlog (~2,400 queued runs / ~2.5h wait) — suggestions for build.yml & PR throughput", [issue #3866](https://github.com/nvdriver/nvdriver/issues/3866) "Build gate failed on master: ERROR: test_hmm_adapter_full_enabled (test_hmm_adapter.HmmAdapterHostTests.test_hmm_adapte", [issue #3848](https://github.com/nvdriver/nvdriver/issues/3848) "Build gate failed on master: ERROR: test_pci_driver_probe_sriov_remove_shutdown_and_aer (test_pci_driver_host.PciDriver"
 
 These workflows are left out of the body below.
 
@@ -25,7 +25,7 @@ CI: "Future-generation documentation" workflow getting cancelled on master since
 <!-- BEGIN BODY -->
 Hi! The **Future-generation documentation** workflow (`.github/workflows/generation-documentation.yml`) on `master` has been getting cancelled since 2026-12-28. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/nvdriver/nvdriver/actions/runs/52358705429 — dark (conclusion: `cancelled`), 2026-12-28 18:31 UTC
+- Latest run on `master`: https://github.com/nvdriver/nvdriver/actions/runs/52391889696 — dark (conclusion: `cancelled`), 2026-12-28 21:43 UTC
 - Dark since: 2026-12-28 11:58 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
