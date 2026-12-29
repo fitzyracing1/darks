@@ -4,20 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/blood/issues/new
-- **Stars:** 21299 · **Generated:** 2026-12-29T12:42:13.188Z
+- **Stars:** 22129 · **Generated:** 2026-12-29T18:39:01.569Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Windows Native CI (`.github/workflows/windows.yml`): [issue #11273](https://github.com/anomalyco/blood/issues/11273) "Publish Windows ARM64 (aarch64-pc-windows-msvc) compiler and tool release archives", [issue #354](https://github.com/anomalyco/blood/issues/354) "compiler --emit staticlib for Windows and Intel Macs", [issue #10745](https://github.com/anomalyco/blood/issues/10745) "Windows ARM64: add native self-hosting and C ABI checks to nightly CI"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("ci", "nightly")
+CI: 3 workflows dark on dev ("ci", "nightly", "Ratchet diff")
 <!-- END TITLE -->
 
 ## Body
@@ -27,7 +21,7 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### ci (`.github/workflows/ci.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/52520357231 — dark (conclusion: `cancelled`), 2026-12-29 12:26 UTC
+- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/52585421416 — dark (conclusion: `cancelled`), 2026-12-29 18:25 UTC
 - Dark since: 2026-12-29 06:31 UTC (first run of the current streak)
 - Likely cause: run cancelled
 
@@ -52,6 +46,12 @@ JSON /home/runner/_work/_temp/bconform-report.json
 ```
 
 </details>
+
+### Ratchet diff (`.github/workflows/ratchet-diff.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/52585409274 — dark (conclusion: `cancelled`), 2026-12-29 18:25 UTC
+- Dark since: 2026-12-29 18:25 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining blood!
 

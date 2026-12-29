@@ -4,14 +4,8 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ruvnet/ruflo/issues/new
-- **Stars:** 85587 · **Generated:** 2026-12-29T12:42:13.188Z
+- **Stars:** 85609 · **Generated:** 2026-12-29T18:39:01.569Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- V3 CI/CD Pipeline (`.github/workflows/v3-ci.yml`): [issue #5468](https://github.com/ruvnet/ruflo/issues/5468) "verification HIGH: v3-ci.yml failing on main"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 

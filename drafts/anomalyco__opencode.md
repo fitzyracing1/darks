@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 237441 · **Generated:** 2026-12-29T12:42:13.188Z
+- **Stars:** 237550 · **Generated:** 2026-12-29T18:39:01.569Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "check-cli-rs" workflow failing on dev since 2026-12-29
+CI: 2 workflows dark on dev ("check-cli-rs", "release")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **check-cli-rs** workflow (`.github/workflows/check-cli-rs.yml`) on `dev` has been failing since 2026-12-29. Here is what I saw, in case it's useful:
+Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
+
+### check-cli-rs (`.github/workflows/check-cli-rs.yml`)
 
 - Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/52519388936 — dark (conclusion: `failure`), 2026-12-29 12:21 UTC
 - Dark since: 2026-12-29 06:26 UTC (first run of the current streak)
@@ -34,6 +36,28 @@ error: 1 target failed:
     `-p opencode-tui --test all`
 error: script "cargo" exited with code 101
 ##[error]Process completed with exit code 101.
+```
+
+</details>
+
+### release (`.github/workflows/release.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/52520141056 — dark (conclusion: `failure`), 2026-12-29 12:25 UTC
+- Dark since: 2026-12-29 12:25 UTC (first run of the current streak)
+- Job / step: `build-node (darwin-arm64, blacksmith-6vcpu-macos-26)` → `Verify bundled models catalog`
+- Likely cause: at /Users/runner/_work/opencode/opencode/packages/cli/script/catalog-smoke.ts:37:13 (packages/cli/script/catalog-smoke.ts:37)
+
+<details><summary>End of the job log</summary>
+
+```
+34 | if (bundled.join("\n") !== fetched.join("\n")) {
+35 |   const missing = fetched.filter((model) => !bundled.includes(model))
+36 |   const extra = bundled.filter((model) => !fetched.includes(model))
+37 |   throw new Error(
+                 ^
+error: /Users/runner/_work/opencode/opencode/packages/cli/dist/node/cli-node-darwin-arm64/bin/opencode2-node bundles a different models.dev catalog than /Users/runner/_work/_temp/in/models-catalog/api.json: missing ; ex…
+      at /Users/runner/_work/opencode/opencode/packages/cli/script/catalog-smoke.ts:37:13
+##[error]
 ```
 
 </details>

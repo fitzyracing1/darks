@@ -4,19 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
-- **Stars:** 8055 · **Generated:** 2026-12-29T12:42:13.188Z
+- **Stars:** 8055 · **Generated:** 2026-12-29T18:39:01.569Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Rebuild Global Cache ("dev" branch)" workflow failing on next since 2026-10-10
+CI: 2 workflows dark on next ("Rebuild Global Cache ("dev" branch)", "Push")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Rebuild Global Cache ("dev" branch)** workflow (`.github/workflows/rebuildGlobalCacheDev.yml`) on `next` has been failing since 2026-10-10. Here is what I saw, in case it's useful:
+Hi! A few workflows on `next` have been dark recently. Details below, in case they're useful:
+
+### Rebuild Global Cache ("dev" branch) (`.github/workflows/rebuildGlobalCacheDev.yml`)
 
 - Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/52446278214 — dark (conclusion: `failure`), 2026-12-29 04:07 UTC
 - Dark since: 2026-10-10 04:04 UTC (first run of the current streak)
@@ -37,6 +39,12 @@ Waiting 13 seconds before trying again
 ```
 
 </details>
+
+### Push (`.github/workflows/push.yml`)
+
+- Latest run on `next`: https://github.com/webiny/webiny-js/actions/runs/52544624331 — dark (conclusion: `failure`), 2026-12-29 14:45 UTC
+- Dark since: 2026-12-29 12:30 UTC (first run of the current streak)
+- Likely cause: no cause found in annotations
 
 If this is already known or expected, feel free to close. Thanks for maintaining webiny-js!
 

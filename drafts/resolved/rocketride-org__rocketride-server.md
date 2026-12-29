@@ -1,8 +1,8 @@
 <!-- dark-draft: rocketride-org/rocketride-server -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: rocketride-org/rocketride-server
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-29); nothing to file
 - **Would be filed at:** https://github.com/rocketride-org/rocketride-server/issues/new
 - **Stars:** 19775 · **Generated:** 2026-12-29T12:42:13.188Z
 - Nothing in this file has been sent anywhere.
