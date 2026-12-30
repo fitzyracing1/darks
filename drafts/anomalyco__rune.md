@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 15390 · **Generated:** 2026-12-30T06:43:41.127Z
+- **Stars:** 15426 · **Generated:** 2026-12-30T12:38:18.117Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "Linux and Windows tests" workflow failing on dev since 2026-12-17
 <!-- BEGIN BODY -->
 Hi! The **Linux and Windows tests** workflow (`.github/workflows/linux-windows-tests.yml`) on `dev` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52677159626 — dark (conclusion: `failure`), 2026-12-30 04:13 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52728106221 — dark (conclusion: `failure`), 2026-12-30 10:10 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Job / step: `Linux — Shard 2b (rune-core-suite)` → `Run Shard 2b rune unit and integration tests (lavapipe)`
+- Job / step: `Linux — Shard 3 (kit-and-web-apps)` → `Run rune-kit, rune-headless, rune-mermaid, rune-www, kit-gallery, rune-fx, rune-knobs, rune-perf-monitor, rune-light, and rune-theme-opencode tests`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   0.496s] (4188/7655) rune::render_suites render::test_suites::upload_suite::windfoil_rebind_tests::windfoil_adoption_with_multiple_pages_rebinds_once_and_preserves_texels
-        FAIL [   0.024s] (4652/7655) rune::runtime_input runtime::input::gesture::wheel::tests::forward_wheel_to_edge_reversal_and_prior_vertical_run_switch
-        FAIL [   0.016s] (5865/7655) rune::runtime_misc runtime::frame::idle_paint::draw_tests::pull_video_surface_stays_gated_for_idle_skip_and_loop_step
-        FAIL [   0.041s] (6675/7655) rune::runtime_scroll_sel_web runtime::scroll::fling::decel_tests::tx_fling_with_constant_deceleration_matches_exact_analytic_travel_and_duration
-        FAIL [   0.038s] (6896/7655) rune::runtime_scroll_sel_web runtime::scroll::touch_coast_tests::slow_touch_lifts_below_min_fling_vel_stop_without_coasting
-        FAIL [   0.021s] (7500/7655) rune::runtime_scroll_sel_web runtime::web::a11y::tests::mac_meta_copy_and_select_all_work_on_selectable_text
+        FAIL [   0.209s] (1351/4908) rune-kit::integration table_virtual_columns::keyboard_focus_and_caret_browsing_survive_horizontal_scroll_out_of_view
+        FAIL [   0.021s] (1542/4908) rune-kit::markdown markdown_hard_breaks::selection_geometry_and_drag_across_soft_break_lines
+        FAIL [   0.095s] (1983/4908) rune-kit-core containers::rolling_text::tests::rolled_digits_keep_identical_baseline_at_fractional_scales
+        FAIL [   0.067s] (2971/4908) rune-kit-core markdown::table::motion_tests::entry_tests::streamed_value_appended_during_a_wrap_keeps_the_prefix_on_its_arc
+        FAIL [   0.218s] (3995/4908) rune-kit-core swipe_row::tests::touch_partial_swipe_reveals_actions_and_switches_single_open_row
+        FAIL [   0.148s] (4367/4908) rune-light::render targets::without_gi_nothing_gi_is_allocated_or_recorded
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```

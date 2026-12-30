@@ -4,15 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 216006 · **Generated:** 2026-12-30T06:43:41.127Z
+- **Stars:** 216032 · **Generated:** 2026-12-30T12:38:18.117Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on master ("Security: Sync from Public", "Security: Sync Bundle Branches", "Test: Benchmark Nightly")
+CI: 2 workflows dark on master ("Security: Sync from Public", "Build: Benchmark Image")
 <!-- END TITLE -->
 
 ## Body
@@ -22,21 +21,31 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52693360855 — dark (conclusion: `skipped`), 2026-12-30 06:17 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52747756939 — dark (conclusion: `skipped`), 2026-12-30 12:14 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 
-### Security: Sync Bundle Branches (`.github/workflows/sec-sync-bundle-branches.yml`)
+### Build: Benchmark Image (`.github/workflows/build-benchmark-image.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52668696738 — dark (conclusion: `skipped`), 2026-12-30 03:10 UTC
-- Dark since: 2026-12-30 03:10 UTC (first run of the current streak)
-- Likely cause: run skipped
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52744880785 — dark (conclusion: `failure`), 2026-12-30 11:56 UTC
+- Dark since: 2026-12-30 11:56 UTC (first run of the current streak)
+- Job / step: `build` → `Build`
+- Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c pnpm install --frozen-lockfile" did not complete successfully: exit code: 1
 
-### Test: Benchmark Nightly (`.github/workflows/test-benchmark-nightly.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/52671857713 — dark (conclusion: `cancelled`), 2026-12-30 03:33 UTC
-- Dark since: 2026-12-30 03:33 UTC (first run of the current streak)
-- Likely cause: run cancelled
+```
+  45 | >>> RUN pnpm install --frozen-lockfile
+  46 |
+  47 |     # TS config files
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c pnpm install --frozen-lockfile" did not complete successfully: exit code: 1
+builder-d86f418d-1c01-42c1-ad0f-77b902942427/builder-d86f418d-1c01-42c1-ad0f-77b9029424270/jnwugt6odxc34xkuyhqlzx377
+Build summary disabled
+##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c pnpm install --frozen-lockfile" did not complete successfully: exit code: 1
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining n8n!
 

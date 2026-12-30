@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170511 · **Generated:** 2026-12-30T06:43:41.127Z
+- **Stars:** 170510 · **Generated:** 2026-12-30T12:38:18.117Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 7 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Build docker images (scheduled)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +4 more)
+CI: 8 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Build docker images (scheduled)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +5 more)
 <!-- END TITLE -->
 
 ## Body
@@ -66,6 +66,28 @@ Build summary supported!
 - Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52662557632 — dark (conclusion: `failure`), 2026-12-30 02:24 UTC
 - Dark since: 2026-12-30 02:24 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
+
+### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/52662617172 — dark (conclusion: `failure`), 2026-12-30 02:25 UTC
+- Dark since: 2026-12-30 02:25 UTC (first run of the current streak)
+- Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-12xlarge-cache)` → `Run all pipeline tests on GPU`
+- Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
+
+<details><summary>End of the job log</summary>
+
+```
+FAILED tests/pipelines/test_pipelines_keypoint_matching.py::KeypointMatchingPipelineTests::test_single_pair - torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_large_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
+FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+===== 145 failed, 157 passed, 11 skipped, 41 warnings in 825.90s (0:13:45) =====
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/625c1000-03f8-11f2-a93d-cf810fdce90e.sh], exit code 1
+```
+
+</details>
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 

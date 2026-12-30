@@ -3,7 +3,7 @@
   "drafts": {
     "public-apis/public-apis": {
       "repo": "public-apis/public-apis",
-      "stars": 507212,
+      "stars": 507288,
       "file": "drafts/public-apis__public-apis.md",
       "state": "ready",
       "title": "CI: 2 workflows dark on master (\"Tests of push & pull\", \"Validate links\")",
@@ -14,7 +14,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "public-apis/public-apis#.github/workflows/test_of_push_and_pull.yml": {
           "v": 4,
@@ -64,24 +64,26 @@
     },
     "nousresearch/hermes-agent": {
       "repo": "NousResearch/hermes-agent",
-      "stars": 277700,
+      "stars": 277882,
       "file": "drafts/NousResearch__hermes-agent.md",
       "state": "duplicate",
       "title": "CI: 2 workflows dark on main (\"Language pack catalog update\", \"Desktop dependency cache warm\")",
       "keys": [
-        "NousResearch/hermes-agent#.github/workflows/docker.yml"
+        "NousResearch/hermes-agent#.github/workflows/docker.yml",
+        "NousResearch/hermes-agent#.github/workflows/ci.yaml"
       ],
       "approved": false,
       "hint": null,
       "duplicateLinks": [
-        "https://github.com/NousResearch/hermes-agent/issues/155129"
+        "https://github.com/NousResearch/hermes-agent/issues/155129",
+        "https://github.com/NousResearch/hermes-agent/issues/152690"
       ],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "NousResearch/hermes-agent#.github/workflows/docker.yml": {
           "v": 4,
-          "run": "https://github.com/NousResearch/hermes-agent/actions/runs/52694041664",
-          "fetchedAt": "2026-12-30T06:43:54.365Z",
+          "run": "https://github.com/NousResearch/hermes-agent/actions/runs/52748804645",
+          "fetchedAt": "2026-12-30T12:38:39.682Z",
           "branch": "main",
           "fullName": "NousResearch/hermes-agent",
           "duplicates": [
@@ -93,12 +95,28 @@
             }
           ],
           "fix": null
+        },
+        "NousResearch/hermes-agent#.github/workflows/ci.yaml": {
+          "v": 4,
+          "run": "https://github.com/NousResearch/hermes-agent/actions/runs/52748804763",
+          "fetchedAt": "2026-12-30T12:38:42.630Z",
+          "branch": "main",
+          "fullName": "NousResearch/hermes-agent",
+          "duplicates": [
+            {
+              "number": 152690,
+              "title": "CI: a growing share of ci.yaml runs end at creation with zero jobs (\"workflow file issue\"), including pushes to main",
+              "url": "https://github.com/NousResearch/hermes-agent/issues/152690",
+              "isPr": false
+            }
+          ],
+          "fix": null
         }
       }
     },
     "react/react": {
       "repo": "react/react",
-      "stars": 251712,
+      "stars": 251720,
       "file": "drafts/react__react.md",
       "state": "ready",
       "title": "CI: 2 workflows dark on main (\"(DevTools) Regression Tests\", \"(Runtime) Release From CI\")",
@@ -109,7 +127,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "react/react#.github/workflows/devtools_regression_tests.yml": {
           "v": 4,
@@ -199,44 +217,47 @@
     },
     "n8n-io/n8n": {
       "repo": "n8n-io/n8n",
-      "stars": 216006,
+      "stars": 216032,
       "file": "drafts/n8n-io__n8n.md",
       "state": "ready",
-      "title": "CI: 3 workflows dark on master (\"Security: Sync from Public\", \"Security: Sync Bundle Branches\", \"Test: Benchmark Nightly\")",
+      "title": "CI: 2 workflows dark on master (\"Security: Sync from Public\", \"Build: Benchmark Image\")",
       "keys": [
         "n8n-io/n8n#.github/workflows/sec-sync-public-to-private.yml",
-        "n8n-io/n8n#.github/workflows/sec-sync-bundle-branches.yml",
-        "n8n-io/n8n#.github/workflows/test-benchmark-nightly.yml"
+        "n8n-io/n8n#.github/workflows/build-benchmark-image.yml"
       ],
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "n8n-io/n8n#.github/workflows/sec-sync-public-to-private.yml": {
           "v": 4,
-          "run": "https://github.com/n8n-io/n8n/actions/runs/52693360855",
-          "fetchedAt": "2026-12-30T06:44:06.231Z",
+          "run": "https://github.com/n8n-io/n8n/actions/runs/52747756939",
+          "fetchedAt": "2026-12-30T12:38:57.126Z",
           "branch": "master",
           "fullName": "n8n-io/n8n",
           "duplicates": [],
           "fix": null
         },
-        "n8n-io/n8n#.github/workflows/sec-sync-bundle-branches.yml": {
+        "n8n-io/n8n#.github/workflows/build-benchmark-image.yml": {
           "v": 4,
-          "run": "https://github.com/n8n-io/n8n/actions/runs/52668696738",
-          "fetchedAt": "2026-12-30T06:44:09.076Z",
+          "run": "https://github.com/n8n-io/n8n/actions/runs/52744880785",
+          "fetchedAt": "2026-12-30T12:38:59.953Z",
           "branch": "master",
           "fullName": "n8n-io/n8n",
-          "duplicates": [],
-          "fix": null
-        },
-        "n8n-io/n8n#.github/workflows/test-benchmark-nightly.yml": {
-          "v": 4,
-          "run": "https://github.com/n8n-io/n8n/actions/runs/52671857713",
-          "fetchedAt": "2026-12-30T06:44:11.969Z",
-          "branch": "master",
-          "fullName": "n8n-io/n8n",
+          "job": "build",
+          "step": "Build",
+          "logCause": "buildx failed with: ERROR: failed to build: failed to solve: process \"/bin/sh -c pnpm install --frozen-lockfile\" did not complete successfully: exit code: 1",
+          "tail": [
+            "  45 | >>> RUN pnpm install --frozen-lockfile",
+            "  46 |",
+            "  47 |     # TS config files",
+            "--------------------",
+            "ERROR: failed to build: failed to solve: process \"/bin/sh -c pnpm install --frozen-lockfile\" did not complete successfully: exit code: 1",
+            "builder-d86f418d-1c01-42c1-ad0f-77b902942427/builder-d86f418d-1c01-42c1-ad0f-77b9029424270/jnwugt6odxc34xkuyhqlzx377",
+            "Build summary disabled",
+            "##[error]buildx failed with: ERROR: failed to build: failed to solve: process \"/bin/sh -c pnpm install --frozen-lockfile\" did not complete successfully: exit code: 1"
+          ],
           "duplicates": [],
           "fix": null
         }
@@ -244,7 +265,7 @@
     },
     "tensorflow/tensorflow": {
       "repo": "tensorflow/tensorflow",
-      "stars": 200445,
+      "stars": 200446,
       "file": "drafts/tensorflow__tensorflow.md",
       "state": "ready",
       "title": "CI: \"Creates a GitHub Issue when a PR Rolled back via Commit to Master\" workflow not completing (runs skipped) on master since 2026-10-13",
@@ -254,12 +275,12 @@
       "approved": false,
       "hint": "latest run was skipped, not failed — probably not worth filing",
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "tensorflow/tensorflow#.github/workflows/issue-on-pr-rollback.yml": {
           "v": 4,
-          "run": "https://github.com/tensorflow/tensorflow/actions/runs/52691088144",
-          "fetchedAt": "2026-12-30T06:44:17.484Z",
+          "run": "https://github.com/tensorflow/tensorflow/actions/runs/52746938357",
+          "fetchedAt": "2026-12-30T12:39:05.678Z",
           "branch": "master",
           "fullName": "tensorflow/tensorflow",
           "duplicates": [],
@@ -309,7 +330,7 @@
     },
     "avelino/awesome-go": {
       "repo": "avelino/awesome-go",
-      "stars": 202788,
+      "stars": 202844,
       "file": "drafts/avelino__awesome-go.md",
       "state": "ready",
       "title": "CI: \"Check For Stale Repositories\" workflow failing on main since 2026-12-27",
@@ -319,7 +340,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "avelino/awesome-go#.github/workflows/run-check.yaml": {
           "v": 4,
@@ -347,23 +368,24 @@
     },
     "huggingface/transformers": {
       "repo": "huggingface/transformers",
-      "stars": 170511,
+      "stars": 170510,
       "file": "drafts/huggingface__transformers.md",
       "state": "ready",
-      "title": "CI: 7 workflows dark on main (\"Self-hosted runner (nightly-past-ci-caller)\", \"Build docker images (scheduled)\", \"Self-hosted runner (Intel Gaudi3 scheduled CI caller)\", +4 more)",
+      "title": "CI: 8 workflows dark on main (\"Self-hosted runner (nightly-past-ci-caller)\", \"Build docker images (scheduled)\", \"Self-hosted runner (Intel Gaudi3 scheduled CI caller)\", +5 more)",
       "keys": [
         "huggingface/transformers#.github/workflows/self-nightly-past-ci-caller.yml",
         "huggingface/transformers#.github/workflows/build-docker-images.yml",
         "huggingface/transformers#.github/workflows/self-scheduled-intel-gaudi3-caller.yml",
         "huggingface/transformers#.github/workflows/doctests.yml",
         "huggingface/transformers#.github/workflows/self-scheduled-flash-attn-caller.yml",
+        "huggingface/transformers#.github/workflows/self-scheduled-caller.yml",
         "huggingface/transformers#.github/workflows/vllm-ci-caller.yml",
         "huggingface/transformers#.github/workflows/sglang-ci-caller.yml"
       ],
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "huggingface/transformers#.github/workflows/self-nightly-past-ci-caller.yml": {
           "v": 4,
@@ -422,6 +444,28 @@
           "fetchedAt": "2026-12-30T06:44:48.163Z",
           "branch": "main",
           "fullName": "huggingface/transformers",
+          "duplicates": [],
+          "fix": null
+        },
+        "huggingface/transformers#.github/workflows/self-scheduled-caller.yml": {
+          "v": 4,
+          "run": "https://github.com/huggingface/transformers/actions/runs/52662617172",
+          "fetchedAt": "2026-12-30T12:39:30.558Z",
+          "branch": "main",
+          "fullName": "huggingface/transformers",
+          "job": "Torch pipeline CI / PyTorch pipelines (aws-g5-12xlarge-cache)",
+          "step": "Run all pipeline tests on GPU",
+          "logCause": "Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/625c1000-03f8-11f2-a93d-cf810fdce90e.sh], exit code 1",
+          "tail": [
+            "FAILED tests/pipelines/test_pipelines_keypoint_matching.py::KeypointMatchingPipelineTests::test_single_pair - torch.AcceleratorError: CUDA error: unknown error",
+            "Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.",
+            "FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_large_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART",
+            "FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART",
+            "FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt_fp16 - torch.AcceleratorError: CUDA error: unknown error",
+            "Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.",
+            "===== 145 failed, 157 passed, 11 skipped, 41 warnings in 825.90s (0:13:45) =====",
+            "##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/625c1000-03f8-11f2-a93d-cf810fdce90e.sh], exit code 1"
+          ],
           "duplicates": [],
           "fix": null
         },
@@ -569,7 +613,7 @@
     },
     "langchain-ai/langchain": {
       "repo": "langchain-ai/langchain",
-      "stars": 151342,
+      "stars": 151357,
       "file": "drafts/langchain-ai__langchain.md",
       "state": "ready",
       "title": "CI: \"⏰ Integration Tests\" workflow failing on master since 2026-10-09",
@@ -579,7 +623,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "langchain-ai/langchain#.github/workflows/integration_tests.yml": {
           "v": 4,
@@ -719,13 +763,12 @@
     },
     "google-gemini/gemini-cli": {
       "repo": "google-gemini/gemini-cli",
-      "stars": 110409,
+      "stars": 110418,
       "file": "drafts/google-gemini__gemini-cli.md",
       "state": "ready",
       "title": "CI: 3 workflows dark on main (\"📋 Gemini Scheduled Issue Triage\", \"🧠 Gemini CLI Bot: Brain\", \"Performance Tests: Nightly\")",
       "keys": [
         "google-gemini/gemini-cli#.github/workflows/gemini-scheduled-issue-triage.yml",
-        "google-gemini/gemini-cli#.github/workflows/release-nightly.yml",
         "google-gemini/gemini-cli#.github/workflows/gemini-cli-bot-brain.yml",
         "google-gemini/gemini-cli#.github/workflows/memory-nightly.yml",
         "google-gemini/gemini-cli#.github/workflows/perf-nightly.yml"
@@ -733,15 +776,14 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [
-        "https://github.com/google-gemini/gemini-cli/issues/31171",
         "https://github.com/google-gemini/gemini-cli/issues/30084"
       ],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "google-gemini/gemini-cli#.github/workflows/gemini-scheduled-issue-triage.yml": {
           "v": 4,
-          "run": "https://github.com/google-gemini/gemini-cli/actions/runs/52692564913",
-          "fetchedAt": "2026-12-30T06:45:17.965Z",
+          "run": "https://github.com/google-gemini/gemini-cli/actions/runs/52746875138",
+          "fetchedAt": "2026-12-30T12:39:54.824Z",
           "branch": "main",
           "fullName": "google-gemini/gemini-cli",
           "job": "triage-issues",
@@ -749,44 +791,15 @@
           "logCause": "google-github-actions/auth failed with: failed to generate Google Cloud federated token: [redacted] endpoint_class=sts.googleapis.com, status=400, error_class=non_retryable_http_response, attempt=1/4, response_message=T…",
           "tail": [
             "##[start-action display=Configure Gemini CLI;id=gemini_standard_issue_analysis.__run]",
-            "##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=11]",
+            "##[end-action id=gemini_standard_issue_analysis.__run;outcome=success;conclusion=success;duration_ms=23]",
             "##[start-action display=Install Custom Commands;id=gemini_standard_issue_analysis.__run_2]",
-            "##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=11]",
+            "##[end-action id=gemini_standard_issue_analysis.__run_2;outcome=success;conclusion=success;duration_ms=20]",
             "##[start-action display=Authenticate to Google Cloud;id=gemini_standard_issue_analysis.auth]",
-            "Created credentials file at \"/home/runner/work/gemini-cli/gemini-cli/gha-creds-4f8466f35de139b1.json\"",
+            "Created credentials file at \"/home/runner/work/gemini-cli/gemini-cli/gha-creds-65989e98f6973ea7.json\"",
             "##[warning]WorkloadIdentityFederationClient.getToken: [redacted] request failed: operation=token_exchange, endpoint_class=sts.googleapis.com, status=400, error_class=non_retryable_http_response, attempt=1/4",
             "##[error]google-github-actions/auth failed with: failed to generate Google Cloud federated token: [redacted] endpoint_class=sts.googleapis.com, status=400, error_class=non_retryable_http_response, attempt…"
           ],
           "duplicates": [],
-          "fix": null
-        },
-        "google-gemini/gemini-cli#.github/workflows/release-nightly.yml": {
-          "v": 4,
-          "run": "https://github.com/google-gemini/gemini-cli/actions/runs/52644369476",
-          "fetchedAt": "2026-12-30T06:45:21.399Z",
-          "branch": "main",
-          "fullName": "google-gemini/gemini-cli",
-          "job": "release",
-          "step": "Run Tests",
-          "logCause": "Tests  27 failed | 68 passed | 52 skipped (147)",
-          "tail": [
-            "    802|         }",
-            "    803|       });",
-            "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[81/81]⎯",
-            " Test Files  9 failed | 30 passed | 9 skipped (48)",
-            "      Tests  27 failed | 68 passed | 52 skipped (147)",
-            "   Start at  00:58:24",
-            "   Duration  199.92s (transform 4.51s, setup 0ms, collect 86.42s, tests 485.90s, environment 7ms, prepare 2.88s)",
-            "##[error]Process completed with exit code 1."
-          ],
-          "duplicates": [
-            {
-              "number": 31171,
-              "title": "Nightly Release Failed for  on 2026-12-30",
-              "url": "https://github.com/google-gemini/gemini-cli/issues/31171",
-              "isPr": false
-            }
-          ],
           "fix": null
         },
         "google-gemini/gemini-cli#.github/workflows/gemini-cli-bot-brain.yml": {
@@ -946,44 +959,44 @@
     },
     "headroomlabs-ai/headroom": {
       "repo": "headroomlabs-ai/headroom",
-      "stars": 82778,
+      "stars": 82793,
       "file": "drafts/headroomlabs-ai__headroom.md",
       "state": "duplicate",
       "title": "CI: 3 workflows dark on main (\"CI\", \"Init E2E\", \"Wrap E2E\")",
       "keys": [
-        "headroomlabs-ai/headroom#.github/workflows/docker.yml"
+        "headroomlabs-ai/headroom#.github/workflows/rust.yml"
       ],
       "approved": false,
       "hint": null,
       "duplicateLinks": [
-        "https://github.com/headroomlabs-ai/headroom/issues/5129"
+        "https://github.com/headroomlabs-ai/headroom/issues/4912"
       ],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
-        "headroomlabs-ai/headroom#.github/workflows/docker.yml": {
+        "headroomlabs-ai/headroom#.github/workflows/rust.yml": {
           "v": 4,
-          "run": "https://github.com/headroomlabs-ai/headroom/actions/runs/52694648652",
-          "fetchedAt": "2026-12-30T06:45:54.213Z",
+          "run": "https://github.com/headroomlabs-ai/headroom/actions/runs/52702106645",
+          "fetchedAt": "2026-12-30T12:40:18.067Z",
           "branch": "main",
           "fullName": "headroomlabs-ai/headroom",
-          "job": "docker-build (code, runtime-code, amd64, ubuntu-24.04, linux/amd64)",
-          "step": "Build and push by digest (single platform)",
-          "logCause": "The operation was canceled.",
+          "job": "test (macos)",
+          "step": "cargo test",
+          "logCause": "test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.02s",
           "tail": [
-            "#19 1.112  Downloaded numpy",
-            "#19 1.193  Downloaded onnxruntime",
-            "#19 1.203  Downloaded transformers",
-            "#19 1.269  Downloaded botocore",
-            "#19 1.277  Downloaded ast-grep-cli",
-            "#19 1.297  Downloaded tree-sitter-language-pack",
-            "#19 1.606  Downloaded litellm",
-            "##[error]The operation was canceled."
+            "---- first_dispatch_never_blocks_on_model_init stdout ----",
+            "thread 'first_dispatch_never_blocks_on_model_init' (60263) panicked at crates/headroom-core/tests/live_zone_kompress_async_init.rs:70:9:",
+            "thread 0: dispatch must not wait on model initialization; took 845.335792ms",
+            "note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+            "failures:",
+            "    first_dispatch_never_blocks_on_model_init",
+            "test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.02s",
+            "##[error]Process completed with exit code 101."
           ],
           "duplicates": [
             {
-              "number": 5129,
-              "title": "[BUG] Persistent Docker removal and Antigravity MCP unregistration report success after cleanup errors",
-              "url": "https://github.com/headroomlabs-ai/headroom/issues/5129",
+              "number": 4912,
+              "title": "[BUG] ANSI-colored logs (Rust tracing-subscriber) are routed as grep output and the log compressor drops every ERROR line",
+              "url": "https://github.com/headroomlabs-ai/headroom/issues/4912",
               "isPr": false
             }
           ],
@@ -993,7 +1006,7 @@
     },
     "storytold/photocraft": {
       "repo": "storytold/photocraft",
-      "stars": 86806,
+      "stars": 86875,
       "file": "drafts/storytold__photocraft.md",
       "state": "ready",
       "title": "CI: 2 workflows dark on main (\"Perf (nightly)\", \"FreeBSD\")",
@@ -1004,7 +1017,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "storytold/photocraft#.github/workflows/perf-nightly.yml": {
           "v": 4,
@@ -1094,7 +1107,7 @@
     },
     "zylon-ai/private-gpt": {
       "repo": "zylon-ai/private-gpt",
-      "stars": 57703,
+      "stars": 57704,
       "file": "drafts/zylon-ai__private-gpt.md",
       "state": "ready",
       "title": "CI: \"update-claude-specs\" workflow failing on main since 2026-09-14",
@@ -1104,7 +1117,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "zylon-ai/private-gpt#.github/workflows/update-claude-specs.yml": {
           "v": 4,
@@ -1132,7 +1145,7 @@
     },
     "deusdata/codebase-memory-mcp": {
       "repo": "DeusData/codebase-memory-mcp",
-      "stars": 50480,
+      "stars": 50487,
       "file": "drafts/DeusData__codebase-memory-mcp.md",
       "state": "ready",
       "title": "CI: 3 workflows dark on main (\"Cache warm\", \"Release\", \"Nightly Soak\")",
@@ -1144,7 +1157,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "DeusData/codebase-memory-mcp#.github/workflows/cache-warm.yml": {
           "v": 4,
@@ -1325,7 +1338,7 @@
     },
     "reactivex/rxjs": {
       "repo": "ReactiveX/rxjs",
-      "stars": 31751,
+      "stars": 31748,
       "file": "drafts/ReactiveX__rxjs.md",
       "state": "ready",
       "title": "CI: 2 workflows dark on master (\"Extended property fuzzing\", \"OSV vulnerability policy\")",
@@ -1336,7 +1349,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "reactivex/rxjs#.github/workflows/fuzz.yml": {
           "v": 4,
@@ -1470,18 +1483,17 @@
     },
     "activepieces/activepieces": {
       "repo": "activepieces/activepieces",
-      "stars": 26380,
+      "stars": 26390,
       "file": "drafts/activepieces__activepieces.md",
       "state": "ready",
-      "title": "CI: 2 workflows dark on main (\"DAST (ZAP) — Staging\", \"Continuous Delivery — Cloud\")",
+      "title": "CI: \"DAST (ZAP) — Staging\" workflow failing on main since 2026-12-01",
       "keys": [
-        "activepieces/activepieces#.github/workflows/dast.yml",
-        "activepieces/activepieces#.github/workflows/continuous-delivery-cloud.yml"
+        "activepieces/activepieces#.github/workflows/dast.yml"
       ],
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "activepieces/activepieces#.github/workflows/dast.yml": {
           "v": 4,
@@ -1501,28 +1513,6 @@
             "branch 'main' set up to track 'origin/main'.",
             "9898f8589d31c2cc7f482ec93ebd0dacea0ce855",
             "##[error]Sign-in to staging failed (no token returned)."
-          ],
-          "duplicates": [],
-          "fix": null
-        },
-        "activepieces/activepieces#.github/workflows/continuous-delivery-cloud.yml": {
-          "v": 4,
-          "run": "https://github.com/activepieces/activepieces/actions/runs/52477862478",
-          "fetchedAt": "2026-12-29T12:44:56.006Z",
-          "branch": "main",
-          "fullName": "activepieces/activepieces",
-          "job": "e2e-matrix / e2e (ee, shared, db, code sandbox)",
-          "step": "Run E2E tests",
-          "logCause": "1) [@activepieces/ee] › scenarios/ee/admin/platform-connections.spec.ts:11:7 › Platform connections › create a global connection and use it in a flow of a project @feature:pconn @surface",
-          "tail": [
-            "✓ Installed @activepieces/piece-mcp@0.1.1 from its archive",
-            "✓ Installed @activepieces/piece-ai@0.16.6 from its archive",
-            "✓ Global setup completed successfully",
-            "Running 203 tests using 4 workers",
-            "················································································",
-            "················································································",
-            "········×············×××T",
-            "##[error]  1) [@activepieces/ee] › scenarios/ee/admin/platform-connections.spec.ts:11:7 › Platform connections › create a global connection and use it in a flow of a project @feature:pconn @surface"
           ],
           "duplicates": [],
           "fix": null
@@ -1658,7 +1648,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "triggerdotdev/trigger.dev#.github/workflows/e2e-webapp-auth-full.yml": {
           "v": 4,
@@ -1726,20 +1716,19 @@
     },
     "open-metadata/openmetadata": {
       "repo": "open-metadata/OpenMetadata",
-      "stars": 16210,
+      "stars": 16217,
       "file": "drafts/open-metadata__OpenMetadata.md",
       "state": "ready",
-      "title": "CI: 4 workflows dark on main (\"ci-nightly\", \"Storybook nightly build\", \"UI Bundle Budget Nightly\", +1 more)",
+      "title": "CI: 3 workflows dark on main (\"ci-nightly\", \"Storybook nightly build\", \"UI Bundle Budget Nightly\")",
       "keys": [
         "open-metadata/OpenMetadata#.github/workflows/ci-nightly.yml",
         "open-metadata/OpenMetadata#.github/workflows/storybook-nightly.yml",
-        "open-metadata/OpenMetadata#.github/workflows/ui-bundle-budget-nightly.yml",
-        "open-metadata/OpenMetadata#.github/workflows/ui-browser-tests.yml"
+        "open-metadata/OpenMetadata#.github/workflows/ui-bundle-budget-nightly.yml"
       ],
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "open-metadata/OpenMetadata#.github/workflows/ci-nightly.yml": {
           "v": 4,
@@ -1802,28 +1791,6 @@
             "    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)",
             "    at node:internal/main/run_main_module:33:47",
             "Node.js v26.15.1",
-            "##[error]Process completed with exit code 1."
-          ],
-          "duplicates": [],
-          "fix": null
-        },
-        "open-metadata/OpenMetadata#.github/workflows/ui-browser-tests.yml": {
-          "v": 4,
-          "run": "https://github.com/open-metadata/OpenMetadata/actions/runs/52691287806",
-          "fetchedAt": "2026-12-30T06:47:35.474Z",
-          "branch": "main",
-          "fullName": "open-metadata/OpenMetadata",
-          "job": "browser tests + coverage (shard 5)",
-          "step": "Fail if tests failed",
-          "logCause": "Tests  1 failed | 851 passed | 29 skipped (881)",
-          "tail": [
-            " % Coverage report from istanbul",
-            "=============================== Coverage summary ===============================",
-            "Statements   : 53.79% ( 62775/116685 )",
-            "Branches     : 36.51% ( 27093/74197 )",
-            "Functions    : 45.41% ( 15510/34151 )",
-            "Lines        : 54.12% ( 61439/113508 )",
-            "================================================================================",
             "##[error]Process completed with exit code 1."
           ],
           "duplicates": [],
@@ -2283,8 +2250,8 @@
     "webiny/webiny-js": {
       "repo": "webiny/webiny-js",
       "stars": 8055,
-      "file": "drafts/webiny__webiny-js.md",
-      "state": "ready",
+      "file": "drafts/resolved/webiny__webiny-js.md",
+      "state": "resolved",
       "title": "CI: 2 workflows dark on next (\"Rebuild Global Cache (\"dev\" branch)\", \"Push\")",
       "keys": [
         "webiny/webiny-js#.github/workflows/rebuildGlobalCacheDev.yml",
@@ -2326,7 +2293,9 @@
           "duplicates": [],
           "fix": null
         }
-      }
+      },
+      "resolvedAt": "2026-12-30T12:38:18.117Z",
+      "resolvedNote": "lit again"
     },
     "storytold/cadcraft": {
       "repo": "storytold/cadcraft",
@@ -2456,7 +2425,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "prisma/prisma-cli#.github/workflows/test.yml": {
           "v": 4,
@@ -2525,8 +2494,8 @@
     "koala73/worldmonitor": {
       "repo": "koala73/worldmonitor",
       "stars": 96492,
-      "file": "drafts/koala73__worldmonitor.md",
-      "state": "ready",
+      "file": "drafts/resolved/koala73__worldmonitor.md",
+      "state": "resolved",
       "title": "CI: \"Test\" workflow getting cancelled on main since 2026-12-30",
       "keys": [
         "koala73/worldmonitor#.github/workflows/test.yml"
@@ -2558,7 +2527,9 @@
           "duplicates": [],
           "fix": null
         }
-      }
+      },
+      "resolvedAt": "2026-12-30T12:38:18.117Z",
+      "resolvedNote": "lit again"
     },
     "nukeop/nuclear": {
       "repo": "nukeop/nuclear",
@@ -2642,30 +2613,28 @@
     },
     "openclaw/openclaw": {
       "repo": "openclaw/openclaw",
-      "stars": 397051,
-      "file": "drafts/resolved/openclaw__openclaw.md",
-      "state": "resolved",
-      "title": "CI: \"CI\" workflow getting cancelled on main since 2026-12-30",
+      "stars": 397088,
+      "file": "drafts/openclaw__openclaw.md",
+      "state": "ready",
+      "title": "CI: \"CI\" workflow getting cancelled on main since 2026-12-29",
       "keys": [
         "openclaw/openclaw#.github/workflows/ci.yml"
       ],
       "approved": false,
       "hint": "infra-class dark (runner/timeout/cancel) — lower value",
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T00:49:43.865Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "openclaw/openclaw#.github/workflows/ci.yml": {
           "v": 4,
-          "run": "https://github.com/openclaw/openclaw/actions/runs/52647522127",
-          "fetchedAt": "2026-12-30T00:49:54.661Z",
+          "run": "https://github.com/openclaw/openclaw/actions/runs/52555679825",
+          "fetchedAt": "2026-12-30T12:38:36.567Z",
           "branch": "main",
           "fullName": "openclaw/openclaw",
           "duplicates": [],
           "fix": null
         }
-      },
-      "resolvedAt": "2026-12-30T06:43:41.127Z",
-      "resolvedNote": "lit again"
+      }
     },
     "anomalyco/opencode": {
       "repo": "anomalyco/opencode",
@@ -2732,30 +2701,38 @@
     },
     "morluto/rea": {
       "repo": "morluto/rea",
-      "stars": 513852,
-      "file": "drafts/resolved/morluto__rea.md",
-      "state": "resolved",
-      "title": "CI: \"CodeQL production\" workflow getting cancelled on main since 2026-12-28",
+      "stars": 516553,
+      "file": "drafts/morluto__rea.md",
+      "state": "ready",
+      "title": "CI: 2 workflows dark on main (\"CodeQL production\", \"Release\")",
       "keys": [
-        "morluto/rea#.github/workflows/codeql.yml"
+        "morluto/rea#.github/workflows/codeql.yml",
+        "morluto/rea#.github/workflows/release.yml"
       ],
       "approved": false,
-      "hint": "infra-class dark (runner/timeout/cancel) — lower value",
+      "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-28T18:38:22.469Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "morluto/rea#.github/workflows/codeql.yml": {
           "v": 4,
-          "run": "https://github.com/morluto/rea/actions/runs/52355971813",
-          "fetchedAt": "2026-12-28T18:38:30.564Z",
+          "run": "https://github.com/morluto/rea/actions/runs/52750255263",
+          "fetchedAt": "2026-12-30T12:38:24.667Z",
+          "branch": "main",
+          "fullName": "morluto/rea",
+          "duplicates": [],
+          "fix": null
+        },
+        "morluto/rea#.github/workflows/release.yml": {
+          "v": 4,
+          "run": "https://github.com/morluto/rea/actions/runs/52750137246",
+          "fetchedAt": "2026-12-30T12:38:27.566Z",
           "branch": "main",
           "fullName": "morluto/rea",
           "duplicates": [],
           "fix": null
         }
-      },
-      "resolvedAt": "2026-12-29T01:00:23.114Z",
-      "resolvedNote": "lit again"
+      }
     },
     "yetone/magpie": {
       "repo": "yetone/magpie",
@@ -2859,7 +2836,7 @@
     },
     "open-webui/open-webui": {
       "repo": "open-webui/open-webui",
-      "stars": 162492,
+      "stars": 162517,
       "file": "drafts/open-webui__open-webui.md",
       "state": "ready",
       "title": "CI: \"Release to PyPI\" workflow failing on main since 2026-12-19",
@@ -2869,7 +2846,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "open-webui/open-webui#.github/workflows/release-pypi.yml": {
           "v": 4,
@@ -3340,7 +3317,7 @@
     },
     "langgenius/dify": {
       "repo": "langgenius/dify",
-      "stars": 163968,
+      "stars": 163979,
       "file": "drafts/langgenius__dify.md",
       "state": "ready",
       "title": "CI: \"DB Compatibility Matrix\" workflow failing on main since 2026-12-30",
@@ -3350,7 +3327,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "langgenius/dify#.github/workflows/db-compatibility-matrix.yml": {
           "v": 4,
@@ -3388,7 +3365,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "tailwindlabs/tailwindcss#.github/workflows/integration-tests.yml": {
           "v": 4,
@@ -4002,7 +3979,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "xerj-org/xerj#.github/workflows/release.yml": {
           "v": 4,
@@ -4056,8 +4033,8 @@
     "homarr-labs/dashboard-icons": {
       "repo": "homarr-labs/dashboard-icons",
       "stars": 9363,
-      "file": "drafts/homarr-labs__dashboard-icons.md",
-      "state": "ready",
+      "file": "drafts/resolved/homarr-labs__dashboard-icons.md",
+      "state": "resolved",
       "title": "CI: \"Main CI\" workflow failing on main since 2026-12-01",
       "keys": [
         "homarr-labs/dashboard-icons#.github/workflows/docker.yml"
@@ -4089,7 +4066,9 @@
           "duplicates": [],
           "fix": null
         }
-      }
+      },
+      "resolvedAt": "2026-12-30T12:38:18.117Z",
+      "resolvedNote": "lit again"
     },
     "knifelemon/filee": {
       "repo": "KnifeLemon/Filee",
@@ -4236,7 +4215,7 @@
     },
     "gentleman-programming/gentle-ai": {
       "repo": "Gentleman-Programming/gentle-ai",
-      "stars": 10156,
+      "stars": 10157,
       "file": "drafts/Gentleman-Programming__gentle-ai.md",
       "state": "ready",
       "title": "CI: \"CI\" workflow failing on main since 2026-12-30",
@@ -4246,7 +4225,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "Gentleman-Programming/gentle-ai#.github/workflows/ci.yml": {
           "v": 4,
@@ -4354,7 +4333,7 @@
     },
     "czlonkowski/n8n-mcp": {
       "repo": "czlonkowski/n8n-mcp",
-      "stars": 23482,
+      "stars": 23483,
       "file": "drafts/czlonkowski__n8n-mcp.md",
       "state": "ready",
       "title": "CI: \"Test Suite\" workflow getting cancelled on main since 2026-12-23",
@@ -4364,7 +4343,7 @@
       "approved": false,
       "hint": "infra-class dark (runner/timeout/cancel) — lower value",
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "czlonkowski/n8n-mcp#.github/workflows/test.yml": {
           "v": 4,
@@ -4607,7 +4586,7 @@
     },
     "firecrawl/firecrawl": {
       "repo": "firecrawl/firecrawl",
-      "stars": 225634,
+      "stars": 225812,
       "file": "drafts/firecrawl__firecrawl.md",
       "state": "duplicate",
       "title": "CI: \"Publish PHP SDK\" workflow getting cancelled on main since 2026-12-17",
@@ -4619,7 +4598,7 @@
       "duplicateLinks": [
         "https://github.com/firecrawl/firecrawl/issues/5739"
       ],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "firecrawl/firecrawl#.github/workflows/npm-audit.yml": {
           "v": 4,
@@ -4734,7 +4713,7 @@
     },
     "comfy-org/comfyui": {
       "repo": "Comfy-Org/ComfyUI",
-      "stars": 153861,
+      "stars": 153904,
       "file": "drafts/Comfy-Org__ComfyUI.md",
       "state": "ready",
       "title": "CI: \"Generate Pydantic Stubs from api.comfy.org\" workflow failing on master since 2026-12-28",
@@ -4744,7 +4723,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "Comfy-Org/ComfyUI#.github/workflows/update-api-stubs.yml": {
           "v": 4,
@@ -5008,7 +4987,7 @@
     },
     "f/prompts.chat": {
       "repo": "f/prompts.chat",
-      "stars": 181817,
+      "stars": 181836,
       "file": "drafts/f__prompts.chat.md",
       "state": "ready",
       "title": "CI: \"Update Contributors\" workflow failing on main since 2026-12-01",
@@ -5018,7 +4997,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "f/prompts.chat#.github/workflows/update-contributors.yml": {
           "v": 4,
@@ -5126,7 +5105,7 @@
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 176026,
+      "stars": 176253,
       "file": "drafts/nextlevelbuilder__ui-ux-pro-max-skill.md",
       "state": "ready",
       "title": "CI: 2 workflows dark on main (\"Release\", \"Refresh upstream catalogs\")",
@@ -5137,7 +5116,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "nextlevelbuilder/ui-ux-pro-max-skill#.github/workflows/release.yml": {
           "v": 4,
@@ -5227,36 +5206,174 @@
     },
     "beenuar/aisoc": {
       "repo": "beenuar/AiSOC",
-      "stars": 9915,
+      "stars": 9929,
       "file": "drafts/beenuar__AiSOC.md",
       "state": "ready",
-      "title": "CI: \"Grading integrity\" workflow failing on main since 2026-12-28",
+      "title": "CI: 7 workflows dark on main (\"Grading integrity\", \"CodeQL\", \"Security Audit\", +4 more)",
       "keys": [
-        "beenuar/AiSOC#.github/workflows/grading-integrity.yml"
+        "beenuar/AiSOC#.github/workflows/grading-integrity.yml",
+        "beenuar/AiSOC#.github/workflows/codeql.yml",
+        "beenuar/AiSOC#.github/workflows/security-audit.yml",
+        "beenuar/AiSOC#.github/workflows/security.yml",
+        "beenuar/AiSOC#.github/workflows/codeql-alert-gate.yml",
+        "beenuar/AiSOC#.github/workflows/publish-images.yml",
+        "beenuar/AiSOC#.github/workflows/scorecard.yml"
       ],
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "beenuar/AiSOC#.github/workflows/grading-integrity.yml": {
           "v": 4,
-          "run": "https://github.com/beenuar/AiSOC/actions/runs/52685715218",
-          "fetchedAt": "2026-12-30T06:47:57.158Z",
+          "run": "https://github.com/beenuar/AiSOC/actions/runs/52738333536",
+          "fetchedAt": "2026-12-30T12:41:54.713Z",
           "branch": "main",
           "fullName": "beenuar/AiSOC",
-          "job": "No run on main ended cancelled",
-          "step": "Ask the Actions API what actually ran",
-          "logCause": "the cancellation is correct, record it in that gate's EXCEPTIONS with the",
+          "job": "No run on main passed without doing its work",
+          "step": "Ask the Actions API what each required check actually executed",
+          "logCause": "FAIL: could not read runs for attribution.yml: HTTP Error 403: Forbidden",
           "tail": [
-            "Find out why it was cancelled. If a concurrency group did it,",
-            "scripts/check_workflow_concurrency.py explains the shape and the fix. If",
-            "the cancellation is correct, record it in that gate's EXCEPTIONS with the",
-            "reason and what is lost.",
-            "Re-run it rather than excusing it, and do so now: the window above is the",
-            "whole of what this gate can see, so once the run ages out of it this",
-            "report goes green with nothing fixed.",
+            "branch           main",
+            "required checks  31 from .github/required-checks.json",
+            "enforced from    2026-09-29T12:00:00+00:00",
+            "protection       NOT VERIFIED — this token cannot read branch protection",
+            "                 (`administration: read`, which GITHUB_TOKEN cannot be granted).",
+            "                 The 31 context(s) graded below come from .github/required-checks.json alone.",
+            "FAIL: could not read runs for attribution.yml: HTTP Error 403: Forbidden",
+            "##[error]Process completed with exit code 2."
+          ],
+          "duplicates": [],
+          "fix": null
+        },
+        "beenuar/AiSOC#.github/workflows/codeql.yml": {
+          "v": 4,
+          "run": "https://github.com/beenuar/AiSOC/actions/runs/52738333545",
+          "fetchedAt": "2026-12-30T12:41:57.827Z",
+          "branch": "main",
+          "fullName": "beenuar/AiSOC",
+          "job": "Analyze (go)",
+          "step": "Perform CodeQL Analysis",
+          "logCause": "API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 9C00:358D5E:17D948C:45BBB5B:6B34F156 and timestamp 2026-12-30 11:56:06 UTC. For more on scraping GitHu…",
+          "tail": [
+            "Processed diagnostic messages (removed 0 due to limits, created 0 summary diagnostics for status page).",
+            "Interpreted diagnostic messages (35ms).",
+            "Exporting results to SARIF...",
+            "Exported results to SARIF (386ms).",
+            "CodeQL scanned 114 out of 195 Go files and 1 out of 1 HTML files in this invocation. Check the status page for overall coverage information: https://github.com/beenuar/AiSOC/security/code-scanning/tools/CodeQL/status/",
+            "Post-processing sarif files: [\"/home/runner/work/AiSOC/results/go.sarif\"]",
+            "Adding fingerprints to SARIF file. See https://docs.github.com/en/code-security/reference/code-scanning/sarif-support-for-code-scanning#data-for-preventing-duplicated-alerts for more information.",
+            "##[error]API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 9C00:358D5E:17D948C:45BBB5B:6B34F156 and timestamp 2026-12-30 11:56:06 UTC. For more on scrap…"
+          ],
+          "duplicates": [],
+          "fix": null
+        },
+        "beenuar/AiSOC#.github/workflows/security-audit.yml": {
+          "v": 4,
+          "run": "https://github.com/beenuar/AiSOC/actions/runs/52738333432",
+          "fetchedAt": "2026-12-30T12:42:00.886Z",
+          "branch": "main",
+          "fullName": "beenuar/AiSOC",
+          "job": "security-audit",
+          "step": "Enforce staged policy",
+          "logCause": "pnpm high: GHSA-8hjf-fpv2-qp3w in html-minifier-terser",
+          "tail": [
+            "devDependencies:",
+            "+ @types/node 26.6.12",
+            "+ prettier 3.10.3",
+            "+ tsx 4.23.16",
+            "+ turbo 2.11.13",
+            "+ typescript 6.0.3",
+            "Done in 7s",
+            "##[error]pnpm high: GHSA-8hjf-fpv2-qp3w in html-minifier-terser"
+          ],
+          "duplicates": [],
+          "fix": null
+        },
+        "beenuar/AiSOC#.github/workflows/security.yml": {
+          "v": 4,
+          "run": "https://github.com/beenuar/AiSOC/actions/runs/52738333667",
+          "fetchedAt": "2026-12-30T12:42:03.998Z",
+          "branch": "main",
+          "fullName": "beenuar/AiSOC",
+          "job": "Trivy filesystem",
+          "step": "Scan filesystem for fixable HIGH/CRITICAL",
+          "logCause": "└─────────┴─────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────┘",
+          "tail": [
+            "Total: 1 (HIGH: 0, CRITICAL: 1)",
+            "┌─────────┬─────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────────────┐",
+            "│ Library │  Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                        Title                         │",
+            "├─────────┼─────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────────────┤",
+            "│ pyarrow │ CVE-2026-111497 │ CRITICAL │ fixed  │ 24.0.0            │ 26.0.1        │ brotli: Out-of-Bounds Write in Google Brotli Decoder │",
+            "│         │                 │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-111497          │",
+            "└─────────┴─────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────┘",
             "##[error]Process completed with exit code 1."
+          ],
+          "duplicates": [],
+          "fix": null
+        },
+        "beenuar/AiSOC#.github/workflows/codeql-alert-gate.yml": {
+          "v": 4,
+          "run": "https://github.com/beenuar/AiSOC/actions/runs/52738333481",
+          "fetchedAt": "2026-12-30T12:42:07.184Z",
+          "branch": "main",
+          "fullName": "beenuar/AiSOC",
+          "job": "Zero open CodeQL alerts",
+          "step": "Gate — main",
+          "logCause": "FAIL — 1 finding(s):",
+          "tail": [
+            "codeql-action    consistent @536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
+            "triggers         push:['main']  pull_request:yes",
+            "  analysed       nothing",
+            "open CodeQL alerts   0 (every severity, `note` included)",
+            "dismissed        72 — audited accepted risk, not gated here",
+            "FAIL — 1 finding(s):",
+            "  [no-analysis] no CodeQL analysis found for this ref for commit e41cbd17 — zero alerts here means nothing was scanned, not that nothing was found",
+            "##[error]Process completed with exit code 1."
+          ],
+          "duplicates": [],
+          "fix": null
+        },
+        "beenuar/AiSOC#.github/workflows/publish-images.yml": {
+          "v": 4,
+          "run": "https://github.com/beenuar/AiSOC/actions/runs/52738333547",
+          "fetchedAt": "2026-12-30T12:42:10.243Z",
+          "branch": "main",
+          "fullName": "beenuar/AiSOC",
+          "job": "web (amd64)",
+          "step": "Run docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302",
+          "logCause": "API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 9420:1C9D46:2F6303:4A36A3:6B34EF1F and timestamp 2026-12-30 11:46:39 UTC. For more on scraping GitHub …",
+          "tail": [
+            "  \"name\": \"builder-8d0b6e89-2a52-4b8c-8632-3f4799238e6b\",",
+            "  \"driver\": \"docker-container\",",
+            "  \"lastActivity\": \"2026-12-30T11:46:30.000Z\"",
+            "}",
+            "builder-8d0b6e89-2a52-4b8c-8632-3f4799238e6b0: v0.35.2",
+            "Logging into ghcr.io...",
+            "Login Succeeded!",
+            "##[error]API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 9420:1C9D46:2F6303:4A36A3:6B34EF1F and timestamp 2026-12-30 11:46:39 UTC. For more on scrapin…"
+          ],
+          "duplicates": [],
+          "fix": null
+        },
+        "beenuar/AiSOC#.github/workflows/scorecard.yml": {
+          "v": 4,
+          "run": "https://github.com/beenuar/AiSOC/actions/runs/52738333526",
+          "fetchedAt": "2026-12-30T12:42:14.166Z",
+          "branch": "main",
+          "fullName": "beenuar/AiSOC",
+          "job": "Scorecard analysis",
+          "step": "Run analysis",
+          "logCause": "2026/12/30 12:06:11 scorecard had an error: repo unreachable: GET https://api.github.com/repos/beenuar/AiSOC: 401 Bad credentials []",
+          "tail": [
+            "  Event name: push",
+            "  Fork repository: false",
+            "  Private repository: false",
+            "  Publication enabled: true",
+            "  Default branch: main",
+            "time=\"2026-12-30T11:53:00Z\" level=info msg=\"Rate limit exceeded. Waiting 13m10.124426074s to retry...\"",
+            "time=\"2026-12-30T12:06:11Z\" level=info msg=\"Rate limit exceeded. Retrying...\"",
+            "2026/12/30 12:06:11 scorecard had an error: repo unreachable: GET https://api.github.com/repos/beenuar/AiSOC: 401 Bad credentials []"
           ],
           "duplicates": [],
           "fix": null
@@ -5408,7 +5525,7 @@
     },
     "iamkun/dayjs": {
       "repo": "iamkun/dayjs",
-      "stars": 48612,
+      "stars": 48610,
       "file": "drafts/iamkun__dayjs.md",
       "state": "ready",
       "title": "CI: \"Lint & Unit Test\" workflow failing on dev since 2026-12-09",
@@ -5418,7 +5535,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "iamkun/dayjs#.github/workflows/check.yml": {
           "v": 4,
@@ -5751,7 +5868,7 @@
     },
     "l0ng-ai/openidea": {
       "repo": "l0ng-ai/openidea",
-      "stars": 17982,
+      "stars": 18091,
       "file": "drafts/l0ng-ai__openidea.md",
       "state": "ready",
       "title": "CI: 3 workflows dark on main (\"CI\", \"Language smoke\", \"Plugin index\")",
@@ -5763,12 +5880,12 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "l0ng-ai/openidea#.github/workflows/ci.yml": {
           "v": 4,
-          "run": "https://github.com/l0ng-ai/openidea/actions/runs/52694739463",
-          "fetchedAt": "2026-12-30T06:47:04.254Z",
+          "run": "https://github.com/l0ng-ai/openidea/actions/runs/52750145861",
+          "fetchedAt": "2026-12-30T12:41:17.786Z",
           "branch": "main",
           "fullName": "l0ng-ai/openidea",
           "duplicates": [],
@@ -5776,8 +5893,8 @@
         },
         "l0ng-ai/openidea#.github/workflows/language-smoke.yml": {
           "v": 4,
-          "run": "https://github.com/l0ng-ai/openidea/actions/runs/52694739586",
-          "fetchedAt": "2026-12-30T06:47:07.141Z",
+          "run": "https://github.com/l0ng-ai/openidea/actions/runs/52750090760",
+          "fetchedAt": "2026-12-30T12:41:20.665Z",
           "branch": "main",
           "fullName": "l0ng-ai/openidea",
           "duplicates": [],
@@ -5785,8 +5902,8 @@
         },
         "l0ng-ai/openidea#.github/workflows/plugins-index.yml": {
           "v": 4,
-          "run": "https://github.com/l0ng-ai/openidea/actions/runs/52686221338",
-          "fetchedAt": "2026-12-30T06:47:10.053Z",
+          "run": "https://github.com/l0ng-ai/openidea/actions/runs/52729967622",
+          "fetchedAt": "2026-12-30T12:41:23.576Z",
           "branch": "main",
           "fullName": "l0ng-ai/openidea",
           "duplicates": [],
@@ -5896,7 +6013,7 @@
     },
     "tonhowtf/omniget": {
       "repo": "tonhowtf/omniget",
-      "stars": 15140,
+      "stars": 15146,
       "file": "drafts/tonhowtf__omniget.md",
       "state": "ready",
       "title": "CI: \"Security\" workflow failing on main since 2026-12-28",
@@ -5906,7 +6023,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "tonhowtf/omniget#.github/workflows/security.yml": {
           "v": 4,
@@ -6197,7 +6314,7 @@
     },
     "d4vinci/scrapling": {
       "repo": "D4Vinci/Scrapling",
-      "stars": 111033,
+      "stars": 111076,
       "file": "drafts/D4Vinci__Scrapling.md",
       "state": "ready",
       "title": "CI: \"Tests\" workflow failing on main since 2026-12-17",
@@ -6207,7 +6324,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "D4Vinci/Scrapling#.github/workflows/tests.yml": {
           "v": 4,
@@ -6371,7 +6488,7 @@
         "https://github.com/ItsNotRexed/Leonida/issues/1725",
         "https://github.com/ItsNotRexed/Leonida/issues/4810"
       ],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "ItsNotRexed/Leonida#.github/workflows/ci.yml": {
           "v": 4,
@@ -6690,47 +6807,24 @@
     },
     "erkamyaman/rust-anything": {
       "repo": "erkamyaman/rust-anything",
-      "stars": 18805,
+      "stars": 18837,
       "file": "drafts/erkamyaman__rust-anything.md",
       "state": "ready",
-      "title": "CI: 2 workflows dark on main (\"CI\", \"contributor cards\")",
+      "title": "CI: \"CI\" workflow getting cancelled on main since 2026-12-29",
       "keys": [
-        "erkamyaman/rust-anything#.github/workflows/ci.yml",
-        "erkamyaman/rust-anything#.github/workflows/contributor-cards.yml"
+        "erkamyaman/rust-anything#.github/workflows/ci.yml"
       ],
       "approved": false,
-      "hint": null,
+      "hint": "infra-class dark (runner/timeout/cancel) — lower value",
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "erkamyaman/rust-anything#.github/workflows/ci.yml": {
           "v": 4,
-          "run": "https://github.com/erkamyaman/rust-anything/actions/runs/52621053103",
-          "fetchedAt": "2026-12-30T06:46:59.056Z",
+          "run": "https://github.com/erkamyaman/rust-anything/actions/runs/52729560682",
+          "fetchedAt": "2026-12-30T12:41:15.029Z",
           "branch": "main",
           "fullName": "erkamyaman/rust-anything",
-          "duplicates": [],
-          "fix": null
-        },
-        "erkamyaman/rust-anything#.github/workflows/contributor-cards.yml": {
-          "v": 4,
-          "run": "https://github.com/erkamyaman/rust-anything/actions/runs/52621811217",
-          "fetchedAt": "2026-12-30T00:52:30.725Z",
-          "branch": "main",
-          "fullName": "erkamyaman/rust-anything",
-          "job": "cards",
-          "step": "Refresh cards",
-          "logCause": "No VM guests are running outdated hypervisor (qemu) binaries on this host.",
-          "tail": [
-            "Valltron not in the contributors list yet, checking again in a minute",
-            "Valltron not in the contributors list yet, checking again in a minute",
-            "Valltron not in the contributors list yet, checking again in a minute",
-            "Valltron not in the contributors list yet, checking again in a minute",
-            "Valltron not in the contributors list yet, checking again in a minute",
-            "Valltron not in the contributors list yet, checking again in a minute",
-            "Valltron not in the contributors list yet; GitHub can lag, rerun later",
-            "##[error]Process completed with exit code 1."
-          ],
           "duplicates": [],
           "fix": null
         }
@@ -6890,7 +6984,7 @@
     },
     "rddmwmddr/android-ad-cleaner": {
       "repo": "rddmwmddr/android-ad-cleaner",
-      "stars": 10030,
+      "stars": 10041,
       "file": "drafts/rddmwmddr__android-ad-cleaner.md",
       "state": "ready",
       "title": "CI: 2 workflows dark on main (\"triage-audit\", \"dependency-audit\")",
@@ -6901,7 +6995,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "rddmwmddr/android-ad-cleaner#.github/workflows/triage-audit.yml": {
           "v": 4,
@@ -6951,43 +7045,41 @@
     },
     "stablyai/orca": {
       "repo": "stablyai/orca",
-      "stars": 217082,
-      "file": "drafts/resolved/stablyai__orca.md",
-      "state": "resolved",
-      "title": "CI: \"Sweep idle branch caches\" workflow failing on main since 2026-12-27",
+      "stars": 224908,
+      "file": "drafts/stablyai__orca.md",
+      "state": "ready",
+      "title": "CI: \"Sweep idle branch caches\" workflow failing on main since 2026-12-30",
       "keys": [
         "stablyai/orca#.github/workflows/ci-branch-cache-sweep.yml"
       ],
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-28T00:53:19.638Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "stablyai/orca#.github/workflows/ci-branch-cache-sweep.yml": {
           "v": 4,
-          "run": "https://github.com/stablyai/orca/actions/runs/52197062124",
-          "fetchedAt": "2026-12-28T00:53:41.867Z",
+          "run": "https://github.com/stablyai/orca/actions/runs/52750465796",
+          "fetchedAt": "2026-12-30T12:38:54.086Z",
           "branch": "main",
           "fullName": "stablyai/orca",
           "job": "sweep",
           "step": "Run actions/github-script@v8",
-          "logCause": "Actions cache usage 7.53 GB exceeds the 7 GB budget",
+          "logCause": "Actions cache usage 7.22 GB exceeds the 7 GB budget",
           "tail": [
-            "Deleting closed PR #83528 pnpm-lockfile-verified-Linux-arm64-0eed97147c97433cfc91c4d7acb5b23872f6d2043d2b0d2fdb605b9eeb77448d (622 B)",
-            "Deleting closed PR #83528 native-modules-Linux-ubuntu-24.04-ARM64-node-nodev24.24.0-pnpm12.18.0-93d95b2a02be046044557d9d966f13c0b9cc0cff6dfff158763022aba9eed752-f51a1d44fa63281a0d1e638287bb301aace7bd6836ca06b567fb1f034b…",
-            "Deleting closed PR #86432 pnpm-lockfile-verified-Linux-x64-31680c2335b1e95e17bd30062e149a4df896f2600b0f51f9f638b23bd36c9565 (649 B)",
-            "Removed 30 closed PR caches (0.00 GB)",
-            "##[warning]8 live main caches (0.13 GB) share family bun-check-v1-Linux-ARM64-4",
-            "##[warning]9 live main caches (0.44 GB) share family orcad-qualified-template-v2-node-github-hosted",
-            "Cache usage after sweep: 7.53 GB",
-            "##[error]Actions cache usage 7.53 GB exceeds the 7 GB budget"
+            "Deleting closed PR #69551 pnpm-lockfile-verified-Linux-x64-c3b2a9c1b583c953fc8934b4a9625d663d7431e4fccb4cf857246a710e7bee6e (802 B)",
+            "Deleting closed PR #69551 native-modules-Linux-ubuntu-22.04-X64-node-nodev24.24.0-pnpm12.18.0-f4b0b1b75c211675f5f17941cb940c097c1e2c8f7c015ed901513f987ec34537-8835e0ed93f15ab53dbe98362aec1eb7538acbde9cb6cfb525e897ac3a64…",
+            "Removed 92 closed PR caches (0.00 GB)",
+            "##[warning]7 live main caches (0.20 GB) share family unit-transforms",
+            "##[warning]10 live main caches (0.17 GB) share family bun-check-v1-Linux-ARM64-4",
+            "##[warning]9 live main caches (0.45 GB) share family orcad-qualified-template-v3-unsigned-node-github-hosted",
+            "Cache usage after sweep: 7.22 GB",
+            "##[error]Actions cache usage 7.22 GB exceeds the 7 GB budget"
           ],
           "duplicates": [],
           "fix": null
         }
-      },
-      "resolvedAt": "2026-12-28T06:52:34.343Z",
-      "resolvedNote": "lit again"
+      }
     },
     "lee-xeo/claude-cage": {
       "repo": "Lee-xeo/Claude-Cage",
@@ -7071,7 +7163,7 @@
     },
     "anomalyco/rune": {
       "repo": "anomalyco/rune",
-      "stars": 15390,
+      "stars": 15426,
       "file": "drafts/anomalyco__rune.md",
       "state": "ready",
       "title": "CI: \"Linux and Windows tests\" workflow failing on dev since 2026-12-17",
@@ -7081,24 +7173,24 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "anomalyco/rune#.github/workflows/linux-windows-tests.yml": {
           "v": 4,
-          "run": "https://github.com/anomalyco/rune/actions/runs/52677159626",
-          "fetchedAt": "2026-12-30T06:47:39.338Z",
+          "run": "https://github.com/anomalyco/rune/actions/runs/52728106221",
+          "fetchedAt": "2026-12-30T12:41:38.973Z",
           "branch": "dev",
           "fullName": "anomalyco/rune",
-          "job": "Linux — Shard 2b (rune-core-suite)",
-          "step": "Run Shard 2b rune unit and integration tests (lavapipe)",
+          "job": "Linux — Shard 3 (kit-and-web-apps)",
+          "step": "Run rune-kit, rune-headless, rune-mermaid, rune-www, kit-gallery, rune-fx, rune-knobs, rune-perf-monitor, rune-light, and rune-theme-opencode tests",
           "logCause": "error: test run failed",
           "tail": [
-            "        FAIL [   0.496s] (4188/7655) rune::render_suites render::test_suites::upload_suite::windfoil_rebind_tests::windfoil_adoption_with_multiple_pages_rebinds_once_and_preserves_texels",
-            "        FAIL [   0.024s] (4652/7655) rune::runtime_input runtime::input::gesture::wheel::tests::forward_wheel_to_edge_reversal_and_prior_vertical_run_switch",
-            "        FAIL [   0.016s] (5865/7655) rune::runtime_misc runtime::frame::idle_paint::draw_tests::pull_video_surface_stays_gated_for_idle_skip_and_loop_step",
-            "        FAIL [   0.041s] (6675/7655) rune::runtime_scroll_sel_web runtime::scroll::fling::decel_tests::tx_fling_with_constant_deceleration_matches_exact_analytic_travel_and_duration",
-            "        FAIL [   0.038s] (6896/7655) rune::runtime_scroll_sel_web runtime::scroll::touch_coast_tests::slow_touch_lifts_below_min_fling_vel_stop_without_coasting",
-            "        FAIL [   0.021s] (7500/7655) rune::runtime_scroll_sel_web runtime::web::a11y::tests::mac_meta_copy_and_select_all_work_on_selectable_text",
+            "        FAIL [   0.209s] (1351/4908) rune-kit::integration table_virtual_columns::keyboard_focus_and_caret_browsing_survive_horizontal_scroll_out_of_view",
+            "        FAIL [   0.021s] (1542/4908) rune-kit::markdown markdown_hard_breaks::selection_geometry_and_drag_across_soft_break_lines",
+            "        FAIL [   0.095s] (1983/4908) rune-kit-core containers::rolling_text::tests::rolled_digits_keep_identical_baseline_at_fractional_scales",
+            "        FAIL [   0.067s] (2971/4908) rune-kit-core markdown::table::motion_tests::entry_tests::streamed_value_appended_during_a_wrap_keeps_the_prefix_on_its_arc",
+            "        FAIL [   0.218s] (3995/4908) rune-kit-core swipe_row::tests::touch_partial_swipe_reveals_actions_and_switches_single_open_row",
+            "        FAIL [   0.148s] (4367/4908) rune-light::render targets::without_gi_nothing_gi_is_allocated_or_recorded",
             "error: test run failed",
             "##[error]Process completed with exit code 100."
           ],
@@ -7707,7 +7799,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "uuidjs/uuid#.github/workflows/browser.yml": {
           "v": 4,
@@ -7762,7 +7854,7 @@
     },
     "koimsurai/arke": {
       "repo": "Koimsurai/Arke",
-      "stars": 31817,
+      "stars": 32313,
       "file": "drafts/Koimsurai__Arke.md",
       "state": "ready",
       "title": "CI: \"ci\" workflow failing on main since 2026-12-28",
@@ -7772,7 +7864,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "Koimsurai/Arke#.github/workflows/ci.yml": {
           "v": 4,
@@ -7877,18 +7969,17 @@
     },
     "rokartur/rscode": {
       "repo": "rokartur/rscode",
-      "stars": 16986,
+      "stars": 17054,
       "file": "drafts/rokartur__rscode.md",
       "state": "ready",
-      "title": "CI: 2 workflows dark on main (\"Publish Extensions\", \"CI\")",
+      "title": "CI: \"Publish Extensions\" workflow not completing (runs skipped) on main since 2026-12-28",
       "keys": [
-        "rokartur/rscode#.github/workflows/publish-extensions.yml",
-        "rokartur/rscode#.github/workflows/ci.yml"
+        "rokartur/rscode#.github/workflows/publish-extensions.yml"
       ],
       "approved": false,
-      "hint": null,
+      "hint": "latest run was skipped, not failed — probably not worth filing",
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "rokartur/rscode#.github/workflows/publish-extensions.yml": {
           "v": 4,
@@ -7896,28 +7987,6 @@
           "fetchedAt": "2026-12-28T12:44:57.388Z",
           "branch": "main",
           "fullName": "rokartur/rscode",
-          "duplicates": [],
-          "fix": null
-        },
-        "rokartur/rscode#.github/workflows/ci.yml": {
-          "v": 4,
-          "run": "https://github.com/rokartur/rscode/actions/runs/52687252618",
-          "fetchedAt": "2026-12-30T06:47:19.440Z",
-          "branch": "main",
-          "fullName": "rokartur/rscode",
-          "job": "checks",
-          "step": "cargo deny check advisories",
-          "logCause": "advisories FAILED",
-          "tail": [
-            "  ┌─ native/deny.toml:8:13",
-            "  │",
-            "8 │     { id = \"RUSTSEC-2026-0620\", reason = \"curve25519-dalek 4.1.3 picks its AVX-512 backend only on a nightly compiler; the port builds on stable\" },",
-            "  │             ━━━━━━━━━━━━━━━━━             ────────────────────────────────────────────────────────────────────────────────────────────────────── ignore reason",
-            "  │             │",
-            "  │             no crate matched advisory criteria",
-            "advisories FAILED",
-            "##[error]Process completed with exit code 1."
-          ],
           "duplicates": [],
           "fix": null
         }
@@ -8045,7 +8114,7 @@
     },
     "mvanhorn/last30days-skill": {
       "repo": "mvanhorn/last30days-skill",
-      "stars": 88845,
+      "stars": 88928,
       "file": "drafts/mvanhorn__last30days-skill.md",
       "state": "ready",
       "title": "CI: 2 workflows dark on main (\"Reddit canary\", \"Tag release\")",
@@ -8056,7 +8125,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "mvanhorn/last30days-skill#.github/workflows/reddit-canary.yml": {
           "v": 4,
@@ -8093,7 +8162,7 @@
     },
     "wrong-nebula/sculta": {
       "repo": "wrong-nebula/sculta",
-      "stars": 42076,
+      "stars": 42249,
       "file": "drafts/wrong-nebula__sculta.md",
       "state": "ready",
       "title": "CI: \"Release Static Linux Binaries & Sandbox Kit\" workflow failing on main since 2026-12-23",
@@ -8103,7 +8172,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "wrong-nebula/sculta#.github/workflows/server-release.yml": {
           "v": 4,
@@ -8214,7 +8283,7 @@
     },
     "github/github-mcp-server": {
       "repo": "github/github-mcp-server",
-      "stars": 35643,
+      "stars": 35645,
       "file": "drafts/github__github-mcp-server.md",
       "state": "ready",
       "title": "CI: \"Docker\" workflow failing on main since 2026-12-25",
@@ -8224,7 +8293,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "github/github-mcp-server#.github/workflows/docker-publish.yml": {
           "v": 4,
@@ -8352,7 +8421,7 @@
     },
     "51bodila/all-uncensored-ai": {
       "repo": "51bodila/all-uncensored-ai",
-      "stars": 9701,
+      "stars": 9759,
       "file": "drafts/51bodila__all-uncensored-ai.md",
       "state": "ready",
       "title": "CI: \"End-to-end\" workflow failing on main since 2026-12-14",
@@ -8362,7 +8431,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "51bodila/all-uncensored-ai#.github/workflows/e2e.yml": {
           "v": 4,
@@ -8390,7 +8459,7 @@
     },
     "lewisorton/tailremote": {
       "repo": "LewisOrton/tailremote",
-      "stars": 20140,
+      "stars": 20331,
       "file": "drafts/LewisOrton__tailremote.md",
       "state": "ready",
       "title": "CI: \"CI Checks\" workflow failing on main since 2026-12-26",
@@ -8400,7 +8469,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "LewisOrton/tailremote#.github/workflows/ci-checks.yml": {
           "v": 4,
@@ -8622,7 +8691,7 @@
     },
     "qybaihe/bla": {
       "repo": "qybaihe/bla",
-      "stars": 9422,
+      "stars": 9434,
       "file": "drafts/qybaihe__bla.md",
       "state": "ready",
       "title": "CI: \"REA drift\" workflow failing on main since 2026-12-28",
@@ -8632,7 +8701,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "qybaihe/bla#.github/workflows/rea-drift.yml": {
           "v": 4,
@@ -8689,7 +8758,7 @@
     },
     "nexu-io/opengame": {
       "repo": "nexu-io/opengame",
-      "stars": 8099,
+      "stars": 8136,
       "file": "drafts/nexu-io__opengame.md",
       "state": "ready",
       "title": "CI: 4 workflows dark on main (\"Motion release controls\", \"Release default cloud test environment\", \"DSH integration\", +1 more)",
@@ -8702,7 +8771,7 @@
       "approved": false,
       "hint": null,
       "duplicateLinks": [],
-      "updatedAt": "2026-12-30T06:43:41.127Z",
+      "updatedAt": "2026-12-30T12:38:18.117Z",
       "cache": {
         "nexu-io/opengame#.github/workflows/motion-release-checks.yml": {
           "v": 4,

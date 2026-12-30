@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16210 · **Generated:** 2026-12-30T06:43:41.127Z
+- **Stars:** 16217 · **Generated:** 2026-12-30T12:38:18.117Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("ci-nightly", "Storybook nightly build", "UI Bundle Budget Nightly", +1 more)
+CI: 3 workflows dark on main ("ci-nightly", "Storybook nightly build", "UI Bundle Budget Nightly")
 <!-- END TITLE -->
 
 ## Body
@@ -79,28 +79,6 @@ Build summary disabled
     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:184:34)
     at node:internal/main/run_main_module:33:47
 Node.js v26.15.1
-##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### UI Browser Tests (`.github/workflows/ui-browser-tests.yml`)
-
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/52691287806 — dark (conclusion: `failure`), 2026-12-30 06:01 UTC
-- Dark since: 2026-12-30 06:01 UTC (first run of the current streak)
-- Job / step: `browser tests + coverage (shard 5)` → `Fail if tests failed`
-- Likely cause: Tests  1 failed | 851 passed | 29 skipped (881)
-
-<details><summary>End of the job log</summary>
-
-```
- % Coverage report from istanbul
-=============================== Coverage summary ===============================
-Statements   : 53.79% ( 62775/116685 )
-Branches     : 36.51% ( 27093/74197 )
-Functions    : 45.41% ( 15510/34151 )
-Lines        : 54.12% ( 61439/113508 )
-================================================================================
 ##[error]Process completed with exit code 1.
 ```
 

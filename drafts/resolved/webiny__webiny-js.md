@@ -1,8 +1,8 @@
 <!-- dark-draft: webiny/webiny-js -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: webiny/webiny-js
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-30); nothing to file
 - **Would be filed at:** https://github.com/webiny/webiny-js/issues/new
 - **Stars:** 8055 · **Generated:** 2026-12-30T06:43:41.127Z
 - Nothing in this file has been sent anywhere.
