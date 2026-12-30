@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 251720 · **Generated:** 2026-12-30T12:38:18.117Z
+- **Stars:** 251737 · **Generated:** 2026-12-30T18:37:12.663Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Could not download build as its conclusion was: failure
 
 ### (Runtime) Release From CI (`.github/workflows/runtime_release_from_ci.yml`)
 
-- Latest run on `main`: https://github.com/react/react/actions/runs/52561478305 — dark (conclusion: `failure`), 2026-12-29 16:15 UTC
+- Latest run on `main`: https://github.com/react/react/actions/runs/52789331424 — dark (conclusion: `failure`), 2026-12-30 16:14 UTC
 - Dark since: 2026-12-23 16:15 UTC (first run of the current streak)
 - Job / step: `Publish release` → `Stage canary artifacts`
 - Likely cause: Could not download build as its conclusion was: failure
@@ -50,11 +50,11 @@ Could not download build as its conclusion was: failure
 <details><summary>End of the job log</summary>
 
 ```
+⠹ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
+0284397)
 ⠸ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
 0284397)
 ⠼ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
-0284397)
-⠴ Downloading artifacts from GitHub for commit 599f5cd016e136d27f191af4312be13d2
 0284397)
 Could not download build as its conclusion was: failure
 ##[error]Process completed with exit code 1.

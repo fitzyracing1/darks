@@ -4,34 +4,34 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Gentleman-Programming/gentle-ai/issues/new
-- **Stars:** 10157 · **Generated:** 2026-12-30T12:38:18.117Z
+- **Stars:** 10163 · **Generated:** 2026-12-30T18:37:12.663Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "CI" workflow failing on main since 2026-12-30
+CI: "Windows Full Suite" workflow failing on main since 2026-12-30
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
+Hi! The **Windows Full Suite** workflow (`.github/workflows/windows-full-suite.yml`) on `main` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/Gentleman-Programming/gentle-ai/actions/runs/52667390675 — dark (conclusion: `failure`), 2026-12-30 03:00 UTC
-- Dark since: 2026-12-30 03:00 UTC (first run of the current streak)
-- Job / step: `Organic Runtime E2E (windows-latest)` → `Run organic journeys`
+- Latest run on `main`: https://github.com/Gentleman-Programming/gentle-ai/actions/runs/52799131367 — dark (conclusion: `failure`), 2026-12-30 17:09 UTC
+- Dark since: 2026-12-30 17:09 UTC (first run of the current streak)
+- Job / step: `Windows Full Suite (rest)` → `Run shard`
 - Likely cause: FAIL
 
 <details><summary>End of the job log</summary>
 
 ```
-    --- PASS: TestOrganicReviewTierIsSelectedByEvidenceNotSize/tier_2_shell_process_source (23.26s)
-    --- PASS: TestOrganicReviewTierIsSelectedByEvidenceNotSize/tier_1_ordinary_source (12.16s)
-    --- PASS: TestOrganicReviewTierIsSelectedByEvidenceNotSize/tier_2_authorization_hot_path (22.14s)
---- PASS: TestOrganicKillSwitchReportsUnmanagedDeliveryOverPriorReceipts (7.54s)
-FAIL
-FAIL	github.com/gentleman-programming/gentle-ai/v5/e2e/organicruntime	464.283s
+ok  	github.com/gentleman-programming/gentle-ai/v5/internal/update/upgrade	7.424s
+ok  	github.com/gentleman-programming/gentle-ai/v5/internal/verify	0.023s
+ok  	github.com/gentleman-programming/gentle-ai/v5/internal/versions	0.018s
+?   	github.com/gentleman-programming/gentle-ai/v5/scripts	[no test files]
+ok  	github.com/gentleman-programming/gentle-ai/v5/scripts/crosslane	2.720s
+?   	github.com/gentleman-programming/gentle-ai/v5/scripts/gen-sdd-agent-digests	[no test files]
 FAIL
 ##[error]Process completed with exit code 1.
 ```

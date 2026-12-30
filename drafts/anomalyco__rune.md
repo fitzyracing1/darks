@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 15426 · **Generated:** 2026-12-30T12:38:18.117Z
+- **Stars:** 15463 · **Generated:** 2026-12-30T18:37:12.663Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "Linux and Windows tests" workflow failing on dev since 2026-12-17
 <!-- BEGIN BODY -->
 Hi! The **Linux and Windows tests** workflow (`.github/workflows/linux-windows-tests.yml`) on `dev` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52728106221 — dark (conclusion: `failure`), 2026-12-30 10:10 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52788831507 — dark (conclusion: `failure`), 2026-12-30 16:12 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Job / step: `Linux — Shard 3 (kit-and-web-apps)` → `Run rune-kit, rune-headless, rune-mermaid, rune-www, kit-gallery, rune-fx, rune-knobs, rune-perf-monitor, rune-light, and rune-theme-opencode tests`
+- Job / step: `Linux — Shard 2a (rune-core-suite)` → `Run Shard 2a rune integration and stability tests (lavapipe)`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   0.209s] (1351/4908) rune-kit::integration table_virtual_columns::keyboard_focus_and_caret_browsing_survive_horizontal_scroll_out_of_view
-        FAIL [   0.021s] (1542/4908) rune-kit::markdown markdown_hard_breaks::selection_geometry_and_drag_across_soft_break_lines
-        FAIL [   0.095s] (1983/4908) rune-kit-core containers::rolling_text::tests::rolled_digits_keep_identical_baseline_at_fractional_scales
-        FAIL [   0.067s] (2971/4908) rune-kit-core markdown::table::motion_tests::entry_tests::streamed_value_appended_during_a_wrap_keeps_the_prefix_on_its_arc
-        FAIL [   0.218s] (3995/4908) rune-kit-core swipe_row::tests::touch_partial_swipe_reveals_actions_and_switches_single_open_row
-        FAIL [   0.148s] (4367/4908) rune-light::render targets::without_gi_nothing_gi_is_allocated_or_recorded
+        FAIL [   5.198s] (3363/8016) rune::runtime_paint runtime::paint::keep::shift::tests::table_style_rows_with_hover_press_clip_truncate_and_help_match_fresh_paint
+     TIMEOUT [  60.006s] (3409/8016) rune::runtime_paint runtime::paint::keep::shift::reach_tests::scroll_paint_keep_fractional_scales_zero_mismatches
+        FAIL [   0.044s] (3498/8016) rune::runtime_paint runtime::paint::quads::tests::translated_clipped_and_faded_text_hits_quads_and_matches_uncached
+        FAIL [   0.143s] (4023/8016) rune::runtime_tests runtime::tests::glyph_replay::scrolling_replays_glyphs_it_has_drawn
+     TIMEOUT [  60.014s] (4723/8016) rune::runtime_tests runtime::tests::selection_phase::every_short_sequence_of_edits_under_a_selection_leaves_what_dev_left
+        FAIL [   0.009s] (7137/8016) rune::window_core window::spec::options::tests::apply_unix_app_id_sets_winit_name_with_window_precedence_and_process_fallback
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```

@@ -1,12 +1,46 @@
 <!-- dark-draft: headroomlabs-ai/headroom -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: ready -->
 # Upstream issue draft: headroomlabs-ai/headroom
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 82793 · **Generated:** 2026-12-30T12:38:18.117Z
+- **Stars:** 82814 · **Generated:** 2026-12-30T18:37:12.663Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
-## Skipped: upstream already tracking
+## Suggested title
 
-- rust (`.github/workflows/rust.yml`): [issue #4912](https://github.com/headroomlabs-ai/headroom/issues/4912) "BUG ANSI-colored logs (Rust tracing-subscriber) are routed as grep output and the log compressor drops every ERROR line"
+<!-- BEGIN TITLE -->
+CI: "PR Governance" workflow getting cancelled on main since 2026-12-30
+<!-- END TITLE -->
+
+## Body
+
+<!-- BEGIN BODY -->
+Hi! The **PR Governance** workflow (`.github/workflows/pr-health.yml`) on `main` has been getting cancelled since 2026-12-30. Here is what I saw, in case it's useful:
+
+- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/52770006515 — dark (conclusion: `cancelled`), 2026-12-30 14:27 UTC
+- Dark since: 2026-12-30 14:27 UTC (first run of the current streak)
+- Job / step: `label` → `Label open pull requests`
+- Likely cause: The job has exceeded the maximum execution time of 10m0s
+
+<details><summary>End of the job log</summary>
+
+```
+https://github.com/headroomlabs-ai/headroom/pull/5303
+https://github.com/headroomlabs-ai/headroom/pull/5303
+https://github.com/headroomlabs-ai/headroom/pull/5303
+https://github.com/headroomlabs-ai/headroom/pull/5303
+https://github.com/headroomlabs-ai/headroom/pull/5300
+https://github.com/headroomlabs-ai/headroom/pull/5300
+https://github.com/headroomlabs-ai/headroom/pull/5300
+##[error]The operation was canceled.
+```
+
+</details>
+
+If this is already known or expected, feel free to close. Thanks for maintaining headroom!
+
+---
+<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
+<!-- END BODY -->
