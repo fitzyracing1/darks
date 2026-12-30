@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/public-apis/public-apis/issues/new
-- **Stars:** 507116 · **Generated:** 2026-12-29T18:39:01.569Z
+- **Stars:** 507158 · **Generated:** 2026-12-30T00:49:43.865Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Validate links (`.github/workflows/validate_links.yml`)
 
-- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/52415946966 — dark (conclusion: `failure`), 2026-12-29 00:20 UTC
+- Latest run on `master`: https://github.com/public-apis/public-apis/actions/runs/52644147017 — dark (conclusion: `failure`), 2026-12-30 00:15 UTC
 - Dark since: 2026-10-03 00:29 UTC (first run of the current streak)
 - Job / step: `Check all links are working` → `Validate all links from README.md`
 - Likely cause: https://open-meteo.com

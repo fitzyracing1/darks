@@ -1,8 +1,8 @@
 <!-- dark-draft: anefzaoui/misterdownloadmanager -->
-<!-- draft-state: duplicate -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: anefzaoui/misterdownloadmanager
 
-- **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
+- **Status:** resolved — lit again (2026-12-30); nothing to file
 - **Would be filed at:** https://github.com/anefzaoui/misterdownloadmanager/issues/new
 - **Stars:** 28048 · **Generated:** 2026-12-29T18:39:01.569Z
 - Nothing in this file has been sent anywhere.

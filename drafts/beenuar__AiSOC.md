@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
-- **Stars:** 9867 · **Generated:** 2026-12-29T18:39:01.569Z
+- **Stars:** 9898 · **Generated:** 2026-12-30T00:49:43.865Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 8 workflows dark on main ("Grading integrity", "CI", "Integration", +5 more)
+CI: 2 workflows dark on main ("Grading integrity", "Live agent eval (local model)")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Grading integrity (`.github/workflows/grading-integrity.yml`)
 
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/52555390803 — dark (conclusion: `failure`), 2026-12-29 15:43 UTC
+- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/52623194910 — dark (conclusion: `failure`), 2026-12-29 22:01 UTC
 - Dark since: 2026-12-28 14:43 UTC (first run of the current streak)
 - Job / step: `No run on main ended cancelled` → `Ask the Actions API what actually ran`
 - Likely cause: the cancellation is correct, record it in that gate's EXCEPTIONS with the
@@ -40,41 +39,6 @@ report goes green with nothing fixed.
 ```
 
 </details>
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/52555390784 — dark (conclusion: `cancelled`), 2026-12-29 15:43 UTC
-- Dark since: 2026-12-28 14:44 UTC (first run of the current streak)
-- Job / step: `SDK — Python (pytest)`
-- Likely cause: The run was canceled by @beenuar.
-
-### Integration (`.github/workflows/integration.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/52555390539 — dark (conclusion: `cancelled`), 2026-12-29 15:43 UTC
-- Dark since: 2026-12-28 14:44 UTC (first run of the current streak)
-- Job / step: `Event spine (real containers)`
-- Likely cause: The run was canceled by @beenuar.
-
-### Upgrade migration consistency (`.github/workflows/upgrade-migrations.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/52498371948 — dark (conclusion: `cancelled`), 2026-12-29 10:11 UTC
-- Dark since: 2026-12-28 14:44 UTC (first run of the current streak)
-- Job / step: `Upgrade — image and schema consistency`
-- Likely cause: The run was canceled by @beenuar.
-
-### Check OpenAPI schema (`.github/workflows/check-openapi.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/52498371003 — dark (conclusion: `cancelled`), 2026-12-29 10:11 UTC
-- Dark since: 2026-12-28 14:44 UTC (first run of the current streak)
-- Job / step: `Verify docs/openapi.yaml is up to date`
-- Likely cause: The run was canceled by @beenuar.
-
-### Publish Images (`.github/workflows/publish-images.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/52555393061 — dark (conclusion: `cancelled`), 2026-12-29 15:43 UTC
-- Dark since: 2026-12-29 10:11 UTC (first run of the current streak)
-- Job / step: `manifest (actions)`
-- Likely cause: The run was canceled by @beenuar.
 
 ### Live agent eval (local model) (`.github/workflows/live-agent-eval.yml`)
 
@@ -97,13 +61,6 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
 
 </details>
-
-### Deploy Docs to GitHub Pages (`.github/workflows/deploy-docs.yml`)
-
-- Latest run on `main`: https://github.com/beenuar/AiSOC/actions/runs/52555390958 — dark (conclusion: `cancelled`), 2026-12-29 15:43 UTC
-- Dark since: 2026-12-29 15:43 UTC (first run of the current streak)
-- Job / step: `Deploy to GitHub Pages`
-- Likely cause: The run was canceled by @beenuar.
 
 If this is already known or expected, feel free to close. Thanks for maintaining AiSOC!
 
