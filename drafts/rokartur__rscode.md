@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rokartur/rscode/issues/new
-- **Stars:** 16945 · **Generated:** 2026-12-30T00:49:43.865Z
+- **Stars:** 16986 · **Generated:** 2026-12-30T06:43:41.127Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -27,7 +27,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/rokartur/rscode/actions/runs/52631856823 — dark (conclusion: `failure`), 2026-12-29 22:55 UTC
+- Latest run on `main`: https://github.com/rokartur/rscode/actions/runs/52687252618 — dark (conclusion: `failure`), 2026-12-30 05:30 UTC
 - Dark since: 2026-12-29 22:55 UTC (first run of the current streak)
 - Job / step: `checks` → `cargo deny check advisories`
 - Likely cause: advisories FAILED

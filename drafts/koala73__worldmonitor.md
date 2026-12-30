@@ -4,36 +4,37 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/koala73/worldmonitor/issues/new
-- **Stars:** 96459 · **Generated:** 2026-12-30T00:49:43.865Z
+- **Stars:** 96492 · **Generated:** 2026-12-30T06:43:41.127Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Railway Native Deploy Health" workflow failing on main since 2026-12-29
+CI: "Test" workflow getting cancelled on main since 2026-12-30
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Railway Native Deploy Health** workflow (`.github/workflows/railway-deploy-drift.yml`) on `main` has been failing since 2026-12-29. Here is what I saw, in case it's useful:
+Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been getting cancelled since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/52646922701 — dark (conclusion: `failure`), 2026-12-30 00:34 UTC
-- Dark since: 2026-12-29 12:21 UTC (first run of the current streak)
-- Job / step: `Railway native deployment health` → `Check Railway deployment configuration and drift`
-- Likely cause: Deepened 5 service history read(s) the 50-record window could not settle (deep window 400): 0 reclassified, 0 failed, 5 unchanged.
+- Latest run on `main`: https://github.com/koala73/worldmonitor/actions/runs/52695186940 — dark (conclusion: `cancelled`), 2026-12-30 06:30 UTC
+- Dark since: 2026-12-30 06:30 UTC (first run of the current streak)
+- Job / step: `docs-stats` → `Set up job`
+- Likely cause: Canceling since a higher priority waiting request for test-main exists
 
 <details><summary>End of the job log</summary>
 
 ```
-Railway deploy-drift check: head=4547bc467 source=--head vs-origin-main=exact grace=4547bc467 services=96 {"CURRENT":31,"CURRENT_FOR_CLOSURE":60,"NO_BUILD_IN_WINDOW":5}
-Railway deploy-drift check found 5 service(s) with deployment or source-verification problems:
-- seed-consumer-aggregate [NO_BUILD_IN_WINDOW] no deployment in the window ever reached a running state
-- seed-consumer-prices [NO_BUILD_IN_WINDOW] no deployment in the window ever reached a running state
-- seed-consumer-prices-publish [NO_BUILD_IN_WINDOW] no deployment in the window ever reached a running state
-- umami [NO_BUILD_IN_WINDOW] no deployment in the window ever reached a running state
-- umami-retention [NO_BUILD_IN_WINDOW] no deployment in the window ever reached a running state
-##[error]Process completed with exit code 1.
+Contents: read
+Metadata: read
+Secret source: Actions
+Cache mode: write
+Prepare workflow directory
+Prepare all required actions
+Getting action download info
+##[error]A task was canceled.
 ```
 
 </details>

@@ -1,27 +1,27 @@
 <!-- dark-draft: langgenius/dify -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: langgenius/dify
 
-- **Status:** resolved — lit again (2026-12-30); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 163942 · **Generated:** 2026-12-29T18:39:01.569Z
+- **Stars:** 163968 · **Generated:** 2026-12-30T06:43:41.127Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "DB Compatibility Matrix" workflow failing on main since 2026-12-29
+CI: "DB Compatibility Matrix" workflow failing on main since 2026-12-30
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibility-matrix.yml`) on `main` has been failing since 2026-12-29. Here is what I saw, in case it's useful:
+Hi! The **DB Compatibility Matrix** workflow (`.github/workflows/db-compatibility-matrix.yml`) on `main` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/52431896720 — dark (conclusion: `failure`), 2026-12-29 02:17 UTC
-- Dark since: 2026-12-29 02:17 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/langgenius/dify/actions/runs/52660670101 — dark (conclusion: `failure`), 2026-12-30 02:11 UTC
+- Dark since: 2026-12-30 02:11 UTC (first run of the current streak)
 - Job / step: `MySQL 8.4 Integration` → `Run MySQL Container Integration Tests`
-- Likely cause: ===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 137.72s (0:02:17) =====
+- Likely cause: ===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 127.80s (0:02:07) =====
 
 <details><summary>End of the job log</summary>
 
@@ -32,7 +32,7 @@ ERROR api/tests/e2e_tests/containers/repositories/test_agent_call_repository.py:
 ERROR api/tests/e2e_tests/containers/repositories/test_agent_call_repository.py::test_external_continuation_preserves_invocation_on_postgres[workflow] - AssertionError: assert 'mysql' == 'postgresql'
   - postgresql
   + mysql
-===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 137.72s (0:02:17) =====
+===== 2032 passed, 31 skipped, 343 warnings, 9 errors in 127.80s (0:02:07) =====
 ##[error]Process completed with exit code 1.
 ```
 

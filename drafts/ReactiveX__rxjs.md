@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/ReactiveX/rxjs/issues/new
-- **Stars:** 31750 · **Generated:** 2026-12-30T00:49:43.865Z
+- **Stars:** 31751 · **Generated:** 2026-12-30T06:43:41.127Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Extended property fuzzing (`.github/workflows/fuzz.yml`)
 
-- Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/51266841740 — dark (conclusion: `failure`), 2026-12-23 06:32 UTC
+- Latest run on `master`: https://github.com/ReactiveX/rxjs/actions/runs/52695605072 — dark (conclusion: `failure`), 2026-12-30 06:33 UTC
 - Dark since: 2026-09-16 06:45 UTC (first run of the current streak)
 - Job / step: `Observable and release-policy properties` → `Run extended properties; fast-check reports the reproduction seed on failure`
 - Likely cause: Could not find 'scripts/release/authorize-stage.test.mjs, scripts/release/install-pinned-npm.test.mjs, scripts/release/release-policy.test.mjs, scripts/release/release-candidate.test.mjs, scripts/release/stage-release.t…
@@ -29,12 +29,12 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 <details><summary>End of the job log</summary>
 
 ```
- ✓ src/lifecycle.fuzz.spec.ts (1 test) 711ms
-     ✓ preserves sharing, ref-count, restart, terminal, abort, and teardown invariants  710ms
+ ✓ src/lifecycle.fuzz.spec.ts (1 test) 534ms
+     ✓ preserves sharing, ref-count, restart, terminal, abort, and teardown invariants  533ms
  Test Files  1 passed (1)
       Tests  1 passed (1)
-   Start at  06:33:18
-   Duration  913ms (transform 71ms, setup 0ms, import 94ms, tests 711ms, environment 0ms)
+   Start at  06:34:12
+   Duration  694ms (transform 59ms, setup 0ms, import 78ms, tests 534ms, environment 0ms)
 Could not find 'scripts/release/authorize-stage.test.mjs, scripts/release/install-pinned-npm.test.mjs, scripts/release/release-policy.test.mjs, scripts/release/release-candidate.test.mjs, scripts/release/stage-release.t…
 ##[error]Process completed with exit code 1.
 ```

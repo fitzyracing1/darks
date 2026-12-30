@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 26379 · **Generated:** 2026-12-30T00:49:43.865Z
+- **Stars:** 26380 · **Generated:** 2026-12-30T06:43:41.127Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -20,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### DAST (ZAP) — Staging (`.github/workflows/dast.yml`)
 
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/52438621625 — dark (conclusion: `failure`), 2026-12-29 03:08 UTC
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/52668366463 — dark (conclusion: `failure`), 2026-12-30 03:07 UTC
 - Dark since: 2026-12-01 03:11 UTC (first run of the current streak)
 - Job / step: `zap-dast` → `Acquire staging JWT`
 - Likely cause: Sign-in to staging failed (no token returned).
@@ -28,13 +28,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  98% (38769/39560)
-Updating files:  99% (39165/39560)
-Updating files: 100% (39560/39560)
-Updating files: 100% (39560/39560), done.
+Updating files:  98% (38821/39613)
+Updating files:  99% (39217/39613)
+Updating files: 100% (39613/39613)
+Updating files: 100% (39613/39613), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-1cfb4061638128c0506699d56637c7f77a4c685f
+9898f8589d31c2cc7f482ec93ebd0dacea0ce855
 ##[error]Sign-in to staging failed (no token returned).
 ```
 
