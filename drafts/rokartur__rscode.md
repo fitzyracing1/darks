@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/rokartur/rscode/issues/new
-- **Stars:** 17225 · **Generated:** 2026-12-31T12:37:59.785Z
+- **Stars:** 17273 · **Generated:** 2026-12-31T18:36:31.521Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 

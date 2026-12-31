@@ -4,34 +4,39 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 15568 · **Generated:** 2026-12-31T12:37:59.785Z
+- **Stars:** 15595 · **Generated:** 2026-12-31T18:36:31.521Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("Linux and Windows tests", "check")
+CI: "Linux and Windows tests" workflow failing on dev since 2026-12-17
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
+Hi! The **Linux and Windows tests** workflow (`.github/workflows/linux-windows-tests.yml`) on `dev` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52929631261 — dark (conclusion: `cancelled`), 2026-12-31 08:14 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52979271173 — dark (conclusion: `failure`), 2026-12-31 14:11 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `Windows — Shard 2b (rune-core-suite)` → `Run Shard 2b rune integration and stability tests (WARP)`
+- Likely cause: error: test run failed
 
-### check (`.github/workflows/check.yml`)
+<details><summary>End of the job log</summary>
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52962769939 — dark (conclusion: `cancelled`), 2026-12-31 12:15 UTC
-- Dark since: 2026-12-31 12:15 UTC (first run of the current streak)
-- Job / step: `wasm-check`
-- Likely cause: Canceling since a higher priority waiting request for check-refs/heads/dev exists
+```
+        FAIL [   0.035s] (3290/5562) rune::shell_desktop native_view::windows::tests::non_modal_overlay_cuts_out_clip_hwnd_region_and_restores_on_close
+     TIMEOUT [  60.017s] (4167/5562) rune::shell_desktop native_view::windows::tests::cross_process_hung_child_hwnd_resize_does_not_block_ui_thread
+        FAIL [   2.654s] (4270/5562) rune::tooling_devtools tooling::headless::inspect::tests::e2e_gpu::headless_gpu_inspect_socket_app_handle_wake_polls_visible_and_hidden
+        FAIL [   2.809s] (4283/5562) rune::tooling_devtools tooling::headless::inspect::tests::e2e_gpu::headless_gpu_inspect_socket_multi_window_and_duration_exit
+        FAIL [   2.707s] (4285/5562) rune::tooling_devtools tooling::headless::inspect::tests::e2e_gpu::headless_gpu_inspect_socket_setup_waker_polls_visible_and_hidden
+        FAIL [  10.817s] (5502/5562) rune::window_core window::win32::resize_sync::entry_tests::idle_compositor_reuses_capacited_drag_ring_and_switches_exact_when_active
+error: test run failed
+##[error]Process completed with exit code 100.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining rune!
 

@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 87086 · **Generated:** 2026-12-31T12:37:59.785Z
+- **Stars:** 87139 · **Generated:** 2026-12-31T18:36:31.521Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Perf (nightly)", "FreeBSD", "SonarCloud")
+CI: 2 workflows dark on main ("Perf (nightly)", "FreeBSD")
 <!-- END TITLE -->
 
 ## Body
@@ -59,28 +59,6 @@ Caused by:
   process didn't exit successfully: `/root/.rustup/toolchains/1.100.0-x86_64-unknown-freebsd/bin/rustc --crate-name photocraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=diagnostic-rende…
 warning: build failed, waiting for other jobs to finish...
 ##[error]Process completed with exit code 101.
-```
-
-</details>
-
-### SonarCloud (`.github/workflows/sonarcloud.yml`)
-
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52937727865 — dark (conclusion: `failure`), 2026-12-31 09:14 UTC
-- Dark since: 2026-12-30 17:44 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `SonarCloud Scan`
-- Likely cause: Action failed: The process '/opt/hostedtoolcache/sonar-scanner-cli/8.1.0-build.6389/linux-x64/bin/sonar-scanner' failed with exit code 3
-
-<details><summary>End of the job log</summary>
-
-```
-	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(Unknown Source)
-	at org.sonar.scanner.http.transport.JdkHttpClient.send(JdkHttpClient.java:242)
-	at org.sonar.scanner.http.transport.JdkHttpClient.followRedirects(JdkHttpClient.java:176)
-	at org.sonar.scanner.http.transport.JdkHttpClient.execute(JdkHttpClient.java:148)
-	... 19 common frames omitted
-10:57:16.294 INFO  EXECUTION FAILURE
-10:57:16.295 INFO  Total time: 17:17.360s
-##[error]Action failed: The process '/opt/hostedtoolcache/sonar-scanner-cli/8.1.0-build.6389/linux-x64/bin/sonar-scanner' failed with exit code 3
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 18957 · **Generated:** 2026-12-31T12:37:59.785Z
+- **Stars:** 18987 · **Generated:** 2026-12-31T18:36:31.521Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,9 +19,25 @@ CI: "CI" workflow getting cancelled on main since 2026-12-29
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-29. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/52958748109 — dark (conclusion: `cancelled`), 2026-12-31 11:45 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/52976279716 — dark (conclusion: `cancelled`), 2026-12-31 13:50 UTC
 - Dark since: 2026-12-29 19:14 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `powershell (ubuntu-latest)` → `Run cargo test --locked --test powershell -- --nocapture`
+- Likely cause: run cancelled in job "powershell (ubuntu-latest)"
+
+<details><summary>End of the job log</summary>
+
+```
+test a_module_records_diffs_gates_and_switches_on ... FAILED
+failures:
+failures:
+    a_call_the_recording_did_not_load_fails_it_and_a_thrown_one_records
+    a_module_records_diffs_gates_and_switches_on
+test result: FAILED. 1 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.73s
+error: test failed, to rerun pass `--test powershell`
+##[error]Process completed with exit code 101.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining rust-anything!
 
