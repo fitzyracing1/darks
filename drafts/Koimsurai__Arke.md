@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/Koimsurai/Arke/issues/new
-- **Stars:** 32650 · **Generated:** 2026-12-30T18:37:12.663Z
+- **Stars:** 32758 · **Generated:** 2026-12-31T00:48:19.808Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "ci" workflow failing on main since 2026-12-28
 <!-- BEGIN BODY -->
 Hi! The **ci** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-28. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/Koimsurai/Arke/actions/runs/52592561292 — dark (conclusion: `failure`), 2026-12-29 19:05 UTC
+- Latest run on `main`: https://github.com/Koimsurai/Arke/actions/runs/52819693214 — dark (conclusion: `failure`), 2026-12-30 19:05 UTC
 - Dark since: 2026-12-28 19:05 UTC (first run of the current streak)
 - Job / step: `licenses · advisories · bans` → `Run EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa`
 - Likely cause: advisories FAILED, bans ok, licenses ok, sources ok

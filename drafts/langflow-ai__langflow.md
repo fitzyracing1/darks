@@ -1,0 +1,45 @@
+<!-- dark-draft: langflow-ai/langflow -->
+<!-- draft-state: ready -->
+# Upstream issue draft: langflow-ai/langflow
+
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
+- **Stars:** 157605 · **Generated:** 2026-12-31T00:48:19.808Z
+- Nothing in this file has been sent anywhere.
+
+## Suggested title
+
+<!-- BEGIN TITLE -->
+CI: "GP Download Translations" workflow failing on main since 2026-12-29
+<!-- END TITLE -->
+
+## Body
+
+<!-- BEGIN BODY -->
+Hi! The **GP Download Translations** workflow (`.github/workflows/gp-download.yml`) on `main` has been failing since 2026-12-29. Here is what I saw, in case it's useful:
+
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/52857991615 — dark (conclusion: `failure`), 2026-12-30 23:00 UTC
+- Dark since: 2026-12-29 23:00 UTC (first run of the current streak)
+- Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
+- Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
+
+<details><summary>End of the job log</summary>
+
+```
+Downloading 'pt' translations...
+  Error downloading 'pt': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/pt
+Downloading 'zh-Hans' translations...
+  Error downloading 'zh-Hans': 403 Client Error: Forbidden for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/zh-Hans
+Downloading 'tr' translations...
+  Error downloading 'tr': 401 Client Error: Unauthorized for url: https://g11n-pipeline-api.straker.global/translate/rest/langflow-test/v2/bundles/langflow-ui/tr
+FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+If this is already known or expected, feel free to close. Thanks for maintaining langflow!
+
+---
+<sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>
+<!-- END BODY -->

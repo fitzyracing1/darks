@@ -4,41 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16217 · **Generated:** 2026-12-30T18:37:12.663Z
+- **Stars:** 16217 · **Generated:** 2026-12-31T00:48:19.808Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("ci-nightly", "Storybook nightly build", "UI Bundle Budget Nightly")
+CI: 2 workflows dark on main ("Storybook nightly build", "UI Bundle Budget Nightly")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### ci-nightly (`.github/workflows/ci-nightly.yml`)
-
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/52652202851 — dark (conclusion: `failure`), 2026-12-30 01:10 UTC
-- Dark since: 2026-12-30 01:10 UTC (first run of the current streak)
-- Job / step: `it-mysql-elasticsearch / Integration Test Lane (mysql-elasticsearch, parallel-6)` → `Run Integration Tests (mysql-elasticsearch)`
-- Likely cause: An exception with message [Flowable runtime task for workflow-managed task 'd018f55a-f803-47b7-a51a-29b0fd418bf5' is unavailable; retry the resolution] was thrown while processing request. (openmetadata-integration-tests/src/test/java/org/openmetadata/it/tests/ApprovalTaskPreviewIT.java:783)
-
-<details><summary>End of the job log</summary>
-
-```
-[ERROR] -> [Help 1]
-[ERROR]
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR]
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
-##[error]Process completed with exit code 1.
-```
-
-</details>
 
 ### Storybook nightly build (`.github/workflows/storybook-nightly.yml`)
 

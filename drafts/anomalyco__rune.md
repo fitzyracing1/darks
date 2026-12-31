@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 15463 · **Generated:** 2026-12-30T18:37:12.663Z
+- **Stars:** 15496 · **Generated:** 2026-12-31T00:48:19.808Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,20 +18,20 @@ CI: "Linux and Windows tests" workflow failing on dev since 2026-12-17
 <!-- BEGIN BODY -->
 Hi! The **Linux and Windows tests** workflow (`.github/workflows/linux-windows-tests.yml`) on `dev` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52788831507 — dark (conclusion: `failure`), 2026-12-30 16:12 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52850207132 — dark (conclusion: `failure`), 2026-12-30 22:10 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
-- Job / step: `Linux — Shard 2a (rune-core-suite)` → `Run Shard 2a rune integration and stability tests (lavapipe)`
+- Job / step: `Linux — Shard 2b (rune-core-suite)` → `Run Shard 2b rune unit and integration tests (lavapipe)`
 - Likely cause: error: test run failed
 
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   5.198s] (3363/8016) rune::runtime_paint runtime::paint::keep::shift::tests::table_style_rows_with_hover_press_clip_truncate_and_help_match_fresh_paint
-     TIMEOUT [  60.006s] (3409/8016) rune::runtime_paint runtime::paint::keep::shift::reach_tests::scroll_paint_keep_fractional_scales_zero_mismatches
-        FAIL [   0.044s] (3498/8016) rune::runtime_paint runtime::paint::quads::tests::translated_clipped_and_faded_text_hits_quads_and_matches_uncached
-        FAIL [   0.143s] (4023/8016) rune::runtime_tests runtime::tests::glyph_replay::scrolling_replays_glyphs_it_has_drawn
-     TIMEOUT [  60.014s] (4723/8016) rune::runtime_tests runtime::tests::selection_phase::every_short_sequence_of_edits_under_a_selection_leaves_what_dev_left
-        FAIL [   0.009s] (7137/8016) rune::window_core window::spec::options::tests::apply_unix_app_id_sets_winit_name_with_window_precedence_and_process_fallback
+        FAIL [   0.741s] (4206/7684) rune::render_suites render::test_suites::upload_suite::windfoil_rebind_tests::windfoil_adoption_with_multiple_pages_rebinds_once_and_preserves_texels
+        FAIL [   0.034s] (4672/7684) rune::runtime_input runtime::input::gesture::wheel::tests::forward_wheel_to_edge_reversal_and_prior_vertical_run_switch
+        FAIL [   0.030s] (5886/7684) rune::runtime_misc runtime::frame::idle_paint::draw_tests::pull_video_surface_stays_gated_for_idle_skip_and_loop_step
+        FAIL [   0.089s] (6701/7684) rune::runtime_scroll_sel_web runtime::scroll::fling::decel_tests::tx_fling_with_constant_deceleration_matches_exact_analytic_travel_and_duration
+        FAIL [   0.062s] (6922/7684) rune::runtime_scroll_sel_web runtime::scroll::touch_coast_tests::slow_touch_lifts_below_min_fling_vel_stop_without_coasting
+        FAIL [   0.030s] (7529/7684) rune::runtime_scroll_sel_web runtime::web::a11y::tests::mac_meta_copy_and_select_all_work_on_selectable_text
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```

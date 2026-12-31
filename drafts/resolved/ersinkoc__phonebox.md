@@ -1,8 +1,8 @@
 <!-- dark-draft: ersinkoc/phonebox -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: ersinkoc/phonebox
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-31); nothing to file
 - **Would be filed at:** https://github.com/ersinkoc/phonebox/issues/new
 - **Stars:** 21195 · **Generated:** 2026-12-30T18:37:12.663Z
 - Nothing in this file has been sent anywhere.
