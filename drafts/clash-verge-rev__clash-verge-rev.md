@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/clash-verge-rev/clash-verge-rev/issues/new
-- **Stars:** 169224 · **Generated:** 2026-12-31T06:43:31.490Z
+- **Stars:** 169314 · **Generated:** 2026-12-31T12:37:59.785Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "Auto Build" workflow failing on dev since 2026-12-30
 <!-- BEGIN BODY -->
 Hi! The **Auto Build** workflow (`.github/workflows/autobuild.yml`) on `dev` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/clash-verge-rev/clash-verge-rev/actions/runs/52848759246 — dark (conclusion: `failure`), 2026-12-30 22:01 UTC
+- Latest run on `dev`: https://github.com/clash-verge-rev/clash-verge-rev/actions/runs/52944281065 — dark (conclusion: `failure`), 2026-12-31 10:01 UTC
 - Dark since: 2026-12-30 22:01 UTC (first run of the current streak)
-- Job / step: `Clean Old Release Assets / Clean Old Release Assets` → `Clean old assets from release`
-- Likely cause: ⚠️  Some assets failed to delete. Please check the logs above.
+- Job / step: `Autobuild ARM Linux (ubuntu-22.04, aarch64-unknown-linux-gnu, arm64)` → `Setup for linux`
+- Likely cause: E: Unable to correct problems, you have held broken packages.
 
 <details><summary>End of the job log</summary>
 
 ```
-  Deleting: Clash.Verge_2.6.1+autobuild.1230.6f1977a5_arm64_fixed_webview2-setup.exe.sig
-    ⚠️  Failed to delete Clash.Verge_2.6.1+autobuild.1230.6f1977a5_arm64_fixed_webview2-setup.exe.sig
-📊 Cleanup summary:
-  - Deleted: 21 assets
-  - Failed: 1 assets
-  - Kept: 1 assets
-⚠️  Some assets failed to delete. Please check the logs above.
-##[error]Process completed with exit code 1.
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+The following packages have unmet dependencies:
+ libc6-dev:arm64 : Depends: libtirpc-dev:arm64 but it is not going to be installed
+ libnsl-dev:arm64 : Depends: libnsl2:arm64 (= 1.3.0-2build2) but it is not installable
+                    Depends: libtirpc-dev:arm64 but it is not going to be installed
+E: Unable to correct problems, you have held broken packages.
+##[error]Process completed with exit code 100.
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16218 · **Generated:** 2026-12-31T06:43:31.490Z
+- **Stars:** 16220 · **Generated:** 2026-12-31T12:37:59.785Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

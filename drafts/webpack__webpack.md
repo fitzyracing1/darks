@@ -4,37 +4,55 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66016 · **Generated:** 2026-12-31T06:43:31.490Z
+- **Stars:** 66018 · **Generated:** 2026-12-31T12:37:59.785Z
 - Nothing in this file has been sent anywhere.
-
-## Skipped: upstream already tracking
-
-- Fuzz (`.github/workflows/fuzz.yml`): [issue #24784](https://github.com/webpack/webpack/issues/24784) "Fuzz: syntax invariants"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Github Actions" workflow failing on main since 2026-12-31
+CI: 2 workflows dark on main ("Github Actions", "Fuzz")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-31. Here is what I saw, in case it's useful:
+Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/52875658759 — dark (conclusion: `failure`), 2026-12-31 01:04 UTC
+### Github Actions (`.github/workflows/test.yml`)
+
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/52925181756 — dark (conclusion: `failure`), 2026-12-31 07:40 UTC
 - Dark since: 2026-12-31 01:04 UTC (first run of the current streak)
-- Job / step: `integration (ubuntu-latest, 16.x, a)` → `Run yarn test:integration:a --ci --cacheDirectory .jest-cache`
-- Likely cause: Tests:       12 failed, 508 skipped, 82201 passed, 82721 total
+- Job / step: `unit` → `Run Node.js reference tests`
+- Likely cause: Tests:       1 failed, 113 passed, 114 total
 
 <details><summary>End of the job log</summary>
 
 ```
-Snapshots:   2940 passed, 2940 total
-Time:        1706.193 s
-Ran all test suites in 2 projects.
+Snapshots:   0 total
+Time:        5.756 s, estimated 9 s
+Ran all test suites.
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Fuzz (`.github/workflows/fuzz.yml`)
+
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/52894125778 — dark (conclusion: `failure`), 2026-12-31 03:28 UTC
+- Dark since: 2026-12-31 03:28 UTC (first run of the current streak)
+- Job / step: `fuzz (javascript-programs)` → `Fuzz javascript-programs`
+- Likely cause: Tests:       2 failed, 4 passed, 6 total
+
+<details><summary>End of the job log</summary>
+
+```
+Snapshots:   0 total
+Time:        1314.189 s
+Ran all test suites.
 error Command failed with exit code 1.
 info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
 error Command failed with exit code 1.

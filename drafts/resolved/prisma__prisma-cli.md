@@ -1,8 +1,8 @@
 <!-- dark-draft: prisma/prisma-cli -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: prisma/prisma-cli
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2026-12-31); nothing to file
 - **Would be filed at:** https://github.com/prisma/prisma-cli/issues/new
 - **Stars:** 28 · **Generated:** 2026-12-31T06:43:31.490Z
 - Nothing in this file has been sent anywhere.

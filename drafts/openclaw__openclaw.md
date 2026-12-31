@@ -4,33 +4,40 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openclaw/openclaw/issues/new
-- **Stars:** 397164 · **Generated:** 2026-12-31T06:43:31.490Z
+- **Stars:** 397189 · **Generated:** 2026-12-31T12:37:59.785Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
+- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Docs")
+CI: "ClawSweeper Dispatch" workflow getting cancelled on main since 2026-12-31
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **ClawSweeper Dispatch** workflow (`.github/workflows/clawsweeper-dispatch.yml`) on `main` has been getting cancelled since 2026-12-31. Here is what I saw, in case it's useful:
 
-### CI (`.github/workflows/ci.yml`)
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/52938847885 — dark (conclusion: `cancelled`), 2026-12-31 09:21 UTC
+- Dark since: 2026-12-31 09:21 UTC (first run of the current streak)
+- Job / step: `dispatch` → `Dispatch GitHub activity to ClawSweeper`
+- Likely cause: Canceling since a higher priority waiting request for clawsweeper-dispatch-openclaw/openclaw-refs/heads/main exists
 
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/52916732561 — dark (conclusion: `cancelled`), 2026-12-31 06:34 UTC
-- Dark since: 2026-12-31 00:32 UTC (first run of the current streak)
-- Likely cause: run cancelled
+<details><summary>End of the job log</summary>
 
-### Docs (`.github/workflows/docs.yml`)
+```
+Prepare all required actions
+Getting action download info
+Download action repository 'actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510' (SHA:64ab729a6294000f5aa4a4bc0b73d1f32bc45510)
+Download action repository 'actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+Complete job name: dispatch
+Inputs 'owner' and 'repositories' are set. Creating token for the following repositories:
+- openclaw/clawsweeper
+##[error]The operation was canceled.
+```
 
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/52916743678 — dark (conclusion: `skipped`), 2026-12-31 06:34 UTC
-- Dark since: 2026-12-31 06:34 UTC (first run of the current streak)
-- Likely cause: run skipped
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining openclaw!
 
