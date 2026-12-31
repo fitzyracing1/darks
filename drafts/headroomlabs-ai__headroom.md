@@ -4,9 +4,15 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 82825 · **Generated:** 2026-12-31T00:48:19.808Z
+- **Stars:** 82835 · **Generated:** 2026-12-31T06:43:31.490Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
+
+## Skipped: upstream already tracking
+
+- Security (`.github/workflows/security.yml`): [issue #5272](https://github.com/headroomlabs-ai/headroom/issues/5272) "Security Scan findings: 65 critical / 109 high / 10 medium / 2 secrets", [issue #4783](https://github.com/headroomlabs-ai/headroom/issues/4783) "BUG Several security-related tests cannot catch the defect they describe (loopback gating, rate-limit key, bypass header, CORS, upstream sweep, trust_remote_code scan, live marker)"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 

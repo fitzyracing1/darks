@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/activepieces/activepieces/issues/new
-- **Stars:** 26398 · **Generated:** 2026-12-31T00:48:19.808Z
+- **Stars:** 26402 · **Generated:** 2026-12-31T06:43:31.490Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "DAST (ZAP) — Staging" workflow failing on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **DAST (ZAP) — Staging** workflow (`.github/workflows/dast.yml`) on `main` has been failing since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/52668366463 — dark (conclusion: `failure`), 2026-12-30 03:07 UTC
+- Latest run on `main`: https://github.com/activepieces/activepieces/actions/runs/52891367966 — dark (conclusion: `failure`), 2026-12-31 03:06 UTC
 - Dark since: 2026-12-01 03:11 UTC (first run of the current streak)
 - Job / step: `zap-dast` → `Acquire staging JWT`
 - Likely cause: Sign-in to staging failed (no token returned).
@@ -26,13 +26,13 @@ Hi! The **DAST (ZAP) — Staging** workflow (`.github/workflows/dast.yml`) on `m
 <details><summary>End of the job log</summary>
 
 ```
-Updating files:  98% (38821/39613)
-Updating files:  99% (39217/39613)
-Updating files: 100% (39613/39613)
-Updating files: 100% (39613/39613), done.
+Updating files:  98% (38848/39640)
+Updating files:  99% (39244/39640)
+Updating files: 100% (39640/39640)
+Updating files: 100% (39640/39640), done.
 Switched to a new branch 'main'
 branch 'main' set up to track 'origin/main'.
-9898f8589d31c2cc7f482ec93ebd0dacea0ce855
+5168d4939bd95bb18c1d9342841e8c51a6c5e7cf
 ##[error]Sign-in to staging failed (no token returned).
 ```
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/opencode/issues/new
-- **Stars:** 238017 · **Generated:** 2026-12-31T00:48:19.808Z
+- **Stars:** 238098 · **Generated:** 2026-12-31T06:43:31.490Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,10 +18,10 @@ CI: "release" workflow failing on dev since 2026-12-30
 <!-- BEGIN BODY -->
 Hi! The **release** workflow (`.github/workflows/release.yml`) on `dev` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/52812235891 — dark (conclusion: `failure`), 2026-12-30 18:23 UTC
+- Latest run on `dev`: https://github.com/anomalyco/opencode/actions/runs/52871744216 — dark (conclusion: `failure`), 2026-12-31 00:36 UTC
 - Dark since: 2026-12-30 18:23 UTC (first run of the current streak)
-- Job / step: `build-node (linux-x64, blacksmith-4vcpu-ubuntu-2404)` → `Verify bundled models catalog`
-- Likely cause: at /home/runner/_work/opencode/opencode/packages/cli/script/catalog-smoke.ts:37:13 (packages/cli/script/catalog-smoke.ts:37)
+- Job / step: `build-node (darwin-arm64, blacksmith-6vcpu-macos-26)` → `Verify bundled models catalog`
+- Likely cause: at /Users/runner/_work/opencode/opencode/packages/cli/script/catalog-smoke.ts:37:13 (packages/cli/script/catalog-smoke.ts:37)
 
 <details><summary>End of the job log</summary>
 
@@ -31,8 +31,8 @@ Hi! The **release** workflow (`.github/workflows/release.yml`) on `dev` has been
 36 |   const extra = bundled.filter((model) => !fetched.includes(model))
 37 |   throw new Error(
                  ^
-error: /home/runner/_work/opencode/opencode/packages/cli/dist/node/cli-node-linux-x64/bin/opencode2-node bundles a different models.dev catalog than /home/runner/_work/_temp/in/models-catalog/api.json: missing github-co…
-      at /home/runner/_work/opencode/opencode/packages/cli/script/catalog-smoke.ts:37:13
+error: /Users/runner/_work/opencode/opencode/packages/cli/dist/node/cli-node-darwin-arm64/bin/opencode2-node bundles a different models.dev catalog than /Users/runner/_work/_temp/in/models-catalog/api.json: missing gith…
+      at /Users/runner/_work/opencode/opencode/packages/cli/script/catalog-smoke.ts:37:13
 ##[error]
 ```
 

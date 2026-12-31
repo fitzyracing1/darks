@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 86968 · **Generated:** 2026-12-31T00:48:19.808Z
+- **Stars:** 87037 · **Generated:** 2026-12-31T06:43:31.490Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52671448409 — dark (conclusion: `cancelled`), 2026-12-30 03:30 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52894286285 — dark (conclusion: `cancelled`), 2026-12-31 03:30 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -43,15 +43,15 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52662761545 — dark (conclusion: `failure`), 2026-12-30 02:26 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52886234846 — dark (conclusion: `failure`), 2026-12-31 02:26 UTC
 - Dark since: 2026-12-24 02:25 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
-- Likely cause: warning: build failed, waiting for other jobs to finish...
+- Likely cause: The action has timed out.
 
 <details><summary>End of the job log</summary>
 
 ```
-   Compiling cap v0.1.2
+   Compiling craft-nightly v0.1.0 (https://github.com/storytold/craft-libs?rev=85407fa6e7196f6c7801171c27ee1480f381585f#85407fa6)
    Compiling photocraft-web v0.26.0 (/home/runner/work/photocraft/photocraft/apps/photocraft-web)
    Compiling photocraft-oil-round-proof v0.26.0 (/home/runner/work/photocraft/photocraft/crates/oil-round-proof)
 error: could not compile `photocraft-ui-egui` (lib test)

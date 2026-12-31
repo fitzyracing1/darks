@@ -4,24 +4,39 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/HuhDept/WinRust/issues/new
-- **Stars:** 20981 · **Generated:** 2026-12-31T00:48:19.808Z
+- **Stars:** 21253 · **Generated:** 2026-12-31T06:43:31.490Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "build" workflow getting cancelled on main since 2026-12-30
+CI: "build" workflow failing on main since 2026-12-30
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **build** workflow (`.github/workflows/build.yml`) on `main` has been getting cancelled since 2026-12-30. Here is what I saw, in case it's useful:
+Hi! The **build** workflow (`.github/workflows/build.yml`) on `main` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/HuhDept/WinRust/actions/runs/52871910282 — dark (conclusion: `cancelled`), 2026-12-31 00:37 UTC
+- Latest run on `main`: https://github.com/HuhDept/WinRust/actions/runs/52909714457 — dark (conclusion: `failure`), 2026-12-31 05:36 UTC
 - Dark since: 2026-12-30 18:11 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `build` → `Clippy and tests`
+- Likely cause: check: FAILED in D:\a\WinRust\WinRust
+
+<details><summary>End of the job log</summary>
+
+```
+    |
+388 | ...   let row = Row { avail: 0, display_date: None, name: "folder".into(), dir: true, size: SIZE_UNKNOWN, time: 0, icon: -1, thumb:...
+    |                 ^^^ missing `created` and `duration`
+For more information about this error, try `rustc --explain E0063`.
+error: could not compile `rust-explorer` (bin "rust-explorer" test) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+check: FAILED in D:\a\WinRust\WinRust
+##[error]Process completed with exit code 1.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining WinRust!
 
