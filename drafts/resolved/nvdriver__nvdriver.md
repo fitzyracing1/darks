@@ -1,8 +1,8 @@
 <!-- dark-draft: nvdriver/nvdriver -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: nvdriver/nvdriver
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2027-01-01); nothing to file
 - **Would be filed at:** https://github.com/nvdriver/nvdriver/issues/new
 - **Stars:** 10858 · **Generated:** 2027-01-01T06:43:25.223Z
 - Nothing in this file has been sent anywhere.

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170576 · **Generated:** 2027-01-01T06:43:25.223Z
+- **Stars:** 170594 · **Generated:** 2027-01-01T12:38:51.375Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 7 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", "Doctests", +4 more)
+CI: 8 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Build docker images (scheduled)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +5 more)
 <!-- END TITLE -->
 
 ## Body
@@ -25,6 +25,28 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 - Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53075200729 — dark (conclusion: `startup_failure`), 2027-01-01 02:21 UTC
 - Dark since: 2026-12-31 02:21 UTC (first run of the current streak)
 - Likely cause: run startup_failure
+
+### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53063770796 — dark (conclusion: `failure`), 2027-01-01 00:40 UTC
+- Dark since: 2027-01-01 00:40 UTC (first run of the current streak)
+- Job / step: `Doc builder` → `Build and push`
+- Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
+
+<details><summary>End of the job log</summary>
+
+```
+  24 | >>> RUN doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean
+  25 |     RUN rm -rf doc-build-dev
+  26 |
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
+builder-a5079b8d-5092-44ed-9458-d50c78d59447/builder-a5079b8d-5092-44ed-9458-d50c78d594470/6k0jby1oyl0bho060hwva8gtz
+Build summary supported!
+##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
+```
+
+</details>
 
 ### Self-hosted runner (Intel Gaudi3 scheduled CI caller) (`.github/workflows/self-scheduled-intel-gaudi3-caller.yml`)
 

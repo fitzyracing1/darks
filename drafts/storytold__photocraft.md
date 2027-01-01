@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 87206 · **Generated:** 2027-01-01T06:43:25.223Z
+- **Stars:** 87249 · **Generated:** 2027-01-01T12:38:51.375Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -65,22 +65,22 @@ warning: build failed, waiting for other jobs to finish...
 
 ### SonarCloud (`.github/workflows/sonarcloud.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/53084638416 — dark (conclusion: `failure`), 2027-01-01 03:50 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/53113065518 — dark (conclusion: `failure`), 2027-01-01 08:27 UTC
 - Dark since: 2027-01-01 03:50 UTC (first run of the current streak)
-- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
-- Likely cause: Coverage shard 2 tests failed (exit 100)
+- Job / step: `sonarcloud / SonarCloud Scan` → `SonarCloud Scan`
+- Likely cause: Action failed: The process '/opt/hostedtoolcache/sonar-scanner-cli/8.1.0-build.6389/linux-x64/bin/sonar-scanner' failed with exit code 3
 
 <details><summary>End of the job log</summary>
 
 ```
-05:23:48.614 INFO  ------------- Upload SCA dependency files
-05:23:50.139 INFO  Successfully sent architecture data
-05:23:51.850 INFO  Sensor cache published successfully
-05:23:55.056 INFO  Analysis total time: 18:54.849 min
-05:23:55.059 INFO  SonarScanner Engine completed successfully
-05:23:55.294 INFO  EXECUTION SUCCESS
-05:23:55.295 INFO  Total time: 19:01.541s
-##[error]Coverage shard 2 tests failed (exit 100)
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(Unknown Source)
+	at org.sonar.scanner.http.transport.JdkHttpClient.send(JdkHttpClient.java:242)
+	at org.sonar.scanner.http.transport.JdkHttpClient.followRedirects(JdkHttpClient.java:176)
+	at org.sonar.scanner.http.transport.JdkHttpClient.execute(JdkHttpClient.java:148)
+	... 19 common frames omitted
+10:09:32.353 INFO  EXECUTION FAILURE
+10:09:32.354 INFO  Total time: 19:40.783s
+##[error]Action failed: The process '/opt/hostedtoolcache/sonar-scanner-cli/8.1.0-build.6389/linux-x64/bin/sonar-scanner' failed with exit code 3
 ```
 
 </details>

@@ -1,10 +1,10 @@
-<!-- dark-draft: babysor/UniversalThroat -->
+<!-- dark-draft: babysor/UniThroat -->
 <!-- draft-state: ready -->
-# Upstream issue draft: babysor/UniversalThroat
+# Upstream issue draft: babysor/UniThroat
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
-- **Would be filed at:** https://github.com/babysor/UniversalThroat/issues/new
-- **Stars:** 36847 · **Generated:** 2027-01-01T06:43:25.223Z
+- **Would be filed at:** https://github.com/babysor/UniThroat/issues/new
+- **Stars:** 36849 · **Generated:** 2027-01-01T12:38:51.375Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -19,11 +19,11 @@ CI: "Sync main to babysor/MockingBird" workflow not completing (runs skipped) on
 <!-- BEGIN BODY -->
 Hi! The **Sync main to babysor/MockingBird** workflow (`.github/workflows/sync-mockingbird.yml`) on `main` has been not completing (runs skipped) since 2026-12-24. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/babysor/UniversalThroat/actions/runs/53086577166 — dark (conclusion: `skipped`), 2027-01-01 04:10 UTC
+- Latest run on `main`: https://github.com/babysor/UniThroat/actions/runs/53134150076 — dark (conclusion: `skipped`), 2027-01-01 11:48 UTC
 - Dark since: 2026-12-24 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 
-If this is already known or expected, feel free to close. Thanks for maintaining UniversalThroat!
+If this is already known or expected, feel free to close. Thanks for maintaining UniThroat!
 
 ---
 <sub>Found by the [dark crawler](https://github.com/fitzyracing1/darks), which checks the latest default-branch run of each workflow in popular repos. Reviewed and filed by hand.</sub>

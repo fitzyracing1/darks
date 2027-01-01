@@ -4,63 +4,25 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/jestjs/jest/issues/new
-- **Stars:** 45462 · **Generated:** 2027-01-01T06:43:25.223Z
+- **Stars:** 45463 · **Generated:** 2027-01-01T12:38:51.375Z
 - Nothing in this file has been sent anywhere.
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Node CI", "Publish Any Commit")
+CI: "Node CI" workflow getting cancelled on main since 2027-01-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
+Hi! The **Node CI** workflow (`.github/workflows/nodejs.yml`) on `main` has been getting cancelled since 2027-01-01. Here is what I saw, in case it's useful:
 
-### Node CI (`.github/workflows/nodejs.yml`)
-
-- Latest run on `main`: https://github.com/jestjs/jest/actions/runs/53064013797 — dark (conclusion: `failure`), 2027-01-01 00:43 UTC
+- Latest run on `main`: https://github.com/jestjs/jest/actions/runs/53123117270 — dark (conclusion: `cancelled`), 2027-01-01 10:04 UTC
 - Dark since: 2027-01-01 00:36 UTC (first run of the current streak)
-- Job / step: `TypeScript Compatibility` → `build`
-- Likely cause: Property 'status' does not exist on type 'Module | InitialModule'. (packages/jest-runtime/src/internals/EsmLoader.ts:794)
-
-<details><summary>End of the job log</summary>
-
-```
-➤ YN0007: │ @parcel/watcher@npm:2.6.0 must be built because it never has been before or the last one failed
-➤ YN0007: │ esbuild@npm:0.28.2 must be built because it never has been before or the last one failed
-➤ YN0000: └ Completed in 15s 55ms
-➤ YN0000: · Done with warnings in 16s 205ms
- Bundling packages
- DONE
- Building TypeScript definition files
-##[error]packages/jest-runtime/src/internals/EsmLoader.ts(794,16): error TS2339: Property 'status' does not exist on type 'Module | InitialModule'.
-```
-
-</details>
-
-### Publish Any Commit (`.github/workflows/pkg-pr-new.yml`)
-
-- Latest run on `main`: https://github.com/jestjs/jest/actions/runs/53064013820 — dark (conclusion: `failure`), 2027-01-01 00:43 UTC
-- Dark since: 2027-01-01 00:36 UTC (first run of the current streak)
-- Job / step: `publish` → `Build`
-- Likely cause: Property 'status' does not exist on type 'Module | InitialModule'. (packages/jest-runtime/src/internals/EsmLoader.ts:794)
-
-<details><summary>End of the job log</summary>
-
-```
-➤ YN0007: │ @parcel/watcher@npm:2.6.0 must be built because it never has been before or the last one failed
-➤ YN0007: │ esbuild@npm:0.28.2 must be built because it never has been before or the last one failed
-➤ YN0000: └ Completed in 7s 246ms
-➤ YN0000: · Done with warnings in 8s 19ms
- Bundling packages
- DONE
- Building TypeScript definition files
-##[error]packages/jest-runtime/src/internals/EsmLoader.ts(794,16): error TS2339: Property 'status' does not exist on type 'Module | InitialModule'.
-```
-
-</details>
+- Job / step: `Node LTS on Ubuntu with leak detection`
+- Likely cause: The run was canceled by @SimenB.
 
 If this is already known or expected, feel free to close. Thanks for maintaining jest!
 
