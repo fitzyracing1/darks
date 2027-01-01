@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 151425 · **Generated:** 2027-01-01T12:38:51.375Z
+- **Stars:** 151433 · **Generated:** 2027-01-01T18:36:02.392Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/52969580506 — dark (conclusion: `failure`), 2026-12-31 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/53142345547 — dark (conclusion: `failure`), 2027-01-01 13:03 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.14: libs/partners/xai` → `🚀 Run Integration Tests`
-- Likely cause: ============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 25.48s =============
+- Job / step: `🐍 Python 3.11: libs/partners/aws` → `🚀 Run Integration Tests`
+- Likely cause: = 254 failed, 236 passed, 235 skipped, 12 xfailed, 5 xpassed, 4 warnings in 172.42s (0:02:52) =
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_message_with_name - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model1] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_unicode_tool_call_integration - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_agent_loop[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-FAILED tests/integration_tests/test_chat_models_standard.py::TestXAIStandard::test_tool_calling[model0] - langchain_openai.chat_models.base.OpenAIInvalidRequestError: Error code: 400
-============= 39 failed, 2 passed, 12 skipped, 2 xfailed in 25.48s =============
-make: *** [Makefile:22: integration_tests] Error 1
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_grounding - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gateway guard policies are …
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_reasoning_with_different_effort_levels - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gat…
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_chunk_content_structure - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gateway guard poli…
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_string_tool_names - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gateway guard polic…
+FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_empty_chunks_handling - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gateway guard polici…
+= 254 failed, 236 passed, 235 skipped, 12 xfailed, 5 xpassed, 4 warnings in 172.42s (0:02:52) =
+make: *** [Makefile:33: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```
 

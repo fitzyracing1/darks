@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mvanhorn/last30days-skill/issues/new
-- **Stars:** 89259 · **Generated:** 2027-01-01T12:38:51.375Z
+- **Stars:** 89306 · **Generated:** 2027-01-01T18:36:02.392Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -27,7 +27,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Reddit canary (`.github/workflows/reddit-canary.yml`)
 
-- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/52972907404 — dark (conclusion: `failure`), 2026-12-31 13:26 UTC
+- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/53144824559 — dark (conclusion: `failure`), 2027-01-01 13:25 UTC
 - Dark since: 2026-12-31 13:26 UTC (first run of the current streak)
 - Job / step: `Reddit canary` → `Run canary`
 - Likely cause: FAIL

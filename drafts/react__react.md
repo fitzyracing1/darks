@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/react/react/issues/new
-- **Stars:** 251814 · **Generated:** 2027-01-01T12:38:51.375Z
+- **Stars:** 251821 · **Generated:** 2027-01-01T18:36:02.392Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Could not download build as its conclusion was: failure
 
 ### (Runtime) Release From CI (`.github/workflows/runtime_release_from_ci.yml`)
 
-- Latest run on `main`: https://github.com/react/react/actions/runs/52997727779 — dark (conclusion: `failure`), 2026-12-31 16:15 UTC
+- Latest run on `main`: https://github.com/react/react/actions/runs/53164356211 — dark (conclusion: `failure`), 2027-01-01 16:14 UTC
 - Dark since: 2026-12-23 16:15 UTC (first run of the current streak)
 - Job / step: `Publish release` → `Stage canary artifacts`
 - Likely cause: Could not download build as its conclusion was: failure

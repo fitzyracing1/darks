@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50533 · **Generated:** 2027-01-01T12:38:51.375Z
+- **Stars:** 50537 · **Generated:** 2027-01-01T18:36:02.392Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Cache warm", "Release", "Nightly Soak")
+CI: 2 workflows dark on main ("Cache warm", "Release")
 <!-- END TITLE -->
 
 ## Body
@@ -59,28 +58,6 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 failing-suite logs kept in build/c/test-logs/failed (1 suite log(s) + results.txt)
 make: *** [Makefile.cbm:1327: test-par] Error 1
 ##[error]Process completed with exit code 2.
-```
-
-</details>
-
-### Nightly Soak (`.github/workflows/nightly-soak.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/52041853265 — dark (conclusion: `cancelled`), 2026-12-27 02:04 UTC
-- Dark since: 2026-12-27 02:04 UTC (first run of the current streak)
-- Job / step: `soak / soak-quick-windows` → `Soak legs (quick,query-leak, 240 min each)`
-- Likely cause: The job has exceeded the maximum execution time of 6h0m0s
-
-<details><summary>End of the job log</summary>
-
-```
---- Phase 1: start server ---
-OK: server running (pid=87560)
---- Phase 2: initial index ---
-OK: baseline RSS=13897728 FDs=-1
---- Phase 3: workload loop (240m) ---
-Terminate batch job (Y/N)?
-^C
-##[error]The operation was canceled.
 ```
 
 </details>

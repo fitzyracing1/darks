@@ -1,8 +1,8 @@
 <!-- dark-draft: saadkamal/opensky -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: saadkamal/opensky
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2027-01-01); nothing to file
 - **Would be filed at:** https://github.com/saadkamal/opensky/issues/new
 - **Stars:** 10224 · **Generated:** 2027-01-01T12:38:51.375Z
 - Nothing in this file has been sent anywhere.

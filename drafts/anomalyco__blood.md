@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/blood/issues/new
-- **Stars:** 33851 · **Generated:** 2027-01-01T12:38:51.375Z
+- **Stars:** 34848 · **Generated:** 2027-01-01T18:36:02.392Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -26,22 +26,22 @@ Hi! A few workflows on `dev` have been dark recently. Details below, in case the
 
 ### ci (`.github/workflows/ci.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/53131282777 — dark (conclusion: `failure`), 2027-01-01 11:21 UTC
+- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/53172397714 — dark (conclusion: `failure`), 2027-01-01 17:20 UTC
 - Dark since: 2027-01-01 05:22 UTC (first run of the current streak)
-- Job / step: `compiler-tests (Stage-1 runs PR tests, Linux 3/4)` → `PR-touched compiler and std tests`
-- Likely cause: 27541 ms  blood.drive.e2e #700: unboxed infinite-size recursion fails check and polymorphic recursion fails closed at build
+- Job / step: `ratchet-diff / ratchet-diff (lint)` → `Run merge-base ratchet diff`
+- Likely cause: ratchet-diff (lint) failed: 32 new enforced finding(s) (79 total) vs 0a00f37dae
 
 <details><summary>End of the job log</summary>
 
 ```
-   26145 ms  blood.drive.e2e #700: generic recursive structs and enums pass release Native tests
-   25685 ms  blood.drive.resolved BIR edges: std UncountedBody units only call allowlisted counted helpers
-   23774 ms  blood.drive.e2e #700: generic recursive structs and enums pass VM tests
-   23596 ms  blood.drive.K2 VM-compiled std derivers carry root stamps and match host derive_* byte-for-byte
-   23398 ms  blood.drive.e2e #700: generic recursive structs and enums pass dev Native tests
-   22210 ms  blood.drive.drive e2e: calls returning [view str; N] and sret view aggregates pass dev, release, native, VM, and build (#240)
-   21803 ms  blood.drive.an --asan executable reports a use after free that the plain build's block cache hides
-##[error]Process completed with exit code 1.
+(node:4338) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+SHA256 digest of downloaded artifact is 2612a02b27b553f52d1ed6b685b377397cf547d4d94f7401e2bcb94c7a1c138a
+Artifact download completed successfully.
+Total of 1 artifact(s) downloaded
+Download artifact has finished successfully
+blood 0.0.30 (#12426672, store vintage #2e62482c)
+ratchet-diff: rule=lint mode=enforce status=fail base=0a00f37dae changed=791 total=1991->1976 added=79 enforced_added=32 resolved=94
+##[error]ratchet-diff (lint) failed: 32 new enforced finding(s) (79 total) vs 0a00f37dae
 ```
 
 </details>

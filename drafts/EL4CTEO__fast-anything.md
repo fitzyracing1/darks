@@ -4,37 +4,36 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/EL4CTEO/fast-anything/issues/new
-- **Stars:** 8789 · **Generated:** 2027-01-01T12:38:51.375Z
+- **Stars:** 8807 · **Generated:** 2027-01-01T18:36:02.392Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "ci" workflow getting cancelled on main since 2026-12-30
+CI: "ci" workflow failing on main since 2026-12-30
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **ci** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-30. Here is what I saw, in case it's useful:
+Hi! The **ci** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/EL4CTEO/fast-anything/actions/runs/52986319028 — dark (conclusion: `cancelled`), 2026-12-31 14:59 UTC
+- Latest run on `main`: https://github.com/EL4CTEO/fast-anything/actions/runs/53174112858 — dark (conclusion: `failure`), 2027-01-01 17:34 UTC
 - Dark since: 2026-12-30 21:03 UTC (first run of the current streak)
-- Job / step: `verify (macos-26-intel)` → `Run npm test`
-- Likely cause: run cancelled in job "verify (macos-26-intel)"
+- Job / step: `oldest-node` → `Run cargo test --locked -p fa-lang-node -p fa-app -- --test-threads=3`
+- Likely cause: error: test failed, to rerun pass '-p fa-lang-node --lib'
 
 <details><summary>End of the job log</summary>
 
 ```
-✔ only the selected workload supplies the internal warmup count (762.898348ms)
-✔ Cargo paths win and identical outputs stay untouched, even when only one binary changes (353.3989ms)
-✔ failed, incomplete or ambiguous Cargo output leaves both installed binaries intact (755.491137ms)
-﹣ a worker exiting during preflight releases the pair without another build (0.494564ms) # SKIP
-﹣ a running profiler blocks a changed pair but leaves an unchanged build usable (0.118509ms) # SKIP
-✔ Python candidate survives held-out replay, CLI review, drift refusal, application and undo (19027.910475ms)
-✔ a wrong result fails on replay, a cosmetic edit cannot clear an extreme gain threshold (40105.074062ms)
-##[error]The operation was canceled.
+thread 'node_tests::profile_names_the_hot_function_and_the_class_method_with_their_shares' (7488) panicked at crates/fa-lang-node/src/node_tests.rs:560:5:
+hot is 5% of 0.492145
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+failures:
+    node_tests::profile_names_the_hot_function_and_the_class_method_with_their_shares
+test result: FAILED. 149 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 50.77s
+error: test failed, to rerun pass `-p fa-lang-node --lib`
+##[error]Process completed with exit code 101.
 ```
 
 </details>

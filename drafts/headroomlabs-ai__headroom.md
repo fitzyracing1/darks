@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/headroomlabs-ai/headroom/issues/new
-- **Stars:** 82888 · **Generated:** 2027-01-01T12:38:51.375Z
+- **Stars:** 82910 · **Generated:** 2027-01-01T18:36:02.392Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,7 +19,7 @@ CI: "PR Governance" workflow getting cancelled on main since 2026-12-30
 <!-- BEGIN BODY -->
 Hi! The **PR Governance** workflow (`.github/workflows/pr-health.yml`) on `main` has been getting cancelled since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/52981638233 — dark (conclusion: `cancelled`), 2026-12-31 14:27 UTC
+- Latest run on `main`: https://github.com/headroomlabs-ai/headroom/actions/runs/53151702135 — dark (conclusion: `cancelled`), 2027-01-01 14:26 UTC
 - Dark since: 2026-12-30 14:27 UTC (first run of the current streak)
 - Job / step: `label` → `Label open pull requests`
 - Likely cause: The job has exceeded the maximum execution time of 10m0s
@@ -27,13 +27,13 @@ Hi! The **PR Governance** workflow (`.github/workflows/pr-health.yml`) on `main`
 <details><summary>End of the job log</summary>
 
 ```
-https://github.com/headroomlabs-ai/headroom/pull/5336
-https://github.com/headroomlabs-ai/headroom/pull/5336
-https://github.com/headroomlabs-ai/headroom/pull/5332
-https://github.com/headroomlabs-ai/headroom/pull/5332
-https://github.com/headroomlabs-ai/headroom/pull/5332
-https://github.com/headroomlabs-ai/headroom/pull/5332
-https://github.com/headroomlabs-ai/headroom/pull/5327
+https://github.com/headroomlabs-ai/headroom/pull/5367
+https://github.com/headroomlabs-ai/headroom/pull/5367
+https://github.com/headroomlabs-ai/headroom/pull/5367
+https://github.com/headroomlabs-ai/headroom/pull/5367
+https://github.com/headroomlabs-ai/headroom/pull/5366
+https://github.com/headroomlabs-ai/headroom/pull/5366
+https://github.com/headroomlabs-ai/headroom/pull/5366
 ##[error]The operation was canceled.
 ```
 
