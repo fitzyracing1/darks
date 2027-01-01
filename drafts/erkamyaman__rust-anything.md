@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/erkamyaman/rust-anything/issues/new
-- **Stars:** 19013 · **Generated:** 2027-01-01T00:52:52.184Z
+- **Stars:** 19032 · **Generated:** 2027-01-01T06:43:25.223Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,9 +19,25 @@ CI: "CI" workflow getting cancelled on main since 2026-12-29
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-29. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/53045082662 — dark (conclusion: `cancelled`), 2026-12-31 22:00 UTC
+- Latest run on `main`: https://github.com/erkamyaman/rust-anything/actions/runs/53096954614 — dark (conclusion: `cancelled`), 2027-01-01 05:52 UTC
 - Dark since: 2026-12-29 19:14 UTC (first run of the current streak)
-- Likely cause: run cancelled
+- Job / step: `powershell (windows-latest)` → `Run cargo test --locked --lib lang::powershell`
+- Likely cause: The run was canceled by @erkamyaman.
+
+<details><summary>End of the job log</summary>
+
+```
+     |
+     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+warning: function `crate_tests` is never used
+    --> src\gate.rs:9104:8
+     |
+9104 |     fn crate_tests(tests: usize) -> String {
+     |        ^^^^^^^^^^^
+##[error]The operation was canceled.
+```
+
+</details>
 
 If this is already known or expected, feel free to close. Thanks for maintaining rust-anything!
 

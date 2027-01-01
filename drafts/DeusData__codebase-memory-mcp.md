@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50527 · **Generated:** 2027-01-01T00:52:52.184Z
+- **Stars:** 50531 · **Generated:** 2027-01-01T06:43:25.223Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 4 workflows dark on main ("Cache warm", "Release", "Nightly Soak", +1 more)
+CI: 3 workflows dark on main ("Cache warm", "Release", "Nightly Soak")
 <!-- END TITLE -->
 
 ## Body
@@ -21,10 +21,10 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Cache warm (`.github/workflows/cache-warm.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/52885816932 — dark (conclusion: `failure`), 2026-12-31 02:22 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/53075398550 — dark (conclusion: `failure`), 2027-01-01 02:23 UTC
 - Dark since: 2026-12-12 02:27 UTC (first run of the current streak)
 - Job / step: `warm-unix (macos-15-intel, cc, c++)` → `ccache stats`
-- Likely cause: /Users/runner/work/_temp/e19e5fb9-7086-4930-8085-1faaf7eac6e2.sh: line 1: ccache: command not found
+- Likely cause: /Users/runner/work/_temp/956a60d5-83f5-4522-9ca3-62f931effd47.sh: line 1: ccache: command not found
 
 <details><summary>End of the job log</summary>
 
@@ -34,8 +34,8 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 		build/c/t/tests/test_main.o build/c/t/tests/test_coverage_children.o build/c/t/tests/test_coverage_parent_failure.o build/c/t/tests/test_arena.o build/c/t/tests/test_hash_table.o build/c/t/tests/test_dyn_array.o build…
 		build/c/mimalloc.o build/c/sqlite3.o  build/c/grammar_ada.o build/c/grammar_agda.o build/c/grammar_apex.o build/c/grammar_arkts.o build/c/grammar_assembly.o build/c/grammar_astro.o build/c/grammar_awk.o build/c/gramma…
 		-lm -lstdc++ -lpthread -lz -fsanitize=address,undefined -fno-omit-frame-pointer
-/Users/runner/work/_temp/e19e5fb9-7086-4930-8085-1faaf7eac6e2.sh: line 1: ccache: command not found
-/Users/runner/work/_temp/e19e5fb9-7086-4930-8085-1faaf7eac6e2.sh: line 1: ccache: command not found
+/Users/runner/work/_temp/956a60d5-83f5-4522-9ca3-62f931effd47.sh: line 1: ccache: command not found
+/Users/runner/work/_temp/956a60d5-83f5-4522-9ca3-62f931effd47.sh: line 1: ccache: command not found
 ##[error]Process completed with exit code 127.
 ```
 
@@ -81,28 +81,6 @@ OK: baseline RSS=13897728 FDs=-1
 Terminate batch job (Y/N)?
 ^C
 ##[error]The operation was canceled.
-```
-
-</details>
-
-### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
-
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/53054850985 — dark (conclusion: `failure`), 2026-12-31 23:22 UTC
-- Dark since: 2026-12-31 21:35 UTC (first run of the current streak)
-- Job / step: `publish` → `Publish the bundle`
-- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 8, evidence 24, 203 file error(s): internal/cbm/ac.c 255-255,256-256
-
-<details><summary>End of the job log</summary>
-
-```
-grammar_probe_e: 56 tests, 0 incomplete, exit 0, 6.3 s
-grammar_probe_f: 102 tests, 0 incomplete, exit 0, 16.8 s
-grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 11.8 s
-grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.7 s
-map: 12274 tests, 345 incomplete, 33367 functions -> /tmp/tmp.ugF2JHaw9O/coverage
-level=error msg=mem.budget.exceeded phase=lsp_cross_collect action=fail_whole ts=2027-01-01T00:34:11.008Z
-test-impact publish: status 1: the graph of HEAD could not be built: frozen status 8, evidence 24, 203 file error(s): internal/cbm/ac.c 255-255,256-256
-##[error]Process completed with exit code 1.
 ```
 
 </details>

@@ -1,36 +1,36 @@
 <!-- dark-draft: HKUDS/Game-Anything -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: HKUDS/Game-Anything
 
-- **Status:** resolved — lit again (2026-12-31); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/HKUDS/Game-Anything/issues/new
-- **Stars:** 10086 · **Generated:** 2026-12-30T18:37:12.663Z
+- **Stars:** 10224 · **Generated:** 2027-01-01T06:43:25.223Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Test" workflow failing on main since 2026-12-30
+CI: "Test" workflow failing on main since 2027-01-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
+Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2027-01-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/HKUDS/Game-Anything/actions/runs/52810063559 — dark (conclusion: `failure`), 2026-12-30 18:10 UTC
-- Dark since: 2026-12-30 14:16 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/HKUDS/Game-Anything/actions/runs/53096836268 — dark (conclusion: `failure`), 2027-01-01 05:50 UTC
+- Dark since: 2027-01-01 04:49 UTC (first run of the current streak)
 - Job / step: `test (1)` → `Run npm test -- "--shard=$((GA_TEST_SHARD_INDEX + 1))/$GA_TEST_SHARD_COUNT"`
-- Likely cause: expected: /Worker lost/,
+- Likely cause: expected: true,
 
 <details><summary>End of the job log</summary>
 
 ```
     generatedMessage: false,
     code: 'ERR_ASSERTION',
-    actual: undefined,
-    expected: /Worker lost/,
-    operator: 'rejects',
+    actual: false,
+    expected: true,
+    operator: '==',
     diff: 'simple'
   }
 ##[error]Process completed with exit code 1.

@@ -4,8 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/webpack/webpack/issues/new
-- **Stars:** 66019 · **Generated:** 2027-01-01T00:52:52.184Z
+- **Stars:** 66019 · **Generated:** 2027-01-01T06:43:25.223Z
 - Nothing in this file has been sent anywhere.
+
+## Skipped: upstream already tracking
+
+- Fuzz (`.github/workflows/fuzz.yml`): [issue #24807](https://github.com/webpack/webpack/issues/24807) "Fuzz: syntax invariants"
+
+These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -18,22 +24,22 @@ CI: "Github Actions" workflow failing on main since 2026-12-31
 <!-- BEGIN BODY -->
 Hi! The **Github Actions** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2026-12-31. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/53014547373 — dark (conclusion: `failure`), 2026-12-31 18:10 UTC
+- Latest run on `main`: https://github.com/webpack/webpack/actions/runs/53038039043 — dark (conclusion: `failure`), 2026-12-31 21:04 UTC
 - Dark since: 2026-12-31 01:04 UTC (first run of the current streak)
-- Job / step: `runtimes (deno)` → `Run yarn test:deno --maxWorkers=100% --ci --cacheDirectory .jest-cache`
-- Likely cause: Tests:       1 failed, 7087 skipped, 145650 passed, 152738 total
+- Job / step: `runtimes (bun)` → `Run yarn test:bun  --ci --cacheDirectory .jest-cache`
+- Likely cause: at runSweepJob (/home/runner/work/webpack/webpack/tooling/compare-js-tools.js:1578:34) (tooling/compare-js-tools.js:1578)
 
 <details><summary>End of the job log</summary>
 
 ```
-Snapshots:   3693 passed, 3693 total
-Time:        937.677 s
-Ran all test suites.
-error Command failed with exit code 1.
-info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
-error Command failed with exit code 1.
-info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
-##[error]Process completed with exit code 1.
+1576 | 	};
+1577 | 	if (relation === "prints") answer.counts = sweepPrints(corpus, add);
+1578 | 	else answer.said = WHOLE_SWEEPS[relation](corpus, add);
+                                        ^
+TypeError: WHOLE_SWEEPS[relation] is not a function. (In 'WHOLE_SWEEPS[relation](corpus, add)', 'WHOLE_SWEEPS[relation]' is undefined)
+      at runSweepJob (/home/runner/work/webpack/webpack/tooling/compare-js-tools.js:1578:34)
+      at <anonymous> (/home/runner/work/webpack/webpack/tooling/compare-js-tools.js:1692:18)
+##[error]
 ```
 
 </details>

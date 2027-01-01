@@ -4,24 +4,39 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 216158 · **Generated:** 2027-01-01T00:52:52.184Z
+- **Stars:** 216175 · **Generated:** 2027-01-01T06:43:25.223Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
+- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "Security: Sync from Public" workflow not completing (runs skipped) on master since 2026-10-13
+CI: 3 workflows dark on master ("Security: Sync from Public", "Security: Sync Bundle Branches", "Test: Benchmark Nightly")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **Security: Sync from Public** workflow (`.github/workflows/sec-sync-public-to-private.yml`) on `master` has been not completing (runs skipped) since 2026-10-13. Here is what I saw, in case it's useful:
+Hi! A few workflows on `master` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/53062484092 — dark (conclusion: `skipped`), 2027-01-01 00:30 UTC
+### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
+
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/53099643391 — dark (conclusion: `skipped`), 2027-01-01 06:18 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
+
+### Security: Sync Bundle Branches (`.github/workflows/sec-sync-bundle-branches.yml`)
+
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/53080419970 — dark (conclusion: `skipped`), 2027-01-01 03:10 UTC
+- Dark since: 2027-01-01 03:10 UTC (first run of the current streak)
+- Likely cause: run skipped
+
+### Test: Benchmark Nightly (`.github/workflows/test-benchmark-nightly.yml`)
+
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/53082946084 — dark (conclusion: `cancelled`), 2027-01-01 03:34 UTC
+- Dark since: 2027-01-01 03:34 UTC (first run of the current streak)
+- Likely cause: run cancelled
 
 If this is already known or expected, feel free to close. Thanks for maintaining n8n!
 

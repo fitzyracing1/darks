@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/babysor/UniversalThroat/issues/new
-- **Stars:** 36846 · **Generated:** 2027-01-01T00:52:52.184Z
+- **Stars:** 36847 · **Generated:** 2027-01-01T06:43:25.223Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -19,7 +19,7 @@ CI: "Sync main to babysor/MockingBird" workflow not completing (runs skipped) on
 <!-- BEGIN BODY -->
 Hi! The **Sync main to babysor/MockingBird** workflow (`.github/workflows/sync-mockingbird.yml`) on `main` has been not completing (runs skipped) since 2026-12-24. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/babysor/UniversalThroat/actions/runs/52993848009 — dark (conclusion: `skipped`), 2026-12-31 15:49 UTC
+- Latest run on `main`: https://github.com/babysor/UniversalThroat/actions/runs/53086577166 — dark (conclusion: `skipped`), 2027-01-01 04:10 UTC
 - Dark since: 2026-12-24 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 

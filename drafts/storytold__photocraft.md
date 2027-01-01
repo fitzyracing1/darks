@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 87170 · **Generated:** 2027-01-01T00:52:52.184Z
+- **Stars:** 87206 · **Generated:** 2027-01-01T06:43:25.223Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Perf (nightly)", "FreeBSD")
+CI: 3 workflows dark on main ("Perf (nightly)", "FreeBSD", "SonarCloud")
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +21,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Perf (nightly) (`.github/workflows/perf-nightly.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52894286285 — dark (conclusion: `cancelled`), 2026-12-31 03:30 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/53082643469 — dark (conclusion: `cancelled`), 2027-01-01 03:31 UTC
 - Dark since: 2026-12-05 03:29 UTC (first run of the current streak)
 - Job / step: `perf (macOS, Apple GPU)` → `Run benchmarks`
 - Likely cause: The job has exceeded the maximum execution time of 2h0m0s
@@ -43,7 +43,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### FreeBSD (`.github/workflows/freebsd.yml`)
 
-- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/52886234846 — dark (conclusion: `failure`), 2026-12-31 02:26 UTC
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/53075731557 — dark (conclusion: `failure`), 2027-01-01 02:26 UTC
 - Dark since: 2026-12-24 02:25 UTC (first run of the current streak)
 - Job / step: `freebsd / FreeBSD 15 x86_64 (build + test)` → `Build and test`
 - Likely cause: The action has timed out.
@@ -59,6 +59,28 @@ Caused by:
   process didn't exit successfully: `/root/.rustup/toolchains/1.100.0-x86_64-unknown-freebsd/bin/rustc --crate-name photocraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=diagnostic-rende…
 warning: build failed, waiting for other jobs to finish...
 ##[error]Process completed with exit code 101.
+```
+
+</details>
+
+### SonarCloud (`.github/workflows/sonarcloud.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/53084638416 — dark (conclusion: `failure`), 2027-01-01 03:50 UTC
+- Dark since: 2027-01-01 03:50 UTC (first run of the current streak)
+- Job / step: `sonarcloud / SonarCloud Scan` → `Fail on Rust shard test failures`
+- Likely cause: Coverage shard 2 tests failed (exit 100)
+
+<details><summary>End of the job log</summary>
+
+```
+05:23:48.614 INFO  ------------- Upload SCA dependency files
+05:23:50.139 INFO  Successfully sent architecture data
+05:23:51.850 INFO  Sensor cache published successfully
+05:23:55.056 INFO  Analysis total time: 18:54.849 min
+05:23:55.059 INFO  SonarScanner Engine completed successfully
+05:23:55.294 INFO  EXECUTION SUCCESS
+05:23:55.295 INFO  Total time: 19:01.541s
+##[error]Coverage shard 2 tests failed (exit 100)
 ```
 
 </details>

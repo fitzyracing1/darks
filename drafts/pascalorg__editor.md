@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/pascalorg/editor/issues/new
-- **Stars:** 27149 · **Generated:** 2027-01-01T00:52:52.184Z
+- **Stars:** 27149 · **Generated:** 2027-01-01T06:43:25.223Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "CI" workflow failing on main since 2026-12-31
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-31. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/pascalorg/editor/actions/runs/53061469532 — dark (conclusion: `failure`), 2027-01-01 00:21 UTC
+- Latest run on `main`: https://github.com/pascalorg/editor/actions/runs/53098920166 — dark (conclusion: `failure`), 2027-01-01 06:11 UTC
 - Dark since: 2026-12-31 14:06 UTC (first run of the current streak)
 - Job / step: `Test in one process` → `Test`
-- Likely cause: measurement_0vkltlug4o9kgxb5: saved, not shown (packages/nodes/src/__tests__/edit-checker.ts:638)
+- Likely cause: command (/home/runner/work/editor/editor/packages/core) /home/runner/.bun/bin/bun run test:serial exited (1)
 
 <details><summary>End of the job log</summary>
 
 ```
-605 |       const left = changed || (!still && differenceOf(after, useScene.getState().nodes))
-606 |       if (edit && left) throw Error(`Given up, and yet it left${left}`)
-                                    ^
-error: Given up, and yet it left.level_n8cazvtmcnwkvcvj.children.0: undefined, not "measurement_f14o2uczmhrydwgu"
-      at <anonymous> (/home/runner/work/editor/editor/packages/nodes/src/__tests__/edit-checker.ts:606:31)
-      at checkRelease (/home/runner/work/editor/editor/packages/nodes/src/__tests__/edit-checker.ts:653:3)
-      at async key (/home/runner/work/editor/editor/packages/nodes/src/__tests__/drawn-views.tsx:481:13)
-##[error]
+7 |   test('is off until a host turns it on, and a host turns it off again', () => {
+8 |     expect(sdfChecksOn()).toBe(false)
+                              ^
+error: expect(received).toBe(expected)
+Expected: false
+Received: true
+      at <anonymous> (/home/runner/work/editor/editor/packages/core/src/spatial/usage-field/flag.test.ts:8:27)
+##[error]Expected: false
 ```
 
 </details>
