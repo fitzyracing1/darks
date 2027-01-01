@@ -1,8 +1,8 @@
 <!-- dark-draft: clash-verge-rev/clash-verge-rev -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: clash-verge-rev/clash-verge-rev
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2027-01-01); nothing to file
 - **Would be filed at:** https://github.com/clash-verge-rev/clash-verge-rev/issues/new
 - **Stars:** 169381 · **Generated:** 2026-12-31T18:36:31.521Z
 - Nothing in this file has been sent anywhere.

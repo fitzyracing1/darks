@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/pascalorg/editor/issues/new
-- **Stars:** 27141 · **Generated:** 2026-12-31T18:36:31.521Z
+- **Stars:** 27149 · **Generated:** 2027-01-01T00:52:52.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,10 +18,10 @@ CI: "CI" workflow failing on main since 2026-12-31
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-31. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/pascalorg/editor/actions/runs/52978619975 — dark (conclusion: `failure`), 2026-12-31 14:06 UTC
+- Latest run on `main`: https://github.com/pascalorg/editor/actions/runs/53061469532 — dark (conclusion: `failure`), 2027-01-01 00:21 UTC
 - Dark since: 2026-12-31 14:06 UTC (first run of the current streak)
 - Job / step: `Test in one process` → `Test`
-- Likely cause: measurement_92xtc72quir2wve2: saved, not shown (packages/nodes/src/__tests__/edit-checker.ts:638)
+- Likely cause: measurement_0vkltlug4o9kgxb5: saved, not shown (packages/nodes/src/__tests__/edit-checker.ts:638)
 
 <details><summary>End of the job log</summary>
 
@@ -29,7 +29,7 @@ Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing 
 605 |       const left = changed || (!still && differenceOf(after, useScene.getState().nodes))
 606 |       if (edit && left) throw Error(`Given up, and yet it left${left}`)
                                     ^
-error: Given up, and yet it left.level_ealinefo7yq8kyjr.children.0: undefined, not "measurement_geo4jdjyqi6ueh36"
+error: Given up, and yet it left.level_n8cazvtmcnwkvcvj.children.0: undefined, not "measurement_f14o2uczmhrydwgu"
       at <anonymous> (/home/runner/work/editor/editor/packages/nodes/src/__tests__/edit-checker.ts:606:31)
       at checkRelease (/home/runner/work/editor/editor/packages/nodes/src/__tests__/edit-checker.ts:653:3)
       at async key (/home/runner/work/editor/editor/packages/nodes/src/__tests__/drawn-views.tsx:481:13)

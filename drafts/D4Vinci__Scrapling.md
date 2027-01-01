@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/D4Vinci/Scrapling/issues/new
-- **Stars:** 111219 · **Generated:** 2026-12-31T18:36:31.521Z
+- **Stars:** 111228 · **Generated:** 2027-01-01T00:52:52.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,10 +18,10 @@ CI: "Tests" workflow failing on main since 2026-12-17
 <!-- BEGIN BODY -->
 Hi! The **Tests** workflow (`.github/workflows/tests.yml`) on `main` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/D4Vinci/Scrapling/actions/runs/51298549344 — dark (conclusion: `failure`), 2026-12-23 09:31 UTC
+- Latest run on `main`: https://github.com/D4Vinci/Scrapling/actions/runs/53046462032 — dark (conclusion: `failure`), 2026-12-31 22:11 UTC
 - Dark since: 2026-12-17 17:13 UTC (first run of the current streak)
 - Job / step: `tests (3.11, macos-latest, py311)` → `Run tests`
-- Likely cause: evaluation failed :( (636.31 seconds)
+- Likely cause: evaluation failed :( (664.50 seconds)
 
 <details><summary>End of the job log</summary>
 
@@ -29,10 +29,10 @@ Hi! The **Tests** workflow (`.github/workflows/tests.yml`) on `main` has been fa
 Coverage XML written to file coverage.xml
 =========================== short test summary info ============================
 FAILED ai/test_ai_mcp.py::TestRequestProfiles::test_profile_schemas_share_the_enum_and_keep_titles - KeyError: 'title'
-========== 1 failed, 1381 passed, 1342 deselected in 95.45s (0:01:35) ==========
-py311: exit 1 (97.22 seconds) /Users/runner/work/Scrapling/Scrapling/tests> pytest --cov=scrapling --cov-report=xml -m 'asyncio and not browser' --verbose --cov-append pid=16433
-  py311: FAIL code 1 (630.22=setup[26.61]+cmd[506.39,97.22] seconds)
-  evaluation failed :( (636.31 seconds)
+========== 1 failed, 1381 passed, 1342 deselected in 94.79s (0:01:34) ==========
+py311: exit 1 (96.53 seconds) /Users/runner/work/Scrapling/Scrapling/tests> pytest --cov=scrapling --cov-report=xml -m 'asyncio and not browser' --verbose --cov-append pid=16692
+  py311: FAIL code 1 (660.17=setup[28.38]+cmd[535.25,96.53] seconds)
+  evaluation failed :( (664.50 seconds)
 ##[error]Process completed with exit code 1.
 ```
 

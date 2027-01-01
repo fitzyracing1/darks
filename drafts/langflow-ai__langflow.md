@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langflow-ai/langflow/issues/new
-- **Stars:** 157613 · **Generated:** 2026-12-31T18:36:31.521Z
+- **Stars:** 157621 · **Generated:** 2027-01-01T00:52:52.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "GP Download Translations" workflow failing on main since 2026-12-29
 <!-- BEGIN BODY -->
 Hi! The **GP Download Translations** workflow (`.github/workflows/gp-download.yml`) on `main` has been failing since 2026-12-29. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/52857991615 — dark (conclusion: `failure`), 2026-12-30 23:00 UTC
+- Latest run on `main`: https://github.com/langflow-ai/langflow/actions/runs/53052297122 — dark (conclusion: `failure`), 2026-12-31 23:00 UTC
 - Dark since: 2026-12-29 23:00 UTC (first run of the current streak)
 - Job / step: `Download translations from Globalization Pipeline` → `Download translations from GP`
 - Likely cause: FAILED languages: ['fr', 'ja', 'es', 'de', 'pt', 'zh-Hans', 'tr']

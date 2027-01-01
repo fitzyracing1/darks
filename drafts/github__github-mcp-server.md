@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/github/github-mcp-server/issues/new
-- **Stars:** 35671 · **Generated:** 2026-12-31T18:36:31.521Z
+- **Stars:** 35672 · **Generated:** 2027-01-01T00:52:52.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Docker" workflow failing on main since 2026-12-25
 <!-- BEGIN BODY -->
 Hi! The **Docker** workflow (`.github/workflows/docker-publish.yml`) on `main` has been failing since 2026-12-25. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/github/github-mcp-server/actions/runs/52872312096 — dark (conclusion: `failure`), 2026-12-31 00:40 UTC
+- Latest run on `main`: https://github.com/github/github-mcp-server/actions/runs/53064381090 — dark (conclusion: `failure`), 2027-01-01 00:46 UTC
 - Dark since: 2026-12-25 00:42 UTC (first run of the current streak)
 - Job / step: `build` → `Build and push Docker image`
 - Likely cause: buildx failed with: failed to build: failed to solve: failed to compute cache key: failed to copy: GET https://productionresultssa14.blob.core.windows.net/actions-cache/0e1-1755247858
@@ -28,10 +28,10 @@ Hi! The **Docker** workflow (`.github/workflows/docker-publish.yml`) on `main` h
 ```
 --------------------------------------------------------------------------------
 ﻿<?xml version="1.0" encoding="utf-8"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.
-RequestId:d0023b35-a01e-0083-60bf-9865b0000000
-Time:2026-12-31T00:40:47.9625624Z</Message></Error>
+RequestId:6b45e9c8-701e-00e5-2b89-99c9c6000000
+Time:2027-01-01T00:46:35.1044145Z</Message></Error>
 --------------------------------------------------------------------------------
-builder-3680b758-f8ea-4d2f-a2fe-0c5547d7613b/builder-3680b758-f8ea-4d2f-a2fe-0c5547d7613b0/qls6qfewkeat1kntbdtvnw3eu
+builder-52816a84-16c7-475a-b681-66b8e830d736/builder-52816a84-16c7-475a-b681-66b8e830d7360/t9nnnztgk24k1zpkhxih32an3
 Build summary supported!
 ##[error]buildx failed with: failed to build: failed to solve: failed to compute cache key: failed to copy: GET https://productionresultssa14.blob.core.windows.net/actions-cache/0e1-1755247858
 ```

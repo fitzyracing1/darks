@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeusData/codebase-memory-mcp/issues/new
-- **Stars:** 50525 · **Generated:** 2026-12-31T18:36:31.521Z
+- **Stars:** 50527 · **Generated:** 2027-01-01T00:52:52.184Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Cache warm", "Release", "Nightly Soak")
+CI: 4 workflows dark on main ("Cache warm", "Release", "Nightly Soak", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -43,18 +43,18 @@ cc -arch x86_64 -mmacosx-version-min=14.0  -o build/c/test-runner \
 
 ### Release (`.github/workflows/release.yml`)
 
-- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/52378001788 — dark (conclusion: `failure`), 2026-12-28 20:21 UTC
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/53032510953 — dark (conclusion: `failure`), 2026-12-31 20:21 UTC
 - Dark since: 2026-12-24 20:21 UTC (first run of the current streak)
-- Job / step: `test / test-unix (ubuntu-22.04-arm, gcc, g++, 1/2)` → `Test`
+- Job / step: `test / test-windows (windows-11-arm, CLANGARM64, aarch64, 2/4)` → `Test`
 - Likely cause: failing-suite logs kept in build/c/test-logs/failed (1 suite log(s) + results.txt)
 
 <details><summary>End of the job log</summary>
 
 ```
-    #10 0xaae3717a9fec in _start (/home/runner/work/codebase-memory-mcp/codebase-memory-mcp/build/c/test-runner+0x7f29fec)
-==129423==ABORTING
+  37 passed, 1 failed, 25 skipped
 ────────────────────────────────────────────
-  5604 passed, 0 failed, 5 skipped  (222 suites, 4 jobs)
+────────────────────────────────────────────
+  3430 passed, 1 failed, 67 skipped  (222 suites, 4 jobs)
 ────────────────────────────────────────────
 failing-suite logs kept in build/c/test-logs/failed (1 suite log(s) + results.txt)
 make: *** [Makefile.cbm:1327: test-par] Error 1
@@ -81,6 +81,28 @@ OK: baseline RSS=13897728 FDs=-1
 Terminate batch job (Y/N)?
 ^C
 ##[error]The operation was canceled.
+```
+
+</details>
+
+### test-impact-artifact (`.github/workflows/test-impact-artifact.yml`)
+
+- Latest run on `main`: https://github.com/DeusData/codebase-memory-mcp/actions/runs/53054850985 — dark (conclusion: `failure`), 2026-12-31 23:22 UTC
+- Dark since: 2026-12-31 21:35 UTC (first run of the current streak)
+- Job / step: `publish` → `Publish the bundle`
+- Likely cause: test-impact publish: status 1: the graph of HEAD could not be built: frozen status 8, evidence 24, 203 file error(s): internal/cbm/ac.c 255-255,256-256
+
+<details><summary>End of the job log</summary>
+
+```
+grammar_probe_e: 56 tests, 0 incomplete, exit 0, 6.3 s
+grammar_probe_f: 102 tests, 0 incomplete, exit 0, 16.8 s
+grammar_probe_f_b: 104 tests, 0 incomplete, exit 0, 11.8 s
+grammar_probe_g: 45 tests, 0 incomplete, exit 0, 2.7 s
+map: 12274 tests, 345 incomplete, 33367 functions -> /tmp/tmp.ugF2JHaw9O/coverage
+level=error msg=mem.budget.exceeded phase=lsp_cross_collect action=fail_whole ts=2027-01-01T00:34:11.008Z
+test-impact publish: status 1: the graph of HEAD could not be built: frozen status 8, evidence 24, 203 file error(s): internal/cbm/ac.c 255-255,256-256
+##[error]Process completed with exit code 1.
 ```
 
 </details>

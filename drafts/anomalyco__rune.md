@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 15595 · **Generated:** 2026-12-31T18:36:31.521Z
+- **Stars:** 15622 · **Generated:** 2027-01-01T00:52:52.184Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Linux and Windows tests" workflow failing on dev since 2026-12-17
 <!-- BEGIN BODY -->
 Hi! The **Linux and Windows tests** workflow (`.github/workflows/linux-windows-tests.yml`) on `dev` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/52979271173 — dark (conclusion: `failure`), 2026-12-31 14:11 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/53046316796 — dark (conclusion: `failure`), 2026-12-31 22:10 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
 - Job / step: `Windows — Shard 2b (rune-core-suite)` → `Run Shard 2b rune integration and stability tests (WARP)`
 - Likely cause: error: test run failed
@@ -26,12 +26,12 @@ Hi! The **Linux and Windows tests** workflow (`.github/workflows/linux-windows-t
 <details><summary>End of the job log</summary>
 
 ```
-        FAIL [   0.035s] (3290/5562) rune::shell_desktop native_view::windows::tests::non_modal_overlay_cuts_out_clip_hwnd_region_and_restores_on_close
-     TIMEOUT [  60.017s] (4167/5562) rune::shell_desktop native_view::windows::tests::cross_process_hung_child_hwnd_resize_does_not_block_ui_thread
-        FAIL [   2.654s] (4270/5562) rune::tooling_devtools tooling::headless::inspect::tests::e2e_gpu::headless_gpu_inspect_socket_app_handle_wake_polls_visible_and_hidden
-        FAIL [   2.809s] (4283/5562) rune::tooling_devtools tooling::headless::inspect::tests::e2e_gpu::headless_gpu_inspect_socket_multi_window_and_duration_exit
-        FAIL [   2.707s] (4285/5562) rune::tooling_devtools tooling::headless::inspect::tests::e2e_gpu::headless_gpu_inspect_socket_setup_waker_polls_visible_and_hidden
-        FAIL [  10.817s] (5502/5562) rune::window_core window::win32::resize_sync::entry_tests::idle_compositor_reuses_capacited_drag_ring_and_switches_exact_when_active
+        FAIL [   0.028s] (3296/5602) rune::shell_desktop native_view::windows::dcomp_tests::dcomp_under_visual_lifecycle_parking_generation_rotation_and_switch
+        FAIL [   0.029s] (3309/5602) rune::shell_desktop native_view::windows::tests::non_modal_overlay_cuts_out_clip_hwnd_region_and_restores_on_close
+     TIMEOUT [  60.031s] (4263/5602) rune::shell_desktop native_view::windows::tests::cross_process_hung_child_hwnd_resize_does_not_block_ui_thread
+        FAIL [   2.926s] (4323/5602) rune::tooling_devtools tooling::headless::inspect::tests::e2e_gpu::headless_gpu_inspect_socket_multi_window_and_duration_exit
+        FAIL [   3.500s] (4326/5602) rune::tooling_devtools tooling::headless::inspect::tests::e2e_gpu::headless_gpu_inspect_socket_setup_waker_polls_visible_and_hidden
+        FAIL [   9.181s] (5541/5602) rune::window_core window::win32::resize_sync::entry_tests::idle_compositor_reuses_capacited_drag_ring_and_switches_exact_when_active
 error: test run failed
 ##[error]Process completed with exit code 100.
 ```
