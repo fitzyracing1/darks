@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/l0ng-ai/openidea/issues/new
-- **Stars:** 18441 · **Generated:** 2027-01-02T06:40:42.435Z
+- **Stars:** 18452 · **Generated:** 2027-01-02T12:36:41.080Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,7 +19,7 @@ CI: "CI" workflow getting cancelled on main since 2026-12-01
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been getting cancelled since 2026-12-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/53260088430 — dark (conclusion: `cancelled`), 2027-01-02 06:27 UTC
+- Latest run on `main`: https://github.com/l0ng-ai/openidea/actions/runs/53293906263 — dark (conclusion: `cancelled`), 2027-01-02 11:56 UTC
 - Dark since: 2026-12-01 23:27 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

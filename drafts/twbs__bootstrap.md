@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/twbs/bootstrap/issues/new
-- **Stars:** 175709 · **Generated:** 2027-01-02T06:40:42.435Z
+- **Stars:** 175715 · **Generated:** 2027-01-02T12:36:41.080Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title

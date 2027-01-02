@@ -4,13 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16229 · **Generated:** 2027-01-02T06:40:42.435Z
+- **Stars:** 16231 · **Generated:** 2027-01-02T12:36:41.080Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("UI Bundle Budget Nightly", "ci-nightly")
+CI: 2 workflows dark on main ("UI Bundle Budget Nightly", "monitor-slack-link")
 <!-- END TITLE -->
 
 ## Body
@@ -40,23 +40,23 @@ Node.js v26.15.1
 
 </details>
 
-### ci-nightly (`.github/workflows/ci-nightly.yml`)
+### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/53227499261 — dark (conclusion: `failure`), 2027-01-02 01:09 UTC
-- Dark since: 2027-01-01 01:10 UTC (first run of the current streak)
-- Job / step: `python-cli-e2e / py-cli-e2e-tests (redshift)` → `Run Redshift CLI E2E v2 tests`
-- Likely cause: ============ 1 failed, 26 passed, 26 warnings in 614.14s (0:10:14) =============
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/53295546406 — dark (conclusion: `failure`), 2027-01-02 12:11 UTC
+- Dark since: 2027-01-02 10:07 UTC (first run of the current streak)
+- Job / step: `monitor-slack-link` → `Monitor Slack Link`
+- Likely cause: RuntimeError: Monitoring failed with 2 error(s)
 
 <details><summary>End of the job log</summary>
 
 ```
-63.85s call     tests/cli_e2e_v2/redshift/test_***mples.py::test_reingest_replaces_persisted_***mples
-61.73s call     tests/cli_e2e_v2/redshift/test_***mples.py::test_persisted_native_***mple_values[original]
-=========================== short test summary info ============================
-FAILED tests/cli_e2e_v2/redshift/test_profiles.py::test_profiler_sums_bigints_past_int64 - ingestion.tests.cli_e2e_v2.runtime.cli.CliExecutionError: CLI exit=1, success=False, errors=1, warnings=0; expected exit=0, succ…
-============ 1 failed, 26 passed, 26 warnings in 614.14s (0:10:14) =============
-Combined 34 files, skipped 10
-nox > Session cli-e2e aborted: CLI E2E tests exited with code 1 (took 11 minutes).
+ 🔥
+Traceback (most recent call last):
+  File "/home/runner/work/OpenMetadata/OpenMetadata/scripts/slack-link-monitor.py", line 100, in <module>
+    main()
+  File "/home/runner/work/OpenMetadata/OpenMetadata/scripts/slack-link-monitor.py", line 96, in main
+    raise RuntimeError(f"Monitoring failed with {len(errors)} error(s)")
+RuntimeError: Monitoring failed with 2 error(s)
 ##[error]Process completed with exit code 1.
 ```
 

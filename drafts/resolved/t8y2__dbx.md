@@ -1,8 +1,8 @@
 <!-- dark-draft: t8y2/dbx -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: t8y2/dbx
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2027-01-02); nothing to file
 - **Would be filed at:** https://github.com/t8y2/dbx/issues/new
 - **Stars:** 35696 · **Generated:** 2027-01-02T06:40:42.435Z
 - Nothing in this file has been sent anywhere.

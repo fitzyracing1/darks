@@ -4,14 +4,14 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/storytold/photocraft/issues/new
-- **Stars:** 87372 · **Generated:** 2027-01-02T06:40:42.435Z
+- **Stars:** 87422 · **Generated:** 2027-01-02T12:36:41.080Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Perf (nightly)", "FreeBSD")
+CI: 3 workflows dark on main ("Perf (nightly)", "FreeBSD", "CI")
 <!-- END TITLE -->
 
 ## Body
@@ -59,6 +59,28 @@ Caused by:
   process didn't exit successfully: `/root/.rustup/toolchains/1.100.0-x86_64-unknown-freebsd/bin/rustc --crate-name photocraft_ui_egui --edition=2024 crates/ui-egui/src/lib.rs --error-format=json --json=diagnostic-rende…
 warning: build failed, waiting for other jobs to finish...
 ##[error]Process completed with exit code 101.
+```
+
+</details>
+
+### CI (`.github/workflows/ci.yml`)
+
+- Latest run on `main`: https://github.com/storytold/photocraft/actions/runs/53284924033 — dark (conclusion: `failure`), 2027-01-02 10:30 UTC
+- Dark since: 2027-01-02 10:30 UTC (first run of the current streak)
+- Job / step: `windows / build (windows-latest)` → `Cross-compile Windows test archive`
+- Likely cause: The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
+
+<details><summary>End of the job log</summary>
+
+```
+   Compiling rand v0.9.5
+   Compiling ecb v0.1.2
+   Compiling aes v0.8.4
+   Compiling cbc v0.1.2
+   Compiling clap_complete v4.6.11
+   Compiling rangemap v1.8.0
+   Compiling lopdf v0.38.0
+##[error]The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/blood/issues/new
-- **Stars:** 36403 · **Generated:** 2027-01-02T06:40:42.435Z
+- **Stars:** 37177 · **Generated:** 2027-01-02T12:36:41.080Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -16,29 +16,53 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: "nightly" workflow failing on dev since 2027-01-01
+CI: 2 workflows dark on dev ("nightly", "ci")
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! The **nightly** workflow (`.github/workflows/nightly.yml`) on `dev` has been failing since 2027-01-01. Here is what I saw, in case it's useful:
+Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
 
-- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/53127328934 — dark (conclusion: `failure`), 2027-01-01 10:44 UTC
+### nightly (`.github/workflows/nightly.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/53286320557 — dark (conclusion: `failure`), 2027-01-02 10:44 UTC
 - Dark since: 2027-01-01 10:44 UTC (first run of the current streak)
-- Job / step: `full-tests (compiler 1/4)` → `Run test shard`
-- Likely cause: 1295 ms  blood.runner.K2 native range batching runs multi-seed chunks, bisects exact failing seed, handles u64.MAX, and flags non-deterministic batch failures
+- Job / step: `full-tests (std 0/1)` → `Run test shard`
+- Likely cause: 2305 ms  std.tasks.external packages can map and cancel but cannot name task internals or test hooks
 
 <details><summary>End of the job log</summary>
 
 ```
-  1684 ms  blood.emit.emit_closed_shards bypasses buf-facts cache on cold_oracle, remarks, and LocateMode.Profile
-  1564 ms  blood.emit.tool_hash_fd_par matches sequential BLAKE3 across tile boundaries and libLLVM
-  1552 ms  blood.emit.C23 #embed uses authoritative Clang header-include-file for warm cache, soundness, --embed-dir watching, and confinement
-  1373 ms  blood.check.Copy views coerce at annotated let, struct/enum fields, and assignment
-  1327 ms  blood.emit.C23 #embed guards trigraph operands, macro-wrapped angled __has_include, and POSIX backslash paths
-  1297 ms  blood.check.list comprehension slice forwarding covers calls, bindings, aggregates, dot-calls, and nesting
-  1295 ms  blood.runner.K2 native range batching runs multi-seed chunks, bisects exact failing seed, handles u64.MAX, and flags non-deterministic batch failures
+  1487 ms  std.sort_tests.sort_unstable str and sort_permute_done emit provenance-preserving LLVM IR
+  1418 ms  std.rt.idle telemetry gate, backoff, and rescue wake invariants keep timed waits quiet
+  1182 ms  std.rt.wasm32 emit prunes pthread_self for Mutex and Stdio entries and reads Clock.Live from WASI
+  1025 ms  std.rt.term_exit: normal restore waits 1000 ms budget for short payloads and abnormal waits 25 ms
+  1006 ms  std.Net.Live: a dial in a scope leaves a blocking socket, at once or after a wait
+  1001 ms  std.Net.Live: a recv in a scope takes the byte it asked for although SO_RCVLOWAT has poll wait for eight
+ci-cache: name=verdict-nightly-cold group=std shard=0/1 picked=5952 executed=5952 cached=0
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### ci (`.github/workflows/ci.yml`)
+
+- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/53290188529 — dark (conclusion: `failure`), 2027-01-02 11:20 UTC
+- Dark since: 2027-01-02 10:21 UTC (first run of the current streak)
+- Job / step: `compiler-tests (Stage-1 runs PR tests, Linux 0/4)` → `Gate 3a — Full compiler/own/ test suite`
+- Likely cause: 1685 ms  blood.own.own #5056: borrow-holding returns, open generics, and fn slot borrows stay refused
+
+<details><summary>End of the job log</summary>
+
+```
+  1513 ms  blood.check.Copy views coerce at annotated let, struct/enum fields, and assignment
+  1476 ms  blood.check.list comprehension slice forwarding covers calls, bindings, aggregates, dot-calls, and nesting
+  1375 ms  blood.own.match move: nominal linear enum with @interior_mut owner lowers and verifies
+  1279 ms  blood.own.own plan gate: multi-exit defer and errdefer match move on linear Option consume every spliced temp
+  1130 ms  blood.own.own plan gate: borrowed coalesce and match mutations avoid BorrowedWrite
+  1115 ms  blood.own.own P0-1b: slice, view, mut-handle, chained view, helper-returned ScopeFrame, closures and P2-C Task wrap
+  1109 ms  blood.own.R16: projected storage-tree loans preserve holder base, truncated/partial Op.Bind cuts, write summaries, and whole-root scope end
 ##[error]Process completed with exit code 1.
 ```
 

@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/future-agi/omega/issues/new
-- **Stars:** 8651 · **Generated:** 2027-01-02T06:40:42.435Z
+- **Stars:** 8773 · **Generated:** 2027-01-02T12:36:41.080Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 3 workflows dark on main ("Omega OSS CI", "Journeys", "Security scanning")
+CI: 4 workflows dark on main ("Omega OSS CI", "Journeys", "Security scanning", +1 more)
 <!-- END TITLE -->
 
 ## Body
@@ -21,7 +20,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Omega OSS CI (`.github/workflows/ci.yml`)
 
-- Latest run on `main`: https://github.com/future-agi/omega/actions/runs/53154040407 — dark (conclusion: `failure`), 2027-01-01 14:47 UTC
+- Latest run on `main`: https://github.com/future-agi/omega/actions/runs/53277899411 — dark (conclusion: `failure`), 2027-01-02 09:22 UTC
 - Dark since: 2026-12-25 17:39 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
@@ -49,22 +48,44 @@ walk: FAILED: full-screen chat, trust accepted
 
 ### Security scanning (`.github/workflows/security.yml`)
 
-- Latest run on `main`: https://github.com/future-agi/omega/actions/runs/53154040264 — dark (conclusion: `cancelled`), 2027-01-01 14:47 UTC
+- Latest run on `main`: https://github.com/future-agi/omega/actions/runs/53277899469 — dark (conclusion: `failure`), 2027-01-02 09:22 UTC
 - Dark since: 2027-01-01 08:16 UTC (first run of the current streak)
-- Job / step: `codeql-part (javascript-10)` → `Analyze`
-- Likely cause: The job has exceeded the maximum execution time of 1h30m0s
+- Job / step: `CodeQL (public repository only)` → `Upload the analysis`
+- Likely cause: Unknown error: {"msg":"Gzipped SARIF file is too large"}
 
 <details><summary>End of the job log</summary>
 
 ```
-Finished interpreting file coverage baseline information.
-Interpreting diagnostic messages...
-Found 1 raw diagnostic messages.
-Processed diagnostic messages (removed 0 due to limits, created 0 summary diagnostics for status page).
-Interpreted diagnostic messages (34ms).
-Exporting results to SARIF...
-Computing up to 20012 paths for query js/shell-command-injection-from-environment. This may take a while.
-##[error]The operation was canceled.
+Column kind mismatch between SARIF files. Using first seen value.
+13 parts, 134 queries, 762 results
+Job run UUID is 40e3e934-f921-40cd-a2a0-0a7b8ee81405.
+Post-processing sarif files: ["/home/runner/work/_temp/codeql-merged/results.sarif"]
+Adding fingerprints to SARIF file. See https://docs.github.com/en/code-security/reference/code-scanning/sarif-support-for-code-scanning#data-for-preventing-duplicated-alerts for more information.
+Uploading results
+##[warning]Unknown error: {"msg":"Gzipped SARIF file is too large"}
+##[error]Unknown error: {"msg":"Gzipped SARIF file is too large"}
+```
+
+</details>
+
+### Publish (release plan on main, or owner tag dispatch) (`.github/workflows/publish.yml`)
+
+- Latest run on `main`: https://github.com/future-agi/omega/actions/runs/53277899422 — dark (conclusion: `failure`), 2027-01-02 09:22 UTC
+- Dark since: 2027-01-02 09:22 UTC (first run of the current streak)
+- Job / step: `guard (resolve release version on main push or verify owner tag dispatch)` → `Validate release trigger and resolve version`
+- Likely cause: publish guard: refused: the tag v1.17.6 already exists on 18dc52c4be5f1daab8181927849f65208ecc06bd: the planned version is taken; record that release in release/version-policy.json and ship its changesets before the nex…
+
+<details><summary>End of the job log</summary>
+
+```
+Extracting ...
+[command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/f06d0029-fc2f-42b6-8878-500451ffba22 -f /home/runner/work/_temp/b7bc1897-cbe8-4f42-b0fb-e750da6a9daa
+Adding to the cache ...
+node: v22.23.3
+npm: 10.9.9
+yarn: 1.22.22
+publish guard: refused: the tag v1.17.6 already exists on 18dc52c4be5f1daab8181927849f65208ecc06bd: the planned version is taken; record that release in release/version-policy.json and ship its changesets before the nex…
+##[error]Process completed with exit code 1.
 ```
 
 </details>
