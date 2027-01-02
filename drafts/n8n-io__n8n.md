@@ -4,16 +4,10 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/n8n-io/n8n/issues/new
-- **Stars:** 216282 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 216310 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
-
-## Skipped: upstream already tracking
-
-- Build: Benchmark Image (`.github/workflows/build-benchmark-image.yml`): [issue #49126](https://github.com/n8n-io/n8n/issues/49126) "Benchmark image build fails on every push to master since the pnpm 12.29.0 update"
-
-These workflows are left out of the body below.
 
 ## Suggested title
 
@@ -28,7 +22,7 @@ Hi! A few workflows on `master` have been dark recently. Details below, in case 
 
 ### Security: Sync from Public (`.github/workflows/sec-sync-public-to-private.yml`)
 
-- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/53295698898 — dark (conclusion: `skipped`), 2027-01-02 12:12 UTC
+- Latest run on `master`: https://github.com/n8n-io/n8n/actions/runs/53337125189 — dark (conclusion: `skipped`), 2027-01-02 18:10 UTC
 - Dark since: 2026-10-13 15:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 

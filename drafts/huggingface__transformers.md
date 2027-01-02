@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170641 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 170652 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -22,13 +22,13 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53235064046 — dark (conclusion: `startup_failure`), 2027-01-02 02:20 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53309339710 — dark (conclusion: `startup_failure`), 2027-01-02 14:17 UTC
 - Dark since: 2026-12-31 02:21 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
 ### Build docker images (scheduled) (`.github/workflows/build-docker-images.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53063770796 — dark (conclusion: `failure`), 2027-01-01 00:40 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53223727976 — dark (conclusion: `failure`), 2027-01-02 00:35 UTC
 - Dark since: 2027-01-01 00:40 UTC (first run of the current streak)
 - Job / step: `Doc builder` → `Build and push`
 - Likely cause: buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succes
@@ -41,7 +41,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
   26 |
 --------------------
 ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --clean" did not complete succe…
-builder-a5079b8d-5092-44ed-9458-d50c78d59447/builder-a5079b8d-5092-44ed-9458-d50c78d594470/6k0jby1oyl0bho060hwva8gtz
+builder-f7d6ce73-01dc-4781-8839-4bd8625b17df/builder-f7d6ce73-01dc-4781-8839-4bd8625b17df0/3tk7ptdudgkeg90nwgc32pla6
 Build summary supported!
 ##[error]buildx failed with: ERROR: failed to build: failed to solve: process "/bin/sh -c doc-builder build transformers transformers/docs/source/en --build_dir doc-build-dev --notebook_dir notebooks/transformers_doc --…
 ```

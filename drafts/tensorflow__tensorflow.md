@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tensorflow/tensorflow/issues/new
-- **Stars:** 200559 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 200572 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -19,7 +19,7 @@ CI: "Creates a GitHub Issue when a PR Rolled back via Commit to Master" workflow
 <!-- BEGIN BODY -->
 Hi! The **Creates a GitHub Issue when a PR Rolled back via Commit to Master** workflow (`.github/workflows/issue-on-pr-rollback.yml`) on `master` has been not completing (runs skipped) since 2026-10-13. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/tensorflow/tensorflow/actions/runs/53277777531 — dark (conclusion: `skipped`), 2027-01-02 09:21 UTC
+- Latest run on `master`: https://github.com/tensorflow/tensorflow/actions/runs/53318147221 — dark (conclusion: `skipped`), 2027-01-02 15:33 UTC
 - Dark since: 2026-10-13 00:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 

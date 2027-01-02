@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/langchain-ai/langchain/issues/new
-- **Stars:** 151451 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 151453 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,21 +18,21 @@ CI: "⏰ Integration Tests" workflow failing on master since 2026-10-09
 <!-- BEGIN BODY -->
 Hi! The **⏰ Integration Tests** workflow (`.github/workflows/integration_tests.yml`) on `master` has been failing since 2026-10-09. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/53142345547 — dark (conclusion: `failure`), 2027-01-01 13:03 UTC
+- Latest run on `master`: https://github.com/langchain-ai/langchain/actions/runs/53301155626 — dark (conclusion: `failure`), 2027-01-02 13:03 UTC
 - Dark since: 2026-10-09 13:10 UTC (first run of the current streak)
-- Job / step: `🐍 Python 3.11: libs/partners/aws` → `🚀 Run Integration Tests`
-- Likely cause: = 254 failed, 236 passed, 235 skipped, 12 xfailed, 5 xpassed, 4 warnings in 172.42s (0:02:52) =
+- Job / step: `🐍 Python 3.11: libs/partners/openai` → `🚀 Run Integration Tests`
+- Likely cause: = 2 failed, 448 passed, 138 skipped, 2 xpassed, 24 warnings, 2 retried in 367.84s (0:06:07) =
 
 <details><summary>End of the job log</summary>
 
 ```
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_grounding - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gateway guard policies are …
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_reasoning_with_different_effort_levels - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gat…
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_chunk_content_structure - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gateway guard poli…
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_with_string_tool_names - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gateway guard polic…
-FAILED tests/integration_tests/tools/test_nova.py::TestNovaStreaming::test_empty_chunks_handling - botocore.exceptions.ClientError: An error occurred (403) when calling the ConverseStream operation: gateway guard polici…
-= 254 failed, 236 passed, 235 skipped, 12 xfailed, 5 xpassed, 4 warnings in 172.42s (0:02:52) =
-make: *** [Makefile:33: integration_tests] Error 1
+ +  where 0 = <built-in method get of dict object at 0x7f5b3eb20bc0>('flex_reasoning', 0)
+ +    where <built-in method get of dict object at 0x7f5b3eb20bc0> = {'audio': 0, 'flex_reasoning': 0, 'flex': 12}.get
+ +      where {'audio': 0, 'flex_reasoning': 0, 'flex': 12} = <built-in method get of dict object at 0x7f5b3c66afc0>('output_token_details', {})
+ +        where <built-in method get of dict object at 0x7f5b3c66afc0> = {'input_tokens': 7, 'output_tokens': 12, 'total_tokens': 19, 'input_token_details': {'audio': 0, 'flex_cache_read': 0, 'flex_cache_creation': 0, '…
+ +          where {'input_tokens': 7, 'output_tokens': 12, 'total_tokens': 19, 'input_token_details': {'audio': 0, 'flex_cache_read': 0, 'flex_cache_creation': 0, 'flex': 7}, ...} = AIMessageChunk(content='Hello! How ca…
+= 2 failed, 448 passed, 138 skipped, 2 xpassed, 24 warnings, 2 retried in 367.84s (0:06:07) =
+make: *** [Makefile:38: integration_tests] Error 1
 ##[error]Process completed with exit code 2.
 ```
 

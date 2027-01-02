@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mksglu/context-mode/issues/new
-- **Stars:** 45725 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 45766 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,9 +18,9 @@ CI: "ci" workflow failing on main since 2027-01-02
 <!-- BEGIN BODY -->
 Hi! The **ci** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2027-01-02. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/53228719586 — dark (conclusion: `failure`), 2027-01-02 01:20 UTC
+- Latest run on `main`: https://github.com/mksglu/context-mode/actions/runs/53335205047 — dark (conclusion: `failure`), 2027-01-02 17:54 UTC
 - Dark since: 2027-01-02 01:20 UTC (first run of the current streak)
-- Job / step: `ci (macos-latest, node 24.15.0)` → `v2 unit tests (TECH-SPEC 6.2a, DEVIATIONS D-M1-13, same as gate layer v2-unit)`
+- Job / step: `ci (macos-latest, node 26)` → `v2 unit tests (TECH-SPEC 6.2a, DEVIATIONS D-M1-13, same as gate layer v2-unit)`
 - Likely cause: expected: true,
 
 <details><summary>End of the job log</summary>

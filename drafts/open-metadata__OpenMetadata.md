@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/open-metadata/OpenMetadata/issues/new
-- **Stars:** 16231 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 16232 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -42,7 +42,7 @@ Node.js v26.15.1
 
 ### monitor-slack-link (`.github/workflows/monitor-slack-link.yml`)
 
-- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/53295546406 — dark (conclusion: `failure`), 2027-01-02 12:11 UTC
+- Latest run on `main`: https://github.com/open-metadata/OpenMetadata/actions/runs/53336969118 — dark (conclusion: `failure`), 2027-01-02 18:09 UTC
 - Dark since: 2027-01-02 10:07 UTC (first run of the current streak)
 - Job / step: `monitor-slack-link` → `Monitor Slack Link`
 - Likely cause: RuntimeError: Monitoring failed with 2 error(s)

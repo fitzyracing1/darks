@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/pascalorg/editor/issues/new
-- **Stars:** 27183 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 27192 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "CI" workflow failing on main since 2027-01-01
 <!-- BEGIN BODY -->
 Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2027-01-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/pascalorg/editor/actions/runs/53256676899 — dark (conclusion: `failure`), 2027-01-02 05:53 UTC
+- Latest run on `main`: https://github.com/pascalorg/editor/actions/runs/53310539353 — dark (conclusion: `failure`), 2027-01-02 14:27 UTC
 - Dark since: 2027-01-01 16:42 UTC (first run of the current streak)
 - Job / step: `Test in one process` → `Test`
 - Likely cause: at <anonymous> (/home/runner/work/editor/editor/packages/nodes/src/shared/node-batch/system.tsx:1336:70) (packages/nodes/src/shared/node-batch/system.tsx:1336)
@@ -26,13 +26,13 @@ Hi! The **CI** workflow (`.github/workflows/ci.yml`) on `main` has been failing 
 <details><summary>End of the job log</summary>
 
 ```
-AUDIT_ROW {"kind":"floor-opening","mover":"registry","order":"host first","accepted":false,"parent":"level","mounted":true,"rendered":true,"survives":true,"samePose":true,"reloadRendered":true,"parsedRendered":true,"par…
-AUDIT_ROW {"kind":"floor-opening","mover":"catalog","order":"grid first","accepted":false,"parent":"level","mounted":false,"rendered":true,"survives":true,"samePose":true,"reloadRendered":true,"parsedRendered":true,"par…
-AUDIT_ROW {"kind":"floor-opening","mover":"catalog","order":"host first","accepted":false,"parent":"level","mounted":false,"rendered":true,"survives":true,"samePose":true,"reloadRendered":true,"parsedRendered":true,"par…
-AUDIT_ROW {"kind":"lean-to-extension","mover":"registry","order":"grid first","accepted":false,"parent":"level","mounted":true,"rendered":true,"survives":true,"samePose":true,"reloadRendered":true,"parsedRendered":true,…
-AUDIT_ROW {"kind":"lean-to-extension","mover":"registry","order":"host first","accepted":false,"parent":"level","mounted":true,"rendered":true,"survives":true,"samePose":true,"reloadRendered":true,"parsedRendered":true,…
-AUDIT_ROW {"kind":"lean-to-extension","mover":"catalog","order":"grid first","accepted":false,"parent":"level","mounted":false,"rendered":true,"survives":true,"samePose":true,"reloadRendered":true,"parsedRendered":true,…
-AUDIT_ROW {"kind":"lean-to-extension","mover":"catalog","order":"host first","accepted":false,"parent":"level","mounted":false,"rendered":true,"survives":true,"samePose":true,"reloadRendered":true,"parsedRendered":true,…
+The current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
+The current testing environment is not configured to support act(...)
 ##[error]command (/home/runner/work/editor/editor/packages/nodes) /home/runner/.bun/bin/bun run test:serial exited (1)
 ```
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/nvdriver/nvdriver/issues/new
-- **Stars:** 10908 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 10916 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -19,7 +19,7 @@ CI: "Build gate" workflow getting cancelled on master since 2027-01-02
 <!-- BEGIN BODY -->
 Hi! The **Build gate** workflow (`.github/workflows/build.yml`) on `master` has been getting cancelled since 2027-01-02. Here is what I saw, in case it's useful:
 
-- Latest run on `master`: https://github.com/nvdriver/nvdriver/actions/runs/53295817870 — dark (conclusion: `cancelled`), 2027-01-02 12:14 UTC
+- Latest run on `master`: https://github.com/nvdriver/nvdriver/actions/runs/53324401838 — dark (conclusion: `cancelled`), 2027-01-02 16:25 UTC
 - Dark since: 2027-01-02 05:20 UTC (first run of the current streak)
 - Likely cause: run cancelled
 

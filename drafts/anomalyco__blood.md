@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/blood/issues/new
-- **Stars:** 37177 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 38226 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -48,22 +48,22 @@ ci-cache: name=verdict-nightly-cold group=std shard=0/1 picked=5952 executed=595
 
 ### ci (`.github/workflows/ci.yml`)
 
-- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/53290188529 — dark (conclusion: `failure`), 2027-01-02 11:20 UTC
+- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/53331123499 — dark (conclusion: `failure`), 2027-01-02 17:20 UTC
 - Dark since: 2027-01-02 10:21 UTC (first run of the current streak)
-- Job / step: `compiler-tests (Stage-1 runs PR tests, Linux 0/4)` → `Gate 3a — Full compiler/own/ test suite`
-- Likely cause: 1685 ms  blood.own.own #5056: borrow-holding returns, open generics, and fn slot borrows stay refused
+- Job / step: `apps-check (Linux 0/4)` → `Gate 1 — Run touched pkg/app tests (all-reaching)`
+- Likely cause: note: test verdict cache disabled for apps/bterm: native link inputs could not be proved
 
 <details><summary>End of the job log</summary>
 
 ```
-  1513 ms  blood.check.Copy views coerce at annotated let, struct/enum fields, and assignment
-  1476 ms  blood.check.list comprehension slice forwarding covers calls, bindings, aggregates, dot-calls, and nesting
-  1375 ms  blood.own.match move: nominal linear enum with @interior_mut owner lowers and verifies
-  1279 ms  blood.own.own plan gate: multi-exit defer and errdefer match move on linear Option consume every spliced temp
-  1130 ms  blood.own.own plan gate: borrowed coalesce and match mutations avoid BorrowedWrite
-  1115 ms  blood.own.own P0-1b: slice, view, mut-handle, chained view, helper-returned ScopeFrame, closures and P2-C Task wrap
-  1109 ms  blood.own.R16: projected storage-tree loans preserve holder base, truncated/partial Op.Bind cuts, write summaries, and whole-root scope end
-##[error]Process completed with exit code 1.
+ok: built bdev.main -> /home/runner/_work/_temp/bdev
+blood-dev ci pkg-tests: picked 196 target(s): apps/bawk2/ apps/bbat/ apps/bbench/ apps/bcsv/ apps/bdev/ apps/bdiff/ apps/bdu/ apps/bfd/ apps/bfzf/ apps/bgrep/ apps/bhash/ apps/bjq/ apps/blood-loc/ apps/blood-sd/ apps/bl…
+blood-dev ci pkg-tests: selected 24754 test(s) (names omitted under --all-pkgs)
+blood-dev ci pkg-tests: shard 0/4: running 6189 of 24754 test(s)
+blood-dev ci pkg-tests: blood test exited 2 without exclusively recognized missing-lib refusal: note: test verdict cache disabled for pkg/ui: native link inputs could not be proved
+note: test verdict cache disabled for pkg/ui/terminal: native link inputs could not be proved
+note: test verdict cache disabled for apps/bterm: native link inputs could not be proved
+##[error]Process completed with exit code 2.
 ```
 
 </details>

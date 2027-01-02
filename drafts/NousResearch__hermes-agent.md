@@ -1,10 +1,10 @@
 <!-- dark-draft: NousResearch/hermes-agent -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: NousResearch/hermes-agent
 
-- **Status:** resolved — lit again (2027-01-02); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/NousResearch/hermes-agent/issues/new
-- **Stars:** 278807 · **Generated:** 2027-01-02T00:47:09.018Z
+- **Stars:** 279013 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -19,8 +19,8 @@ CI: "Language pack catalog update" workflow not completing (runs skipped) on mai
 <!-- BEGIN BODY -->
 Hi! The **Language pack catalog update** workflow (`.github/workflows/language-packs-pin.yml`) on `main` has been not completing (runs skipped) since 2027-01-02. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/NousResearch/hermes-agent/actions/runs/53223668330 — dark (conclusion: `skipped`), 2027-01-02 00:34 UTC
-- Dark since: 2027-01-02 00:34 UTC (first run of the current streak)
+- Latest run on `main`: https://github.com/NousResearch/hermes-agent/actions/runs/53323633612 — dark (conclusion: `skipped`), 2027-01-02 16:19 UTC
+- Dark since: 2027-01-02 16:19 UTC (first run of the current streak)
 - Likely cause: run skipped
 
 If this is already known or expected, feel free to close. Thanks for maintaining hermes-agent!

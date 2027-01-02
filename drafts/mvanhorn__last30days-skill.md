@@ -4,14 +4,13 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/mvanhorn/last30days-skill/issues/new
-- **Stars:** 89433 · **Generated:** 2027-01-02T12:36:41.080Z
+- **Stars:** 89482 · **Generated:** 2027-01-02T18:33:31.683Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("Tag release", "Reddit canary")
+CI: 2 workflows dark on main ("Reddit canary", "Validate")
 <!-- END TITLE -->
 
 ## Body
@@ -19,15 +18,9 @@ CI: 2 workflows dark on main ("Tag release", "Reddit canary")
 <!-- BEGIN BODY -->
 Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
 
-### Tag release (`.github/workflows/tag-release.yml`)
-
-- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/52800076529 — dark (conclusion: `skipped`), 2026-12-30 17:14 UTC
-- Dark since: 2026-12-29 12:10 UTC (first run of the current streak)
-- Likely cause: run skipped
-
 ### Reddit canary (`.github/workflows/reddit-canary.yml`)
 
-- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/53144824559 — dark (conclusion: `failure`), 2027-01-01 13:25 UTC
+- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/53303624036 — dark (conclusion: `failure`), 2027-01-02 13:25 UTC
 - Dark since: 2026-12-31 13:26 UTC (first run of the current streak)
 - Job / step: `Reddit canary` → `Run canary`
 - Likely cause: FAIL
@@ -42,6 +35,28 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 FAIL
 - arctic: known ids: Arctic hydration is down (HTTP 500)
 - no discovery rung served since 2026-11-16T07:39+00:00 (challenged two days running)
+##[error]Process completed with exit code 1.
+```
+
+</details>
+
+### Validate (`.github/workflows/validate.yml`)
+
+- Latest run on `main`: https://github.com/mvanhorn/last30days-skill/actions/runs/53338779368 — dark (conclusion: `failure`), 2027-01-02 18:23 UTC
+- Dark since: 2027-01-02 18:23 UTC (first run of the current streak)
+- Job / step: `rust-core` → `Run full test suite and evals with Rust core active`
+- Likely cause: 2 failed, 16055 passed, 29 skipped, 972 subtests passed in 126.89s (0:02:06)
+
+<details><summary>End of the job log</summary>
+
+```
+=========================== short test summary info ============================
+FAILED tests/test_proxy_routing.py::test_own_scrapecreators_key_goes_direct_in_proxy_mode - AssertionError: assert False
+ +  where False = <built-in method startswith of str object at 0x7f79d0dbbc30>(('https://api.scrapecreators.com/v1/tiktok/search/keyword' + '?'))
+ +    where <built-in method startswith of str object at 0x7f79d0dbbc30> = 'https://api.lurkapi.com/v1/tiktok/search/keyword?query=ai+agents&sort_by=relevance'.startswith
+ +      where 'https://api.lurkapi.com/v1/tiktok/search/keyword?query=ai+agents&sort_by=relevance' = <urllib.request.Request object at 0x7f79caf219d0>.full_url
+FAILED tests/test_proxy_routing.py::test_sentinel_scrapecreators_call_goes_through_proxy - IndexError: list index out of range
+2 failed, 16055 passed, 29 skipped, 972 subtests passed in 126.89s (0:02:06)
 ##[error]Process completed with exit code 1.
 ```
 
