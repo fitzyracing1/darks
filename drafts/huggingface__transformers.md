@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170622 · **Generated:** 2027-01-02T00:47:09.018Z
+- **Stars:** 170629 · **Generated:** 2027-01-02T06:40:42.435Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -22,7 +22,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Self-hosted runner (nightly-past-ci-caller) (`.github/workflows/self-nightly-past-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53150588236 — dark (conclusion: `startup_failure`), 2027-01-01 14:17 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53235064046 — dark (conclusion: `startup_failure`), 2027-01-02 02:20 UTC
 - Dark since: 2026-12-31 02:21 UTC (first run of the current streak)
 - Likely cause: run startup_failure
 
@@ -50,26 +50,26 @@ Build summary supported!
 
 ### Self-hosted runner (Intel Gaudi3 scheduled CI caller) (`.github/workflows/self-scheduled-intel-gaudi3-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53075273227 — dark (conclusion: `failure`), 2027-01-01 02:22 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53235095926 — dark (conclusion: `failure`), 2027-01-02 02:20 UTC
 - Dark since: 2027-01-01 02:22 UTC (first run of the current streak)
 - Job / step: `Pipeline CI / Pipelines (1gaudi)`
 - Likely cause: Required runner group 'itac-bm-emr-gaudi3-dell-1gaudi' not found
 
 ### Doctests (`.github/workflows/doctests.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53075382799 — dark (conclusion: `failure`), 2027-01-01 02:23 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53235258517 — dark (conclusion: `failure`), 2027-01-02 02:22 UTC
 - Dark since: 2027-01-01 02:23 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### Nvidia CI - Flash Attn (`.github/workflows/self-scheduled-flash-attn-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53075519185 — dark (conclusion: `failure`), 2027-01-01 02:24 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53235396414 — dark (conclusion: `failure`), 2027-01-02 02:23 UTC
 - Dark since: 2027-01-01 02:24 UTC (first run of the current streak)
 - Likely cause: no cause found in annotations
 
 ### Nvidia CI (`.github/workflows/self-scheduled-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53075580931 — dark (conclusion: `failure`), 2027-01-01 02:25 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53235437137 — dark (conclusion: `failure`), 2027-01-02 02:24 UTC
 - Dark since: 2027-01-01 02:25 UTC (first run of the current streak)
 - Job / step: `Torch pipeline CI / PyTorch pipelines (aws-g5-12xlarge-cache)` → `Run all pipeline tests on GPU`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
@@ -83,8 +83,8 @@ FAILED tests/pipelines/test_pipelines_keypoint_matching.py::KeypointMatchingPipe
 Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_large_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
-===== 99 failed, 203 passed, 11 skipped, 27 warnings in 766.85s (0:12:46) ======
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/c1a5f010-058a-11f2-8d58-63b071f11683.sh], exit code 1
+===== 99 failed, 203 passed, 11 skipped, 27 warnings in 791.48s (0:13:11) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/c350a080-0653-11f2-9aac-47aca99639fc.sh], exit code 1
 ```
 
 </details>
@@ -113,7 +113,7 @@ Initialized empty Git repository in /__w/transformers/transformers/.git/
 
 ### vLLM Integration Tests (`.github/workflows/vllm-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53080333637 — dark (conclusion: `failure`), 2027-01-01 03:09 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53240036789 — dark (conclusion: `failure`), 2027-01-02 03:08 UTC
 - Dark since: 2027-01-01 03:09 UTC (first run of the current streak)
 - Job / step: `Test vLLM tokenizers, chat templates and configs` → `Test: configs`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
@@ -127,15 +127,15 @@ tests/config/test_model_arch_config.py::test_base_model_arch_config[nvidia/Llama
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 =========================== short test summary info ============================
 FAILED tests/config/test_model_arch_config.py::test_shared_class_architecture[sarvam_mla-SarvamMLAForCausalLM] - TypeError: 'NoneType' object is not subscriptable
-====== 1 failed, 280 passed, 1 deselected, 1 warning in 574.85s (0:09:34) ======
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/b2a7b260-0594-11f2-90a3-33002a70f910.sh], exit code 1
+====== 1 failed, 280 passed, 1 deselected, 1 warning in 613.96s (0:10:13) ======
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/13140bc0-065e-11f2-878e-37b7675f3e45.sh], exit code 1
 ```
 
 </details>
 
 ### SGLang Integration Tests (`.github/workflows/sglang-ci-caller.yml`)
 
-- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53080595437 — dark (conclusion: `failure`), 2027-01-01 03:12 UTC
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53240257040 — dark (conclusion: `failure`), 2027-01-02 03:10 UTC
 - Dark since: 2027-01-01 03:12 UTC (first run of the current streak)
 - Job / step: `SGLang integration (processors-and-mappings)` → `Run canonical SGLang integration tests`
 - Likely cause: Executing the custom container implementation failed. Please contact your self hosted runner administrator.
@@ -149,8 +149,8 @@ FAILED tests/config/test_model_arch_config.py::test_shared_class_architecture[sa
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_dict_without_rope_type - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeRopeScalingCompat::test_no_crash_on_non_dict_rope_scaling - Exception: retry() exceed maximum number of retries.
 FAILED test/registered/unit/utils/test_hf_transformers.py::TestNormalizeTpStyle::test_tied_embedding_plan_normalizes - Exception: retry() exceed maximum number of retries.
-======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 8.49s =========
-##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/f1e55360-0599-11f2-bf3b-bdf624db0124.sh], exit code 1
+======== 3 failed, 96 passed, 20 warnings, 19 subtests passed in 9.19s =========
+##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/75897ba0-0663-11f2-918b-7f0a01aa8002.sh], exit code 1
 ```
 
 </details>

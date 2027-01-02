@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/nexu-io/opengame/issues/new
-- **Stars:** 8342 · **Generated:** 2027-01-02T00:47:09.018Z
+- **Stars:** 8365 · **Generated:** 2027-01-02T06:40:42.435Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)

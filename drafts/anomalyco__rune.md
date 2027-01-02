@@ -4,23 +4,21 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/rune/issues/new
-- **Stars:** 15729 · **Generated:** 2027-01-02T00:47:09.018Z
+- **Stars:** 15744 · **Generated:** 2027-01-02T06:40:42.435Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("Linux and Windows tests", "macOS tests")
+CI: "Linux and Windows tests" workflow failing on dev since 2026-12-17
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
+Hi! The **Linux and Windows tests** workflow (`.github/workflows/linux-windows-tests.yml`) on `dev` has been failing since 2026-12-17. Here is what I saw, in case it's useful:
 
-### Linux and Windows tests (`.github/workflows/linux-windows-tests.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/53207200512 — dark (conclusion: `failure`), 2027-01-01 22:09 UTC
+- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/53246603119 — dark (conclusion: `failure`), 2027-01-02 04:12 UTC
 - Dark since: 2026-12-17 00:26 UTC (first run of the current streak)
 - Job / step: `Linux — Shard 4 (tools-and-matrix)` → `Run motion audit suite`
 - Likely cause: zero-reveal.gate.txt
@@ -36,28 +34,6 @@ wheel-distance.gate.txt.rec.json
 wheel-distance.jsonl
 zero-reveal.gate.txt
 ##[error]Process completed with exit code 1.
-```
-
-</details>
-
-### macOS tests (`.github/workflows/macos-tests.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/rune/actions/runs/53220912355 — dark (conclusion: `failure`), 2027-01-02 00:09 UTC
-- Dark since: 2027-01-02 00:09 UTC (first run of the current streak)
-- Job / step: `macOS — Shard 2 (rune-core-suite)` → `Run unified rune unit, integration, motion stability, and macos_harness tests`
-- Likely cause: error: test run failed
-
-<details><summary>End of the job log</summary>
-
-```
-        PASS [   0.011s] (16808/16809) rune::window_host_surface window::surface::win::tests::launcher_stale_reveal_waits_for_an_unsettled_hidden_frame
-        PASS [   0.011s] (16809/16809) rune::window_host_surface window::surface::win::tests::on_ready_runs_for_a_window_launched_occluded_or_hidden
-────────────
-     Summary [ 350.050s] 16809 tests run: 16808 passed (1 slow), 1 failed, 39 skipped
-        SLOW [  32.906s] ( 8016/16809) rune::runtime_commit runtime::commit::remount::boundary_parity_tests::fixed_scrollport_inflow_and_pinned_virtual_remounts_match_reference_bit_for_bit
-        FAIL [   2.137s] ( 1366/16809) rune::host_app_input text::pixel_compare::tests::macos_smoothing_stays_near_smoothed_coretext
-error: test run failed
-##[error]Process completed with exit code 100.
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/future-agi/omega/issues/new
-- **Stars:** 8627 · **Generated:** 2027-01-02T00:47:09.018Z
+- **Stars:** 8651 · **Generated:** 2027-01-02T06:40:42.435Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** infra-class dark (runner/timeout/cancel) — lower value
 
@@ -27,7 +27,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
 
 ### Journeys (`.github/workflows/journeys.yml`)
 
-- Latest run on `main`: https://github.com/future-agi/omega/actions/runs/53154040127 — dark (conclusion: `failure`), 2027-01-01 14:47 UTC
+- Latest run on `main`: https://github.com/future-agi/omega/actions/runs/53247601661 — dark (conclusion: `failure`), 2027-01-02 04:22 UTC
 - Dark since: 2026-12-29 04:20 UTC (first run of the current streak)
 - Job / step: `walk (core)` → `Run the walk`
 - Likely cause: walk: FAILED: full-screen chat, trust accepted
@@ -40,7 +40,7 @@ Hi! A few workflows on `main` have been dark recently. Details below, in case th
    ok: the final answer
    ok: the session is saved
 == 4. The full-screen chat under a pty: the trust card, accepted
-pty walk (accept): the screen did not show "and before most"; transcript in /home/runner/work/_temp/journey-core/core-walk.20HOSJ/chat-tui-accept.txt
+pty walk (accept): the screen did not show "and before most"; transcript in /home/runner/work/_temp/journey-core/core-walk.4tY9sd/chat-tui-accept.txt
 walk: FAILED: full-screen chat, trust accepted
 ##[error]Process completed with exit code 1.
 ```

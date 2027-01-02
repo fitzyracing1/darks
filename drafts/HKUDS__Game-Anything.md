@@ -1,10 +1,10 @@
 <!-- dark-draft: HKUDS/Game-Anything -->
-<!-- draft-state: resolved -->
+<!-- draft-state: ready -->
 # Upstream issue draft: HKUDS/Game-Anything
 
-- **Status:** resolved — lit again (2027-01-01); nothing to file
+- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/HKUDS/Game-Anything/issues/new
-- **Stars:** 10224 · **Generated:** 2027-01-01T06:43:25.223Z
+- **Stars:** 10315 · **Generated:** 2027-01-02T06:40:42.435Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,19 +18,19 @@ CI: "Test" workflow failing on main since 2027-01-01
 <!-- BEGIN BODY -->
 Hi! The **Test** workflow (`.github/workflows/test.yml`) on `main` has been failing since 2027-01-01. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/HKUDS/Game-Anything/actions/runs/53096836268 — dark (conclusion: `failure`), 2027-01-01 05:50 UTC
-- Dark since: 2027-01-01 04:49 UTC (first run of the current streak)
-- Job / step: `test (1)` → `Run npm test -- "--shard=$((GA_TEST_SHARD_INDEX + 1))/$GA_TEST_SHARD_COUNT"`
-- Likely cause: expected: true,
+- Latest run on `main`: https://github.com/HKUDS/Game-Anything/actions/runs/53252801473 — dark (conclusion: `failure`), 2027-01-02 05:14 UTC
+- Dark since: 2027-01-01 18:49 UTC (first run of the current streak)
+- Job / step: `test (2)` → `Run npm test -- "--shard=$((GA_TEST_SHARD_INDEX + 1))/$GA_TEST_SHARD_COUNT"`
+- Likely cause: expected: 864,
 
 <details><summary>End of the job log</summary>
 
 ```
-    generatedMessage: false,
+    generatedMessage: true,
     code: 'ERR_ASSERTION',
-    actual: false,
-    expected: true,
-    operator: '==',
+    actual: 874,
+    expected: 864,
+    operator: 'strictEqual',
     diff: 'simple'
   }
 ##[error]Process completed with exit code 1.

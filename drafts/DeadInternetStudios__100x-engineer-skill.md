@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/DeadInternetStudios/100x-engineer-skill/issues/new
-- **Stars:** 13464 · **Generated:** 2027-01-02T00:47:09.018Z
+- **Stars:** 13550 · **Generated:** 2027-01-02T06:40:42.435Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "audit-status" workflow failing on main since 2026-12-30
 <!-- BEGIN BODY -->
 Hi! The **audit-status** workflow (`.github/workflows/audit-status.yml`) on `main` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/DeadInternetStudios/100x-engineer-skill/actions/runs/53094276611 — dark (conclusion: `failure`), 2027-01-01 05:25 UTC
+- Latest run on `main`: https://github.com/DeadInternetStudios/100x-engineer-skill/actions/runs/53253720236 — dark (conclusion: `failure`), 2027-01-02 05:23 UTC
 - Dark since: 2026-12-30 09:34 UTC (first run of the current streak)
-- Job / step: `audit` → `Scorecard result published for main`
+- Job / step: `audit` → `Fail when the audits are not what the policy asks`
 - Likely cause: SAST scores 9, below the floor 10.
 
 <details><summary>End of the job log</summary>
 
 ```
-notice: 100x-cook / Gen Agent Trust Hub is pass and its ceiling is unknown. The ceiling can drop.
-notice: 100x-cook / Socket Security is pass and its ceiling is unknown. The ceiling can drop.
-notice: 100x-setup / Gen Agent Trust Hub is pass and its ceiling is warn. The ceiling can drop.
-sponsors.json: GitHub says 1, plus 3 is 4. Read from https://img.shields.io/github/sponsors/DeadInternetStudios.json.
-NOT PUSHED: the badge files did not change (c79d98be02) on badges.
-FAIL: 1 Scorecard floor missed in the remote result.
-problem: SAST scores 9, below the floor 10.
-##[error]SAST scores 9, below the floor 10.
+problem: 100x-setup / Socket Security is unknown, worse than its ceiling pass.
+problem: 100x-solo / Gen Agent Trust Hub is unknown, worse than its ceiling pass.
+problem: 100x-solo / Socket Security is unknown, worse than its ceiling pass.
+problem: 100x-status / Gen Agent Trust Hub is unknown, worse than its ceiling pass.
+problem: 100x-status / Socket Security is unknown, worse than its ceiling pass.
+problem: 100x-wrapup / Gen Agent Trust Hub is unknown, worse than its ceiling pass.
+problem: 100x-wrapup / Socket Security is unknown, worse than its ceiling pass.
+##[error]100x / Gen Agent Trust Hub is required to pass and is unknown (no usable audit).
 ```
 
 </details>
