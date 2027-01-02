@@ -1,8 +1,8 @@
 <!-- dark-draft: beenuar/AiSOC -->
-<!-- draft-state: ready -->
+<!-- draft-state: resolved -->
 # Upstream issue draft: beenuar/AiSOC
 
-- **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
+- **Status:** resolved — lit again (2027-01-02); nothing to file
 - **Would be filed at:** https://github.com/beenuar/AiSOC/issues/new
 - **Stars:** 10154 · **Generated:** 2027-01-01T18:36:02.392Z
 - Nothing in this file has been sent anywhere.

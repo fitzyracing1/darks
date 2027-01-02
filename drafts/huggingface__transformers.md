@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/huggingface/transformers/issues/new
-- **Stars:** 170605 · **Generated:** 2027-01-01T18:36:02.392Z
+- **Stars:** 170622 · **Generated:** 2027-01-02T00:47:09.018Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** workflow failed to start (config/permissions on their side)
 - **Note for Joshua:** self-hosted runner problem — maintainers usually know
@@ -12,7 +12,7 @@
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 8 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Build docker images (scheduled)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +5 more)
+CI: 9 workflows dark on main ("Self-hosted runner (nightly-past-ci-caller)", "Build docker images (scheduled)", "Self-hosted runner (Intel Gaudi3 scheduled CI caller)", +6 more)
 <!-- END TITLE -->
 
 ## Body
@@ -85,6 +85,28 @@ FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroSho
 FAILED tests/pipelines/test_pipelines_zero_shot_audio_classification.py::ZeroShotAudioClassificationPipelineTests::test_small_model_pt - RuntimeError: cuDNN error: CUDNN_STATUS_EXECUTION_FAILED_CUDART
 ===== 99 failed, 203 passed, 11 skipped, 27 warnings in 766.85s (0:12:46) ======
 ##[error]Error: failed to run script step: command terminated with non-zero exit code: error executing command [sh -e /__w/_temp/c1a5f010-058a-11f2-8d58-63b071f11683.sh], exit code 1
+```
+
+</details>
+
+### Self-hosted runner (GCP TPU scheduled CI caller) (`.github/workflows/self-scheduled-gcp-tpu-caller.yml`)
+
+- Latest run on `main`: https://github.com/huggingface/transformers/actions/runs/53075728748 — dark (conclusion: `failure`), 2027-01-01 02:26 UTC
+- Dark since: 2027-01-01 02:26 UTC (first run of the current streak)
+- Job / step: `Pipeline CI / PyTorch pipelines (multi-gpu) / Tests (multi-gpu, 0)` → `Run the tests (multi-gpu)`
+- Likely cause: unable to access 'https://github.com/huggingface/transformers/': Recv failure: Connection reset by peer
+
+<details><summary>End of the job log</summary>
+
+```
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+Initialized empty Git repository in /__w/transformers/transformers/.git/
+##[error]fatal: unable to access 'https://github.com/huggingface/transformers/': Recv failure: Connection reset by peer
 ```
 
 </details>

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/EL4CTEO/fast-anything/issues/new
-- **Stars:** 8807 · **Generated:** 2027-01-01T18:36:02.392Z
+- **Stars:** 8831 · **Generated:** 2027-01-02T00:47:09.018Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,22 +18,22 @@ CI: "ci" workflow failing on main since 2026-12-30
 <!-- BEGIN BODY -->
 Hi! The **ci** workflow (`.github/workflows/ci.yml`) on `main` has been failing since 2026-12-30. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/EL4CTEO/fast-anything/actions/runs/53174112858 — dark (conclusion: `failure`), 2027-01-01 17:34 UTC
+- Latest run on `main`: https://github.com/EL4CTEO/fast-anything/actions/runs/53178227184 — dark (conclusion: `failure`), 2027-01-01 18:09 UTC
 - Dark since: 2026-12-30 21:03 UTC (first run of the current streak)
-- Job / step: `oldest-node` → `Run cargo test --locked -p fa-lang-node -p fa-app -- --test-threads=3`
-- Likely cause: error: test failed, to rerun pass '-p fa-lang-node --lib'
+- Job / step: `verify (windows-latest)` → `Run cargo test --locked --workspace --no-fail-fast -- --test-threads=3`
+- Likely cause: error: 1 target failed:
 
 <details><summary>End of the job log</summary>
 
 ```
-thread 'node_tests::profile_names_the_hot_function_and_the_class_method_with_their_shares' (7488) panicked at crates/fa-lang-node/src/node_tests.rs:560:5:
-hot is 5% of 0.492145
-note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
-failures:
-    node_tests::profile_names_the_hot_function_and_the_class_method_with_their_shares
-test result: FAILED. 149 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 50.77s
-error: test failed, to rerun pass `-p fa-lang-node --lib`
-##[error]Process completed with exit code 101.
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+   Doc-tests fa_worker
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+error: 1 target failed:
+    `-p fa-sys --lib`
+##[error]Process completed with exit code 1.
 ```
 
 </details>

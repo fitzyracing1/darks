@@ -4,44 +4,19 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/t8y2/dbx/issues/new
-- **Stars:** 35662 · **Generated:** 2027-01-01T18:36:02.392Z
+- **Stars:** 35670 · **Generated:** 2027-01-02T00:47:09.018Z
 - Nothing in this file has been sent anywhere.
-- **Note for Joshua:** cancelled by a concurrency group — likely noise
 
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on main ("CI", "Daily Beta Release")
+CI: "Daily Beta Release" workflow failing on main since 2027-01-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `main` have been dark recently. Details below, in case they're useful:
-
-### CI (`.github/workflows/ci.yml`)
-
-- Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/53179503960 — dark (conclusion: `cancelled`), 2027-01-01 18:19 UTC
-- Dark since: 2027-01-01 17:22 UTC (first run of the current streak)
-- Job / step: `changes` → `Run actions/checkout@v7`
-- Likely cause: Canceling since a higher priority waiting request for CI-refs/heads/main exists
-
-<details><summary>End of the job log</summary>
-
-```
-hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
-hint: 'development'. The just-created branch can be renamed via this command:
-hint:
-hint: 	git branch -m <name>
-hint:
-hint: Disable this message with "git config set advice.defaultBranchName false"
-Initialized empty Git repository in /home/runner/work/dbx/dbx/.git/
-##[error]The operation was canceled.
-```
-
-</details>
-
-### Daily Beta Release (`.github/workflows/daily-beta-release.yml`)
+Hi! The **Daily Beta Release** workflow (`.github/workflows/daily-beta-release.yml`) on `main` has been failing since 2027-01-01. Here is what I saw, in case it's useful:
 
 - Latest run on `main`: https://github.com/t8y2/dbx/actions/runs/53179498163 — dark (conclusion: `failure`), 2027-01-01 18:19 UTC
 - Dark since: 2027-01-01 18:19 UTC (first run of the current streak)

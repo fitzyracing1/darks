@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/openclaw/openclaw/issues/new
-- **Stars:** 397244 · **Generated:** 2027-01-01T18:36:02.392Z
+- **Stars:** 397258 · **Generated:** 2027-01-02T00:47:09.018Z
 - Nothing in this file has been sent anywhere.
 - **Note for Joshua:** latest run was skipped, not failed — probably not worth filing
 
@@ -19,7 +19,7 @@ CI: "Docs" workflow not completing (runs skipped) on main since 2026-12-31
 <!-- BEGIN BODY -->
 Hi! The **Docs** workflow (`.github/workflows/docs.yml`) on `main` has been not completing (runs skipped) since 2026-12-31. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/51963008494 — dark (conclusion: `skipped`), 2026-12-26 14:43 UTC
+- Latest run on `main`: https://github.com/openclaw/openclaw/actions/runs/52939198302 — dark (conclusion: `skipped`), 2026-12-31 09:24 UTC
 - Dark since: 2026-12-31 07:08 UTC (first run of the current streak)
 - Likely cause: run skipped
 

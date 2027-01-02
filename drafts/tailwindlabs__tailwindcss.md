@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/tailwindlabs/tailwindcss/issues/new
-- **Stars:** 99456 · **Generated:** 2027-01-01T18:36:02.392Z
+- **Stars:** 99459 · **Generated:** 2027-01-02T00:47:09.018Z
 - Nothing in this file has been sent anywhere.
 
 ## Suggested title
@@ -18,7 +18,7 @@ CI: "Integration Tests" workflow failing on main since 2026-12-09
 <!-- BEGIN BODY -->
 Hi! The **Integration Tests** workflow (`.github/workflows/integration-tests.yml`) on `main` has been failing since 2026-12-09. Here is what I saw, in case it's useful:
 
-- Latest run on `main`: https://github.com/tailwindlabs/tailwindcss/actions/runs/48361696790 — dark (conclusion: `failure`), 2026-12-09 17:26 UTC
+- Latest run on `main`: https://github.com/tailwindlabs/tailwindcss/actions/runs/53218560046 — dark (conclusion: `failure`), 2027-01-01 23:48 UTC
 - Dark since: 2026-12-09 17:26 UTC (first run of the current streak)
 - Job / step: `Windows /  upgrade` → `Test upgrade`
 - Likely cause: AssertionError: expected 1 to be 42 // Object.is equality (integrations/upgrade/index.test.ts:3386)
@@ -26,13 +26,13 @@ Hi! The **Integration Tests** workflow (`.github/workflows/integration-tests.yml
 <details><summary>End of the job log</summary>
 
 ```
+    3388|     expect(await fs.read('src/keep.php')).toBe(originalKeepFile)
+ ❯ utils.ts:632:14
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+ FAIL  upgrade/upgrade-errors.test.ts > upgrades half-upgraded v3 project to v4 (bun)
 Error: Command failed: npx bun install
 The system cannot find the path specified.
 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
- Test Files  2 failed | 1 passed (3)
-      Tests  2 failed | 68 passed (70)
-   Start at  17:31:38
-   Duration  397.96s (transform 361ms, setup 0ms, import 935ms, tests 630.50s, environment 0ms)
 ##[error]AssertionError: expected 1 to be 42 // Object.is equality
 ```
 

@@ -4,7 +4,7 @@
 
 - **Status:** ready to file — awaiting Joshua's OK (check its box in QUEUE.md)
 - **Would be filed at:** https://github.com/anomalyco/blood/issues/new
-- **Stars:** 34848 · **Generated:** 2027-01-01T18:36:02.392Z
+- **Stars:** 35747 · **Generated:** 2027-01-02T00:47:09.018Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
@@ -16,37 +16,13 @@ These workflows are left out of the body below.
 ## Suggested title
 
 <!-- BEGIN TITLE -->
-CI: 2 workflows dark on dev ("ci", "nightly")
+CI: "nightly" workflow failing on dev since 2027-01-01
 <!-- END TITLE -->
 
 ## Body
 
 <!-- BEGIN BODY -->
-Hi! A few workflows on `dev` have been dark recently. Details below, in case they're useful:
-
-### ci (`.github/workflows/ci.yml`)
-
-- Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/53172397714 — dark (conclusion: `failure`), 2027-01-01 17:20 UTC
-- Dark since: 2027-01-01 05:22 UTC (first run of the current streak)
-- Job / step: `ratchet-diff / ratchet-diff (lint)` → `Run merge-base ratchet diff`
-- Likely cause: ratchet-diff (lint) failed: 32 new enforced finding(s) (79 total) vs 0a00f37dae
-
-<details><summary>End of the job log</summary>
-
-```
-(node:4338) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
-SHA256 digest of downloaded artifact is 2612a02b27b553f52d1ed6b685b377397cf547d4d94f7401e2bcb94c7a1c138a
-Artifact download completed successfully.
-Total of 1 artifact(s) downloaded
-Download artifact has finished successfully
-blood 0.0.30 (#12426672, store vintage #2e62482c)
-ratchet-diff: rule=lint mode=enforce status=fail base=0a00f37dae changed=791 total=1991->1976 added=79 enforced_added=32 resolved=94
-##[error]ratchet-diff (lint) failed: 32 new enforced finding(s) (79 total) vs 0a00f37dae
-```
-
-</details>
-
-### nightly (`.github/workflows/nightly.yml`)
+Hi! The **nightly** workflow (`.github/workflows/nightly.yml`) on `dev` has been failing since 2027-01-01. Here is what I saw, in case it's useful:
 
 - Latest run on `dev`: https://github.com/anomalyco/blood/actions/runs/53127328934 — dark (conclusion: `failure`), 2027-01-01 10:44 UTC
 - Dark since: 2027-01-01 10:44 UTC (first run of the current streak)

@@ -4,7 +4,7 @@
 
 - **Status:** not for filing — upstream already has an open issue/PR about every dark workflow here
 - **Would be filed at:** https://github.com/langgenius/dify/issues/new
-- **Stars:** 164079 · **Generated:** 2027-01-01T18:36:02.392Z
+- **Stars:** 164091 · **Generated:** 2027-01-02T00:47:09.018Z
 - Nothing in this file has been sent anywhere.
 
 ## Skipped: upstream already tracking
